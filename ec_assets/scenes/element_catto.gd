@@ -1942,7 +1942,7 @@ func update():
 		credit = "Amy Isolea"
 	elif [protons,mass] == [85,210]:
 		credit = "Shard"
-	elif [protons,mass] in [[87,221],[94,243],[112,277],[112,285],[112,288]]:
+	elif [protons,mass] in [[87,221],[94,243],[112,277],[112,288]]:
 		credit = "twitcheeer"
 	elif [protons,mass] in [95,228]:
 		credit = "The__Professional"
