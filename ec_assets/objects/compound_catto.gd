@@ -51,6 +51,7 @@ var id = randf_range(0,1000)
 var pet_thresh = 0
 func _ready():
 	flash()
+	#glob.cattos += 1	
 	update()
 
 func _physics_process(delta):
@@ -231,6 +232,7 @@ func flash():
 	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
 
 func destroy(eff):
+	#glob.cattos -= 1
 	var scene = load("res://ec_assets/objects/"+eff+".tscn")
 	var instance = scene.instantiate()
 	instance.position = position

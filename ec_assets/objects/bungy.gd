@@ -210,8 +210,9 @@ func _on_area_entered(area):
 				area.v = position-area.position
 				$spawn.play()
 
+
 func _on_tree_entered() -> void:
 	glob.cattos += 1
-
+	
 func _on_tree_exiting() -> void:
 	glob.cattos -= 1

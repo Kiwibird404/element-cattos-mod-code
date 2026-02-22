@@ -72,6 +72,7 @@ func sync_settings():
 	$ui/pause/tab/Video/hudtrans.value = glob.hudparency
 	$ui/pause/tab/Gameplay/box_x.value = glob.box_x
 	$ui/pause/tab/Gameplay/box_y.value = glob.box_y
+	$ui/pause/tab/Video/frameskip.button_pressed = glob.frameskip
 
 func spawn_electron_toy():
 	var electron_toy = load("res://ec_assets/objects/particle_ball.tscn")
@@ -119,7 +120,7 @@ func _process(delta):
 	#	$ui/topright/temp.text = "T=1e" + str(snapped(glob.t_power+2.5,0.1)) + "K"
 	$ui/topright/pres.text = "Air Pressure: " + str(snapped(glob.pressure,0.01)) + " bar"
 	$ui/topright/grav.text = "Gravity: " + str(snapped(glob.gravity/9.81,0.01)) + "g"
-
+  
 	$ui/topleft/cattocount.text = str(glob.cattos)
 	$ui/topleft/particlecount.text = str(glob.particles)
 	
@@ -130,6 +131,10 @@ func _process(delta):
 	if Input.is_action_just_pressed("space") and !glob.pause:
 		glob.inv_open = !glob.inv_open
 	$ui/center/inventory.visible = glob.inv_open and !glob.pause
+	
+	#if Input.is_action_just_pressed("R"):
+		#glob.cattos = 0
+		#glob.particles = 0
 	
 	$spawning.global_position = get_global_mouse_position()
 	$spawning.visible = glob.spawning != null
@@ -224,6 +229,12 @@ func _on_lowperf_toggled(button_pressed):
 		Engine.physics_ticks_per_second = 15
 	else:
 		Engine.physics_ticks_per_second = 60
+func _on_frameskip_toggled(button_pressed):
+	glob.frameskip = button_pressed
+	if glob.frameskip == true:
+		Engine.max_physics_steps_per_frame = 8
+	else:
+		Engine.max_physics_steps_per_frame = 1
 
 func _on_nucleus_toggled(button_pressed):
 	glob.spawn_nucleus = button_pressed
@@ -277,26 +288,31 @@ func _on_preset_item_selected(index):
 	preset = index
 	if preset == 0:
 		$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,1)
+		$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,1)
 	if preset == 1:
 		glob.t_power = 0
 		glob.pressure = 1
 		glob.gravity = 9.81
 		$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
+		$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 	if preset == 2:
 		glob.t_power = 0
 		glob.pressure = 0
 		glob.gravity = 1.62
 		$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
+		$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 	if preset == 3:
 		glob.t_power = -2.03
 		glob.pressure = 0
 		glob.gravity = 0
 		$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
+		$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 	if preset == 4:
 		glob.t_power = 5
 		glob.pressure = 5
 		glob.gravity = 0
 		$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
+		$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 	
 	$ui/topright/presslider.value = glob.pressure
 	$ui/topright/gravslider.value = glob.gravity/9.81

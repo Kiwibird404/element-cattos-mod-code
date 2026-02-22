@@ -29,10 +29,6 @@ boot_splash/image="uid://c433qu46ldooj"
 config/icon="uid://cav7q3mcutdia"
 config/windows_native_icon="res://ec_assets/textures/ui/ecgame_icon_happy_decomp.ico"
 
-[audio]
-
-driver/mix_rate=48000
-
 [autoload]
 
 ModLoaderStore="*uid://b2phhqppc81mt"
