@@ -219,3 +219,10 @@ func destroy(eff):
 	instance.position = position
 	add_sibling(instance)
 	queue_free()
+
+
+func _on_tree_entered() -> void:
+	glob.particles += 1
+
+func _on_tree_exiting() -> void:
+	glob.particles -= 1

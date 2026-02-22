@@ -68,6 +68,8 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
+	get_window().title = "{0} cattos".format([glob.cattos])
+	
 	$hint.visible = glob.tutorial
 	$air/air.self_modulate.a = glob.pressure/5.0
 	$air/air.texture.noise.offset.z += delta*10

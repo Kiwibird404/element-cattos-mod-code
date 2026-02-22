@@ -241,3 +241,8 @@ func _on_area_entered(area):
 				$spawn.play()
 			if area.type == "positron":
 				area.destroy("explosion")
+
+func _on_tree_entered() -> void:
+	glob.cattos += 1
+func _on_tree_exiting() -> void:
+	glob.cattos -= 1
