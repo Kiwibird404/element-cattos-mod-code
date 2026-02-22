@@ -68,7 +68,7 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	get_window().title = "{0} cattos".format([glob.cattos])
+	get_window().title = "Element Cattos Decomp - {1} cattos, {2} particles ({0} FPS)".format([roundi(Engine.get_frames_per_second()), glob.cattos, glob.particles])
 	
 	$hint.visible = glob.tutorial
 	$air/air.self_modulate.a = glob.pressure/5.0

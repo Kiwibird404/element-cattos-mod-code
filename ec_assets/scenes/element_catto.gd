@@ -2193,7 +2193,6 @@ func _on_area_entered(area):
 			if area.type == "electron" and electrons < max_electrons:
 				electrons += 1
 				flash()
-				glob.particles -= 1
 				area.queue_free()
 				if protons != 25: $meow.play()
 			if area.type == "neutron":
@@ -2202,7 +2201,6 @@ func _on_area_entered(area):
 					neutrons += 1
 					decay = INF
 				flash()
-				glob.particles -= 1
 				area.queue_free()
 				if protons != 25: $meow.play()
 			if area.type == "positron" and electrons > 0:
@@ -2242,7 +2240,6 @@ func _on_area_entered(area):
 					$sparkle.play()
 					flash()
 				else:
-					glob.particles -= 1
 					area.queue_free()
 					flash()
 					velocity.y -= 1000 * glob.rate

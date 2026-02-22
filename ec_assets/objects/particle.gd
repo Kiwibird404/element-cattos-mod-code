@@ -19,7 +19,6 @@ var dragged = false
 
 # Called when the node enters the scene tree for the first anti.
 func _ready():
-	glob.particles += 1
 	if type != "neutron":
 		v.x = randf_range(-300,300)
 		v.y = randf_range(-300,300)
@@ -141,7 +140,6 @@ func _process(delta):
 	
 	#lag prevention
 	if glob.particles > 100 or position.length() > 10000:
-		glob.particles -= 1
 		queue_free()
 	
 	#using tools
@@ -158,7 +156,6 @@ func _process(delta):
 	if glob.tool == 7 and Input.is_action_pressed("lmb"):
 		v += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
 		if (get_global_mouse_position()-position).length() < 64: 
-			glob.particles -= 1
 			queue_free()
 
 func _on_mouse_entered():
@@ -213,7 +210,6 @@ func _on_area_entered(area):
 			emit = 0.1
 
 func destroy(eff):
-	glob.particles -= 1
 	var scene = load("res://ec_assets/objects/"+eff+".tscn")
 	var instance = scene.instantiate()
 	instance.position = position
