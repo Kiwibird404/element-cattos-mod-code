@@ -11,7 +11,7 @@ func _ready():
 	glob.pause = false
 	glob.cattos = 0
 	glob.particles = 0
-	get_window().title = "Element Cattos Decomp"
+	get_window().title = "Element Cattos"
 	
 	#flying kitty stuff
 	# var sector = Vector2.ZERO
@@ -101,6 +101,7 @@ func _process(delta):
 	$bg/moon.visible = $camera.preset == 2
 	$bg/space.visible = $camera.preset == 3
 	$bg/sun.visible = $camera.preset == 4
+	$bg/evsim.visible = $camera.preset == 6
 	
 	
 	
@@ -146,6 +147,7 @@ func _process(delta):
 		$walls/opaque.region_rect = Rect2(0,0,glob.box_x*2, glob.box_y+2048)
 		$walls/Parallax2D.repeat_size = Vector2(0, 0)
 		$walls/Parallax2D.visible = 0
+		
 	
 	
 func spawn(obj,x,y):

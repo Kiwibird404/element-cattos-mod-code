@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1bdgdh4owrh"
-path="res://.godot/imported/itch_decomp_cover.png-c50804ab25c1dc98b834a45a9d03283d.ctex"
+uid="uid://b006e3rm1xh52"
+path="res://.godot/imported/catseye-neb_icon.png-351ec20cc70fe87e08c93ac6d91dc36b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/textures/ui/itch_decomp_cover.png"
-dest_files=["res://.godot/imported/itch_decomp_cover.png-c50804ab25c1dc98b834a45a9d03283d.ctex"]
+source_file="res://ec_assets/textures/ui/catseye-neb_icon.png"
+dest_files=["res://.godot/imported/catseye-neb_icon.png-351ec20cc70fe87e08c93ac6d91dc36b.ctex"]
 
 [params]
 

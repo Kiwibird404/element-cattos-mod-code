@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bgk3vcfe7pg7l"
-path="res://.godot/imported/itch_decomp_screenshot5.png-af51b18e1b7bc9ca3aa4fef5b85e6cdc.ctex"
+uid="uid://cppk0nwytv4kt"
+path="res://.godot/imported/moon_ico.png-71a30b768c948ca07438ecfb9b8a5bda.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/itch_decomp_screenshot5.png"
-dest_files=["res://.godot/imported/itch_decomp_screenshot5.png-af51b18e1b7bc9ca3aa4fef5b85e6cdc.ctex"]
+source_file="res://ec_assets/textures/ui/moon_ico.png"
+dest_files=["res://.godot/imported/moon_ico.png-71a30b768c948ca07438ecfb9b8a5bda.ctex"]
 
 [params]
 

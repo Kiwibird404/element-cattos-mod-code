@@ -11,13 +11,12 @@ config_version=5
 [animation]
 
 warnings/check_invalid_track_paths=false
-compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="Element Cattos Decomp"
+config/name="Element Cattos"
 config/description="Monatomic kitty sandbox!"
-config/version="1.4"
+config/version="Alpha 0.14"
 run/main_scene="res://ec_assets/scenes/menu.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 run/low_processor_mode=true
@@ -26,8 +25,11 @@ boot_splash/bg_color=Color(0, 0, 0, 0)
 boot_splash/stretch_mode=0
 boot_splash/use_filter=false
 boot_splash/image="uid://c433qu46ldooj"
-config/icon="uid://cav7q3mcutdia"
-config/windows_native_icon="res://ec_assets/textures/ui/ecgame_icon_happy_decomp.ico"
+config/icon="uid://6fxi4a18iukf"
+
+[audio]
+
+general/2d_panning_strength=1.0
 
 [autoload]
 

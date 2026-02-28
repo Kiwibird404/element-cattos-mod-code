@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bp5togmuc1olk"
-path="res://.godot/imported/itch_decomp_screenshot4.png-da0fdec0b0460591ce8d2531b5dc2388.ctex"
+uid="uid://dxddwqko63bom"
+path="res://.godot/imported/none_icon.png-5d9e39ab466e9274a207e8dc8f8d36db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/itch_decomp_screenshot4.png"
-dest_files=["res://.godot/imported/itch_decomp_screenshot4.png-da0fdec0b0460591ce8d2531b5dc2388.ctex"]
+source_file="res://ec_assets/textures/ui/none_icon.png"
+dest_files=["res://.godot/imported/none_icon.png-5d9e39ab466e9274a207e8dc8f8d36db.ctex"]
 
 [params]
 

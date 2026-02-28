@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bh2c6iiejpuju"
-path="res://.godot/imported/ecgame_icon_happy_decompdebug.png-cf9d25911a37abe93ce2e5b1fd259dfb.ctex"
+uid="uid://c1yupisbwy82e"
+path="res://.godot/imported/frank_icon.png-730191a3a3ba069b67f233b1b4933de6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/textures/ui/ecgame_icon_happy_decompdebug.png"
-dest_files=["res://.godot/imported/ecgame_icon_happy_decompdebug.png-cf9d25911a37abe93ce2e5b1fd259dfb.ctex"]
+source_file="res://ec_assets/textures/ui/frank_icon.png"
+dest_files=["res://.godot/imported/frank_icon.png-730191a3a3ba069b67f233b1b4933de6.ctex"]
 
 [params]
 

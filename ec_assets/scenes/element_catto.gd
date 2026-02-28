@@ -388,8 +388,6 @@ func _physics_process(delta: float) -> void:
 		$model/face/facetext.modulate = Color.from_rgba8(255,160,0)
 		if knocked_out > 0: $model/face/facetext.text = "!?!?!"
 		elif decay < 1: $model/face/facetext.text = "BYE :3"
-		#elif glob.tool == 8 and Input.is_action_pressed("lmb") and glob.selected == self:
-		#	$model/face/facetext.text = ">   <"
 		elif position.y < -500: $model/face/facetext.text = "AAAAH"
 		elif dragged == true: $model/face/facetext.text = "HAI :3"
 		elif velocity.y < 0: $model/face/facetext.text = "HUP!"
@@ -470,7 +468,7 @@ func _physics_process(delta: float) -> void:
 	
 	#looking around
 	if knocked_out <= 0:
-		if group == "noble gas" or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy": 
+		if group == "noble gas" or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy" or (protons == 87 and mass == 212): 
 			$model/face/anim.play("RESET")
 		else:
 				$model/face/anim.play("blink")
@@ -534,8 +532,8 @@ func _physics_process(delta: float) -> void:
 	if protons == 87 and mass == 212 and electrons != 0:
 		$model/face/eye1.offset.y = -18
 		$model/face/eye2.offset.y = -18
-		$model/face/eye1.offset.x = 8
-		$model/face/eye2.offset.x = -8
+		$model/face/eye1.offset.x = 2
+		$model/face/eye2.offset.x = -2
 		$model/face/mouth.offset.y = -14
 		#$model/face/mouth.offset.x = -1
 	elif protons == 56 and mass == 154 and electrons != 0:
@@ -554,6 +552,8 @@ func _physics_process(delta: float) -> void:
 		$model/face/eye1.offset.y = 0
 		$model/face/eye2.offset.y = 0
 		$model/face/mouth.offset.y = 0
+		$model/face/eye1.offset.x = 0
+		$model/face/eye2.offset.x = 0
 		#$model/face/mouth.offset.x = 0
 	if !protons in [3,8,33,101]:
 		$nucleus/face/eye1.frame = eye1
@@ -803,12 +803,19 @@ func _physics_process(delta: float) -> void:
 					else:
 						$purr.play()
 						$model/face/eye1.play("happy")
+						$nucleus/face/eye1.play("happy")
+						$nucleus/face/eye2.play("happy")
 						if mouth != 0 and not [protons,mass] == [63,158]:
 							mouth = 0
 				else:
-					$purr.play()
+					if protons == 33:
+						pass
+					else:
+						$purr.play()
 					if group != "noble gas":
 						$model/face/eye1.play("happy")
+						$nucleus/face/eye1.play("happy")
+						$nucleus/face/eye2.play("happy")
 						if mouth != 0 and not [protons,mass] == [63,158]:
 							mouth = 0
 						match protons:
@@ -820,16 +827,22 @@ func _physics_process(delta: float) -> void:
 							33: # arsenic
 								$hiss.play()
 								$model/face/eye1.play("shut")
+								$nucleus/face/eye1.play("shut")
+								$nucleus/face/eye2.play("shut")
 								mouth = 2
 							27: # cobalt
 								$purr.play()
 								if pet_num < pet_thresh:
 									$model/face/eye1.play("shut")
+									$nucleus/face/eye1.play("shut")
+									$nucleus/face/eye2.play("shut")
 									if mouth != 1 and not [protons,mass] == [63,158]: mouth = 1
 								else:
 									mouth = 0
 							38: # strontium, only one eye closes
 								$model/face/eye1.play("happy")
+								$nucleus/face/eye1.play("happy")
+								$nucleus/face/eye2.play("default")
 								$model/face/eye2.play("default")
 							109: # meitnerium
 								$model/face/eye1.visible = true
@@ -838,6 +851,12 @@ func _physics_process(delta: float) -> void:
 						if protons not in [2, 10]:
 							mouth = 0
 				$model/face/mouth.frame = mouth
+		if electrons == 0:
+			$purr.pitch_scale = 1.4
+			$hiss.pitch_scale = 1.4
+		else:
+			$purr.pitch_scale = 1
+			$hiss.pitch_scale = 1
 		
 	if glob.tool == 7 and Input.is_action_pressed("lmb"):
 		velocity += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
@@ -1631,7 +1650,7 @@ func update():
 			$model/face/glasses.offset.y = -6
 			$model/face/glasses.offset.x = 1
 			$model/tail.frame = 9
-			print($model/tail.frame)
+			#print($model/tail.frame)
 			mouth = 1
 			eye1 = 54
 			eye2 = 54
@@ -1673,7 +1692,6 @@ func update():
 			$model/hair.visible = 1
 			$model/hair.play("isotopes")
 			$model/hair.frame = 6
-			credit = "Oxygendox"
 		elif [protons,mass] == [76,194]:
 			$model/body.frame = 74
 			$model/hair.visible = 1

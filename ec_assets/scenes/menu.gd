@@ -31,71 +31,29 @@ var volume_db = 0
 func _ready():
 	base_vol = volume_db
 	$music.volume_db = base_vol - (1-glob.music_volume)**4 * 80
-	var white = Color(1.0, 1.0, 1.0, 1.0)
-	var black = Color(0,0,0,1)
 	var bob = randi_range(0,1)
 	var bob2 = randi_range(1,3)
 	if bob == 1:
 		$anim.play("bob2")
+		#$bg2.modulate = Color(255.014, 255.014, 255.014, 0.647)
 	if bob2 == 1:
-		#$main/logo/version.set("theme_override_colors/font_color", white)
-		$main/play.set("theme_override_colors/font_color", white)
-		$main/settings.set("theme_override_colors/font_color", white)
-		$settings/about.set("theme_override_colors/font_color", white)
-		$main/decompcredits.set("theme_override_colors/font_color", white)
-		$main/credits.set("theme_override_colors/font_color", white)
-		$main/quit.set("theme_override_colors/font_color", white)
-		#$main/fact.set("theme_override_colors/font_color", white)
-		$about/text.set("theme_override_colors/font_color", white)
-		$credits/text.set("theme_override_colors/default_color", white)
-		$decompcredits/text.set("theme_override_colors/default_color", white)
-		$about/back.set("theme_override_colors/font_color", white)
-		$credits/back.set("theme_override_colors/font_color", white)
-		$decompcredits/back.set("theme_override_colors/font_color", white)
-		$credits/about.set("theme_override_colors/font_color", white)
-		$decompcredits/about.set("theme_override_colors/font_color", white)
 		$earth_fk.hide()
 		$space.hide()
 		$moon.show()
 		$particles.hide()
 	if bob2 == 2:
-		#$main/fact/logo/version.set("theme_override_colors/font_color", black)
-		$main/play.set("theme_override_colors/font_color", black)
-		$main/settings.set("theme_override_colors/font_color", black)
-		$settings/about.set("theme_override_colors/font_color", black)
-		$main/decompcredits.set("theme_override_colors/font_color", black)
-		$main/credits.set("theme_override_colors/font_color", black)
-		$main/quit.set("theme_override_colors/font_color", black)
-		$main/fact.set("theme_override_colors/font_color", black)
-		$about/text.set("theme_override_colors/font_color", black)
-		$credits/text.set("theme_override_colors/default_color", black)
-		$decompcredits/text.set("theme_override_colors/default_color", black)
-		$about/back.set("theme_override_colors/font_color", black)
-		$credits/back.set("theme_override_colors/font_color", black)
-		$decompcredits/back.set("theme_override_colors/font_color", black)
-		$credits/about.set("theme_override_colors/font_color", black)
-		$decompcredits/about.set("theme_override_colors/font_color", black)
+		$logo/version.set("theme_override_colors/font_color", Color())
+		$main/play.set("theme_override_colors/font_color", Color())
+		$main/decompcredits.set("theme_override_colors/font_color", Color())
+		$main/settings.set("theme_override_colors/font_color", Color())
+		$main/credits.set("theme_override_colors/font_color", Color())
+		$main/quit.set("theme_override_colors/font_color", Color())
 		$earth_fk.show()
 		$moon.hide()
 		$space.hide()
 		$particles.show()
+		$bg2.modulate = Color(1.0, 1.0, 1.0, 0.529)
 	if bob2 == 3:
-		#$main/logo/version.set("theme_override_colors/font_color", white)
-		$main/play.set("theme_override_colors/font_color", white)
-		$main/settings.set("theme_override_colors/font_color", white)
-		$settings/about.set("theme_override_colors/font_color", white)
-		$main/decompcredits.set("theme_override_colors/font_color", white)
-		$main/credits.set("theme_override_colors/font_color", white)
-		$main/quit.set("theme_override_colors/font_color", white)
-		$main/fact.set("theme_override_colors/font_color", white)
-		$about/text.set("theme_override_colors/font_color", white)
-		$credits/text.set("theme_override_colors/default_color", white)
-		$decompcredits/text.set("theme_override_colors/default_color", white)
-		$about/back.set("theme_override_colors/font_color", white)
-		$credits/back.set("theme_override_colors/font_color", white)
-		$decompcredits/back.set("theme_override_colors/font_color", white)
-		$credits/about.set("theme_override_colors/font_color", white)
-		$decompcredits/about.set("theme_override_colors/font_color", white)
 		$earth_fk.hide()
 		$moon.hide()
 		$space.show()
@@ -104,6 +62,13 @@ func _ready():
 	sync_options()
 	
 	$main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]Random Science Fact:\n" + facts.pick_random()
+	
+	if Time.get_datetime_dict_from_system().month == 12:
+		$snow.show()
+		$main/happy.show()
+	else:
+		$snow.hide()
+		$main/happy.hide()
 	
 	# BG :3
 	for c in range(25):
@@ -227,11 +192,11 @@ func _button_press():
 func _on_credits_pressed():
 	$main.hide()
 	$credits.show()
-	$logo.hide()
+	#$logo.hide()
 
 func _on_decompcredits_pressed():
 	$main.hide()
-	$logo.hide()
+	#$logo.hide()
 	$decompcredits.show()
 
 

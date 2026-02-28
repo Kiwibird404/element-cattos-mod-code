@@ -45,8 +45,14 @@
 [ext_resource type="Texture2D" uid="uid://ds12cmak0gfw2" path="res://ec_assets/textures/ui/button_setting1.png" id="34_2158e"]
 [ext_resource type="Texture2D" uid="uid://dtgo40wyw4qul" path="res://ec_assets/textures/ui/button_help2.png" id="35"]
 [ext_resource type="Texture2D" uid="uid://ckcoymlqlvi7o" path="res://ec_assets/textures/ui/button_setting2.png" id="35_arbcm"]
+[ext_resource type="Texture2D" uid="uid://dxddwqko63bom" path="res://ec_assets/textures/ui/none_icon.png" id="36_1eqwi"]
+[ext_resource type="Texture2D" uid="uid://cn44ismhem2l" path="res://ec_assets/textures/items/cn_earth.png" id="36_eup1h"]
+[ext_resource type="Texture2D" uid="uid://cppk0nwytv4kt" path="res://ec_assets/textures/ui/moon_ico.png" id="37_ujqsv"]
 [ext_resource type="FontFile" uid="uid://db87dk2ekcjcw" path="res://ec_assets/fonts/ofont.ru_Fixedsys.ttf" id="38_pe5jw"]
+[ext_resource type="Texture2D" uid="uid://b006e3rm1xh52" path="res://ec_assets/textures/ui/catseye-neb_icon.png" id="38_ujqsv"]
+[ext_resource type="Texture2D" uid="uid://bigwujh5m0pt5" path="res://ec_assets/textures/ui/sun_icon.png" id="39_yh276"]
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="40_25m3f"]
+[ext_resource type="Texture2D" uid="uid://c1yupisbwy82e" path="res://ec_assets/textures/ui/frank_icon.png" id="41_ojmd4"]
 [ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="44_aenir"]
 
 [sub_resource type="Curve" id="Curve_cgg83"]
@@ -275,10 +281,10 @@ width = 950
 height = 160
 fill_to = Vector2(0, 1)
 
-[sub_resource type="Gradient" id="Gradient_pe5jw"]
+[sub_resource type="Gradient" id="Gradient_tuss5"]
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_r7ohn"]
-gradient = SubResource("Gradient_pe5jw")
+gradient = SubResource("Gradient_tuss5")
 fill_from = Vector2(1, 1)
 
 [node name="camera" type="Camera2D" unique_id=1926335180]
@@ -685,19 +691,31 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("40_25m3f")
 theme_override_font_sizes/font_size = 21
 alignment = 1
+expand_icon = true
 selected = 0
 allow_reselect = true
-item_count = 5
+item_count = 7
 popup/item_0/text = "None"
+popup/item_0/icon = ExtResource("36_1eqwi")
 popup/item_0/id = 0
 popup/item_1/text = "Earth"
+popup/item_1/icon = ExtResource("36_eup1h")
 popup/item_1/id = 1
 popup/item_2/text = "The Moon"
+popup/item_2/icon = ExtResource("37_ujqsv")
 popup/item_2/id = 2
 popup/item_3/text = "Deep Space"
+popup/item_3/icon = ExtResource("38_ujqsv")
 popup/item_3/id = 3
 popup/item_4/text = "Sun Core"
+popup/item_4/icon = ExtResource("39_yh276")
 popup/item_4/id = 4
+popup/item_5/id = 5
+popup/item_5/disabled = true
+popup/item_5/separator = true
+popup/item_6/text = "Frank"
+popup/item_6/icon = ExtResource("41_ojmd4")
+popup/item_6/id = 6
 
 [node name="reset" type="TextureButton" parent="ui/topright" unique_id=1476896210]
 texture_filter = 1
@@ -1275,6 +1293,7 @@ vertical_alignment = 1
 
 [node name="pause" type="Control" parent="ui" unique_id=723045570]
 process_mode = 3
+visible = false
 z_index = 20
 texture_filter = 1
 layout_mode = 3
@@ -1309,10 +1328,9 @@ grow_vertical = 2
 scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("38_pe5jw")
 theme_override_font_sizes/font_size = 16
-current_tab = 1
+current_tab = 0
 
 [node name="Gameplay" type="TabBar" parent="ui/pause/tab" unique_id=2016678190]
-visible = false
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 0
@@ -1503,6 +1521,7 @@ max_value = 10000.1
 step = 0.1
 
 [node name="Video" type="TabBar" parent="ui/pause/tab" unique_id=1029871777]
+visible = false
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 1
