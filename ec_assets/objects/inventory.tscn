@@ -522,3 +522,5 @@ theme_override_font_sizes/font_size = 16
 text = "Close Menu"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[connection signal="toggled" from="inventory_main/nucleus" to="." method="_on_nucleus_toggled"]

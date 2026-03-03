@@ -236,9 +236,6 @@ func _on_frameskip_toggled(button_pressed):
 	else:
 		Engine.max_physics_steps_per_frame = 1
 
-func _on_nucleus_toggled(button_pressed):
-	glob.spawn_nucleus = button_pressed
-
 func _on_hammer_pressed():
 	if glob.tool == 1: glob.tool = 0
 	else: glob.tool = 1
