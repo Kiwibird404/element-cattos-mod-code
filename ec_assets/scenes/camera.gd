@@ -387,6 +387,12 @@ func _on_reset_button_mouse_entered():
 func _on_reset_button_mouse_exited():
 	$ui/botleft/reset_hint.hide()
 
+func _on_back_pressed():
+	get_tree().paused = false
+	glob.pause = false
+	glob.inv_open = false
+	glob.save()
+
 func _on_help_pressed():
 	glob.tutorial = true
 
