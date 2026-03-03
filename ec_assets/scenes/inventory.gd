@@ -419,3 +419,10 @@ func _process(_delta):
 
 func _on_nucleus_toggled(button_pressed):
 	glob.spawn_nucleus = button_pressed
+
+
+func _on_back_pressed():
+	get_tree().paused = false
+	glob.pause = false
+	glob.inv_open = false
+	glob.save()
