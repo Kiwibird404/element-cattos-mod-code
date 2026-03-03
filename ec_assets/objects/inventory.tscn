@@ -1,0 +1,524 @@
+[gd_scene format=3 uid="uid://c3tyfy8pppdd1"]
+
+[ext_resource type="Script" uid="uid://cs3tvre87m8d7" path="res://ec_assets/scenes/inventory.gd" id="1_osckd"]
+[ext_resource type="Texture2D" uid="uid://tmiaj0ripe2a" path="res://ec_assets/textures/ui/inventory_table.png" id="2_nktgh"]
+[ext_resource type="PackedScene" uid="uid://ycmppe36no44" path="res://ec_assets/scenes/inventory_item.tscn" id="3_b2f57"]
+[ext_resource type="FontFile" uid="uid://cqb672ltyq5wd" path="res://ec_assets/fonts/PIXEARG_.TTF" id="4_ilahn"]
+[ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="5_dl3c6"]
+
+[sub_resource type="Gradient" id="Gradient_wlnef"]
+offsets = PackedFloat32Array(0, 0.05, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1, 0.12549, 0.12549, 0.12549, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4n70a"]
+gradient = SubResource("Gradient_wlnef")
+width = 950
+height = 160
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_aenir"]
+offsets = PackedFloat32Array(0.9, 1)
+colors = PackedColorArray(0, 0, 0, 0.784314, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hpdug"]
+gradient = SubResource("Gradient_aenir")
+width = 160
+height = 32
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_lct61"]
+offsets = PackedFloat32Array(0.9, 1)
+colors = PackedColorArray(0.25098, 0.25098, 0.25098, 0.784314, 0.25098, 0.25098, 0.25098, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8ke6j"]
+gradient = SubResource("Gradient_lct61")
+width = 160
+height = 32
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+metadata/_snap_enabled = true
+
+[node name="inventory" type="Node2D" unique_id=1167822486]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_osckd")
+
+[node name="desc" type="Node2D" parent="." unique_id=1122897215]
+z_index = 2
+
+[node name="bg" type="Sprite2D" parent="desc" unique_id=807056906]
+modulate = Color(1, 1, 1, 0.941176)
+position = Vector2(0, 233)
+texture = SubResource("GradientTexture2D_4n70a")
+
+[node name="name" type="Label" parent="desc" unique_id=1479874921]
+offset_left = -448.0
+offset_top = 169.0
+offset_right = 448.0
+offset_bottom = 223.0
+theme_override_fonts/font = ExtResource("5_dl3c6")
+theme_override_font_sizes/font_size = 42
+text = "Hydrogen"
+horizontal_alignment = 1
+
+[node name="text" type="Label" parent="desc" unique_id=1325224560]
+offset_left = -448.0
+offset_top = 236.0
+offset_right = 448.0
+offset_bottom = 283.0
+theme_override_fonts/font = ExtResource("4_ilahn")
+theme_override_font_sizes/font_size = 16
+text = "Mother of all elements. Readily bonds with many others, but tends to leave the party when a metal comes in. Usually peaceful, but has an explosive side."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="inventory_main" type="Node2D" parent="." unique_id=1099377371]
+
+[node name="bg" type="Sprite2D" parent="inventory_main" unique_id=296688130]
+texture_filter = 2
+position = Vector2(0, 8)
+texture = ExtResource("2_nktgh")
+
+[node name="proton" parent="inventory_main" unique_id=1167835098 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, -257)
+
+[node name="neutron" parent="inventory_main" unique_id=1322630294 instance=ExtResource("3_b2f57")]
+position = Vector2(-320, -257)
+
+[node name="electron" parent="inventory_main" unique_id=1396559042 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, -257)
+
+[node name="purrcent" parent="inventory_main" unique_id=635331171 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, -257)
+
+[node name="bungy" parent="inventory_main" unique_id=1620184876 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, -257)
+
+[node name="mu" parent="inventory_main" unique_id=1817911788 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, -257)
+
+[node name="h" parent="inventory_main" unique_id=1663990077 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, -159)
+
+[node name="he" parent="inventory_main" unique_id=1679601920 instance=ExtResource("3_b2f57")]
+position = Vector2(415, -159)
+
+[node name="li" parent="inventory_main" unique_id=1640513244 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, -110)
+
+[node name="be" parent="inventory_main" unique_id=840265955 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, -110)
+
+[node name="b" parent="inventory_main" unique_id=619749761 instance=ExtResource("3_b2f57")]
+position = Vector2(170, -110)
+
+[node name="c" parent="inventory_main" unique_id=193464371 instance=ExtResource("3_b2f57")]
+position = Vector2(219, -110)
+
+[node name="n" parent="inventory_main" unique_id=871654164 instance=ExtResource("3_b2f57")]
+position = Vector2(268, -110)
+
+[node name="o" parent="inventory_main" unique_id=312852236 instance=ExtResource("3_b2f57")]
+position = Vector2(317, -110)
+
+[node name="f" parent="inventory_main" unique_id=474498474 instance=ExtResource("3_b2f57")]
+position = Vector2(366, -110)
+
+[node name="ne" parent="inventory_main" unique_id=361105010 instance=ExtResource("3_b2f57")]
+position = Vector2(415, -110)
+
+[node name="na" parent="inventory_main" unique_id=5874714 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, -61)
+
+[node name="mg" parent="inventory_main" unique_id=1526128418 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, -61)
+
+[node name="al" parent="inventory_main" unique_id=1123635838 instance=ExtResource("3_b2f57")]
+position = Vector2(170, -61)
+
+[node name="si" parent="inventory_main" unique_id=416451552 instance=ExtResource("3_b2f57")]
+position = Vector2(219, -61)
+
+[node name="p" parent="inventory_main" unique_id=1611541032 instance=ExtResource("3_b2f57")]
+position = Vector2(268, -61)
+
+[node name="s" parent="inventory_main" unique_id=1710733142 instance=ExtResource("3_b2f57")]
+position = Vector2(317, -61)
+
+[node name="cl" parent="inventory_main" unique_id=377438119 instance=ExtResource("3_b2f57")]
+position = Vector2(366, -61)
+
+[node name="ar" parent="inventory_main" unique_id=665369455 instance=ExtResource("3_b2f57")]
+position = Vector2(415, -61)
+
+[node name="k" parent="inventory_main" unique_id=491490797 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, -12)
+
+[node name="ca" parent="inventory_main" unique_id=1978292724 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, -12)
+
+[node name="sc" parent="inventory_main" unique_id=1204050673 instance=ExtResource("3_b2f57")]
+position = Vector2(-320, -12)
+
+[node name="ti" parent="inventory_main" unique_id=715736977 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, -12)
+
+[node name="v" parent="inventory_main" unique_id=1965620037 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, -12)
+
+[node name="cr" parent="inventory_main" unique_id=1784636158 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, -12)
+
+[node name="mn" parent="inventory_main" unique_id=12099691 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, -12)
+
+[node name="fe" parent="inventory_main" unique_id=730325774 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, -12)
+
+[node name="co" parent="inventory_main" unique_id=1895726055 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, -12)
+
+[node name="ni" parent="inventory_main" unique_id=1535239675 instance=ExtResource("3_b2f57")]
+position = Vector2(23, -12)
+
+[node name="cu" parent="inventory_main" unique_id=1042699035 instance=ExtResource("3_b2f57")]
+position = Vector2(72, -12)
+
+[node name="zn" parent="inventory_main" unique_id=156392209 instance=ExtResource("3_b2f57")]
+position = Vector2(121, -12)
+
+[node name="ga" parent="inventory_main" unique_id=1634833574 instance=ExtResource("3_b2f57")]
+position = Vector2(170, -12)
+
+[node name="ge" parent="inventory_main" unique_id=1489190475 instance=ExtResource("3_b2f57")]
+position = Vector2(219, -12)
+
+[node name="as" parent="inventory_main" unique_id=1001946222 instance=ExtResource("3_b2f57")]
+position = Vector2(268, -12)
+
+[node name="se" parent="inventory_main" unique_id=615787701 instance=ExtResource("3_b2f57")]
+position = Vector2(317, -12)
+
+[node name="br" parent="inventory_main" unique_id=1130769650 instance=ExtResource("3_b2f57")]
+position = Vector2(366, -12)
+
+[node name="kr" parent="inventory_main" unique_id=64136019 instance=ExtResource("3_b2f57")]
+position = Vector2(415, -12)
+
+[node name="rb" parent="inventory_main" unique_id=1675547576 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, 37)
+
+[node name="sr" parent="inventory_main" unique_id=1325552950 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, 37)
+
+[node name="y" parent="inventory_main" unique_id=2036192759 instance=ExtResource("3_b2f57")]
+position = Vector2(-320, 37)
+
+[node name="zr" parent="inventory_main" unique_id=1155025206 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, 37)
+
+[node name="nb" parent="inventory_main" unique_id=301348373 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, 37)
+
+[node name="mo" parent="inventory_main" unique_id=819085160 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, 37)
+
+[node name="tc" parent="inventory_main" unique_id=2073496285 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, 37)
+
+[node name="ru" parent="inventory_main" unique_id=1822412294 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, 37)
+
+[node name="rh" parent="inventory_main" unique_id=1545007363 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, 37)
+
+[node name="pd" parent="inventory_main" unique_id=1455175330 instance=ExtResource("3_b2f57")]
+position = Vector2(23, 37)
+
+[node name="ag" parent="inventory_main" unique_id=2007953541 instance=ExtResource("3_b2f57")]
+position = Vector2(72, 37)
+
+[node name="cd" parent="inventory_main" unique_id=1811491691 instance=ExtResource("3_b2f57")]
+position = Vector2(121, 37)
+
+[node name="in" parent="inventory_main" unique_id=249983527 instance=ExtResource("3_b2f57")]
+position = Vector2(170, 37)
+
+[node name="sn" parent="inventory_main" unique_id=648939979 instance=ExtResource("3_b2f57")]
+position = Vector2(219, 37)
+
+[node name="sb" parent="inventory_main" unique_id=1454191145 instance=ExtResource("3_b2f57")]
+position = Vector2(268, 37)
+
+[node name="te" parent="inventory_main" unique_id=506611423 instance=ExtResource("3_b2f57")]
+position = Vector2(317, 37)
+
+[node name="i" parent="inventory_main" unique_id=965682768 instance=ExtResource("3_b2f57")]
+position = Vector2(366, 37)
+
+[node name="xe" parent="inventory_main" unique_id=713212418 instance=ExtResource("3_b2f57")]
+position = Vector2(415, 37)
+
+[node name="cs" parent="inventory_main" unique_id=103211290 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, 86)
+
+[node name="ba" parent="inventory_main" unique_id=116871284 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, 86)
+
+[node name="la" parent="inventory_main" unique_id=872806919 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, 193)
+
+[node name="ce" parent="inventory_main" unique_id=1960552108 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, 193)
+
+[node name="pr" parent="inventory_main" unique_id=2018836187 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, 193)
+
+[node name="nd" parent="inventory_main" unique_id=1775650971 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, 193)
+
+[node name="pm" parent="inventory_main" unique_id=1815276836 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, 193)
+
+[node name="sm" parent="inventory_main" unique_id=1672521428 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, 193)
+
+[node name="eu" parent="inventory_main" unique_id=452371372 instance=ExtResource("3_b2f57")]
+position = Vector2(23, 193)
+
+[node name="gd" parent="inventory_main" unique_id=640233222 instance=ExtResource("3_b2f57")]
+position = Vector2(72, 193)
+
+[node name="tb" parent="inventory_main" unique_id=1929957288 instance=ExtResource("3_b2f57")]
+position = Vector2(121, 193)
+
+[node name="dy" parent="inventory_main" unique_id=509031513 instance=ExtResource("3_b2f57")]
+position = Vector2(170, 193)
+
+[node name="ho" parent="inventory_main" unique_id=1060256586 instance=ExtResource("3_b2f57")]
+position = Vector2(219, 193)
+
+[node name="er" parent="inventory_main" unique_id=2024833008 instance=ExtResource("3_b2f57")]
+position = Vector2(268, 193)
+
+[node name="tm" parent="inventory_main" unique_id=163678127 instance=ExtResource("3_b2f57")]
+position = Vector2(317, 193)
+
+[node name="yb" parent="inventory_main" unique_id=1047602143 instance=ExtResource("3_b2f57")]
+position = Vector2(366, 193)
+
+[node name="lu" parent="inventory_main" unique_id=679522772 instance=ExtResource("3_b2f57")]
+position = Vector2(415, 193)
+
+[node name="hf" parent="inventory_main" unique_id=2096494228 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, 86)
+
+[node name="ta" parent="inventory_main" unique_id=1428739822 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, 86)
+
+[node name="w" parent="inventory_main" unique_id=1869727093 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, 86)
+
+[node name="re" parent="inventory_main" unique_id=417706552 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, 86)
+
+[node name="os" parent="inventory_main" unique_id=1241439866 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, 86)
+
+[node name="ir" parent="inventory_main" unique_id=12089860 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, 86)
+
+[node name="pt" parent="inventory_main" unique_id=747402236 instance=ExtResource("3_b2f57")]
+position = Vector2(23, 86)
+
+[node name="au" parent="inventory_main" unique_id=1760684865 instance=ExtResource("3_b2f57")]
+position = Vector2(72, 86)
+
+[node name="hg" parent="inventory_main" unique_id=1182036164 instance=ExtResource("3_b2f57")]
+position = Vector2(121, 86)
+
+[node name="tl" parent="inventory_main" unique_id=1173302985 instance=ExtResource("3_b2f57")]
+position = Vector2(170, 86)
+
+[node name="pb" parent="inventory_main" unique_id=70411068 instance=ExtResource("3_b2f57")]
+position = Vector2(219, 86)
+
+[node name="bi" parent="inventory_main" unique_id=1790945554 instance=ExtResource("3_b2f57")]
+position = Vector2(268, 86)
+
+[node name="po" parent="inventory_main" unique_id=2006550383 instance=ExtResource("3_b2f57")]
+position = Vector2(317, 86)
+
+[node name="at" parent="inventory_main" unique_id=2012027609 instance=ExtResource("3_b2f57")]
+position = Vector2(366, 86)
+
+[node name="rn" parent="inventory_main" unique_id=1088360414 instance=ExtResource("3_b2f57")]
+position = Vector2(415, 86)
+
+[node name="fr" parent="inventory_main" unique_id=1670082164 instance=ExtResource("3_b2f57")]
+position = Vector2(-418, 135)
+
+[node name="ra" parent="inventory_main" unique_id=1590369280 instance=ExtResource("3_b2f57")]
+position = Vector2(-369, 135)
+
+[node name="ac" parent="inventory_main" unique_id=1497319642 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, 242)
+
+[node name="th" parent="inventory_main" unique_id=1346942409 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, 242)
+
+[node name="pa" parent="inventory_main" unique_id=342234155 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, 242)
+
+[node name="u" parent="inventory_main" unique_id=1416914887 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, 242)
+
+[node name="np" parent="inventory_main" unique_id=279139829 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, 242)
+
+[node name="pu" parent="inventory_main" unique_id=739474868 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, 242)
+
+[node name="am" parent="inventory_main" unique_id=311510229 instance=ExtResource("3_b2f57")]
+position = Vector2(23, 242)
+
+[node name="cm" parent="inventory_main" unique_id=1382381700 instance=ExtResource("3_b2f57")]
+position = Vector2(72, 242)
+
+[node name="bk" parent="inventory_main" unique_id=1395925308 instance=ExtResource("3_b2f57")]
+position = Vector2(121, 242)
+
+[node name="cf" parent="inventory_main" unique_id=577578631 instance=ExtResource("3_b2f57")]
+position = Vector2(170, 242)
+
+[node name="es" parent="inventory_main" unique_id=2119166585 instance=ExtResource("3_b2f57")]
+position = Vector2(219, 242)
+
+[node name="fm" parent="inventory_main" unique_id=1131184859 instance=ExtResource("3_b2f57")]
+position = Vector2(268, 242)
+
+[node name="md" parent="inventory_main" unique_id=1576251589 instance=ExtResource("3_b2f57")]
+position = Vector2(317, 242)
+
+[node name="no" parent="inventory_main" unique_id=1143464815 instance=ExtResource("3_b2f57")]
+position = Vector2(366, 242)
+
+[node name="lr" parent="inventory_main" unique_id=1470086157 instance=ExtResource("3_b2f57")]
+position = Vector2(415, 242)
+
+[node name="rf" parent="inventory_main" unique_id=131912439 instance=ExtResource("3_b2f57")]
+position = Vector2(-271, 135)
+
+[node name="db" parent="inventory_main" unique_id=712047378 instance=ExtResource("3_b2f57")]
+position = Vector2(-222, 135)
+
+[node name="sg" parent="inventory_main" unique_id=2038792393 instance=ExtResource("3_b2f57")]
+position = Vector2(-173, 135)
+
+[node name="bh" parent="inventory_main" unique_id=721593003 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, 135)
+
+[node name="hs" parent="inventory_main" unique_id=2102156282 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, 135)
+
+[node name="mt" parent="inventory_main" unique_id=1531817286 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, 135)
+
+[node name="ds" parent="inventory_main" unique_id=557436800 instance=ExtResource("3_b2f57")]
+position = Vector2(23, 135)
+
+[node name="rg" parent="inventory_main" unique_id=1560300867 instance=ExtResource("3_b2f57")]
+position = Vector2(72, 135)
+
+[node name="cn" parent="inventory_main" unique_id=1023292673 instance=ExtResource("3_b2f57")]
+position = Vector2(121, 135)
+
+[node name="nh" parent="inventory_main" unique_id=1935013839 instance=ExtResource("3_b2f57")]
+position = Vector2(170, 135)
+
+[node name="fl" parent="inventory_main" unique_id=1234402513 instance=ExtResource("3_b2f57")]
+position = Vector2(219, 135)
+
+[node name="mc" parent="inventory_main" unique_id=743408061 instance=ExtResource("3_b2f57")]
+position = Vector2(268, 135)
+
+[node name="lv" parent="inventory_main" unique_id=2069337135 instance=ExtResource("3_b2f57")]
+position = Vector2(317, 135)
+
+[node name="ts" parent="inventory_main" unique_id=1733337820 instance=ExtResource("3_b2f57")]
+position = Vector2(366, 135)
+
+[node name="og" parent="inventory_main" unique_id=728656684 instance=ExtResource("3_b2f57")]
+position = Vector2(415, 135)
+
+[node name="up quark" parent="inventory_main" unique_id=751127545 instance=ExtResource("3_b2f57")]
+position = Vector2(-75, -257)
+
+[node name="down quark" parent="inventory_main" unique_id=251151593 instance=ExtResource("3_b2f57")]
+position = Vector2(-26, -257)
+
+[node name="neutrino" parent="inventory_main" unique_id=616315031 instance=ExtResource("3_b2f57")]
+position = Vector2(23, -257)
+
+[node name="antineutrino" parent="inventory_main" unique_id=31990544 instance=ExtResource("3_b2f57")]
+position = Vector2(72, -257)
+
+[node name="positron" parent="inventory_main" unique_id=71520139 instance=ExtResource("3_b2f57")]
+position = Vector2(121, -257)
+
+[node name="compound_catto" parent="inventory_main" unique_id=967736307 instance=ExtResource("3_b2f57")]
+position = Vector2(-124, -257)
+
+[node name="square" parent="inventory_main" unique_id=1394586708 instance=ExtResource("3_b2f57")]
+position = Vector2(170, -257)
+
+[node name="hint" type="Label" parent="inventory_main" unique_id=678607800]
+offset_left = -322.0
+offset_top = -188.0
+offset_right = 143.0
+offset_bottom = -140.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_ilahn")
+theme_override_font_sizes/font_size = 22
+text = "Click a catto to summon it "
+
+[node name="nucleus" type="CheckButton" parent="inventory_main" unique_id=1744603815]
+offset_left = -288.0
+offset_top = -128.0
+offset_right = -244.0
+offset_bottom = -96.0
+tooltip_text = "Toggles whether or not your catto will spawn as a nucleus (no electrons)."
+
+[node name="Label" type="Label" parent="inventory_main/nucleus" unique_id=242543678]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 48.0
+offset_top = -18.0
+offset_right = 160.0
+offset_bottom = 46.0
+theme_override_fonts/font = ExtResource("4_ilahn")
+theme_override_font_sizes/font_size = 16
+text = "nucleus"
+vertical_alignment = 1
+
+[node name="back" type="TextureButton" parent="." unique_id=57324219]
+z_index = 1
+offset_left = 288.0
+offset_top = -274.0
+offset_right = 448.0
+offset_bottom = -242.0
+texture_normal = SubResource("GradientTexture2D_hpdug")
+texture_hover = SubResource("GradientTexture2D_8ke6j")
+
+[node name="text" type="Label" parent="back" unique_id=224927234]
+layout_mode = 0
+offset_left = 2.0
+offset_right = 162.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("4_ilahn")
+theme_override_font_sizes/font_size = 16
+text = "Close Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
