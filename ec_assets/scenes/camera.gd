@@ -47,7 +47,7 @@ func _input(event):
 func _ready():
 	glob.camera = self
 	$ui/topright.scale = Vector2.ONE*0.75
-	$ui/center/inventory/nucleus.button_pressed = glob.spawn_nucleus
+	$ui/center/inventory/inventory_main/nucleus.button_pressed = glob.spawn_nucleus
 	$ui/topright/presslider.value = glob.pressure
 	$ui/topright/gravslider.value = glob.gravity/9.81
 	sync_settings()
@@ -235,9 +235,6 @@ func _on_frameskip_toggled(button_pressed):
 		Engine.max_physics_steps_per_frame = 8
 	else:
 		Engine.max_physics_steps_per_frame = 1
-
-func _on_nucleus_toggled(button_pressed):
-	glob.spawn_nucleus = button_pressed
 
 func _on_hammer_pressed():
 	if glob.tool == 1: glob.tool = 0
