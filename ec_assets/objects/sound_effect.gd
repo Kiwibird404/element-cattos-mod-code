@@ -1,4 +1,4 @@
-extends AudioStreamPlayer2D
+class_name SoundEff extends AudioStreamPlayer2D
 
 var base_vol = 0
 

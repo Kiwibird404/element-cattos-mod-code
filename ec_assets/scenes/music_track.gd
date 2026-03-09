@@ -1,4 +1,4 @@
-extends AudioStreamPlayer
+class_name MusicTrack extends AudioStreamPlayer
 
 var base_vol = 0
 
