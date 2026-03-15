@@ -2960,15 +2960,15 @@ texture = ExtResource("40_tjthn")
 [node name="version" type="Label" parent="logo" unique_id=1283657918]
 self_modulate = Color(1, 1, 1, 0.501961)
 texture_filter = 1
-offset_left = -292.6665
-offset_top = -50.666645
-offset_right = 155.3335
-offset_bottom = 45.333355
+offset_left = -184.66666
+offset_top = -13.333328
+offset_right = -23.999985
+offset_bottom = 7.9999847
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("41_e4r45")
 theme_override_font_sizes/font_size = 16
 text = "version"
-horizontal_alignment = 1
+horizontal_alignment = 2
 vertical_alignment = 1
 autowrap_mode = 2
 
