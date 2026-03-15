@@ -1,7 +1,0 @@
-[gd_resource type="Resource" script_class="ModLoaderOptionsProfile" format=3 uid="uid://5i2q6nfg85as"]
-
-[ext_resource type="Script" uid="uid://df58bmp2kdumt" path="res://addons/mod_loader/resources/options_profile.gd" id="1"]
-
-[resource]
-script = ExtResource("1")
-enable_mods = false
