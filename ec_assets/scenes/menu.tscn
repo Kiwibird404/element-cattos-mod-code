@@ -2967,7 +2967,7 @@ offset_bottom = 45.333355
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("41_e4r45")
 theme_override_font_sizes/font_size = 16
-text = "Alpha 0.14"
+text = "version"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -2991,7 +2991,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_font_sizes/font_size = 42
-text = "Play"
+text = "MENU_PLAY"
 flat = true
 
 [node name="decompcredits" type="Button" parent="main" unique_id=882773724]
@@ -3011,7 +3011,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0, 0.6725274, 0.4879107, 1)
 theme_override_font_sizes/font_size = 42
-text = "About"
+text = "MENU_ABOUT"
 icon = ExtResource("43_s7vfl")
 flat = true
 icon_alignment = 2
@@ -3034,7 +3034,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.996094, 0.414063, 0, 1)
 theme_override_font_sizes/font_size = 42
-text = "Settings"
+text = "MENU_SETTINGS"
 flat = true
 
 [node name="credits" type="Button" parent="main" unique_id=1844929267]
@@ -3054,7 +3054,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.496094, 0.496094, 0.996094, 1)
 theme_override_font_sizes/font_size = 42
-text = "Credits"
+text = "MENU_CREDITS"
 icon = ExtResource("44_nwvbu")
 flat = true
 
@@ -3075,7 +3075,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.988281, 0, 0.0078125, 1)
 theme_override_font_sizes/font_size = 42
-text = "Quit"
+text = "MENU_QUIT"
 flat = true
 
 [node name="fact" type="RichTextLabel" parent="main" unique_id=1439186521]
@@ -3114,6 +3114,10 @@ grow_vertical = 0
 
 [node name="holidays" type="Sprite2D" parent="main/happy" unique_id=121086354]
 texture = ExtResource("33")
+
+[node name="CenterContainer" type="CenterContainer" parent="main" unique_id=622817032]
+offset_right = 40.0
+offset_bottom = 40.0
 
 [node name="settings" type="CanvasLayer" parent="." unique_id=1518252111]
 visible = false
@@ -3454,7 +3458,7 @@ offset_bottom = -310.5
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("45_tjthn")
-text = "Hover on something for more info"
+text = "SETTINGS_HINT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -3500,7 +3504,7 @@ offset_bottom = 113.0
 grow_horizontal = 2
 theme = ExtResource("45_tjthn")
 theme_override_font_sizes/font_size = 63
-text = "Credits"
+text = "TITLE_CREDITS"
 
 [node name="text" type="RichTextLabel" parent="credits" unique_id=1045177171]
 texture_filter = 1
@@ -3800,7 +3804,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_font_sizes/font_size = 42
-text = "< Back"
+text = "MENU_BACK"
 flat = true
 
 [node name="decompcredits" type="CanvasLayer" parent="." unique_id=1813541368]
@@ -3825,7 +3829,7 @@ offset_bottom = 113.0
 grow_horizontal = 2
 theme = ExtResource("45_tjthn")
 theme_override_font_sizes/font_size = 63
-text = "What Is This Game?"
+text = "TITLE_ABOUT"
 
 [node name="text" type="RichTextLabel" parent="decompcredits" unique_id=476544576]
 texture_filter = 1
@@ -3869,7 +3873,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_font_sizes/font_size = 42
-text = "< Back"
+text = "MENU_BACK"
 flat = true
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1127277210]

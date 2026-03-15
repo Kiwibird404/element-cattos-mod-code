@@ -1,0 +1,10 @@
+key,en,ru
+MENU_PLAY,Play,1
+MENU_ABOUT,About,2
+MENU_SETTINGS,Settings,3
+MENU_CREDITS,Credits,4
+MENU_QUIT,Quit,5
+MENU_BACK,< Back,<<<<
+TITLE_ABOUT,What Is This Game?,????
+TITLE_CREDITS,Credits,7890-1
+SETTINGS_HINT,Hover on something for more info,123456

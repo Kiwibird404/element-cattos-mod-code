@@ -59,6 +59,7 @@ func _ready():
 		$space.show()
 		$particles.hide()
 		
+	$logo/version.text = str(ProjectSettings.get_setting("application/config/version"))
 	sync_options()
 	
 	$main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]Random Science Fact:\n" + facts.pick_random()
