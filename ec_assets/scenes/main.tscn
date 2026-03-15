@@ -1363,48 +1363,58 @@ position = Vector2(0, -218)
 process_mode = 3
 script = ExtResource("29")
 
-[node name="a" type="AudioStreamPlayer" parent="music" unique_id=1775206913]
+[node name="a" type="AudioStreamPlayer" parent="music" unique_id=28375118]
 stream = ExtResource("30")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="b" type="AudioStreamPlayer" parent="music" unique_id=108536304]
+[node name="b" type="AudioStreamPlayer" parent="music" unique_id=2018599739]
 stream = ExtResource("32")
 volume_db = -5.0
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="c" type="AudioStreamPlayer" parent="music" unique_id=13542065]
+[node name="c" type="AudioStreamPlayer" parent="music" unique_id=2033852417]
 stream = ExtResource("33")
 volume_db = -5.0
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="d" type="AudioStreamPlayer" parent="music" unique_id=1472264942]
+[node name="d" type="AudioStreamPlayer" parent="music" unique_id=625245654]
 stream = ExtResource("34")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="e" type="AudioStreamPlayer" parent="music" unique_id=646411249]
+[node name="e" type="AudioStreamPlayer" parent="music" unique_id=1073363521]
 stream = ExtResource("35")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="f" type="AudioStreamPlayer" parent="music" unique_id=1401539922]
+[node name="f" type="AudioStreamPlayer" parent="music" unique_id=2057633123]
 stream = ExtResource("36")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="g" type="AudioStreamPlayer" parent="music" unique_id=1589532881]
+[node name="g" type="AudioStreamPlayer" parent="music" unique_id=1682034115]
 stream = ExtResource("37_x1wsj")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="h" type="AudioStreamPlayer" parent="music" unique_id=1327651963]
+[node name="h" type="AudioStreamPlayer" parent="music" unique_id=1673057562]
 stream = ExtResource("38_cql6i")
 volume_db = -5.0
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="i" type="AudioStreamPlayer" parent="music" unique_id=1718058884]
+[node name="i" type="AudioStreamPlayer" parent="music" unique_id=75588440]
 stream = ExtResource("39_kxnor")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
-[node name="j" type="AudioStreamPlayer" parent="music" unique_id=378565178]
+[node name="j" type="AudioStreamPlayer" parent="music" unique_id=1306465903]
 stream = ExtResource("41_cql6i")
 script = ExtResource("31")
+metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="rumble" type="AudioStreamPlayer" parent="." unique_id=1901329290]
 stream = ExtResource("37")

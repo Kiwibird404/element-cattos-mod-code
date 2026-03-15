@@ -967,47 +967,54 @@ text = "Bu"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="clank1" type="AudioStreamPlayer2D" parent="." unique_id=1639279304]
+[node name="clank1" type="AudioStreamPlayer2D" parent="." unique_id=877171647]
 stream = ExtResource("130")
 volume_db = 5.0
 pitch_scale = 2.0
 attenuation = 2.0
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
-[node name="jump" type="AudioStreamPlayer2D" parent="." unique_id=1683673571]
+[node name="jump" type="AudioStreamPlayer2D" parent="." unique_id=1149492984]
 stream = ExtResource("132")
 volume_db = 5.0
 attenuation = 2.0
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
-[node name="splash" type="AudioStreamPlayer2D" parent="." unique_id=1825588304]
+[node name="splash" type="AudioStreamPlayer2D" parent="." unique_id=824098327]
 stream = ExtResource("133")
 pitch_scale = 2.0
 attenuation = 2.0
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
-[node name="poof" type="AudioStreamPlayer2D" parent="." unique_id=1255388884]
+[node name="poof" type="AudioStreamPlayer2D" parent="." unique_id=284286952]
 stream = ExtResource("134")
 pitch_scale = 1.5
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
-[node name="spawn" type="AudioStreamPlayer2D" parent="." unique_id=1580903480]
+[node name="spawn" type="AudioStreamPlayer2D" parent="." unique_id=348785191]
 stream = ExtResource("135")
 volume_db = 5.0
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
-[node name="geiger" type="AudioStreamPlayer2D" parent="." unique_id=1698311895]
+[node name="geiger" type="AudioStreamPlayer2D" parent="." unique_id=1448957560]
 stream = ExtResource("136")
 pitch_scale = 1.5
 max_distance = 1000.0
 attenuation = 2.0
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
-[node name="morph" type="AudioStreamPlayer2D" parent="." unique_id=2101873699]
+[node name="morph" type="AudioStreamPlayer2D" parent="." unique_id=1031659612]
 stream = ExtResource("137")
 volume_db = 5.0
 attenuation = 2.0
 script = ExtResource("131")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
 [node name="Area2D" type="Area2D" parent="." unique_id=2067045313]
 
