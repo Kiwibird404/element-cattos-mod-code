@@ -2163,6 +2163,7 @@ volume_db = 5.0
 pitch_scale = 2.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2171,6 +2172,7 @@ stream = ExtResource("187")
 volume_db = -5.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2179,6 +2181,7 @@ stream = ExtResource("191_eofrb")
 volume_db = -10.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2187,6 +2190,7 @@ stream = ExtResource("192_hyml4")
 volume_db = -10.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2195,6 +2199,7 @@ stream = ExtResource("189_67n54")
 volume_db = -10.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2203,6 +2208,7 @@ stream = ExtResource("190_2i7d5")
 volume_db = -10.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2211,6 +2217,7 @@ stream = ExtResource("188")
 volume_db = -10.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2219,6 +2226,7 @@ stream = ExtResource("189")
 pitch_scale = 2.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2226,6 +2234,7 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("190")
 pitch_scale = 1.5
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2233,6 +2242,7 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("191")
 volume_db = 5.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2242,6 +2252,7 @@ pitch_scale = 1.74
 max_distance = 1000.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"Radioactivity"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2250,6 +2261,7 @@ stream = ExtResource("193")
 volume_db = 5.0
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2258,6 +2270,7 @@ stream = ExtResource("222_jloec")
 pitch_scale = 1.4
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2265,6 +2278,7 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("223_i24qu")
 attenuation = 2.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2273,6 +2287,7 @@ stream = ExtResource("194")
 volume_db = 5.0
 attenuation = 0.0
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -2280,6 +2295,7 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("225_i24qu")
 attenuation = 3.4822016
 panning_strength = 3.0
+bus = &"SFX"
 script = ExtResource("186")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 

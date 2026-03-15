@@ -972,6 +972,7 @@ stream = ExtResource("130")
 volume_db = 5.0
 pitch_scale = 2.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -979,6 +980,7 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("132")
 volume_db = 5.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -986,18 +988,21 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("133")
 pitch_scale = 2.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
 [node name="poof" type="AudioStreamPlayer2D" parent="." unique_id=284286952]
 stream = ExtResource("134")
 pitch_scale = 1.5
+bus = &"SFX"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
 [node name="spawn" type="AudioStreamPlayer2D" parent="." unique_id=348785191]
 stream = ExtResource("135")
 volume_db = 5.0
+bus = &"SFX"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -1006,6 +1011,7 @@ stream = ExtResource("136")
 pitch_scale = 1.5
 max_distance = 1000.0
 attenuation = 2.0
+bus = &"Radioactivity"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 
@@ -1013,6 +1019,7 @@ metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 stream = ExtResource("137")
 volume_db = 5.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("131")
 metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
 

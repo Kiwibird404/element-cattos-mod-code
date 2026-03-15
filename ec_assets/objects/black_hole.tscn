@@ -110,6 +110,7 @@ vertical_alignment = 2
 stream = ExtResource("3")
 pitch_scale = 0.15
 autoplay = true
+bus = &"SFX"
 
 [node name="appear" type="AudioStreamPlayer2D" parent="." unique_id=1744318030]
 stream = ExtResource("4")
@@ -117,6 +118,7 @@ volume_db = 5.0
 pitch_scale = 0.75
 autoplay = true
 max_distance = 5000.0
+bus = &"SFX"
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

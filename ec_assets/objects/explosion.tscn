@@ -44,6 +44,7 @@ stream = ExtResource("2")
 volume_db = 15.0
 max_distance = 4000.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("3")
 
 [node name="pop" type="AudioStreamPlayer2D" parent="." unique_id=852804212]
@@ -52,6 +53,7 @@ volume_db = 3.0
 pitch_scale = 0.75
 max_distance = 4000.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("3")
 
 [node name="smoke" type="CPUParticles2D" parent="." unique_id=780561917]

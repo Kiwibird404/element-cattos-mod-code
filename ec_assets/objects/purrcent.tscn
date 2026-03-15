@@ -647,28 +647,33 @@ stream = ExtResource("8")
 volume_db = 5.0
 pitch_scale = 2.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="jump" type="AudioStreamPlayer2D" parent="." unique_id=691461878]
 stream = ExtResource("10")
 volume_db = 5.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="splash" type="AudioStreamPlayer2D" parent="." unique_id=673249854]
 stream = ExtResource("11")
 pitch_scale = 2.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="poof" type="AudioStreamPlayer2D" parent="." unique_id=564784481]
 stream = ExtResource("12")
 pitch_scale = 1.5
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="spawn" type="AudioStreamPlayer2D" parent="." unique_id=1598896456]
 stream = ExtResource("13")
 volume_db = 5.0
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="geiger" type="AudioStreamPlayer2D" parent="." unique_id=1479216156]
@@ -676,18 +681,21 @@ stream = ExtResource("14")
 pitch_scale = 1.5
 max_distance = 1000.0
 attenuation = 2.0
+bus = &"Radioactivity"
 script = ExtResource("9")
 
 [node name="meow" type="AudioStreamPlayer2D" parent="." unique_id=145794320]
 stream = ExtResource("15")
 volume_db = 5.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="pop" type="AudioStreamPlayer2D" parent="." unique_id=1423529682]
 stream = ExtResource("16")
 volume_db = 5.0
 attenuation = 2.0
+bus = &"SFX"
 script = ExtResource("9")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=929083676]

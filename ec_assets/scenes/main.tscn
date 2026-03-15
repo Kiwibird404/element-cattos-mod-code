@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cxmd2p7wcmeod" path="res://ec_assets/scenes/main.gd" id="1"]
 [ext_resource type="Material" uid="uid://d0gel3gux24hq" path="res://ec_assets/additive.tres" id="2"]
+[ext_resource type="Script" uid="uid://pd42mrqu4jfi" path="res://ec_assets/scenes/AudioBusReloader.gd" id="2_mjdj5"]
 [ext_resource type="Texture2D" uid="uid://dedp3r7j0t56" path="res://ec_assets/textures/items/earth2.png" id="3"]
 [ext_resource type="Texture2D" uid="uid://bcaehmiuduggr" path="res://ec_assets/textures/backgrounds/moon_terrain.png" id="4"]
 [ext_resource type="Texture2D" uid="uid://cl21h1njsxm02" path="res://ec_assets/textures/backgrounds/moon_ground.png" id="5"]
@@ -244,6 +245,9 @@ metadata/_snap_enabled = true
 
 [node name="main" type="Node2D" unique_id=1250415879]
 script = ExtResource("1")
+
+[node name="audiobusreloader" type="Node" parent="." unique_id=665916194]
+script = ExtResource("2_mjdj5")
 
 [node name="bg" type="Node2D" parent="." unique_id=540195463]
 z_index = -20
@@ -1365,54 +1369,64 @@ script = ExtResource("29")
 
 [node name="a" type="AudioStreamPlayer" parent="music" unique_id=28375118]
 stream = ExtResource("30")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="b" type="AudioStreamPlayer" parent="music" unique_id=2018599739]
 stream = ExtResource("32")
 volume_db = -5.0
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="c" type="AudioStreamPlayer" parent="music" unique_id=2033852417]
 stream = ExtResource("33")
 volume_db = -5.0
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="d" type="AudioStreamPlayer" parent="music" unique_id=625245654]
 stream = ExtResource("34")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="e" type="AudioStreamPlayer" parent="music" unique_id=1073363521]
 stream = ExtResource("35")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="f" type="AudioStreamPlayer" parent="music" unique_id=2057633123]
 stream = ExtResource("36")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="g" type="AudioStreamPlayer" parent="music" unique_id=1682034115]
 stream = ExtResource("37_x1wsj")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="h" type="AudioStreamPlayer" parent="music" unique_id=1673057562]
 stream = ExtResource("38_cql6i")
 volume_db = -5.0
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="i" type="AudioStreamPlayer" parent="music" unique_id=75588440]
 stream = ExtResource("39_kxnor")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
 [node name="j" type="AudioStreamPlayer" parent="music" unique_id=1306465903]
 stream = ExtResource("41_cql6i")
+bus = &"Music"
 script = ExtResource("31")
 metadata/_custom_type_script = "uid://bweu07l2apik0"
 
@@ -1420,6 +1434,7 @@ metadata/_custom_type_script = "uid://bweu07l2apik0"
 stream = ExtResource("37")
 volume_db = -5.0
 pitch_scale = 0.3
+bus = &"SFX"
 
 [connection signal="pressed" from="walls/opaque/xmasart" to="." method="_on_xmasart_pressed"]
 [connection signal="pressed" from="walls/Parallax2D/opaque/xmasart" to="." method="_on_xmasart_pressed"]

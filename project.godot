@@ -29,6 +29,7 @@ config/icon="uid://6fxi4a18iukf"
 
 [audio]
 
+buses/default_bus_layout="uid://dvmdc8vny3jap"
 general/2d_panning_strength=1.0
 
 [autoload]

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c4xra4qchsdn8" path="res://ec_assets/scenes/menu.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://dedp3r7j0t56" path="res://ec_assets/textures/items/earth2.png" id="2"]
+[ext_resource type="Script" uid="uid://pd42mrqu4jfi" path="res://ec_assets/scenes/AudioBusReloader.gd" id="2_s7vfl"]
 [ext_resource type="Texture2D" uid="uid://djbirnbrmlsxp" path="res://ec_assets/textures/backgrounds/catseye-neb.png" id="2_u6mje"]
 [ext_resource type="Material" uid="uid://d0gel3gux24hq" path="res://ec_assets/additive.tres" id="3"]
 [ext_resource type="Gradient" uid="uid://dsngr2qkprenu" path="res://ec_assets/scenes/ca.tres" id="3_0jrmv"]
@@ -323,6 +324,9 @@ colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 [node name="menu" type="Node2D" unique_id=1543624144]
 texture_filter = 1
 script = ExtResource("1")
+
+[node name="audiobusreloader" type="Node" parent="." unique_id=1802073470]
+script = ExtResource("2_s7vfl")
 
 [node name="space" type="Node2D" parent="." unique_id=1142774843]
 visible = false
@@ -3873,15 +3877,19 @@ stream = ExtResource("34")
 pitch_scale = 0.7
 autoplay = true
 max_polyphony = 2
+bus = &"Music"
+playback_type = 1
 parameters/looping = true
 
 [node name="hover" type="AudioStreamPlayer" parent="." unique_id=290651654]
 stream = ExtResource("35")
 volume_db = -5.0
+bus = &"SFX"
 
 [node name="click" type="AudioStreamPlayer" parent="." unique_id=1835151379]
 stream = ExtResource("36")
 pitch_scale = 1.5
+bus = &"SFX"
 
 [node name="anim" type="AnimationPlayer" parent="." unique_id=1016882695]
 libraries/ = SubResource("AnimationLibrary_6aryv")
@@ -3965,8 +3973,8 @@ texture = ExtResource("37")
 [connection signal="pressed" from="main/play" to="." method="_button_press"]
 [connection signal="pressed" from="main/play" to="." method="_on_play_pressed"]
 [connection signal="mouse_entered" from="main/decompcredits" to="." method="_button_hover"]
-[connection signal="pressed" from="main/decompcredits" to="." method="_button_press"]
 [connection signal="pressed" from="main/decompcredits" to="." method="_on_decompcredits_pressed"]
+[connection signal="pressed" from="main/decompcredits" to="." method="_button_press"]
 [connection signal="mouse_entered" from="main/settings" to="." method="_button_hover"]
 [connection signal="pressed" from="main/settings" to="." method="_button_press"]
 [connection signal="pressed" from="main/settings" to="." method="_on_settings_pressed"]
