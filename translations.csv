@@ -1,10 +1,66 @@
 key,en,ru
-MENU_PLAY,Play,1
-MENU_ABOUT,About,2
-MENU_SETTINGS,Settings,3
-MENU_CREDITS,Credits,4
-MENU_QUIT,Quit,5
-MENU_BACK,< Back,<<<<
-TITLE_ABOUT,What Is This Game?,????
-TITLE_CREDITS,Credits,7890-1
-SETTINGS_HINT,Hover on something for more info,123456
+MENU_PLAY,Play,Играть
+MENU_ABOUT,About,Об игре
+MENU_SETTINGS,Settings,Настройки
+MENU_CREDITS,Credits,Титры
+MENU_QUIT,Quit,Выход
+MENU_BACK,< Back,< Назад
+TITLE_ABOUT,What Is This Game?,О Чем Эта Игра?
+TITLE_CREDITS,Credits,Титры
+SETTINGS_HINT,Hover on something for more info,"Наведите на что-нибудь курсор, чтобы узнать больше"
+SETTINGS_TAB_GAME,Gameplay,TBT
+SETTINGS_TAB_VIDEO,Video,TBT
+SETTINGS_TAB_AUDIO,Audio,TBT
+SETTINGS_G_EXPLOSIONS,Explosions,TBT
+SETTINGS_G_OPAQUE,Opaque Walls,TBT
+SETTINGS_G_POOF,Poofing Gases,TBT
+SETTINGS_G_WKF,Weak Nuclear Force,TBT
+SETTINGS_G_CT_AI,Catto AI,TBT
+SETTINGS_G_CT_ROTATION,Catto Rotation,TBT
+SETTINGS_G_ENDWORLD,Endable World,TBT
+SETTINGS_G_CAMERA_LC,Left Click Drags Camera,TBT
+SETTINGS_G_FUSETHRES,Fusion Threshold: ,TBT
+SETTINGS_G_TEMPSLIDER,Temperature Slider Speed: ,TBT
+SETTINGS_V_SCALEHUD,Scale HUD,TBT
+SETTINGS_V_HUDTRANS,HUD Transparency: ,TBT
+SETTINGS_V_LOWPERF,Low Performance Mode,TBT
+SETTINGS_V_FRAMESKIP,Frame Skip,TBT
+SETTINGS_A_SOUNDV,Sound Volume: ,TBT
+SETTINGS_A_MUSICV,Music Volume: ,TBT
+ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
+
+The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
+
+This project was made by [color=Turquoise]Lily P. Irie[/color], made largely made possible by the amazing Element Cattos community! Be sure to check out the original blog at[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
+
+Find the source code here:
+[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
+[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
+[color=white] (Github Mirror)",TBT
+FACTS_TITLE,[wave amp=25.0 freq=1.0 connected=1][color=yellow]Random Science Fact:\n,TBT
+FACT_1,"Muonium is an exotic element, one of several that you won't find on a real periodic table.",TBT
+FACT_2,"The most common form of Hydrogen is Protium, an atom with one proton, one electron and no neutrons.",TBT
+FACT_3,"Helium's freezing temperature is normally below absolute zero, which means solid Helium is normally impossible.",TBT
+FACT_4,"Lithium and other alkali metals are very reactive, catching fire or even exploding on contact with water.",TBT
+FACT_5,"Pure beryllium is grey. The catto's color is based on emerald, which contains beryllium.",TBT
+FACT_6,Boron cannot be naturally created through nuclear fusion in stars; he is only produced by cosmic rays and supernovae.,TBT
+FACT_7,Carbon is the fourth most common element in the universe.,TBT
+FACT_8,"Nitrogen is called Azote in some languages, which means ''no life'' in Ancient Greek.",TBT
+FACT_9,Oxygen is the third most common element in the universe.,TBT
+FACT_10,"Fluorine is one of the few gases that actually have a colour, in this case a very pale yellow.",TBT
+FACT_11,Noble gases like Neon never burn.,TBT
+FACT_12,Magnesium is good for your body! You can find her in most fruits and vegetables.,TBT
+FACT_13,"Aluminium won't protect you from aliens, sorry.",TBT
+FACT_14,Silicon is in your walls.,TBT
+FACT_15,"Phosphorus is one of the six most common elements in living things, the others being Hydrogen, Carbon, Nitrogen, Oxygen and Sulfur.",TBT
+FACT_16,Sulfur tends to form eight-atom rings; she's called Octasulfur when she does that.,TBT
+FACT_17,"Chlorine is a halogen, meaning she's extremely reactive and pretty dangerous. That's why she is used to kill bacteria in pools.",TBT
+FACT_18,"Argon is the third most common element in Earth's atmosphere, after Nitrogen and Oxygen.",TBT
+FACT_19,"Bananas contain a tiny bit of antimatter thanks to Potassium-40, who lives in them and spits out positrons.",TBT
+FACT_20,"Calcium is found not only in milk and bones, but also deep inside the Earth's core.",TBT
+FACT_21,Science is awesome!,TBT
+FACT_22,"Sodium is monoisotopic - he only has one stable form, Sodium-23.",TBT
+PAUSE_TITLE,Pause,
+PAUSE_QUIT,Quit to Menu,
+PAUSE_RESET,Reset all options,
+PAUSE_BACK,Back to Game,

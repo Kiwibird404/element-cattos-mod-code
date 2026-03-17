@@ -1,27 +1,27 @@
 extends Node2D
 
 var facts = [ # Formatting yay :3
-	"Muonium is an exotic element, one of several that you won't find on a real periodic table.",
-	"The most common form of Hydrogen is Protium, an atom with one proton, one electron and no neutrons.",
-	"Helium's freezing temperature is normally below absolute zero, which means solid Helium is normally impossible.",
-	"Lithium and other alkali metals are very reactive, catching fire or even exploding on contact with water.",
-	"Pure beryllium is grey. The catto's color is based on emerald, which contains beryllium.",
-	"Boron cannot be naturally created through nuclear fusion in stars; he is only produced by cosmic rays and supernovae.",
-	"Carbon is the fourth most common element in the universe.",
-	"Nitrogen is called Azote in some languages, which means ''no life'' in Ancient Greek.",
-	"Oxygen is the third most common element in the universe.",
-	"Fluorine is one of the few gases that actually have a colour, in this case a very pale yellow.",
-	"Noble gases like Neon never burn.","Sodium is monoisotopic - he only has one stable form, Sodium-23.",
-	"Magnesium is good for your body! You can find her in most fruits and vegetables.",
-	"Aluminium won't protect you from aliens, sorry.",
-	"Silicon is in your walls.",
-	"Phosphorus is one of the six most common elements in living things, the others being Hydrogen, Carbon, Nitrogen, Oxygen and Sulfur.",
-	"Sulfur tends to form eight-atom rings; she's called Octasulfur when she does that.",
-	"Chlorine is a halogen, meaning she's extremely reactive and pretty dangerous. That's why she is used to kill bacteria in pools.",
-	"Argon is the third most common element in Earth's atmosphere, after Nitrogen and Oxygen.",
-	"Bananas contain a tiny bit of antimatter thanks to Potassium-40, who lives in them and spits out positrons.",
-	"Calcium is found not only in milk and bones, but also deep inside the Earth's core.",
-	"Science is awesome!"
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	"",
+	""
 	]
 
 var base_vol = 0
@@ -62,7 +62,7 @@ func _ready():
 	$logo/version.text = str(ProjectSettings.get_setting("application/config/version"))
 	sync_options()
 	
-	$main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]Random Science Fact:\n" + facts.pick_random()
+	$main/fact.text = tr("FACTS_TITLE") + tr("FACT_"+str(randi_range(1,22)))
 	
 	if Time.get_datetime_dict_from_system().month == 12:
 		$snow.show()
@@ -142,22 +142,22 @@ func _process(delta):
 	
 	# Update Settings Slider Values
 	if glob.fusion_threshold < 3:
-		$settings/tab/Gameplay/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
+		$settings/tab/Gameplay/Vert/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
 	else:
-		$settings/tab/Gameplay/fusethres/value.text = "No Fusion"
-	$settings/tab/Audio/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$settings/tab/Audio/svol/value.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$settings/tab/Gameplay/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
-	$settings/tab/Gameplay/endworld.disabled = !glob.earth_exploded
-	$settings/tab/Video/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
+		$settings/tab/Gameplay/Vert/fusethres/value.text = "No Fusion"
+	$settings/tab/Audio/Vert/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	$settings/tab/Audio/Vert/svol/value.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
+	$settings/tab/Gameplay/Vert/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
+	$settings/tab/Gameplay/Vert/endworld.disabled = !glob.earth_exploded
+	$settings/tab/Video/Vert/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$settings/tab/Gameplay/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
 	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$settings/tab/Gameplay/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
+		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
 	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$settings/tab/Gameplay/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
-		$settings/tab/Gameplay/box_x/value.text = "Only Floor Collision"
+		$settings/tab/Gameplay/Vert/box_x/value.text = "Only Floor Collision"
 	
 	if Input.is_action_just_pressed("esc") and not $main.visible:
 		$click.play()
@@ -268,22 +268,22 @@ func _on_frameskip_toggled(button_pressed):
 		Engine.max_physics_steps_per_frame = 1
 	
 func sync_options():
-	$settings/tab/Gameplay/explode.button_pressed = glob.explosions
-	$settings/tab/Gameplay/opaque.button_pressed = glob.opaquewalls
-	$settings/tab/Gameplay/poof.button_pressed = glob.poof
-	$settings/tab/Gameplay/weak.button_pressed = glob.weakforce
-	$settings/tab/Gameplay/ai.button_pressed =  glob.catto_ai
-	$settings/tab/Gameplay/rotate.button_pressed = glob.catto_rotat
-	$settings/tab/Gameplay/drag.button_pressed = glob.lcdrag
-	$settings/tab/Video/scale.button_pressed = glob.hudscaling
-	$settings/tab/Gameplay/fusethres.value = glob.fusion_threshold
-	$settings/tab/Gameplay/temp.value = glob.t_speed
-	$settings/tab/Audio/svol.value = glob.sfx_volume
-	$settings/tab/Audio/mvol.value = glob.music_volume
-	$settings/tab/Gameplay/endworld.button_pressed = glob.endable_world
-	$settings/tab/Video/hudtrans.value = glob.hudparency
-	$settings/tab/Gameplay/box_x.value = glob.box_x
-	$settings/tab/Gameplay/box_y.value = glob.box_y
-	$settings/tab/Video/lowperf.button_pressed = glob.lowperf
-	$settings/tab/Video/frameskip.button_pressed = glob.frameskip
+	$settings/tab/Gameplay/Vert/explode.button_pressed = glob.explosions
+	$settings/tab/Gameplay/Vert/opaque.button_pressed = glob.opaquewalls
+	$settings/tab/Gameplay/Vert/poof.button_pressed = glob.poof
+	$settings/tab/Gameplay/Vert/weak.button_pressed = glob.weakforce
+	$settings/tab/Gameplay/Vert/ai.button_pressed =  glob.catto_ai
+	$settings/tab/Gameplay/Vert/rotate.button_pressed = glob.catto_rotat
+	$settings/tab/Gameplay/Vert/drag.button_pressed = glob.lcdrag
+	$settings/tab/Video/Vert/scale.button_pressed = glob.hudscaling
+	$settings/tab/Gameplay/Vert/fusethres.value = glob.fusion_threshold
+	$settings/tab/Gameplay/Vert/temp.value = glob.t_speed
+	$settings/tab/Audio/Vert/svol.value = glob.sfx_volume
+	$settings/tab/Audio/Vert/mvol.value = glob.music_volume
+	$settings/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
+	$settings/tab/Video/Vert/hudtrans.value = glob.hudparency
+	$settings/tab/Gameplay/Vert/box_x.value = glob.box_x
+	$settings/tab/Gameplay/Vert/box_y.value = glob.box_y
+	$settings/tab/Video/Vert/lowperf.button_pressed = glob.lowperf
+	$settings/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
 	

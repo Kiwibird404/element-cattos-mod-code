@@ -56,23 +56,23 @@ func _ready():
 	#DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_TRANSPARENT, true, 0)
 
 func sync_settings():
-	$ui/pause/tab/Gameplay/explode.button_pressed = glob.explosions
-	$ui/pause/tab/Gameplay/opaque.button_pressed = glob.opaquewalls
-	$ui/pause/tab/Audio/mvol.value = glob.music_volume
-	$ui/pause/tab/Audio/svol.value = glob.sfx_volume
-	$ui/pause/tab/Gameplay/temp.value = glob.t_speed
-	$ui/pause/tab/Gameplay/fusethres.value = glob.fusion_threshold
-	$ui/pause/tab/Gameplay/poof.button_pressed = glob.poof
-	$ui/pause/tab/Gameplay/weak.button_pressed = glob.weakforce
-	$ui/pause/tab/Gameplay/endworld.button_pressed = glob.endable_world
-	$ui/pause/tab/Video/scale.button_pressed = glob.hudscaling
-	$ui/pause/tab/Gameplay/drag.button_pressed = glob.lcdrag
-	$ui/pause/tab/Gameplay/ai.button_pressed = glob.catto_ai
-	$ui/pause/tab/Gameplay/rotate.button_pressed = glob.catto_rotat
-	$ui/pause/tab/Video/hudtrans.value = glob.hudparency
-	$ui/pause/tab/Gameplay/box_x.value = glob.box_x
-	$ui/pause/tab/Gameplay/box_y.value = glob.box_y
-	$ui/pause/tab/Video/frameskip.button_pressed = glob.frameskip
+	$ui/pause/tab/Gameplay/Vert/explode.button_pressed = glob.explosions
+	$ui/pause/tab/Gameplay/Vert/opaque.button_pressed = glob.opaquewalls
+	$ui/pause/tab/Audio/Vert/mvol.value = glob.music_volume
+	$ui/pause/tab/Audio/Vert/svol.value = glob.sfx_volume
+	$ui/pause/tab/Gameplay/Vert/temp.value = glob.t_speed
+	$ui/pause/tab/Gameplay/Vert/fusethres.value = glob.fusion_threshold
+	$ui/pause/tab/Gameplay/Vert/poof.button_pressed = glob.poof
+	$ui/pause/tab/Gameplay/Vert/weak.button_pressed = glob.weakforce
+	$ui/pause/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
+	$ui/pause/tab/Video/Vert/scale.button_pressed = glob.hudscaling
+	$ui/pause/tab/Gameplay/Vert/drag.button_pressed = glob.lcdrag
+	$ui/pause/tab/Gameplay/Vert/ai.button_pressed = glob.catto_ai
+	$ui/pause/tab/Gameplay/Vert/rotate.button_pressed = glob.catto_rotat
+	$ui/pause/tab/Video/Vert/hudtrans.value = glob.hudparency
+	$ui/pause/tab/Gameplay/Vert/box_x.value = glob.box_x
+	$ui/pause/tab/Gameplay/Vert/box_y.value = glob.box_y
+	$ui/pause/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
 
 func spawn_electron_toy():
 	var electron_toy = load("res://ec_assets/objects/particle_ball.tscn")
@@ -93,7 +93,7 @@ func _process(delta):
 		$ui/topright.position.y = 0
 	# Change camera scale based on window size -- from ec+
 	var smult = min(get_window().size.x / 1024.0, get_window().size.y / 768.0)
-	$ui/pause.scale = (Vector2.ONE*2) * smult
+	#$ui/pause.scale = (Vector2.ONE*2) * smult
 	if glob.hudscaling == true:
 		$ui/topleft.scale = (Vector2.ONE*2) * smult
 		$ui/topright.scale = (Vector2.ONE*2) * smult
@@ -167,23 +167,23 @@ func _process(delta):
 		glob.save()
 	
 	$ui/pause.visible = glob.pause
-	$ui/pause/tab/Audio/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$ui/pause/tab/Audio/svol/value.text = "Sound volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$ui/pause/tab/Gameplay/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
+	$ui/pause/tab/Audio/Vert/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	$ui/pause/tab/Audio/Vert/svol/value.text = "Sound volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
+	$ui/pause/tab/Gameplay/Vert/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
 	if glob.fusion_threshold < 3:
-		$ui/pause/tab/Gameplay/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
+		$ui/pause/tab/Gameplay/Vert/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
 	else:
-		$ui/pause/tab/Gameplay/fusethres/value.text = "No Fusion"
-	$ui/pause/tab/Gameplay/endworld.disabled = !glob.earth_exploded
+		$ui/pause/tab/Gameplay/Vert/fusethres/value.text = "No Fusion"
+	$ui/pause/tab/Gameplay/Vert/endworld.disabled = !glob.earth_exploded
 	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$ui/pause/tab/Gameplay/Vert/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
 	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
+		$ui/pause/tab/Gameplay/Vert/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
 	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$ui/pause/tab/Gameplay/Vert/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Only Floor Collision"
-	$ui/pause/tab/Video/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
+		$ui/pause/tab/Gameplay/Vert/box_x/value.text = "Only Floor Collision"
+	$ui/pause/tab/Video/Vert/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 
 func _on_rateslider_value_changed(value):
 	glob.rate = pow(10,value)

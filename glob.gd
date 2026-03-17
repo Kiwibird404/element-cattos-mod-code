@@ -70,6 +70,8 @@ func _ready():
 	if err != OK:
 		pass
 	
+	#TranslationServer.set_locale("ru")
+	
 		
 func save():
 	config.load(path)

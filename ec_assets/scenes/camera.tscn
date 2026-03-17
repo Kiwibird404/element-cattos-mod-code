@@ -808,16 +808,14 @@ visible = false
 z_index = 20
 texture_filter = 1
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(2, 2)
 
 [node name="bg" type="Sprite2D" parent="ui/pause" unique_id=433558461]
+visible = false
 modulate = Color(1, 1, 1, 0.43137255)
 texture_filter = 4
 scale = Vector2(50, 50)
@@ -825,147 +823,102 @@ texture = SubResource("GradientTexture2D_r7ohn")
 
 [node name="tab" type="TabContainer" parent="ui/pause" unique_id=280048647]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -223.5
-offset_top = -161.5
-offset_right = -8.5
-offset_bottom = -137.5
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 52.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("38_pe5jw")
 theme_override_font_sizes/font_size = 16
-current_tab = 0
+current_tab = 1
+tab_0/title = "SETTINGS_TAB_GAME"
+tab_1/title = "SETTINGS_TAB_VIDEO"
+tab_2/title = "SETTINGS_TAB_AUDIO"
 
-[node name="Gameplay" type="TabBar" parent="ui/pause/tab" unique_id=2016678190]
+[node name="Gameplay" type="ScrollContainer" parent="ui/pause/tab" unique_id=775928277]
+visible = false
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 0
+metadata/_tab_name = "SETTINGS_TAB_GAME"
 
-[node name="explode" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=509633782]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 50.0
-offset_right = 192.0
-offset_bottom = 85.0
-scale = Vector2(2, 2)
+[node name="Vert" type="VBoxContainer" parent="ui/pause/tab/Gameplay" unique_id=766299896]
+layout_mode = 2
+
+[node name="explode" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=509633782]
+layout_mode = 2
 tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
 theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
 theme_override_colors/font_hover_pressed_color = Color(1, 0.5372549, 0, 1)
 theme_override_font_sizes/font_size = 21
-text = "Explosions"
+text = "SETTINGS_G_EXPLOSIONS"
 icon_alignment = 2
 
-[node name="opaque" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=1733207982]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 106.0
-offset_right = 192.0
-offset_bottom = 141.0
-scale = Vector2(2, 2)
+[node name="opaque" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=1733207982]
+layout_mode = 2
 tooltip_text = "Particles like photons will be unable to escape the room."
 theme_override_font_sizes/font_size = 21
-text = "Opaque Walls"
+text = "SETTINGS_G_OPAQUE"
 icon_alignment = 2
 
-[node name="poof" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=705726147]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 162.0
-offset_right = 192.0
-offset_bottom = 197.0
-scale = Vector2(2, 2)
+[node name="poof" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=705726147]
+layout_mode = 2
 tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
 theme_override_font_sizes/font_size = 21
-text = "Poofing Gases"
+text = "SETTINGS_G_POOF"
 icon_alignment = 2
 
-[node name="weak" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=1612130859]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 218.0
-offset_right = 192.0
-offset_bottom = 253.0
-scale = Vector2(2, 2)
+[node name="weak" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=1612130859]
+layout_mode = 2
 tooltip_text = "Toggles radioactive decay."
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
 theme_override_font_sizes/font_size = 21
-text = "Weak Nuclear
-Force"
+text = "SETTINGS_G_WKF"
 icon_alignment = 2
 
-[node name="ai" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=336786232]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 329.0
-offset_right = 192.0
-offset_bottom = 364.0
-scale = Vector2(2, 2)
+[node name="ai" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=336786232]
+layout_mode = 2
 tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
 theme_override_font_sizes/font_size = 21
-text = "Catto AI"
+text = "SETTINGS_G_CT_AI"
 icon_alignment = 2
 
-[node name="rotate" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=134355336]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 385.0
-offset_right = 192.0
-offset_bottom = 420.0
-scale = Vector2(2, 2)
+[node name="rotate" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=134355336]
+layout_mode = 2
 tooltip_text = "Toggles whether or not the cattos will automatically rotate.
 If toggled off, Q will rotate left and E will rotate right"
 theme_override_font_sizes/font_size = 21
-text = "Catto Rotation"
+text = "SETTINGS_G_CT_ROTATION"
 icon_alignment = 2
 
-[node name="endworld" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=276907633]
-layout_mode = 0
-offset_left = 385.0
-offset_top = 329.0
-offset_right = 557.0
-offset_bottom = 364.0
-scale = Vector2(2, 2)
+[node name="endworld" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=276907633]
+layout_mode = 2
 tooltip_text = "Toggles world destruction scenes."
 theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(1, 0.08627451, 0, 1)
 theme_override_colors/font_disabled_color = Color(0.8745098, 0, 0, 0.5019608)
 theme_override_font_sizes/font_size = 21
 button_pressed = true
-text = "Endable World"
+text = "SETTINGS_G_ENDWORLD"
 icon_alignment = 2
 
-[node name="drag" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=450677087]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 441.0
-offset_right = 192.0
-offset_bottom = 476.0
-scale = Vector2(2, 2)
+[node name="drag" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=450677087]
+layout_mode = 2
 tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
 theme_override_font_sizes/font_size = 21
-text = "Left Click
-Drags Camera"
+text = "SETTINGS_G_CAMERA_LC"
 icon_alignment = 2
 
-[node name="fusethres" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=1014667644]
-layout_mode = 0
-offset_left = 397.0
-offset_top = 69.0
-offset_right = 633.0
-offset_bottom = 85.0
-scale = Vector2(2, 2)
+[node name="fusethres" type="HSlider" parent="ui/pause/tab/Gameplay/Vert" unique_id=1014667644]
+layout_mode = 2
 tooltip_text = "Adjusts how easily the cattos fuse upon contact."
 max_value = 3.0
 step = 0.01
 value = 1.0
 
-[node name="value" type="Label" parent="ui/pause/tab/Gameplay/fusethres" unique_id=1648636653]
+[node name="value" type="Label" parent="ui/pause/tab/Gameplay/Vert/fusethres" unique_id=1648636653]
 layout_mode = 0
 offset_top = 22.0
 offset_right = 147.0
@@ -973,20 +926,15 @@ offset_bottom = 49.0
 theme_override_font_sizes/font_size = 21
 text = "Fusion Threshold: value"
 
-[node name="temp" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=931727286]
-layout_mode = 0
-offset_left = 397.0
-offset_top = 181.0
-offset_right = 633.0
-offset_bottom = 197.0
-scale = Vector2(2, 2)
+[node name="temp" type="HSlider" parent="ui/pause/tab/Gameplay/Vert" unique_id=931727286]
+layout_mode = 2
 tooltip_text = "Adjusts how fast you can change the temperature."
 min_value = 0.1
 max_value = 10.0
 step = 0.1
 value = 1.0
 
-[node name="value" type="Label" parent="ui/pause/tab/Gameplay/temp" unique_id=1935247087]
+[node name="value" type="Label" parent="ui/pause/tab/Gameplay/Vert/temp" unique_id=1935247087]
 layout_mode = 0
 offset_top = 22.0
 offset_right = 237.0
@@ -995,13 +943,8 @@ theme_override_font_sizes/font_size = 21
 text = "Temperature Slider Speed: value"
 autowrap_mode = 2
 
-[node name="box_x" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=89395981]
-layout_mode = 0
-offset_left = 397.0
-offset_top = 405.0
-offset_right = 633.0
-offset_bottom = 421.0
-scale = Vector2(2, 2)
+[node name="box_x" type="HSlider" parent="ui/pause/tab/Gameplay/Vert" unique_id=89395981]
+layout_mode = 2
 tooltip_text = "Changes how wide the play area is.
 Default: 2500"
 min_value = 75.0
@@ -1009,7 +952,7 @@ max_value = 10000.1
 step = 0.1
 value = 2500.0
 
-[node name="value" type="Label" parent="ui/pause/tab/Gameplay/box_x" unique_id=143147530]
+[node name="value" type="Label" parent="ui/pause/tab/Gameplay/Vert/box_x" unique_id=143147530]
 layout_mode = 0
 offset_top = 50.0
 offset_right = 237.0
@@ -1018,74 +961,52 @@ theme_override_font_sizes/font_size = 21
 text = "X:value Y:value"
 autowrap_mode = 2
 
-[node name="box_y" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=1526770513]
-layout_mode = 0
-offset_left = 397.0
-offset_top = 461.0
-offset_right = 633.0
-offset_bottom = 477.0
-scale = Vector2(2, 2)
+[node name="box_y" type="HSlider" parent="ui/pause/tab/Gameplay/Vert" unique_id=1526770513]
+layout_mode = 2
 tooltip_text = "Changes how tall the play area is.
 Default: 0"
 min_value = -1980.0
 max_value = 10000.1
 step = 0.1
 
-[node name="Video" type="TabBar" parent="ui/pause/tab" unique_id=1029871777]
-visible = false
+[node name="Video" type="ScrollContainer" parent="ui/pause/tab" unique_id=1751712161]
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 1
+metadata/_tab_name = "SETTINGS_TAB_VIDEO"
 
-[node name="scale" type="CheckButton" parent="ui/pause/tab/Video" unique_id=1907008698]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 50.0
-offset_right = 192.0
-offset_bottom = 85.0
-scale = Vector2(2, 2)
+[node name="Vert" type="VBoxContainer" parent="ui/pause/tab/Video" unique_id=1440769550]
+layout_mode = 2
+
+[node name="scale" type="CheckButton" parent="ui/pause/tab/Video/Vert" unique_id=1907008698]
+layout_mode = 2
 tooltip_text = "Scales the HUD relative to your resolution."
 theme_override_font_sizes/font_size = 21
-text = "Scale HUD"
+text = "SETTINGS_V_SCALEHUD"
 icon_alignment = 2
 
-[node name="lowperf" type="CheckButton" parent="ui/pause/tab/Video" unique_id=2057264259]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 98.0
-offset_right = 192.0
-offset_bottom = 187.0
-scale = Vector2(2, 2)
+[node name="lowperf" type="CheckButton" parent="ui/pause/tab/Video/Vert" unique_id=2057264259]
+layout_mode = 2
 tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
 theme_override_font_sizes/font_size = 21
-text = "Low Performance Mode (buggy)"
+text = "SETTINGS_V_LOWPERF"
 autowrap_mode = 2
 icon_alignment = 2
 
-[node name="frameskip" type="CheckButton" parent="ui/pause/tab/Video" unique_id=349401909]
-layout_mode = 0
-offset_left = 20.0
-offset_top = 257.0
-offset_right = 192.0
-offset_bottom = 292.0
-scale = Vector2(2, 2)
+[node name="frameskip" type="CheckButton" parent="ui/pause/tab/Video/Vert" unique_id=349401909]
+layout_mode = 2
 tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
 theme_override_font_sizes/font_size = 21
-text = "Frameskip"
+text = "SETTINGS_V_FRAMESKIP"
 icon_alignment = 2
 
-[node name="hudtrans" type="HSlider" parent="ui/pause/tab/Video" unique_id=1434055153]
-layout_mode = 0
-offset_left = 430.0
-offset_top = 50.0
-offset_right = 645.5
-offset_bottom = 85.0
-scale = Vector2(2, 2)
+[node name="hudtrans" type="HSlider" parent="ui/pause/tab/Video/Vert" unique_id=1434055153]
+layout_mode = 2
 tooltip_text = "Change how transparent the UI is."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="ui/pause/tab/Video/hudtrans" unique_id=535453599]
+[node name="value" type="Label" parent="ui/pause/tab/Video/Vert/hudtrans" unique_id=535453599]
 layout_mode = 0
 offset_top = 28.0
 offset_right = 111.0
@@ -1093,24 +1014,23 @@ offset_bottom = 55.0
 theme_override_font_sizes/font_size = 21
 text = "HUD Transparency: "
 
-[node name="Audio" type="TabBar" parent="ui/pause/tab" unique_id=1246514239]
+[node name="Audio" type="ScrollContainer" parent="ui/pause/tab" unique_id=427946424]
 visible = false
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 2
+metadata/_tab_name = "SETTINGS_TAB_AUDIO"
 
-[node name="svol" type="HSlider" parent="ui/pause/tab/Audio" unique_id=1091207519]
-layout_mode = 0
-offset_left = 108.0
-offset_top = 50.0
-offset_right = 280.0
-offset_bottom = 85.0
-scale = Vector2(2, 2)
+[node name="Vert" type="VBoxContainer" parent="ui/pause/tab/Audio" unique_id=178103092]
+layout_mode = 2
+
+[node name="svol" type="HSlider" parent="ui/pause/tab/Audio/Vert" unique_id=1091207519]
+layout_mode = 2
 tooltip_text = "Control how loud the in-game sounds are."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="ui/pause/tab/Audio/svol" unique_id=1309087338]
+[node name="value" type="Label" parent="ui/pause/tab/Audio/Vert/svol" unique_id=1309087338]
 layout_mode = 0
 offset_top = 28.0
 offset_right = 111.0
@@ -1118,18 +1038,13 @@ offset_bottom = 55.0
 theme_override_font_sizes/font_size = 21
 text = "Sound Volume:"
 
-[node name="mvol" type="HSlider" parent="ui/pause/tab/Audio" unique_id=378690464]
-layout_mode = 0
-offset_left = 476.0
-offset_top = 50.0
-offset_right = 648.0
-offset_bottom = 85.0
-scale = Vector2(2, 2)
+[node name="mvol" type="HSlider" parent="ui/pause/tab/Audio/Vert" unique_id=378690464]
+layout_mode = 2
 tooltip_text = "Control how loud the in-game music is."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="ui/pause/tab/Audio/mvol" unique_id=39470735]
+[node name="value" type="Label" parent="ui/pause/tab/Audio/Vert/mvol" unique_id=39470735]
 layout_mode = 0
 offset_top = 28.0
 offset_right = 107.0
@@ -1139,11 +1054,14 @@ text = "Music Volume:"
 
 [node name="Label" type="Label" parent="ui/pause" unique_id=1965337358]
 modulate = Color(0, 0, 0, 0.752941)
-layout_mode = 0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
 offset_left = -192.0
-offset_top = -182.66629
 offset_right = 192.0
-offset_bottom = -116.66629
+offset_bottom = 66.0
+grow_horizontal = 2
 theme = ExtResource("40_25m3f")
 theme_override_font_sizes/font_size = 42
 text = "Paused"
@@ -1166,11 +1084,18 @@ vertical_alignment = 1
 autowrap_mode = 2
 
 [node name="mainmenu" type="TextureButton" parent="ui/pause" unique_id=729394118]
-layout_mode = 0
-offset_left = -244.0
-offset_top = 144.0
-offset_right = -84.0
-offset_bottom = 176.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -248.0
+offset_top = -88.0
+offset_right = -88.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 0
 texture_normal = SubResource("GradientTexture2D_hpdug")
 texture_hover = SubResource("GradientTexture2D_8ke6j")
 
@@ -1179,16 +1104,23 @@ layout_mode = 0
 offset_right = 160.0
 offset_bottom = 32.0
 theme_override_fonts/font = ExtResource("30_618eh")
-text = "Quit to Menu"
+text = "PAUSE_QUIT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="back" type="TextureButton" parent="ui/pause" unique_id=139005982]
-layout_mode = 0
-offset_left = 85.0
-offset_top = 144.0
-offset_right = 245.0
-offset_bottom = 176.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 88.0
+offset_top = -88.0
+offset_right = 248.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 0
 texture_normal = SubResource("GradientTexture2D_hpdug")
 texture_hover = SubResource("GradientTexture2D_8ke6j")
 
@@ -1197,16 +1129,23 @@ layout_mode = 0
 offset_right = 160.0
 offset_bottom = 32.0
 theme_override_fonts/font = ExtResource("30_618eh")
-text = "Back to Game"
+text = "PAUSE_BACK"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="settings_reset" type="TextureButton" parent="ui/pause" unique_id=1176591033]
-layout_mode = 0
-offset_left = -80.5
-offset_top = 144.0
-offset_right = 79.5
-offset_bottom = 176.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -88.0
+offset_right = 80.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 0
 texture_normal = SubResource("GradientTexture2D_hpdug")
 texture_hover = SubResource("GradientTexture2D_8ke6j")
 
@@ -1215,7 +1154,7 @@ layout_mode = 0
 offset_right = 160.0
 offset_bottom = 32.0
 theme_override_fonts/font = ExtResource("30_618eh")
-text = "Reset all options"
+text = "PAUSE_RESET"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -1367,24 +1306,24 @@ texture_hover = ExtResource("35")
 [connection signal="value_changed" from="ui/topright/gravslider" to="." method="_on_gravslider_value_changed"]
 [connection signal="item_selected" from="ui/topright/preset" to="." method="_on_preset_item_selected"]
 [connection signal="pressed" from="ui/topright/reset" to="." method="_on_reset_pressed"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/explode" to="." method="_on_explosions_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/opaque" to="." method="_on_opaquewalls_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/poof" to="." method="_on_gaspoof_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/weak" to="." method="_on_weakforce_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/ai" to="." method="_on_catto_ai_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/rotate" to="." method="_on_rotat_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/endworld" to="." method="_on_end_world_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/drag" to="." method="_on_lcdrag_toggled"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/fusethres" to="." method="_on_fus_thres_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/temp" to="." method="_on_t_speed_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/box_x" to="." method="_on_box_x_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/box_y" to="." method="_on_box_y_value_changed"]
-[connection signal="toggled" from="ui/pause/tab/Video/scale" to="." method="_on_hud_scale_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Video/lowperf" to="." method="_on_lowperf_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Video/frameskip" to="." method="_on_frameskip_toggled"]
-[connection signal="value_changed" from="ui/pause/tab/Video/hudtrans" to="." method="_on_hudtrans_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Audio/svol" to="." method="_on_sfx_volume_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Audio/mvol" to="." method="_on_mus_volume_value_changed"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/explode" to="." method="_on_explosions_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/opaque" to="." method="_on_opaquewalls_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/poof" to="." method="_on_gaspoof_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/weak" to="." method="_on_weakforce_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/ai" to="." method="_on_catto_ai_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/rotate" to="." method="_on_rotat_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/endworld" to="." method="_on_end_world_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/drag" to="." method="_on_lcdrag_toggled"]
+[connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/fusethres" to="." method="_on_fus_thres_value_changed"]
+[connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/temp" to="." method="_on_t_speed_value_changed"]
+[connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/box_x" to="." method="_on_box_x_value_changed"]
+[connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/box_y" to="." method="_on_box_y_value_changed"]
+[connection signal="toggled" from="ui/pause/tab/Video/Vert/scale" to="." method="_on_hud_scale_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Video/Vert/lowperf" to="." method="_on_lowperf_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Video/Vert/frameskip" to="." method="_on_frameskip_toggled"]
+[connection signal="value_changed" from="ui/pause/tab/Video/Vert/hudtrans" to="." method="_on_hudtrans_value_changed"]
+[connection signal="value_changed" from="ui/pause/tab/Audio/Vert/svol" to="." method="_on_sfx_volume_value_changed"]
+[connection signal="value_changed" from="ui/pause/tab/Audio/Vert/mvol" to="." method="_on_mus_volume_value_changed"]
 [connection signal="pressed" from="ui/pause/mainmenu" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="ui/pause/back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="ui/pause/settings_reset" to="." method="_on_settings_reset_pressed"]
