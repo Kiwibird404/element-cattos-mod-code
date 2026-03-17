@@ -17,11 +17,17 @@ func _process(_delta):
 		sel_desc = ""
 	else:
 		if glob.inv_selected is element_catto_inv_item:
-			sel_name = glob.inv_selected.sel_name
-			sel_desc = glob.inv_selected.sel_desc
+			if glob.inv_selected.idiot:
+				sel_name = glob.inv_selected.idiot_text
+				sel_desc = glob.inv_selected.idiot_desc
+			else:
+				sel_name = glob.inv_selected.sel_name
+				sel_desc = glob.inv_selected.sel_desc
 	$desc/name.text = sel_name
 	$desc/text.text = sel_desc
 	$desc.visible = sel_name != ""
+	
+	descontop = get_local_mouse_position().y > 0
 	
 	if descontop == true: $desc/bg.position.y = -233
 	else: $desc/bg.position.y = 233

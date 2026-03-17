@@ -194,3 +194,872 @@ anchor_top = 0.42786884
 anchor_right = 0.24
 anchor_bottom = 0.5065574
 sel_desc = "𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙼𝙴𝚃𝙰𝙻 𝙺𝙽𝙾𝚆𝙽 𝙵𝙾𝚁 𝙸𝚃𝚂 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙰𝙻 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝚈."
+
+[node name="vanadium" parent="." unique_id=749126139 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.42786884
+anchor_right = 0.29157895
+anchor_bottom = 0.5065574
+sel_desc = "Metallic hype-man."
+
+[node name="chromium" parent="." unique_id=1821553981 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.42786884
+anchor_right = 0.3431579
+anchor_bottom = 0.5065574
+sel_desc = "Shiny girl (metal!). Friends with Oxygen and Gadolinium."
+
+[node name="manganese" parent="." unique_id=1265038658 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.42786884
+anchor_right = 0.39473686
+anchor_bottom = 0.5065574
+sel_desc = "Catto of few words."
+
+[node name="iron" parent="." unique_id=841059952 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.42786884
+anchor_right = 0.4463158
+anchor_bottom = 0.5065574
+sel_desc = "Deathly afraid of water. Manages the Purriodic Table hotel."
+
+[node name="cobalt" parent="." unique_id=2114683060 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.42786884
+anchor_right = 0.49789473
+anchor_bottom = 0.5065574
+sel_desc = "Usually very shy, but quite a silly goblin once out of his shell. Likes pottery, DnD, Samarium, and assembling batteries with Lithium."
+
+[node name="nickel" parent="." unique_id=1054103562 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.42786884
+anchor_right = 0.5494737
+anchor_bottom = 0.5065574
+sel_desc = "Thinks about money most of the time."
+
+[node name="copper" parent="." unique_id=1131359696 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.42786884
+anchor_right = 0.60105264
+anchor_bottom = 0.5065574
+sel_desc = "Nicknamed Lady Liberty for reasons unclear to her. Friends with Silver, Nickel, Gold and other \"coin\" metals."
+
+[node name="zinc" parent="." unique_id=34209539 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.42786884
+anchor_right = 0.6526316
+anchor_bottom = 0.5065574
+sel_desc = "Iron's bestie, stands up for him whenever he can."
+
+[node name="gallium" parent="." unique_id=801672172 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.42786884
+anchor_right = 0.7042105
+anchor_bottom = 0.5065574
+sel_desc = "Asterix's droopiest fan."
+
+[node name="germanium" parent="." unique_id=1886312789 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.42786884
+anchor_right = 0.75578946
+anchor_bottom = 0.5065574
+sel_desc = "\"Ich war im ersten Spitzentransistor!\""
+
+[node name="arsenic" parent="." unique_id=827252434 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.42786884
+anchor_right = 0.8073684
+anchor_bottom = 0.5065574
+sel_desc = "Toxic metalloid, lives up to the first four letters of his name. Nobody likes him, except maybe his sisters... as a prank target."
+
+[node name="selenium" parent="." unique_id=43509507 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.42786884
+anchor_right = 0.8589474
+anchor_bottom = 0.5065574
+sel_desc = "Colourful nonmetal, enamored with the Moon."
+
+[node name="bromine" parent="." unique_id=1399315066 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.42786884
+anchor_right = 0.91052634
+anchor_bottom = 0.5065574
+sel_desc = "Mercury's bestie, a very mischievous liquid. Most notorious for his Horrid Miasma."
+
+[node name="krypton" parent="." unique_id=920426426 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.42786884
+anchor_right = 0.9621053
+anchor_bottom = 0.5065574
+sel_desc = "Noble gas. Never explodes, despite the name."
+
+[node name="rubidium" parent="." unique_id=1085341915 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.5081967
+anchor_right = 0.085263155
+anchor_bottom = 0.5868853
+sel_desc = "Heavy alkali metal, dangerously obsessed with pyrotechnics."
+
+[node name="strontium" parent="." unique_id=1453692721 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.5081967
+anchor_right = 0.1368421
+anchor_bottom = 0.5868853
+sel_desc = "Pretty abrasive alkaline earth metal."
+
+[node name="yttrium" parent="." unique_id=16643513 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.13789473
+anchor_top = 0.5081967
+anchor_right = 0.18842106
+anchor_bottom = 0.5868853
+sel_desc = "Part of Team Ytterby, four elements found in and named after said Swedish village."
+
+[node name="zirconium" parent="." unique_id=1072567167 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.5081967
+anchor_right = 0.24
+anchor_bottom = 0.5868853
+sel_desc = "Heavily crystallized catto; became such after getting sand in xeir eye once."
+
+[node name="niobium" parent="." unique_id=681244436 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.5081967
+anchor_right = 0.29157895
+anchor_bottom = 0.5868853
+sel_desc = "Tantalum's upstairs neighbour."
+
+[node name="molybdenum" parent="." unique_id=827956014 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.5081967
+anchor_right = 0.3431579
+anchor_bottom = 0.5868853
+sel_desc = "\"Gifted boy\". He likes cauliflowers!"
+
+[node name="technetium" parent="." unique_id=1557863641 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.5081967
+anchor_right = 0.39473686
+anchor_bottom = 0.5868853
+sel_desc = "AKA Tech. Unique transition metal with no stable isotopes. Besties with Rhenium, considers him her brother. Not a hat.
+Half-life: 211,000 years"
+
+[node name="ruthenium" parent="." unique_id=2104758074 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.5081967
+anchor_right = 0.4463158
+anchor_bottom = 0.5868853
+sel_desc = "AKA Ruth, named after Russia, kind of. If you shake her too much her hat will fall off."
+
+[node name="rhodium" parent="." unique_id=2007295167 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.5081967
+anchor_right = 0.49789473
+anchor_bottom = 0.5868853
+sel_desc = "Palladium's spouse. Big fan of catalytic converters."
+
+[node name="palladium" parent="." unique_id=557272438 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.5081967
+anchor_right = 0.5494737
+anchor_bottom = 0.5868853
+sel_desc = "Rhodium's wife, named after the asteroid Pallas."
+
+[node name="silver" parent="." unique_id=1108365087 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.5081967
+anchor_right = 0.60105264
+anchor_bottom = 0.5868853
+sel_desc = "Shiny fan of jewelry and tableware. Best friends with Gold."
+
+[node name="cadmium" parent="." unique_id=1911620820 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.5081967
+anchor_right = 0.6526316
+anchor_bottom = 0.5868853
+sel_desc = "Avid painter. Her eyes are little screens!"
+
+[node name="indium" parent="." unique_id=2127375842 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.5081967
+anchor_right = 0.7042105
+anchor_bottom = 0.5868853
+sel_desc = "Soft, clay-like metal.
+Half-life: 441 trillion years"
+
+[node name="tin" parent="." unique_id=1637507549 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.5081967
+anchor_right = 0.75578946
+anchor_bottom = 0.5868853
+sel_desc = "Although he's pretty soft, it usually takes a lot to break him; however he shows a more fragile side in cold environments."
+idiot_text = "tih"
+
+[node name="antimony" parent="." unique_id=528995873 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.5081967
+anchor_right = 0.8073684
+anchor_bottom = 0.5868853
+idiot_text = "mony"
+idiot_desc = "ASDHADSJKADKJDASHKLAFDHDASH"
+
+[node name="tellurium" parent="." unique_id=493733728 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.5081967
+anchor_right = 0.8589474
+anchor_bottom = 0.5868853
+sel_desc = "Half-life: 791 quintillion years"
+
+[node name="iodine" parent="." unique_id=1651279719 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.5081967
+anchor_right = 0.91052634
+anchor_bottom = 0.5868853
+sel_desc = "The medical halogen. If you're hurt, they got you!"
+
+[node name="xenon" parent="." unique_id=777128110 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.5081967
+anchor_right = 0.9621053
+anchor_bottom = 0.5868853
+sel_desc = "Watches movies in xer rare waking hours."
+idiot_text = "Cesium"
+
+[node name="caesium" parent="." unique_id=1398751790 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.5885246
+anchor_right = 0.085263155
+anchor_bottom = 0.66721314
+sel_desc = "The tallest element catto. Nicknamed \"Grandpa Clock\" (and hates it). Loses his temper if you as much as call him \"Cesium\"."
+idiot_text = "Cesium"
+
+[node name="barium" parent="." unique_id=279460131 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.5885246
+anchor_right = 0.1368421
+anchor_bottom = 0.66721314
+idiot_text = "Nostuyx"
+
+[node name="lanthanum" parent="." unique_id=117652172 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.76393443
+anchor_right = 0.24
+anchor_bottom = 0.84262294
+sel_desc = "The first lanthanoid. Soft and shy. Has a crush on Cerium."
+
+[node name="cerium" parent="." unique_id=365803770 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.76393443
+anchor_right = 0.29157895
+anchor_bottom = 0.84262294
+sel_desc = "Named after the dwarf planet Ceres."
+idiot_desc = ""
+
+[node name="praseodymium" parent="." unique_id=1740439540 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.76393443
+anchor_right = 0.3431579
+anchor_bottom = 0.84262294
+sel_desc = "Huge fan of Hatsune Miku."
+idiot_desc = "And I'm Praseodymium!"
+
+[node name="neodymium" parent="." unique_id=188308208 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.76393443
+anchor_right = 0.39473686
+anchor_bottom = 0.84262294
+sel_desc = "Finds Iron, Cobalt and Nickel very attractive."
+idiot_text = "neodymium"
+idiot_desc = "so fluffy :3"
+
+[node name="promethium" parent="." unique_id=1984591928 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.76393443
+anchor_right = 0.4463158
+anchor_bottom = 0.84262294
+sel_desc = "Half life: 2.6 years"
+
+[node name="samarium" parent="." unique_id=60748505 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.76393443
+anchor_right = 0.49789473
+anchor_bottom = 0.84262294
+sel_desc = "Lanthanide who likes music and Cobalt."
+
+[node name="europium" parent="." unique_id=46777387 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.76393443
+anchor_right = 0.5494737
+anchor_bottom = 0.84262294
+
+[node name="gadolinium" parent="." unique_id=35548918 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.76393443
+anchor_right = 0.60105264
+anchor_bottom = 0.84262294
+sel_desc = "MRI monitor catto. Eagerly assists doctors in their work."
+
+[node name="terbium" parent="." unique_id=1096271237 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.76393443
+anchor_right = 0.6526316
+anchor_bottom = 0.84262294
+sel_desc = "Part of Team Ytterby, four elements found in and named after said Swedish village."
+
+[node name="dysprosium" parent="." unique_id=840448817 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.76393443
+anchor_right = 0.7042105
+anchor_bottom = 0.84262294
+sel_desc = "This lanthanide loves to play hide-and-seek."
+
+[node name="holmium" parent="." unique_id=1324932129 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.76393443
+anchor_right = 0.75578946
+anchor_bottom = 0.84262294
+sel_desc = "Quantum computer enthusiast (she even attached one to her eye!)"
+idiot_text = "676767676767"
+idiot_desc = "SIX SEVEN!!!!!!!!!!!!!!!!!!!!!!!"
+
+[node name="erbium" parent="." unique_id=1316986508 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.76393443
+anchor_right = 0.8073684
+anchor_bottom = 0.84262294
+sel_desc = "Part of Team Ytterby, four elements found in and named after said Swedish village."
+
+[node name="thulium" parent="." unique_id=1870244200 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.76393443
+anchor_right = 0.8589474
+anchor_bottom = 0.84262294
+
+[node name="ytterbium" parent="." unique_id=495464755 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.76393443
+anchor_right = 0.91052634
+anchor_bottom = 0.84262294
+sel_desc = "Part of Team Ytterby, four elements found in and named after said Swedish village."
+
+[node name="lutetium" parent="." unique_id=1588725063 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.76393443
+anchor_right = 0.9621053
+anchor_bottom = 0.84262294
+sel_desc = "Dedicates herself to telling the time as precisely as possible."
+
+[node name="hafnium" parent="." unique_id=770043952 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.5885246
+anchor_right = 0.24
+anchor_bottom = 0.66721314
+sel_desc = "Zirconium's downstairs neighbour. The two used to look much more similar. Went to the Moon, but doesn't bring it up a lot."
+
+[node name="tantalum" parent="." unique_id=1560945037 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.5885246
+anchor_right = 0.29157895
+anchor_bottom = 0.66721314
+sel_desc = "Skilled mechanic."
+
+[node name="tungsten" parent="." unique_id=59060196 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.5885246
+anchor_right = 0.3431579
+anchor_bottom = 0.66721314
+sel_desc = "AKA Wolfram. Very dense and heavy."
+
+[node name="rhenium" parent="." unique_id=211948812 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.5885246
+anchor_right = 0.39473686
+anchor_bottom = 0.66721314
+sel_desc = "Tech's bestie, considers her his sister.
+Half-life: 41.6 billion years"
+
+[node name="osmium" parent="." unique_id=983893081 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.5885246
+anchor_right = 0.4463158
+anchor_bottom = 0.66721314
+sel_desc = "Densest element known (but still tries his best). Writer."
+
+[node name="iridium" parent="." unique_id=406201282 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.5885246
+anchor_right = 0.49789473
+anchor_bottom = 0.66721314
+sel_desc = "Very extraterrestrial metal. Hobbies include riding meteors and being extremely verbose."
+idiot_text = "Element Number 77"
+idiot_desc = "Very extraterrestrial metal. Hobbies include riding meteors as well as being into a certain and definite article of which is a creation relating to a part that which is more whole between extending sentences to make longer as well as more complicated sentences referring to the specific and current subject matter of  include a large supply of words."
+
+[node name="platinum" parent="." unique_id=2014196193 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.5885246
+anchor_right = 0.5494737
+anchor_bottom = 0.66721314
+sel_desc = "Osmium's wife. Quite bright and knowledgeable about lots of things."
+
+[node name="gold" parent="." unique_id=423005591 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.5885246
+anchor_right = 0.60105264
+anchor_bottom = 0.66721314
+sel_desc = "Posh and royal transition metal. Remarkably yellow due to the size of her atoms (she thinks that's an insult)."
+
+[node name="mercury" parent="." unique_id=1606851749 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.5885246
+anchor_right = 0.6526316
+anchor_bottom = 0.66721314
+sel_desc = "Toxic, aggressive liquid metal."
+
+[node name="thallium" parent="." unique_id=634135177 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.5885246
+anchor_right = 0.7042105
+anchor_bottom = 0.66721314
+sel_desc = "Mercury and Lead's neighbour, inbetween them in terms of danger. Shares Lead's distaste for humans."
+
+[node name="lead" parent="." unique_id=1087815592 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.5885246
+anchor_right = 0.75578946
+anchor_bottom = 0.66721314
+sel_desc = "Metal who wishes she had more character like the other metals. Doesn't like humans, tends to bite."
+idiot_text = "well! damn!"
+idiot_desc = "well! damn!"
+
+[node name="bismuth" parent="." unique_id=87166388 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.5885246
+anchor_right = 0.8073684
+anchor_bottom = 0.66721314
+sel_desc = "Colourful, veeeeeeeeeeeeeeeeeeeeeeeeeeery slightly radioactive metal. Besties with Oxygen since she owes his colours to her.
+Half-life: 20.1 quintillion years"
+
+[node name="polonium" parent="." unique_id=1312877576 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.5885246
+anchor_right = 0.8589474
+anchor_bottom = 0.66721314
+sel_desc = "Named after Poland. Radium's old friend, since they were both discovered by Marie Curie.
+Half-life: 138 days"
+
+[node name="astatine" parent="." unique_id=364166125 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.5885246
+anchor_right = 0.91052634
+anchor_bottom = 0.66721314
+sel_desc = "Extremely elusive, mysterious element. Keep your eye on them.
+Half-life: 56 seconds"
+
+[node name="radon" parent="." unique_id=1034611159 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.5885246
+anchor_right = 0.9621053
+anchor_bottom = 0.66721314
+sel_desc = "A rather chaotic noble gas, likes breaking and entering and has a history of questionable medical practices.
+Half-life: 3.8 days"
+
+[node name="francium" parent="." unique_id=1051637245 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.66885245
+anchor_right = 0.085263155
+anchor_bottom = 0.74754107
+sel_desc = "Named after France. Pretty irritable alkali metal.
+Half-life: 4.8 minutes"
+idiot_text = "FRANCIUM IS A STUPID ELEMENT"
+idiot_desc = "Francium IS a stupid element. It has a half life of 22 minutes and barely exists at all, only naturally occurring as a product of the extremely rare alpha decay series U-235 -> Th-231 -> Pa-231 (beta decay) -> Ac-227 -> Fr-223 (1.38% chance). There's less than a gram of it on earth at any given moment. It has no uses to anybody and it isn't even the most reactive group 1A element due to relativistic effects fucking up its electron binding energies. Stupid substance.
+
+If you somehow asked a genie to get you a gram of Francium in a sealed vial so you could do an experiment with it, the genie would just give it to you because the enormous amount of radioactivity it produces would instantly vaporize the sample and cook you alive. Absolute dogshit isotope and its synthetic siblings are just the same but worse."
+
+[node name="radium" parent="." unique_id=70588995 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.66885245
+anchor_right = 0.1368421
+anchor_bottom = 0.74754107
+sel_desc = "Helped Marie Curie win the Nobel Prize. Got their hairstyle from her too!
+Half-life: 1599 years"
+
+[node name="actinium" parent="." unique_id=728806848 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.8442623
+anchor_right = 0.24
+anchor_bottom = 0.9229509
+sel_desc = "The first actinoid. Scared of nails.
+Half-life: 21.8 years"
+idiot_text = "*Eats a nail*"
+idiot_desc = "I ATE A NAIL AND I'M FUCKING DYING  ADAGJDHDHASDFGBUCJGGBAfyifuicwcbgwcjdgvdwjUDGVUEEYGVSEBBBFYUFCREUFBCECB"
+
+[node name="thorium" parent="." unique_id=1163234645 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.8442623
+anchor_right = 0.29157895
+anchor_bottom = 0.9229509
+sel_desc = "Half-life: 14 billion years"
+idiot_text = "Thorium-234:"
+idiot_desc = "HOHEAHAHEUAHEUHUAHUEUA"
+
+[node name="protactinium" parent="." unique_id=830983750 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.8442623
+anchor_right = 0.3431579
+anchor_bottom = 0.9229509
+sel_desc = "A work-in-progress of Actinium (their eventual decay product).
+Half-life: 36250 years"
+idiot_text = "i like cheese"
+idiot_desc = "i like cheese :)"
+
+[node name="uranium" parent="." unique_id=244791766 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.8442623
+anchor_right = 0.39473686
+anchor_bottom = 0.9229509
+sel_desc = "Named after the planet Uranus. Likes baking yellow cakes, offers them at every other dinner.
+Half-life: 4.5 billion years"
+idiot_desc = "Haha, uranus!"
+
+[node name="neptunium" parent="." unique_id=1955328319 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.8442623
+anchor_right = 0.4463158
+anchor_bottom = 0.9229509
+sel_desc = "Named after the planet Neptune.
+Half-life: 2.1 million years"
+idiot_desc = "Great Neptune!"
+
+[node name="plutonium" parent="." unique_id=755392119 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.8442623
+anchor_right = 0.49789473
+anchor_bottom = 0.9229509
+sel_desc = "Named after the dwarf planet Pluto.
+Half-life: 81.3 million years"
+idiot_desc = "Haha, their atomic symbol stands for poo!
+- Arsenic"
+
+[node name="americium" parent="." unique_id=976628839 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.8442623
+anchor_right = 0.5494737
+anchor_bottom = 0.9229509
+sel_desc = "Lightest man-made element, named after the United States of America, or both North and South America depending on who you ask.
+Half-life: 7350 years"
+idiot_desc = "*EAGLE SCREECHING* AMERICA!!! FUCK YEAHHH"
+
+[node name="curium" parent="." unique_id=138191777 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.8442623
+anchor_right = 0.60105264
+anchor_bottom = 0.9229509
+sel_desc = "Named after Marie Curie. No real relation to Radium.
+Half-life: 15.6 million years"
+idiot_text = "Little radium hole."
+idiot_desc = "Little radium hole."
+
+[node name="berkelium" parent="." unique_id=892013626 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.8442623
+anchor_right = 0.6526316
+anchor_bottom = 0.9229509
+sel_desc = "Named after the city and university of Berkeley. Programmer and Tennessine's dad (his atoms were used to create her).
+Half-life: 1380 years"
+
+[node name="californium" parent="." unique_id=1543187875 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.8442623
+anchor_right = 0.7042105
+anchor_bottom = 0.9229509
+sel_desc = "Named after the US state of California.
+Half life: 898 years"
+
+[node name="einsteinium" parent="." unique_id=1637928854 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.8442623
+anchor_right = 0.75578946
+anchor_bottom = 0.9229509
+sel_desc = "Named after Albert Einstein.
+Half-life: 472 days"
+idiot_text = "OH MY GOSH ITS ALBERT EINSTEIN"
+idiot_desc = "OH MY GOSH ITS ALBERT EINSTEIN"
+
+[node name="fermium" parent="." unique_id=1491527602 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.8442623
+anchor_right = 0.8073684
+anchor_bottom = 0.9229509
+sel_desc = "Named after Enrico Fermi, known for the paradox.
+Half-life: 100.5 days"
+
+[node name="mendelevium" parent="." unique_id=1839830947 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.8442623
+anchor_right = 0.8589474
+anchor_bottom = 0.9229509
+sel_desc = "Named after Dmitri Mendeleev, known for arranging the elements the way they are. Nicknamed Ethan.
+Half-life: 51.6 days"
+
+[node name="nobelium" parent="." unique_id=105848066 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.8442623
+anchor_right = 0.91052634
+anchor_bottom = 0.9229509
+sel_desc = "Named after Alfred Nobel, known for the prize and for inventing dynamite.
+Half-life: 58 minutes"
+idiot_text = "no"
+idiot_desc = "KABOOM"
+
+[node name="lawrencium" parent="." unique_id=922100688 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.8442623
+anchor_right = 0.9621053
+anchor_bottom = 0.9229509
+sel_desc = "Named after Ernest Lawrence, the inventor of the cyclotron.
+Half-life: 11 hours"
+
+[node name="rutherfordium" parent="." unique_id=1951688032 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.66885245
+anchor_right = 0.24
+anchor_bottom = 0.74754107
+sel_desc = "Named after Ernest Rutherford. Avid golfer.
+Half-life: 48 minutes"
+idiot_text = "no"
+idiot_desc = "KABOOM"
+
+[node name="dubnium" parent="." unique_id=846358375 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.66885245
+anchor_right = 0.29157895
+anchor_bottom = 0.74754107
+sel_desc = "Named after the Russian city of Dubna.
+Half-life: 16 hours"
+idiot_text = "tree"
+idiot_desc = "tree...."
+
+[node name="seaborgium" parent="." unique_id=1310059423 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.66885245
+anchor_right = 0.3431579
+anchor_bottom = 0.74754107
+sel_desc = "Named after Glenn Seaborg.
+Half-life: 9.8 minutes"
+
+[node name="bohrium" parent="." unique_id=2102142932 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.66885245
+anchor_right = 0.39473686
+anchor_bottom = 0.74754107
+sel_desc = "Named after Niels Bohr, known for his model of the atom.
+Half-life: 2.4 minutes"
+
+[node name="hassium" parent="." unique_id=929124939 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.66885245
+anchor_right = 0.4463158
+anchor_bottom = 0.74754107
+sel_desc = "Named after the German state of Hesse, where Darmstadt is.
+Half-life: 130 seconds"
+
+[node name="meitnerium" parent="." unique_id=1405930850 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.66885245
+anchor_right = 0.49789473
+anchor_bottom = 0.74754107
+sel_desc = "Named after Lise Meitner. In a relationship with Curium.
+Half-life: 4 seconds"
+idiot_text = "tree"
+idiot_desc = "tree...."
+
+[node name="darmstadtium" parent="." unique_id=238750999 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.66885245
+anchor_right = 0.5494737
+anchor_bottom = 0.74754107
+sel_desc = "Named after the German city of Darmstadt.
+Half-life: 14 seconds"
+idiot_text = "tree"
+idiot_desc = "tree...."
+
+[node name="roentgenium" parent="." unique_id=1310844087 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.66885245
+anchor_right = 0.60105264
+anchor_bottom = 0.74754107
+sel_desc = "Named after Wilhelm Röntgen (Roentgen).
+Half-life: 130 seconds"
+idiot_text = "tree"
+idiot_desc = "tree...."
+
+[node name="copernicium" parent="." unique_id=2017668770 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.66885245
+anchor_right = 0.6526316
+anchor_bottom = 0.74754107
+sel_desc = "Named after Nicolaus Copernicus.
+Half-life: 30 seconds"
+
+[node name="nihonium" parent="." unique_id=1207962959 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.66885245
+anchor_right = 0.7042105
+anchor_bottom = 0.747541
+sel_desc = "Named after Japan.
+Half-life: 9.5 seconds"
+
+[node name="flerovium" parent="." unique_id=478429170 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.66885245
+anchor_right = 0.75578946
+anchor_bottom = 0.747541
+sel_desc = "Named after Georgy Flyorov.
+Half-life: 2.1 seconds"
+idiot_text = "FISH"
+idiot_desc = "FISH
+"
+
+[node name="moscovium" parent="." unique_id=281681336 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.66885245
+anchor_right = 0.8073684
+anchor_bottom = 0.747541
+sel_desc = "Named after Moscow, Russia's capital city.
+Half-life: 650 milliseconds"
+
+[node name="livermorium" parent="." unique_id=480053184 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.66885245
+anchor_right = 0.8589474
+anchor_bottom = 0.747541
+sel_desc = "Named after the Lawrence Livermore National Lab (LLNL).
+Half-life: 80 milliseconds"
+
+[node name="tennessine" parent="." unique_id=1123929096 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.66885245
+anchor_right = 0.91052634
+anchor_bottom = 0.747541
+sel_desc = "Named after the US state of Tennessee. Currently the youngest element, created by humans in 2009-2010.
+Half-life: 51 milliseconds"
+
+[node name="oganesson" parent="." unique_id=1418966051 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.66885245
+anchor_right = 0.9621053
+anchor_bottom = 0.747541
+sel_desc = "The heaviest known \"noble gas\" and element overall. Incredibly unstable.
+Half-life: 700 microseconds"
+
+[node name="proton" parent="." unique_id=1975327194 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.026229508
+anchor_right = 0.1368421
+anchor_bottom = 0.10491807
+sel_desc = "The Hydrogen nucleus, but also the building block of other atomic nuclei."
+
+[node name="neutron" parent="." unique_id=1597096840 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.13789473
+anchor_top = 0.026229508
+anchor_right = 0.18842106
+anchor_bottom = 0.10491807
+sel_desc = "Like a proton, but with no electric charge. Adds mass to atoms, creating isotopes.
+Half-life: 15 minutes"

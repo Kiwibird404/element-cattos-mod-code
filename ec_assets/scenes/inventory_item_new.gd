@@ -3,13 +3,15 @@ class_name element_catto_inv_item extends Button
 var item:String = ""
 var sel_name:String = ""
 @export_multiline var sel_desc:String = ""
-static var atomic_num:int = 0
-
+@export var idiot_text:String = "idiot"
+@export_multiline var idiot_desc:String = "idiot"
+var idiot:bool = false
 func _ready() -> void:
 	sel_name = name.capitalize()
 	item = name
 
 func _on_mouse_entered() -> void:
+	idiot = (randi_range(1, 1000) == 1)
 	glob.inv_selected = self
 
 func _on_mouse_exited() -> void:
@@ -32,16 +34,12 @@ func _input(event: InputEvent) -> void:
 func spawn_item(type:String):
 	match type:
 		"proton": spawn_catto(1,0,0)
-		"neutron": spawn_particle("neutron")
-		"electron": spawn_particle("electron")
+		"neutron", "electron", "neutrino", "antineutrino", "positron": spawn_particle(type)
 		"purrcent": spawn_object("purrcent")
 		"bungy": spawn_object("bungy")
 		"compound_catto": spawn_object("compound_catto")
 		"up quark": spawn_particle("up quark")
 		"down quark": spawn_particle("down quark")
-		"neutrino": spawn_particle("neutrino")
-		"antineutrino": spawn_particle("antineutrino")
-		"positron": spawn_particle("positron")
 		"square": spawn_shape("square")
 		_:
 			if glob.spawn_nucleus: 
