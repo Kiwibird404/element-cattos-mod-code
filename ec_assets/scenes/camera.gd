@@ -47,7 +47,7 @@ func _input(event):
 func _ready():
 	glob.camera = self
 	$ui/topright.scale = Vector2.ONE*0.75
-	$ui/center/inventory/inventory_main/nucleus.button_pressed = glob.spawn_nucleus
+	#$ui/center/inventory/inventory_main/nucleus.button_pressed = glob.spawn_nucleus
 	$ui/topright/presslider.value = glob.pressure
 	$ui/topright/gravslider.value = glob.gravity/9.81
 	sync_settings()

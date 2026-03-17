@@ -50,7 +50,7 @@
 [ext_resource type="Texture2D" uid="uid://bigwujh5m0pt5" path="res://ec_assets/textures/ui/sun_icon.png" id="39_yh276"]
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="40_25m3f"]
 [ext_resource type="Texture2D" uid="uid://c1yupisbwy82e" path="res://ec_assets/textures/ui/frank_icon.png" id="41_ojmd4"]
-[ext_resource type="PackedScene" uid="uid://c3tyfy8pppdd1" path="res://ec_assets/scenes/inventory.tscn" id="42_ujqsv"]
+[ext_resource type="PackedScene" uid="uid://c3dm3a5wbxrb7" path="res://ec_assets/scenes/inventory_new.tscn" id="42_ujqsv"]
 
 [sub_resource type="Curve" id="Curve_cgg83"]
 _data = [Vector2(0, 0), 0.0, 1.0, 0, 1, Vector2(1, 1), 1.0, 0.0, 1, 0]

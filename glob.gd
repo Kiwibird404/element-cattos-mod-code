@@ -6,6 +6,7 @@ var err = config.load("user://settings.cfg")
 
 var camera = null
 var selected = null
+var inv_selected = null
 
 var rate = 1.0
 var temperature = 293.15

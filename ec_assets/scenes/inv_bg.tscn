@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://cfsucpkv4vnhb"]
+
+[ext_resource type="Texture2D" uid="uid://tmiaj0ripe2a" path="res://ec_assets/textures/ui/inventory_table.png" id="1_i8mdx"]
+[ext_resource type="PackedScene" uid="uid://dmpids2hpgdr5" path="res://ec_assets/scenes/inventory_item_new.tscn" id="2_vfdqj"]
+
+[node name="inv_bg" type="TextureRect" unique_id=771238429]
+custom_minimum_size = Vector2(950, 610)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_i8mdx")
+
+[node name="muonium" parent="." unique_id=441391752 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.026229508
+anchor_right = 0.085263155
+anchor_bottom = 0.10491803
+sel_desc = "Hydrogen's little sibling. Extremely unstable.
+Half-life: ~1 microsecond"
+
+[node name="hydrogen" parent="." unique_id=430810266 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.18688525
+anchor_right = 0.085263155
+anchor_bottom = 0.26557377
+sel_desc = "Grandmother of all elements. Readily bonds with many others, but tends to leave the party when a metal comes in. Usually peaceful, but has an explosive side."
+
+[node name="helium" parent="." unique_id=326904755 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.18688525
+anchor_right = 0.9621053
+anchor_bottom = 0.26557377
+sel_desc = "The first and lightest noble gas. Sleepy and sunny little guy. Shortest of all element cattos.
+Has an electronless alter ego known as Alpha Decay."
+
+[node name="lithium" parent="." unique_id=1216525432 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.2672131
+anchor_right = 0.085263155
+anchor_bottom = 0.34590164
+sel_desc = "Lightest alkali metal. Pretty jumpy and prone to mood swings. Good therapist."
+
+[node name="beryllium" parent="." unique_id=1611138638 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.2672131
+anchor_right = 0.1368421
+anchor_bottom = 0.34590164
+sel_desc = "Lightest alkaline earth metal. Gemstone collector."
+
+[node name="boron" parent="." unique_id=1082706454 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.2672131
+anchor_right = 0.7042105
+anchor_bottom = 0.34590164
+sel_desc = "Relatively strong metal, often eager to help others."
+
+[node name="carbon" parent="." unique_id=1218948880 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.2672131
+anchor_right = 0.75578946
+anchor_bottom = 0.34590164
+sel_desc = "Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!"
+
+[node name="nitrogen" parent="." unique_id=1118534894 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.2672131
+anchor_right = 0.8073684
+anchor_bottom = 0.34590164
+sel_desc = "Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well."
+
+[node name="oxygen" parent="." unique_id=381177642 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.2672131
+anchor_right = 0.8589474
+anchor_bottom = 0.34590164
+sel_desc = "Notorious pyromaniac, but also cherished by living things."
+
+[node name="fluorine" parent="." unique_id=563449139 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.2672131
+anchor_right = 0.91052634
+anchor_bottom = 0.34590164
+sel_desc = "The lightest halogen, a yellowish gas. Competent dentist despite her gremlin-like nature."
+
+[node name="neon" parent="." unique_id=1293226745 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.2672131
+anchor_right = 0.9621053
+anchor_bottom = 0.34590164
+sel_desc = "Second-lightest noble gas, the only one lighter than air other than Helium. Shiny girl."
+
+[node name="sodium" parent="." unique_id=2041390144 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.34754097
+anchor_right = 0.085263155
+anchor_bottom = 0.4262295
+sel_desc = "Second-lightest alkali. Besties with Chlorine, though their relationship is pretty salty. One of the animal-loving elements."
+
+[node name="magnesium" parent="." unique_id=138174323 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.34754097
+anchor_right = 0.1368421
+anchor_bottom = 0.4262295
+sel_desc = "Second-lightest alkaline earth. Firmly believes apples are better than oranges."
+
+[node name="aluminum" parent="." unique_id=151614622 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.34754097
+anchor_right = 0.7042105
+anchor_bottom = 0.4262295
+sel_desc = "Metalloid who hardly lets go of his comedically large spoon. Secretly a conspiracy theorist."
+
+[node name="silicon" parent="." unique_id=1000385134 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.70526314
+anchor_top = 0.34754097
+anchor_right = 0.75578946
+anchor_bottom = 0.4262295
+sel_desc = "Programmer and generally loves electronics. Good friends with Carbon and Oxygen; like the former, he is quite silly and friendly."
+
+[node name="phosphorus" parent="." unique_id=901261127 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.7568421
+anchor_top = 0.34754097
+anchor_right = 0.8073684
+anchor_bottom = 0.4262295
+sel_desc = "One of the lesser-known members of Team SPONCH along with Sulfur. Wears a hat to protect himself from sunlight, which turns him red (with no other negative effects, really - he just doesn't like being red)."
+
+[node name="sulfur" parent="." unique_id=1119117554 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.8084211
+anchor_top = 0.34754097
+anchor_right = 0.8589474
+anchor_bottom = 0.4262295
+sel_desc = "Friendly like her upstairs neighbour, but slightly more chaotic. Subject to rumours about her bad smell, but doesn't really mind it - all she wants is to be long."
+
+[node name="chlorine" parent="." unique_id=777147225 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.86
+anchor_top = 0.34754097
+anchor_right = 0.91052634
+anchor_bottom = 0.4262295
+sel_desc = "𝒮𝑜𝒹𝒾𝓊𝓂'𝓈 𝑔𝒶𝓈𝑒𝑜𝓊𝓈 𝒶𝒸𝓆𝓊𝒶𝒾𝓃𝓉𝒶𝓃𝒸𝑒."
+
+[node name="argon" parent="." unique_id=79861146 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.91157895
+anchor_top = 0.34754097
+anchor_right = 0.9621053
+anchor_bottom = 0.4262295
+sel_desc = "Most Greek of the nobles."
+
+[node name="potassium" parent="." unique_id=1887854022 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.034736842
+anchor_top = 0.42786884
+anchor_right = 0.085263155
+anchor_bottom = 0.5065574
+sel_desc = "An alkali who loves bananas, potatoes, pomegranates and other funny foods."
+
+[node name="calcium" parent="." unique_id=246432388 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.08631579
+anchor_top = 0.42786884
+anchor_right = 0.1368421
+anchor_bottom = 0.5065574
+sel_desc = "Spooky scary skeleton who loves milk."
+
+[node name="scandium" parent="." unique_id=215882024 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.13789473
+anchor_top = 0.42786884
+anchor_right = 0.18842106
+anchor_bottom = 0.5065574
+sel_desc = "Lightbulb boi. A bit of an airhead."
+
+[node name="titanium" parent="." unique_id=186621938 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.42786884
+anchor_right = 0.24
+anchor_bottom = 0.5065574
+sel_desc = "𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙼𝙴𝚃𝙰𝙻 𝙺𝙽𝙾𝚆𝙽 𝙵𝙾𝚁 𝙸𝚃𝚂 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙰𝙻 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝚈."
