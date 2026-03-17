@@ -35,11 +35,10 @@ func spawn_item(type:String):
 	match type:
 		"proton": spawn_catto(1,0,0)
 		"neutron", "electron", "neutrino", "antineutrino", "positron": spawn_particle(type)
-		"purrcent": spawn_object("purrcent")
-		"bungy": spawn_object("bungy")
-		"compound_catto": spawn_object("compound_catto")
-		"up quark": spawn_particle("up quark")
-		"down quark": spawn_particle("down quark")
+		"purrcent", "bungy": spawn_object(item)
+		"water": spawn_object("compound_catto")
+		"up_quark": spawn_particle("up quark")
+		"down_quark": spawn_particle("down quark")
 		"square": spawn_shape("square")
 		_:
 			if glob.spawn_nucleus: 

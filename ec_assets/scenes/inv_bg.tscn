@@ -1063,3 +1063,80 @@ anchor_right = 0.18842106
 anchor_bottom = 0.10491807
 sel_desc = "Like a proton, but with no electric charge. Adds mass to atoms, creating isotopes.
 Half-life: 15 minutes"
+
+[node name="electron" parent="." unique_id=1961893421 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.18947369
+anchor_top = 0.026229508
+anchor_right = 0.24
+anchor_bottom = 0.10491807
+sel_desc = "Zippy-zappy little thing. If a catto has unequal numbers of protons and electrons, they are ionized (charged) and are pulled towards ions with the opposite charge."
+
+[node name="purrcent" parent="." unique_id=493232681 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.24105263
+anchor_top = 0.026229508
+anchor_right = 0.29157895
+anchor_bottom = 0.10491807
+sel_desc = "Our lab cat. Make sure to keep him safe."
+
+[node name="bungy" parent="." unique_id=374401688 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.29263157
+anchor_top = 0.026229508
+anchor_right = 0.3431579
+anchor_bottom = 0.10491807
+sel_desc = "???some kind of alien fellow???"
+
+[node name="water" parent="." unique_id=1897126918 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.34421054
+anchor_top = 0.026229508
+anchor_right = 0.39473686
+anchor_bottom = 0.10491807
+sel_desc = "She solos."
+idiot_text = "Oiter"
+idiot_desc = "Glub glub glub."
+
+[node name="square" parent="." unique_id=242808847 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.6536842
+anchor_top = 0.026229508
+anchor_right = 0.7042105
+anchor_bottom = 0.10491807
+sel_desc = "A black square. Janky physics. Build whatever you want with it!"
+
+[node name="up_quark" parent="." unique_id=522361521 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.39578947
+anchor_top = 0.026229508
+anchor_right = 0.4463158
+anchor_bottom = 0.10491807
+
+[node name="down_quark" parent="." unique_id=1647009544 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.4473684
+anchor_top = 0.026229508
+anchor_right = 0.49789473
+anchor_bottom = 0.10491807
+
+[node name="neutrino" parent="." unique_id=757995329 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.49894738
+anchor_top = 0.026229508
+anchor_right = 0.5494737
+anchor_bottom = 0.10491807
+
+[node name="antineutrino" parent="." unique_id=1213520212 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.5505263
+anchor_top = 0.026229508
+anchor_right = 0.60105264
+anchor_bottom = 0.10491807
+
+[node name="positron" parent="." unique_id=1210150387 instance=ExtResource("2_vfdqj")]
+layout_mode = 1
+anchor_left = 0.60210526
+anchor_top = 0.026229508
+anchor_right = 0.6526316
+anchor_bottom = 0.10491807
