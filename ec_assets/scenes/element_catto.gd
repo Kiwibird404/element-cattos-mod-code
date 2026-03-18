@@ -15,6 +15,18 @@ extends CharacterBody2D
 
 class_name element_catto
 
+enum MatterState {
+	SOLID,
+	LIQUID,
+	GAS,
+}
+
+const MatterStateNames: Dictionary[MatterState, String] = {
+	MatterState.SOLID: "solid",
+	MatterState.LIQUID: "liquid",
+	MatterState.GAS: "gas",
+}
+
 @onready var info_name: Label = %InfoName
 @onready var info_type: Label = %InfoType
 @onready var info_density: Label = %InfoDensity
@@ -35,6 +47,7 @@ var main_isotopes = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28,31,32,35,40,39,40,4
 var type = "nonmetal"
 var group = "hydrogen"
 var atoms = 2
+
 var protons: int = 1:
 	set(value):
 		protons = value
@@ -51,6 +64,7 @@ var antimuons: int = 0:
 	set(value):
 		antimuons = value
 		update_info()
+
 var charge = 0
 var mass = 1
 var density = 0.09
@@ -63,7 +77,7 @@ var note = ""
 
 var max_electrons = 2
 
-var state = "gas"
+var state := MatterState.GAS
 var valence = 1
 var cloud = false
 
@@ -148,7 +162,7 @@ func _process(delta: float) -> void:
 	#	glob.particles = 0
 	
 	info_electrons.text = str(int(electrons)) + "e"
-	info_type.text = group + " (" + state + ")"
+	info_type.text = group + " (" + MatterStateNames.get(state) + ")"
 	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
 	info_halflife.visible = glob.weakforce
@@ -254,19 +268,19 @@ func _physics_process(delta: float) -> void:
 	
 	#states of matter
 	if glob.temperature > boiltemp: 
-		state = "gas"
+		state = MatterState.GAS
 	elif glob.temperature > melttemp:
-		state = "liquid"
+		state = MatterState.LIQUID
 		$drip.gravity.y = glob.gravity*10
 	else: 
-		state = "solid"
-	$gas.emitting = state == "gas"
-	$drip.emitting = state == "liquid"
+		state = MatterState.SOLID
+	$gas.emitting = state == MatterState.GAS
+	$drip.emitting = state == MatterState.LIQUID
 	$heat.advance((glob.temperature-293.15)/1000.0-$heat.current_animation_position)
 	if glob.temperature > 2000+boiltemp and protons-electrons < glob.temperature/boiltemp and electrons > 0:
 		electrons -= 1
 		emit("electron")
-	if state == "liquid" and protons != 114: $model/face/eye1.position.y /= 1+delta*2
+	if state == MatterState.LIQUID and protons != 114: $model/face/eye1.position.y /= 1+delta*2
 	else: $model/face/eye1.position.y += (-4-$model/face/eye1.position.y)*delta*2
 	$model/face/pupils/pupil1.position.y = $model/face/eye1.position.y+4
 	
@@ -275,7 +289,7 @@ func _physics_process(delta: float) -> void:
 	else: atoms = 2
 	
 	if protons < 121:
-		if state == "gas": #gases follow the ideal gas law
+		if state == MatterState.GAS: #gases follow the ideal gas law
 			if protons == 0: density = pow(10,-6)+(glob.pressure*10000*0.114*atoms/1000.0)/(8.314*glob.temperature)*10
 			else: density = pow(10,-6)+(glob.pressure*10000*mass*1.068*atoms/1000.0)/(8.314*glob.temperature)*10
 		else: density = (densities[protons]*mass/main_isotopes[protons]) / pow(glob.temperature/293.15,0.1)
@@ -441,7 +455,7 @@ func _physics_process(delta: float) -> void:
 	#gravity
 	if electrons > 0: 
 		if !is_on_floor(): velocity.y += glob.gravity*100 * delta * glob.rate
-		if density < 1.3 and state == "gas": velocity.y -= (glob.air_density/density)*glob.pressure*glob.gravity*100 * delta * glob.rate
+		if density < 1.3 and state == MatterState.GAS: velocity.y -= (glob.air_density/density)*glob.pressure*glob.gravity*100 * delta * glob.rate
 	elif !is_on_floor(): velocity.y += glob.gravity*100*delta * glob.rate
 	velocity.y = clamp(velocity.y,-1000,5000)
 	if is_on_floor() or is_on_ceiling():
@@ -449,7 +463,7 @@ func _physics_process(delta: float) -> void:
 	
 	#rotation
 	if glob.catto_rotat == true:
-		if state == "solid" and glob.temperature <= melttemp-200 and dragged == true: 
+		if state == MatterState.SOLID and glob.temperature <= melttemp-200 and dragged == true: 
 			rotation_degrees += velocity.x*0.5*delta
 			rotation /= 1+delta*glob.gravity
 		elif knocked_out <= 0 and (abs(rotation_degrees) < 30 or velocity.y < 0): rotation /= 1+delta*3*glob.gravity
@@ -653,7 +667,7 @@ func _physics_process(delta: float) -> void:
 		if interest != null or disinterest != null: movetimer -= delta * 5 * speed
 		else: movetimer -= delta * speed
 		if movetimer <= 0:
-			if state == "gas" or electrons != protons:
+			if state == MatterState.GAS or electrons != protons:
 				velocity = Vector2(look_x,look_y)*20 * speed
 			elif is_on_floor():
 				velocity.x = look_x*20 * speed
@@ -685,7 +699,7 @@ func _physics_process(delta: float) -> void:
 	if cloud == true: 
 		$col_head.disabled = true
 		$col_body.disabled = true
-		if state != "gas": cloud = false
+		if state != MatterState.GAS: cloud = false
 		
 		collision_mask = 2
 		$col_cloud.disabled = false
@@ -721,15 +735,15 @@ func _physics_process(delta: float) -> void:
 	if abs(velocity.y) > 1000:
 		noise = randi_range(5,7)
 	if (is_on_floor() or is_on_ceiling()) and noise > 0 and noisetimer <= 0:
-		if state == "solid":
+		if state == MatterState.SOLID:
 			if type in ["metal","metalloid"]: get_node("clank"+str(noise)).play()
 			else: 
 				$clank1.pitch_scale = 1.5+abs(velocity.y)/500.0
 				$clank1.play(0.05)
-		if state == "liquid":
+		if state == MatterState.LIQUID:
 			$splash.pitch_scale = clamp(abs(velocity.y)/100.0,0.5,4)
 			$splash.play(0.05)
-		if state == "gas": 
+		if state == MatterState.GAS: 
 			if glob.poof == true and noise >= 3:
 				poof()
 				cloud = true
@@ -2171,7 +2185,7 @@ func _on_body_entered(body):
 		return
 	
 	if (body is element_catto or body is purrcent or body is bungy) and body.position.y < position.y-16:
-		if state == "gas" and body.density > density and glob.poof == true and cloud == false:
+		if state == MatterState.GAS and body.density > density and glob.poof == true and cloud == false:
 			poof()
 			cloud = true
 	if body is element_catto and body != self:
