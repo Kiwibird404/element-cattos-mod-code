@@ -90,7 +90,7 @@ var pupil1: int = 0
 var pupil2: int = 0
 var glasses: int = 0
 
-var rad_color = [0.25, 0.5, 1]
+var rad_color := Color(0.25, 0.5, 1.0)
 
 var onfire := false
 
@@ -1254,17 +1254,15 @@ func update() -> void:
 	elif protons > 118: halflife = 0.1/mass
 	
 	#radiation color
-	if protons in [61,118]: rad_color = [0,1,0.5]
-	elif protons == 86: rad_color = [1,1,0]
-	elif protons in [88,92]: rad_color = [0,1,0]
-	elif protons == 96: rad_color = [1,0.5,0.75]
-	elif protons == 112: rad_color = [0,1,1]
-	elif protons == 114: rad_color = [1,0.75,0.25]
-	else: rad_color = [0.25,0.5,1]
+	if protons in [61,118]: rad_color = Color(0.0, 1.0, 0.5)
+	elif protons == 86: rad_color = Color(1.0, 1.0, 0.0)
+	elif protons in [88,92]: rad_color = Color(0.0, 1.0, 0.0)
+	elif protons == 96: rad_color = Color(1.0, 0.5, 0.75)
+	elif protons == 112: rad_color = Color(0.0, 1.0, 1.0)
+	elif protons == 114: rad_color = Color(1.0, 0.75, 0.25)
+	else: rad_color = Color(0.25, 0.5, 1.0)
 	if date[0] != 6 and date != [3,31]:
-		$radiation.modulate.r = rad_color[0]
-		$radiation.modulate.g = rad_color[1]
-		$radiation.modulate.b = rad_color[2]
+		$radiation.modulate = rad_color
 	
 	generate_features()
 	
