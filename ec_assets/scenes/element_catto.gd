@@ -15,6 +15,8 @@ extends CharacterBody2D
 
 class_name element_catto
 
+
+
 var player_spawned = false
 
 var elements = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
@@ -26,10 +28,22 @@ var main_isotopes = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28,31,32,35,40,39,40,4
 var type = "nonmetal"
 var group = "hydrogen"
 var atoms = 2
-var protons = 1
-var electrons = 1
-var neutrons = 0
-var antimuons = 0
+var protons: int = 1:
+	set(value):
+		protons = value
+		update_info()
+var electrons: int = 1:
+	set(value):
+		electrons = value
+		update_info()
+var neutrons: int = 0:
+	set(value):
+		neutrons = value
+		update_info()
+var antimuons: int = 0:
+	set(value):
+		antimuons = value
+		update_info()
 var charge = 0
 var mass = 1
 var density = 0.09
@@ -1249,42 +1263,6 @@ func update():
 	else: 
 		$col_body.position.y = 4
 	
-	#info
-	if protons <= 118 and protons >= 0: 
-		if antimuons == 0 or protons == 0:
-			$info/name.text = elements[protons]
-			$info/symbol.text = symbols[protons]
-		else:
-			$info/name.text = "Mu-" + elements[protons]
-			$info/symbol.text = "μ" + symbols[protons]
-	elif protons > 118: 
-		var numstr = str(protons)
-		var syl1 = ["Nil","Un","Bi","Tri","Quad","Pent","Hex","Sept","Oct","Enn"]
-		var syl2 = ["nil","un","bi","tri","quad","pent","hex","sept","oct","enn"]
-		var syl3 = ["nil","un","b","tr","quad","pent","hex","sept","oct","enn"]
-		var result = syl1[int(numstr[0])] + syl2[int(numstr[1])]
-		var l1 = "NUBTQPHSOE"
-		var l2 = "nubtqphsoe"
-		var sym = l1[int(numstr[0])]
-		for s in (str(protons).length()):
-			if s >= 0:
-				if s > 2: result += syl2[int(numstr[s-1])]
-				if s > 0: sym += l2[int(numstr[s])]
-				s -= 1
-				if s == str(protons).length()-2:
-					result += syl3[int(numstr[str(protons).length()-1])] + "ium"
-		if antimuons == 0:
-			$info/name.text = result
-			$info/symbol.text = sym
-		else:
-			$info/name.text = "Mu-" + result
-			$info/symbol.text = "μ" + sym
-	$info/num.text = str(int(protons))
-	$info/mass.text = str(int(mass))
-	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: $info/name.text = "Antimuon"
-	if protons == 1 and neutrons == 0 and electrons == 0: $info/name.text = "Proton"
-	if protons == 2 and neutrons == 2 and electrons == 0: $info/name.text = "Alpha particle"
-	
 	#isotopes
 	
 	# oh my goodness this needs a rewrite - flamebit / flamebium (might add my isotpes on there too?) :eyes:
@@ -2140,6 +2118,46 @@ func spawn_catto(p,n,e,mu):
 	instance.antimuons = mu
 	if instance.protons == 0: instance.electrons = 1
 	add_sibling(instance)
+
+## Updates the info labels
+func update_info() -> void:
+	var antimuons_strings: Array[String]
+	
+	if antimuons != 0:
+		antimuons_strings.assign(["Mu-", "μ"])
+	else:
+		antimuons_strings.assign(["", ""])
+	
+	if protons > 118:
+		var num_str := str(protons)
+		var syllables: Array[String] = ["Nil", "Un", "Bi", "Tri", "Quad", "Pent", "Hex", "Sept", "Oct", "Enn"]
+		var element_name := ""
+		var element_symbol := ""
+		
+		for i in range(num_str.length()):
+			element_name += syllables[int(num_str[i])] if i == 0 else syllables[int(num_str[i])].to_lower()
+			element_symbol += syllables[int(num_str[i])][0]
+		
+		if element_name.ends_with("i"):
+			element_name = element_name.left(-1)
+		
+		element_name += "ium"
+		
+		$info/name.text = antimuons_strings[0] + element_name
+		$info/symbol.text = antimuons_strings[1] + element_symbol
+	elif protons > 0:
+		$info/name.text = antimuons_strings[0] + elements[protons]
+		$info/symbol.text = antimuons_strings[1] + symbols[protons]
+	else:
+		$info/name.text = elements[protons]
+		$info/symbol.text = symbols[protons]
+	
+	$info/num.text = str(protons)
+	$info/mass.text = str(int(mass))
+	
+	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: $info/name.text = "Antimuon"
+	if protons == 1 and neutrons == 0 and electrons == 0: $info/name.text = "Proton"
+	if protons == 2 and neutrons == 2 and electrons == 0: $info/name.text = "Alpha particle"
 
 func _on_body_entered(body):
 	if body == null:
