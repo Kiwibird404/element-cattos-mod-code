@@ -21,10 +21,22 @@ enum MatterState {
 	GAS,
 }
 
+enum ElementType {
+	NONMETAL,
+	METALLOID,
+	METAL,
+}
+
 const MatterStateNames: Dictionary[MatterState, String] = {
 	MatterState.SOLID: "solid",
 	MatterState.LIQUID: "liquid",
 	MatterState.GAS: "gas",
+}
+
+const ElementTypeNames: Dictionary[ElementType, String] = {
+	ElementType.NONMETAL: "nonmetal",
+	ElementType.METALLOID: "metalloid",
+	ElementType.METAL: "metal",
 }
 
 const elements: PackedStringArray = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
@@ -45,7 +57,7 @@ const main_isotopes: PackedInt64Array = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28
 
 var player_spawned := false
 
-var type := "nonmetal"
+var type := ElementType.NONMETAL
 var group := "hydrogen"
 var atoms: int = 2
 
@@ -1141,9 +1153,14 @@ func update() -> void:
 		$nucleus/body.play("placeholder")
 	
 	#types
-	if protons in [0,1,2,6,7,8,9,10,13,15,16,17,18,31,34,35,36,49,50,53,54,81,82,83,84,85,86]: type = "nonmetal"
-	elif protons in [5,14,32,33,51,52]: type = "metalloid"
-	else: type = "metal"
+	match protons:
+		0, 1, 2, 6, 7, 8, 9, 10, 13, 15, 16, 17, 18, 31, 34, 35, 36, 49, 50, 53, \
+		54, 81, 82, 83, 84, 85, 86:
+			type = ElementType.NONMETAL
+		5, 14, 32, 33, 51, 52:
+			type = ElementType.METALLOID
+		_:
+			type = ElementType.METAL
 	
 	#groups
 	if protons in [3,11,19,37,55,87]: group = "alkali metal"
