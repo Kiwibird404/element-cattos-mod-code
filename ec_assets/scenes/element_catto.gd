@@ -36,7 +36,7 @@ const MatterStateNames: Dictionary[MatterState, String] = {
 @onready var info_electrons: Label = %InfoElectrons
 @onready var info_halflife: Label = %InfoHalflife
 
-var player_spawned = false
+var player_spawned := false
 
 var elements = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
 var symbols = ["Mu","H","He","Li","Be","B","C","N","O","F","Ne","Na","Mg","Al","Si","P","S","Cl","Ar","K","Ca","Sc","Ti","V","Cr","Mn","Fe","Co","Ni","Cu","Zn","Ga","Ge","As","Se","Br","Kr","Rb","Sr","Y","Zr","Nb","Mo","Tc","Ru","Rh","Pd","Ag","Cd","In","Sn","Sb","Te","I","Xe","Cs","Ba","La","Ce","Pr","Nd","Pm","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu","Hf","Ta","W","Re","Os","Ir","Pt","Au","Hg","Tl","Pb","Bi","Po","At","Rn","Fr","Ra","Ac","Th","Pa","U","Np","Pu","Am","Cm","Bk","Cf","Es","Fm","Md","No","Lr","Rf","Db","Sg","Bh","Hs","Mt","Ds","Rg","Cn","Nh","Fl","Mc","Lv","Ts","Og","Uue","Ubn"]
@@ -44,9 +44,9 @@ var mt = [10,14,-5,454,1560,2349,3915,63.2,54.4,53.5,24.6,371,923,933.5,1687,317
 var bt = [20,20.2,4.2,1617,2742,4200,3915,77.4,90.2,85,27.1,1156,1363,2743,3538,554,718,239,87.3,1031,1757,3109,3560,3680,2944,2334,3134,3200,3003,2835,1180,2676,3106,887,958,332,120,961,1650,3203,4650,5017,4912,4538,4423,3968,3236,2435,1040,2345,2875,1908,1261,457.5,165,944,2118,3737,3716,3403,3347,3273,2173,1802,3546,3396,2840,2873,3141,2223,1469,3675,4876,5731,6203,5903,5281,4403,4098,3243,630,1746,2022,1837,1235,1000,211.5,950,2010,3500,5061,4300,4404,4447,3505,2880,3383,2900,1743,1269,2000,2000,2000,3000,5800,5000,5000,5000,5000,5000,5000,5000,340,1430,350,1400,1100,883,450,903,1973]
 var densities = [0.1,0.09,0.18,530,1845,2300,2000,1.25,1.43,1.7,0.9,970,1737,2700,2330,1823,2070,3.2,1.78,860,1526,2990,4502,6100,7192,7476,7874,8834,8907,8935,7140,5907,5327,5782,4810,3103,3.75,1534,2582,4470,6505,8582,10223,11400,12364,12423,12007,10503,8650,7290,7000,6694,6237,4944,5.9,1886,3594,6145,6700,6773,7007,7200,7518,5246,7899,8229,8550,8795,9065,9320,6967,9840,13281,16678,19254,21010,22587,22562,21452,19283,13546,11873,11348,9807,9200,8930,9.73,2460,5500,10000,11725,15430,19050,20480,19850,12000,13510,13250,15100,8840,9700,10300,9900,14400,17000,21600,23500,26500,28000,27500,26500,23000,14000,16000,11400,13500,12900,7200,7200,3000,7000]
 var main_isotopes = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28,31,32,35,40,39,40,45,48,51,52,55,56,59,58,63,64,69,74,75,80,79,84,85,88,89,90,93,98,99,102,103,106,107,114,115,120,121,130,127,132,133,138,139,140,141,142,147,152,153,158,159,164,165,166,169,174,175,180,181,184,187,192,193,195,197,202,205,208,209,210,219,222,223,226,227,232,231,238,237,244,241,247,247,251,252,257,258,259,266,267,268,269,270,271,278,281,282,285,286,289,290,293,294,294,295,295]
-var type = "nonmetal"
-var group = "hydrogen"
-var atoms = 2
+var type := "nonmetal"
+var group := "hydrogen"
+var atoms: int = 2
 
 var protons: int = 1:
 	set(value):
@@ -65,69 +65,70 @@ var antimuons: int = 0:
 		antimuons = value
 		update_info()
 
-var charge = 0
-var mass = 1
-var density = 0.09
-var boiltemp = 20.2
-var melttemp = 14.0
-var halflife = INF
-var gender = 0
-var credit = ""
-var note = ""
+var charge: int = 0
+var mass: int = 1
+var density := 0.09
+var boiltemp := 20.2
+var melttemp := 14.0
+var halflife := INF
+var gender: int = 0
+var credit := ""
+var note := ""
 
-var max_electrons = 2
+var max_electrons: int = 2
 
 var state := MatterState.GAS
-var valence = 1
-var cloud = false
+var valence: int = 1
+var cloud := false
 
-var eye1 = 0
-var eye2 = 0
-var mouth = 0
-var spot = 0
-var pupil1 = 0
-var pupil2 = 0
-var glasses = 0
+var eye1: int = 0
+var eye2: int = 0
+var mouth: int = 0
+var spot: int = 0
+var pupil1: int = 0
+var pupil2: int = 0
+var glasses: int = 0
 
-var rad_color = [0.25,0.5,1]
+var rad_color = [0.25, 0.5, 1]
 
-var onfire = false
+var onfire := false
 
-var dragged = false
-var noise = 0
-var noisetimer = 0.0
+var dragged := false
+var noise := 0
+var noisetimer := 0.0
 
-var look_x = 0.0
-var look_y = 0.0
-var looktimer = 5.0
-var movetimer = 10.0
-var nearby = null
-var interest = null
-var disinterest = null
-var attractor = null
-var attr_force = 1.0
+var look_x := 0.0
+var look_y := 0.0
+var looktimer := 5.0
+var movetimer := 10.0
+var nearby
+var interest
+var disinterest
+var attractor
+var attr_force := 1.0
 
-var expression = "normal"
-var knocked_out = 0.0
+var expression := "normal"
+var knocked_out := 0.0
 
-var id = randf_range(0,1000)
+var id := randf_range(0,1000)
 
-var decay = INF
-var nuclidemap_value = 0.0
-var decaymap_value = 0.0
+var decay := INF
+var nuclidemap_value := 0.0
+var decaymap_value := 0.0
 
-var eu_glassesdown = false
-var ruth_hat_off = false
-var rad_level = 0.1
+var eu_glassesdown := false
+var ruth_hat_off := false
+var rad_level := 0.1
 
-var date = [Time.get_datetime_dict_from_system().month,Time.get_datetime_dict_from_system().day]
+var date = [Time.get_datetime_dict_from_system().month, Time.get_datetime_dict_from_system().day]
 
-var proc = FastNoiseLite.new() #for procedural synthetic elements later down the line
-var petted = false
-var pet_thresh:int = 0
-var pet_num:int = 0
-var affinity:float = 73
-var affinities:Dictionary = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
+var proc := FastNoiseLite.new() #for procedural synthetic elements later down the line
+var petted := false
+var pet_thresh: int = 0
+var pet_num: int = 0
+var affinity: float = 73.0
+var affinities: Dictionary[int, float] = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
+
 func _ready():
 	#glob.cattos += 1
 	movetimer = randf_range(0,10)
@@ -149,7 +150,6 @@ func _ready():
 		27: pet_thresh = 8
 		37, 55: pet_thresh = protons
 		87: pet_thresh = 5
-		
 
 func _process(delta: float) -> void:
 	#if glob.cattos <= -1:
