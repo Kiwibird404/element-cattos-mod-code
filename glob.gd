@@ -19,6 +19,7 @@ var lcdrag = false
 var spawning = null
 var inv_open = false
 var spawn_nucleus = false
+var inv_selected = null
 @warning_ignore("shadowed_global_identifier")
 var tool = 0
 
