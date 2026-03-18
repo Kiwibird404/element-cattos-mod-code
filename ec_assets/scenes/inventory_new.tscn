@@ -49,7 +49,7 @@ z_index = 2
 
 [node name="bg" type="Sprite2D" parent="desc" unique_id=807056906]
 modulate = Color(1, 1, 1, 0.941176)
-position = Vector2(0, 233)
+position = Vector2(1, 232)
 texture = SubResource("GradientTexture2D_4n70a")
 
 [node name="name" type="Label" parent="desc" unique_id=1479874921]
