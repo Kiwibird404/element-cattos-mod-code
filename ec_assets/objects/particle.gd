@@ -154,7 +154,10 @@ func _process(delta):
 			emit_new(type,true)
 	if glob.selected == self and Input.is_action_pressed("lmb"):
 		if glob.tool == 5 and type == "neutron":
-			decay /= 1+delta*5
+			if !glob.weak_ray_instant:
+				decay /= 1+delta*5
+			else:
+				decay -= decay
 	if glob.tool == 7 and Input.is_action_pressed("lmb"):
 		v += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
 		if (get_global_mouse_position()-position).length() < 64: 

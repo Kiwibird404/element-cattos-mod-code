@@ -911,6 +911,13 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CAMERA_LC"
 icon_alignment = 2
 
+[node name="weakrayinstant" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=1645983805]
+layout_mode = 2
+tooltip_text = "Toggles whether the weak ray will instantly decay radioactive elements."
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_WEAKRAY_INSTANT"
+icon_alignment = 2
+
 [node name="fusethres" type="HSlider" parent="ui/pause/tab/Gameplay/Vert" unique_id=1014667644]
 layout_mode = 2
 tooltip_text = "Adjusts how easily the cattos fuse upon contact."
@@ -1314,6 +1321,7 @@ texture_hover = ExtResource("35")
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/rotate" to="." method="_on_rotat_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/endworld" to="." method="_on_end_world_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/drag" to="." method="_on_lcdrag_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/weakrayinstant" to="." method="_on_weakrayinstant_toggled"]
 [connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/fusethres" to="." method="_on_fus_thres_value_changed"]
 [connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/temp" to="." method="_on_t_speed_value_changed"]
 [connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/box_x" to="." method="_on_box_x_value_changed"]

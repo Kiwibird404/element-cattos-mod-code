@@ -20,6 +20,7 @@ var spawning = null
 var inv_open = false
 var spawn_nucleus = false
 var inv_selected = null
+var weak_ray_instant = false
 @warning_ignore("shadowed_global_identifier")
 var tool = 0
 
@@ -89,6 +90,7 @@ func save():
 	config.set_value("Gameplay", "tutorialpressed", tutorial)
 	config.set_value("Gameplay", "endable_world", endable_world)
 	config.set_value("Gameplay", "weakforce", weakforce)
+	config.set_value("Gameplay", "weakrayinstant", weak_ray_instant)
 	config.set_value("Gameplay", "box_x", box_x)
 	config.set_value("Gameplay", "box_y", box_y)
 	config.set_value("Video", "left_click_drag", lcdrag)
@@ -113,6 +115,7 @@ func load_cfg():
 	tutorial = config.get_value("Gameplay", "tutorialpressed", true)
 	endable_world = config.get_value("Gameplay", "endable_world", true)
 	weakforce = config.get_value("Gameplay", "weakforce", true)
+	weak_ray_instant = config.get_value("Gameplay", "weakrayinstant", false)
 	box_x = config.get_value("Gameplay", "box_x", 2500.0)
 	box_y = config.get_value("Gameplay", "box_y", 0.0)
 	lcdrag = config.get_value("Video", "left_click_drag", false)

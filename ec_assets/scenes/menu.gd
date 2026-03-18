@@ -286,4 +286,8 @@ func sync_options():
 	$settings/tab/Gameplay/Vert/box_y.value = glob.box_y
 	$settings/tab/Video/Vert/lowperf.button_pressed = glob.lowperf
 	$settings/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
-	
+	$settings/tab/Gameplay/Vert/weakrayinstant.button_pressed = glob.weak_ray_instant
+
+
+func _on_weakrayinstant_toggled(toggled_on: bool) -> void:
+	glob.weak_ray_instant = toggled_on

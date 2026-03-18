@@ -73,6 +73,7 @@ func sync_settings():
 	$ui/pause/tab/Gameplay/Vert/box_x.value = glob.box_x
 	$ui/pause/tab/Gameplay/Vert/box_y.value = glob.box_y
 	$ui/pause/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
+	$ui/pause/tab/Gameplay/Vert/weakrayinstant.button_pressed = glob.weak_ray_instant
 
 func spawn_electron_toy():
 	var electron_toy = load("res://ec_assets/objects/particle_ball.tscn")
@@ -422,6 +423,7 @@ func reset_settings():
 	glob.hudparency = 1.0
 	glob.box_x = 0.0
 	glob.box_y = 0.0
+	glob.weak_ray_instant = false
 
 func _on_settings_reset_pressed():
 	reset_settings()
@@ -436,3 +438,7 @@ func spawn_particle(type):
 	instance.type = type
 	instance.position = get_global_mouse_position()
 	add_sibling(instance)
+
+
+func _on_weakrayinstant_toggled(toggled_on: bool) -> void:
+	glob.weak_ray_instant = toggled_on

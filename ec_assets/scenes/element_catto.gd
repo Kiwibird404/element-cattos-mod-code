@@ -774,10 +774,13 @@ func _physics_process(delta: float) -> void:
 			spawn_catto(protons,neutrons,electrons,antimuons)
 	if glob.selected == self and Input.is_action_pressed("lmb"):
 		if glob.tool == 5:
-			decay /= 1+delta*5
-			$radiation.modulate.a = 1
-			$geiger.base_vol = 0
-			$geiger.pitch_scale = 2
+			if !glob.weak_ray_instant:
+				decay /= 1+delta*5
+				$radiation.modulate.a = 1
+				$geiger.base_vol = 0
+				$geiger.pitch_scale = 2
+			else:
+				decay -= decay
 		if glob.tool == 8 and Input.is_action_just_pressed("lmb"): # thanks flamebium <3
 			if (get_global_mouse_position() - position).length() < 128:
 				petted = true
