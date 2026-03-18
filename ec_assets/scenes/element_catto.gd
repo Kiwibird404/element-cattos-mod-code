@@ -134,14 +134,10 @@ func _ready():
 	if protons < 119 and player_spawned == true: neutrons = main_isotopes[protons]-protons
 	if protons == 0: antimuons = 1
 	flash()
-
-	if affinities.has(protons):
-		affinity = affinities[protons]
-	else:
-		affinity = 0
 	
-	if protons == 110:
-		pass
+	affinity = affinities.get(protons, 0.0)
+	
+	#if protons == 110:
 		#var https:HTTPRequest = HTTPRequest.new()
 		#add_child(https)
 		#https.request("https://wttr.in/Darmstadt?format=%t")
