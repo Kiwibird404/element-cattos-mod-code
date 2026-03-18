@@ -142,22 +142,22 @@ func _process(delta):
 	
 	# Update Settings Slider Values
 	if glob.fusion_threshold < 3:
-		$settings/tab/Gameplay/Vert/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
+		$settings/tab/Gameplay/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
 	else:
-		$settings/tab/Gameplay/Vert/fusethres/value.text = "No Fusion"
-	$settings/tab/Audio/Vert/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$settings/tab/Audio/Vert/svol/value.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$settings/tab/Gameplay/Vert/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
-	$settings/tab/Gameplay/Vert/endworld.disabled = !glob.earth_exploded
-	$settings/tab/Video/Vert/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
+		$settings/tab/Gameplay/fusethres/value.text = "No Fusion"
+	$settings/tab/Audio/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	$settings/tab/Audio/svol/value.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
+	$settings/tab/Gameplay/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
+	$settings/tab/Gameplay/endworld.disabled = !glob.earth_exploded
+	$settings/tab/Video/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$settings/tab/Gameplay/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
 	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
+		$settings/tab/Gameplay/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
 	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$settings/tab/Gameplay/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Only Floor Collision"
+		$settings/tab/Gameplay/box_x/value.text = "Only Floor Collision"
 	
 	if Input.is_action_just_pressed("esc") and not $main.visible:
 		$click.play()
@@ -268,22 +268,22 @@ func _on_frameskip_toggled(button_pressed):
 		Engine.max_physics_steps_per_frame = 1
 	
 func sync_options():
-	$settings/tab/Gameplay/Vert/explode.button_pressed = glob.explosions
-	$settings/tab/Gameplay/Vert/opaque.button_pressed = glob.opaquewalls
-	$settings/tab/Gameplay/Vert/poof.button_pressed = glob.poof
-	$settings/tab/Gameplay/Vert/weak.button_pressed = glob.weakforce
-	$settings/tab/Gameplay/Vert/ai.button_pressed =  glob.catto_ai
-	$settings/tab/Gameplay/Vert/rotate.button_pressed = glob.catto_rotat
-	$settings/tab/Gameplay/Vert/drag.button_pressed = glob.lcdrag
-	$settings/tab/Video/Vert/scale.button_pressed = glob.hudscaling
-	$settings/tab/Gameplay/Vert/fusethres.value = glob.fusion_threshold
-	$settings/tab/Gameplay/Vert/temp.value = glob.t_speed
-	$settings/tab/Audio/Vert/svol.value = glob.sfx_volume
-	$settings/tab/Audio/Vert/mvol.value = glob.music_volume
-	$settings/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
-	$settings/tab/Video/Vert/hudtrans.value = glob.hudparency
-	$settings/tab/Gameplay/Vert/box_x.value = glob.box_x
-	$settings/tab/Gameplay/Vert/box_y.value = glob.box_y
-	$settings/tab/Video/Vert/lowperf.button_pressed = glob.lowperf
-	$settings/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
+	$settings/tab/Gameplay/explode.button_pressed = glob.explosions
+	$settings/tab/Gameplay/opaque.button_pressed = glob.opaquewalls
+	$settings/tab/Gameplay/poof.button_pressed = glob.poof
+	$settings/tab/Gameplay/weak.button_pressed = glob.weakforce
+	$settings/tab/Gameplay/ai.button_pressed =  glob.catto_ai
+	$settings/tab/Gameplay/rotate.button_pressed = glob.catto_rotat
+	$settings/tab/Gameplay/drag.button_pressed = glob.lcdrag
+	$settings/tab/Video/scale.button_pressed = glob.hudscaling
+	$settings/tab/Gameplay/fusethres.value = glob.fusion_threshold
+	$settings/tab/Gameplay/temp.value = glob.t_speed
+	$settings/tab/Audio/svol.value = glob.sfx_volume
+	$settings/tab/Audio/mvol.value = glob.music_volume
+	$settings/tab/Gameplay/endworld.button_pressed = glob.endable_world
+	$settings/tab/Video/hudtrans.value = glob.hudparency
+	$settings/tab/Gameplay/box_x.value = glob.box_x
+	$settings/tab/Gameplay/box_y.value = glob.box_y
+	$settings/tab/Video/lowperf.button_pressed = glob.lowperf
+	$settings/tab/Video/frameskip.button_pressed = glob.frameskip
 	
