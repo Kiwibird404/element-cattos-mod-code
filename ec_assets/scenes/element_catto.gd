@@ -2142,260 +2142,274 @@ func spawn_catto(p,n,e,mu):
 	add_sibling(instance)
 
 func _on_body_entered(body):
-	if body != null:
-		if (body is element_catto or body is purrcent or body is bungy) and body.position.y < position.y-16:
-			if state == "gas" and body.density > density and glob.poof == true and cloud == false:
-				poof()
-				cloud = true
-		if body is element_catto and body != self:
-			if (protons == 1 or group in ["alkali metal","halogen"]) and body.onfire == true: onfire = true
-			if (velocity.length() > 5000*glob.fusion_threshold or body.velocity.length() > 5000*glob.fusion_threshold or (glob.t_power > 3 and protons+body.protons <= 26)) and glob.fusion_threshold < 3 and body.id < id and !(protons == 0 and body.protons == 0):
-				if body.protons == 0 or protons == 0: 
-					if glob.weakforce == true:
-						emit("positron")
-						emit("neutrino")
-						emit("neutrino")
-					else:
-						antimuons += body.antimuons
-				decay = INF
-				protons += body.protons
-				neutrons += body.neutrons
-				electrons += body.electrons
-				antimuons += body.antimuons
-				flash()
-				position += (body.position-position)/2
-				#glob.cattos -= 1
+	if body == null:
+		return
+	
+	if (body is element_catto or body is purrcent or body is bungy) and body.position.y < position.y-16:
+		if state == "gas" and body.density > density and glob.poof == true and cloud == false:
+			poof()
+			cloud = true
+	if body is element_catto and body != self:
+		if (protons == 1 or group in ["alkali metal","halogen"]) and body.onfire == true: onfire = true
+		if (velocity.length() > 5000*glob.fusion_threshold or body.velocity.length() > 5000*glob.fusion_threshold or (glob.t_power > 3 and protons+body.protons <= 26)) and glob.fusion_threshold < 3 and body.id < id and !(protons == 0 and body.protons == 0):
+			if body.protons == 0 or protons == 0: 
+				if glob.weakforce == true:
+					emit("positron")
+					emit("neutrino")
+					emit("neutrino")
+				else:
+					antimuons += body.antimuons
+			decay = INF
+			protons += body.protons
+			neutrons += body.neutrons
+			electrons += body.electrons
+			antimuons += body.antimuons
+			flash()
+			position += (body.position-position)/2
+			#glob.cattos -= 1
+			body.queue_free()
+		if body.protons != protons:
+			if protons == 27 and body.protons == 60:
+				$model/face/eye1.play("shut")
+			if protons in [27,62] and body.protons in [27,62]:
+				$model/face/eye1.play("happy")
+			if protons == 33 and body.protons == 30:
+				destroy("poof")
+			if protons in [43,75] and body.protons in [43,75]:
+				$model/face/eye1.play("happy")
+			if protons in [45,46] and body.protons in [45,46]:
+				$model/face/eye1.play("happy")
+			if protons == 60 and body.protons in [26,27,28]:
+				$model/face/eye1.play("happy")
+			if protons in [76,78] and body.protons in [76,78]:
+				$model/face/eye1.play("happy")
+			if protons in [97,117] and body.protons in [97,117]:
+				$model/face/eye1.play("happy")
+		else:
+			if [protons,mass] == [33,75] and body.protons == 33 and body.mass != mass:
+				$model/face/eye1.play("shut")
+	if body is bungy and protons == 43:
+		$model/face/eye1.play("happy")
+	
+	if body is particle_ball:
+		if body.velocity.length() > 1500:
+			$punch.play()
+			if group != "noble gas": 
+				knocked_out = randf_range(10,20)
+			if glob.catto_rotat: 
+				rotation_degrees += randf_range(30,180) * [-1,1].pick_random()
+	if body is ruthenium_hat:
+		if protons == 44:
+			if !absf(rotation_degrees) > 90:
 				body.queue_free()
-			if body.protons != protons:
-				if protons == 27 and body.protons == 60:
-					$model/face/eye1.play("shut")
-				if protons in [27,62] and body.protons in [27,62]:
-					$model/face/eye1.play("happy")
-				if protons == 33 and body.protons == 30:
-					destroy("poof")
-				if protons in [43,75] and body.protons in [43,75]:
-					$model/face/eye1.play("happy")
-				if protons in [45,46] and body.protons in [45,46]:
-					$model/face/eye1.play("happy")
-				if protons == 60 and body.protons in [26,27,28]:
-					$model/face/eye1.play("happy")
-				if protons in [76,78] and body.protons in [76,78]:
-					$model/face/eye1.play("happy")
-				if protons in [97,117] and body.protons in [97,117]:
-					$model/face/eye1.play("happy")
-			else:
-				if [protons,mass] == [33,75] and body.protons == 33 and body.mass != mass:
-					$model/face/eye1.play("shut")
-		if body is bungy and protons == 43:
-			$model/face/eye1.play("happy")
-		
-		if body is particle_ball:
-			if body.velocity.length() > 1500:
-				$punch.play()
-				if group != "noble gas": 
-					knocked_out = randf_range(10,20)
-				if glob.catto_rotat: 
-					rotation_degrees += randf_range(30,180) * [-1,1].pick_random()
-		if body is ruthenium_hat:
-			if protons == 44:
-				if !absf(rotation_degrees) > 90:
-					body.queue_free()
-					$model/body.play("default")
-					$model/body.frame = protons
-					ruth_hat_off = false
+				$model/body.play("default")
+				$model/body.frame = protons
+				ruth_hat_off = false
 
 func _on_body_exited(body):
-	if body != null:
-		if body is element_catto or body is bungy: update()
+	if body == null:
+		return
+	
+	if body is element_catto or body is bungy: update()
 
 func _on_area_entered(area):
-	if area != null:
-		if area is particle and area.emit <= 0:
-			if area.type == "electron" and electrons < max_electrons:
-				electrons += 1
+	if area == null:
+		return
+	
+	if area is particle and area.emit <= 0:
+		if area.type == "electron" and electrons < max_electrons:
+			electrons += 1
+			flash()
+			#glob.particles -= 1
+			area.queue_free()
+			if protons != 25: $meow.play()
+		if area.type == "neutron":
+			if protons == 0: emit("neutron")
+			else: 
+				neutrons += 1
+				decay = INF
+			flash()
+			#glob.particles -= 1
+			area.queue_free()
+			if protons != 25: $meow.play()
+		if area.type == "positron" and electrons > 0:
+			electrons -= 1
+			emit("photon")
+			emit("photon")
+			area.destroy("explosion")
+		if area.type == "photon":
+			#photoelectric effect
+			if area.v.length() > 1000: 
+				for e in floor(clamp(area.v.length(),0,250000)/1000):
+					velocity += area.v
+					if electrons > 0:
+						emit("electron")
+						electrons -= 1
+			
+			#interactions
+			if group in ["alkali metal","halogen"]: onfire = true
+			if protons == 21: $model/sc_glow.show()
+			if protons == 58: $model/ce_flame.emitting = true
+			if protons == 63: 
+				$model/face/glasses.position.y = 0
+				eu_glassesdown = true
+			if protons == 66: $model/tail/dy_laser.show()
+			if protons == 88 and mass == 223:
+				$model/ra223_glow.show()
+				$model/ra_glow.hide()
+			elif protons == 88:
+				$model/ra_glow.show()
+				$model/ra223_glow.hide()
+			if protons == 102: $model/tail/no_fuse.emitting = true
+			
+			#if one of the shiny fellas, reflect photons; otherwise absorb them
+			if protons in [13,24,45,47,78,79]:
+				if abs(area.position.x-position.x) < 16: area.v.y *= -1
+				else: area.v.x *= -1
+				$sparkle.play()
 				flash()
+			else:
 				#glob.particles -= 1
 				area.queue_free()
-				if protons != 25: $meow.play()
-			if area.type == "neutron":
-				if protons == 0: emit("neutron")
-				else: 
-					neutrons += 1
-					decay = INF
 				flash()
-				#glob.particles -= 1
-				area.queue_free()
-				if protons != 25: $meow.play()
-			if area.type == "positron" and electrons > 0:
-				electrons -= 1
-				emit("photon")
-				emit("photon")
-				area.destroy("explosion")
-			if area.type == "photon":
-				#photoelectric effect
-				if area.v.length() > 1000: 
-					for e in floor(clamp(area.v.length(),0,250000)/1000):
-						velocity += area.v
-						if electrons > 0:
-							emit("electron")
-							electrons -= 1
-				
-				#interactions
-				if group in ["alkali metal","halogen"]: onfire = true
-				if protons == 21: $model/sc_glow.show()
-				if protons == 58: $model/ce_flame.emitting = true
-				if protons == 63: 
-					$model/face/glasses.position.y = 0
-					eu_glassesdown = true
-				if protons == 66: $model/tail/dy_laser.show()
-				if protons == 88 and mass == 223:
-					$model/ra223_glow.show()
-					$model/ra_glow.hide()
-				elif protons == 88:
-					$model/ra_glow.show()
-					$model/ra223_glow.hide()
-				if protons == 102: $model/tail/no_fuse.emitting = true
-				
-				#if one of the shiny fellas, reflect photons; otherwise absorb them
-				if protons in [13,24,45,47,78,79]:
-					if abs(area.position.x-position.x) < 16: area.v.y *= -1
-					else: area.v.x *= -1
-					$sparkle.play()
-					flash()
-				else:
-					#glob.particles -= 1
-					area.queue_free()
-					flash()
-					velocity.y -= 1000 * glob.rate
-				if protons != 25: $meow.play()
+				velocity.y -= 1000 * glob.rate
+			if protons != 25: $meow.play()
 
 func _on_range_body_entered(body):
-	if body != null and body != self and knocked_out <= 0:
-		if body is tool:
-			if glob.tool == 6: attractor = body
-			if group != "noble gas" and glob.catto_ai == true:
-				if glob.tool in [1,7] and protons > 1: disinterest = body
-				if glob.tool == 8 and protons in [3,11,19,27,33,37]:
-					match protons:
-						3, 11, 19, 27, 37:
-							if pet_num < pet_thresh:
-								disinterest = body
-							else:
-								disinterest = null
-						_: disinterest = body
-				if glob.tool == 8 and protons == 27: 
-					if pet_num < pet_thresh: eye1 = 2
-				if [protons,mass] == [33,75] and glob.tool == 2: disinterest = body
-				if glob.tool == 8 and protons in [60]: interest = body
-		if body is particle and glob.catto_ai == true:
-			if [protons,mass] == [33,75] and body.type == "neutron": disinterest = body
-			if body.type == "electron" and electrons < protons: interest = body
-		if body is element_catto and body.electrons-body.protons != 0 and electrons-protons != 0:
-			attractor = body
-		elif body is element_catto and group != "noble gas" and glob.catto_ai == true:
-			look_x = clamp(body.position.x-position.x,-8,8)
-			look_y = clamp(body.position.y-position.y,-8,4)
-			
-			nearby = body
-			if electrons > 0 and body.electrons > 0:
-				if protons < 119 and body.protons < 119 and body.protons != protons:
-					if protons == 1 and body.protons in [0,1,6,8]:
+	if body == null or body == self or knocked_out > 0:
+		return
+	
+	if body is tool:
+		if glob.tool == 6: attractor = body
+		if group != "noble gas" and glob.catto_ai == true:
+			if glob.tool in [1,7] and protons > 1: disinterest = body
+			if glob.tool == 8 and protons in [3,11,19,27,33,37]:
+				match protons:
+					3, 11, 19, 27, 37:
+						if pet_num < pet_thresh:
+							disinterest = body
+						else:
+							disinterest = null
+					_: disinterest = body
+			if glob.tool == 8 and protons == 27: 
+				if pet_num < pet_thresh: eye1 = 2
+			if [protons,mass] == [33,75] and glob.tool == 2: disinterest = body
+			if glob.tool == 8 and protons in [60]: interest = body
+	if body is particle and glob.catto_ai == true:
+		if [protons,mass] == [33,75] and body.type == "neutron": disinterest = body
+		if body.type == "electron" and electrons < protons: interest = body
+	if body is element_catto and body.electrons-body.protons != 0 and electrons-protons != 0:
+		attractor = body
+	elif body is element_catto and group != "noble gas" and glob.catto_ai == true:
+		look_x = clamp(body.position.x-position.x,-8,8)
+		look_y = clamp(body.position.y-position.y,-8,4)
+		
+		nearby = body
+		if electrons > 0 and body.electrons > 0:
+			if protons < 119 and body.protons < 119 and body.protons != protons:
+				if protons == 1 and body.protons in [0,1,6,8]:
+					interest = body
+				if protons == 26 and body.protons == 8:
+					interest = null
+					disinterest = body
+					body.interest = self
+				if body.protons == 33:
+					if protons == 30: interest = body
+					elif !(protons == 43 and body.mass == 72): disinterest = body
+				if protons == 39 and body.protons == 77:
+					disinterest = body
+				if [protons,mass] == [42,94]:
+					eye1 = 19
+					eye2 = 19
+				if protons == 47 and body.protons == 79:
+					interest = body
+					body.interest = self
+				
+				if mass == main_isotopes[protons] and body.mass == body.main_isotopes[body.protons]:
+					if [protons,body.protons] in [[3,27],[11,17],[24,8],[24,64],[27,62],[35,80],[43,75],[45,46],[47,29],[63,64],[76,78],[83,8],[84,88],[97,117]]:
 						interest = body
-					if protons == 26 and body.protons == 8:
-						interest = null
-						disinterest = body
 						body.interest = self
-					if body.protons == 33:
-						if protons == 30: interest = body
-						elif !(protons == 43 and body.mass == 72): disinterest = body
-					if protons == 39 and body.protons == 77:
+					if [protons,body.protons] in [[31,13],[33,30]]:
 						disinterest = body
-					if [protons,mass] == [42,94]:
-						eye1 = 19
-						eye2 = 19
-					if protons == 47 and body.protons == 79:
+					if protons == 6 and body.protons in [1,7,8,14,26]:
+						interest = body
+						if body.protons == 14: body.interest = self
+					if protons == 26 and body.protons == 30 and disinterest == null:
 						interest = body
 						body.interest = self
-					
-					if mass == main_isotopes[protons] and body.mass == body.main_isotopes[body.protons]:
-						if [protons,body.protons] in [[3,27],[11,17],[24,8],[24,64],[27,62],[35,80],[43,75],[45,46],[47,29],[63,64],[76,78],[83,8],[84,88],[97,117]]:
-							interest = body
-							body.interest = self
-						if [protons,body.protons] in [[31,13],[33,30]]:
-							disinterest = body
-						if protons == 6 and body.protons in [1,7,8,14,26]:
-							interest = body
-							if body.protons == 14: body.interest = self
-						if protons == 26 and body.protons == 30 and disinterest == null:
-							interest = body
-							body.interest = self
-						if protons == 27 and body.protons == 62:
-							interest = body
-							body.interest = self
-						if protons == 60 and body.protons in [26,27,28]:
-							interest = body
-							attractor = body
-							body.interest = null
-							body.disinterest = self
-							body.attractor = self
-						if protons == 110 and body.protons <= 118: 
-							$model/face/facetext.text = "HI " + symbols[body.protons]
-				else:
-					if protons == 33:
-						if mass == 75 and body.mass != 75: 
-							disinterest = body
-						if mass != 75 and body.mass == 75:
-							body.disinterest = self
-						if body.mass in [74,77]:
-							disinterest = body
-						if !(mass in [73,74,75,77]):
-							interest = body
-		if body is bungy and glob.catto_ai == true:
-			if protons == 33: disinterest = body
-			if protons == 43: interest = body
-		if body is purrcent and $flash.modulate.a > 0.9: 
-			body.spawn_catto(8,8,8)
-			body.spawn_catto(7,7,7)
-			body.spawn_catto(6,6,6)
-			body.spawn_catto(1,0,1)
-			body.destroy("poof")
-		if body is particle_ball:
+					if protons == 27 and body.protons == 62:
+						interest = body
+						body.interest = self
+					if protons == 60 and body.protons in [26,27,28]:
+						interest = body
+						attractor = body
+						body.interest = null
+						body.disinterest = self
+						body.attractor = self
+					if protons == 110 and body.protons <= 118: 
+						$model/face/facetext.text = "HI " + symbols[body.protons]
+			else:
+				if protons == 33:
+					if mass == 75 and body.mass != 75: 
+						disinterest = body
+					if mass != 75 and body.mass == 75:
+						body.disinterest = self
+					if body.mass in [74,77]:
+						disinterest = body
+					if !(mass in [73,74,75,77]):
+						interest = body
+	if body is bungy and glob.catto_ai == true:
+		if protons == 33: disinterest = body
+		if protons == 43: interest = body
+	if body is purrcent and $flash.modulate.a > 0.9: 
+		body.spawn_catto(8,8,8)
+		body.spawn_catto(7,7,7)
+		body.spawn_catto(6,6,6)
+		body.spawn_catto(1,0,1)
+		body.destroy("poof")
+	if body is particle_ball:
+		interest = body
+	if body is ruthenium_hat:
+		if protons == 44:
 			interest = body
-		if body is ruthenium_hat:
-			if protons == 44:
-				interest = body
 
 func _on_range_body_exited(body):
-	if body != null:
-		if (body is element_catto or body is particle or body is tool) and body != self:
-			nearby = null
-			attractor = null
-			interest = null
-			disinterest = null
-			if group != "noble gas": update()
-			if [protons,mass] == [42,94]:
-				eye1 = 0
-				eye2 = 0
-		elif body is particle_ball and body != self:
-			interest = null
-		elif body is ruthenium_hat and body != self and protons == 44:
-			interest = body
+	if body == null:
+		return
+	
+	if (body is element_catto or body is particle or body is tool) and body != self:
+		nearby = null
+		attractor = null
+		interest = null
+		disinterest = null
+		if group != "noble gas": update()
+		if [protons,mass] == [42,94]:
+			eye1 = 0
+			eye2 = 0
+	elif body is particle_ball and body != self:
+		interest = null
+	elif body is ruthenium_hat and body != self and protons == 44:
+		interest = body
 
 func _on_veryclose_body_entered(body):
-	if body != null:
-		if body is tool:
-			if [protons,mass] == [33,75] and glob.tool == 2:
-				$model/face/eye1.play("shut")
-				$model/face/eye2.play("shut")
-		if body is particle:
-			if [protons,mass] == [33,75] and body.type == "neutron":
-				$model/face/eye1.play("shut")
-				$model/face/eye2.play("shut")
+	if body == null:
+		return
+	
+	if body is tool:
+		if [protons,mass] == [33,75] and glob.tool == 2:
+			$model/face/eye1.play("shut")
+			$model/face/eye2.play("shut")
+	if body is particle:
+		if [protons,mass] == [33,75] and body.type == "neutron":
+			$model/face/eye1.play("shut")
+			$model/face/eye2.play("shut")
 
 func _on_veryclose_body_exited(body):
-	if body != null:
-		if (body is element_catto or body is particle or body is tool) and body != self:
-			if group != "noble gas": update()
+	if body == null:
+		return
+	
+	if (body is element_catto or body is particle or body is tool) and body != self:
+		if group != "noble gas": update()
 
 
 func _on_pet_finished() -> void:
