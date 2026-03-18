@@ -27,6 +27,7 @@ SETTINGS_V_LOWPERF,Low Performance Mode,TBT
 SETTINGS_V_FRAMESKIP,Frame Skip,TBT
 SETTINGS_A_SOUNDV,Sound Volume: ,TBT
 SETTINGS_A_MUSICV,Music Volume: ,TBT
+SETTINGS_WEAKRAY_INSTANT,Weak Ray Instant Decay,a
 ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
