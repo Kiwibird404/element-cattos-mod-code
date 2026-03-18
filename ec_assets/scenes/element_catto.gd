@@ -129,7 +129,7 @@ var pet_num: int = 0
 var affinity: float = 73.0
 var affinities: Dictionary[int, float] = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
 
-func _ready():
+func _ready() -> void:
 	#glob.cattos += 1
 	movetimer = randf_range(0,10)
 	if protons < 119 and player_spawned == true: neutrons = main_isotopes[protons]-protons
@@ -233,7 +233,7 @@ func _process(delta: float) -> void:
 	
 	#print($model/tail.frame)
 
-func spawn_ruth_hat():
+func spawn_ruth_hat() -> void:
 	var hat:CharacterBody2D = load("res://ec_assets/objects/ruth_hat.tscn").instantiate()
 	hat.rotation = rotation
 	hat.position = position
@@ -893,12 +893,13 @@ func _physics_process(delta: float) -> void:
 		velocity += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
 		if (get_global_mouse_position()-position).length() < 64: destroy("poof")
 
-func _on_mouse_entered():
+func _on_mouse_entered() -> void:
 	glob.selected = self
-func _on_mouse_exited():
+
+func _on_mouse_exited() -> void:
 	glob.selected = null
 
-func flash():
+func flash() -> void:
 	if protons >= 0 and mass >= 0:
 		calculate_mass()
 		calculate_stability()
@@ -908,7 +909,7 @@ func flash():
 	var tween: Tween = create_tween()
 	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
 
-func destroy(eff):
+func destroy(eff) -> void:
 	#glob.cattos -= 1
 	if Engine.get_frames_per_second() < 20: eff = "poof"
 	var scene = load("res://ec_assets/objects/"+eff+".tscn")
@@ -918,7 +919,7 @@ func destroy(eff):
 	add_sibling.call_deferred(instance)
 	queue_free()
 
-func poof():
+func poof() -> void:
 	velocity = Vector2.ZERO
 	var scene = load("res://ec_assets/objects/poof.tscn")
 	var instance = scene.instantiate()
@@ -926,7 +927,7 @@ func poof():
 	instance.color = $gas.color
 	add_sibling.call_deferred(instance)
 
-func generate_features():
+func generate_features() -> void:
 	#reset face
 	$model/face/eye1.play("default")
 	$model/face/eye2.play("default")
@@ -1121,7 +1122,7 @@ func generate_features():
 	if protons == 76: $model/hair.frame = 0
 	if protons == 83: $model/hair.frame = 1
 
-func update():
+func update() -> void:
 	#catto appearance
 	if protons < $model/body.sprite_frames.get_frame_count("default"):
 		if protons == 44 and ruth_hat_off:
@@ -1954,16 +1955,16 @@ func update():
 			else: velocity.y -= 100 * sqrt(glob.temperature/273.15) * glob.rate
 		else: velocity.y -= 10 * sqrt(glob.temperature/273.15) * glob.rate
 
-func calculate_mass():
+func calculate_mass() -> void:
 	mass = protons+neutrons
 
-func calculate_stability():
+func calculate_stability() -> void:
 	if protons < 118 and neutrons < 178 and protons >= 0 and neutrons >= 0: 
 		nuclidemap_value = load("res://ec_assets/textures/nuclidemap.png").get_image().get_pixel(protons,neutrons).v
 	else: 
 		nuclidemap_value = 0
 
-func decay_into(mode,explode):
+func decay_into(mode,explode) -> void:
 	if glob.endable_world == true:
 		if protons > 10000: get_tree().change_scene_to_file("res://ec_assets/scenes/big_crunch.tscn")
 		elif protons > 2000:
@@ -2022,7 +2023,7 @@ func decay_into(mode,explode):
 	
 	if explode == false: flash()
 
-func emit(prt):
+func emit(prt) -> void:
 	var scene = load("res://ec_assets/objects/particle.tscn")
 	var instance = scene.instantiate()
 	instance.position = position
@@ -2032,7 +2033,7 @@ func emit(prt):
 	add_sibling(instance)
 	$flash.modulate.a = 0.5
 
-func spawn_catto(p,n,e,mu):
+func spawn_catto(p,n,e,mu) -> void:
 	var scene = load("res://ec_assets/objects/element_catto.tscn")
 	var instance = scene.instantiate()
 	instance.player_spawned = false
@@ -2235,7 +2236,7 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 	# No matches, default to Oberorka
 	return "Oberorka"
 
-func _on_body_entered(body):
+func _on_body_entered(body) -> void:
 	if body == null:
 		return
 	
@@ -2300,13 +2301,13 @@ func _on_body_entered(body):
 				$model/body.frame = protons
 				ruth_hat_off = false
 
-func _on_body_exited(body):
+func _on_body_exited(body) -> void:
 	if body == null:
 		return
 	
 	if body is element_catto or body is bungy: update()
 
-func _on_area_entered(area):
+func _on_area_entered(area) -> void:
 	if area == null:
 		return
 	
@@ -2369,7 +2370,7 @@ func _on_area_entered(area):
 				velocity.y -= 1000 * glob.rate
 			if protons != 25: $meow.play()
 
-func _on_range_body_entered(body):
+func _on_range_body_entered(body) -> void:
 	if body == null or body == self or knocked_out > 0:
 		return
 	
@@ -2467,7 +2468,7 @@ func _on_range_body_entered(body):
 		if protons == 44:
 			interest = body
 
-func _on_range_body_exited(body):
+func _on_range_body_exited(body) -> void:
 	if body == null:
 		return
 	
@@ -2485,7 +2486,7 @@ func _on_range_body_exited(body):
 	elif body is ruthenium_hat and body != self and protons == 44:
 		interest = body
 
-func _on_veryclose_body_entered(body):
+func _on_veryclose_body_entered(body) -> void:
 	if body == null:
 		return
 	
@@ -2498,7 +2499,7 @@ func _on_veryclose_body_entered(body):
 			$model/face/eye1.play("shut")
 			$model/face/eye2.play("shut")
 
-func _on_veryclose_body_exited(body):
+func _on_veryclose_body_exited(body) -> void:
 	if body == null:
 		return
 	
