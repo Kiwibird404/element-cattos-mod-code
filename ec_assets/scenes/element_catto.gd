@@ -184,24 +184,6 @@ func _process(delta: float) -> void:
 	$gas.visible = delta < 0.1 and electrons > 0
 	$drip.visible = delta < 0.1 and electrons > 0
 	
-	#fire color based on element
-	if protons == 9:
-		$model/fire.color = Color(0.35, 0.41, 0.0, 1.0)
-	elif protons == 17:
-		$model/fire.color = Color(0.198, 0.426, 0.0, 1.0)
-	elif protons == 35:
-		$model/fire.color = Color(1.0, 0.192, 0.0, 1.0)
-	elif protons == 53:
-		$model/fire.color = Color(0.608, 0.102, 0.486, 1.0)
-	elif protons == 85:
-		$model/fire.color = Color(0.361, 0.122, 0.353, 1.0)
-	else:
-		#$model/fire.color = Color(1, 0.37, 0, 1)
-		if protons == 55:
-			$model/fire.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
-		elif protons >= 0:
-			$model/fire.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
-		
 	if glob.cattos > 30 and $model/face/anim.is_playing(): $model/face/anim.stop()
 	elif !$model/face/anim.is_playing(): $model/face/anim.play()
 	
@@ -1925,6 +1907,25 @@ func update() -> void:
 	elif halflife > 86400: $geiger.base_vol = -5
 	else: $geiger.base_vol = 0
 	
+	#fire color based on element
+	match protons:
+		9:
+			$model/fire.color = Color(0.35, 0.41, 0.0, 1.0)
+		17:
+			$model/fire.color = Color(0.198, 0.426, 0.0, 1.0)
+		35:
+			$model/fire.color = Color(1.0, 0.192, 0.0, 1.0)
+		53:
+			$model/fire.color = Color(0.608, 0.102, 0.486, 1.0)
+		55:
+			$model/fire.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
+		85:
+			$model/fire.color = Color(0.361, 0.122, 0.353, 1.0)
+		var x when x >= 0:
+			$model/fire.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
+		_:
+			#$model/fire.color = Color(1, 0.37, 0, 1)
+			pass
 	
 	
 	#eyes & spots again
