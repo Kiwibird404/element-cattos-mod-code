@@ -2055,7 +2055,8 @@ position = Vector2(0, -96)
 scale = Vector2(1.2, 1.2)
 texture = SubResource("GradientTexture2D_xv0rh")
 
-[node name="name" type="Label" parent="info" unique_id=1659512975]
+[node name="InfoName" type="Label" parent="info" unique_id=1659512975]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -320.0
 offset_top = -92.0
@@ -2067,7 +2068,8 @@ theme_override_font_sizes/font_size = 24
 text = "Boinkium"
 horizontal_alignment = 1
 
-[node name="type" type="Label" parent="info" unique_id=887167468]
+[node name="InfoType" type="Label" parent="info" unique_id=887167468]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -40.0
 offset_top = -76.0
@@ -2079,7 +2081,8 @@ theme_override_font_sizes/font_size = 8
 text = "nonmetal"
 horizontal_alignment = 1
 
-[node name="density" type="Label" parent="info" unique_id=415602345]
+[node name="InfoDensity" type="Label" parent="info" unique_id=415602345]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -64.0
 offset_top = -69.0
@@ -2091,7 +2094,8 @@ theme_override_font_sizes/font_size = 8
 text = "density: doopid <3"
 horizontal_alignment = 1
 
-[node name="symbol" type="Label" parent="info" unique_id=1547375141]
+[node name="InfoSymbol" type="Label" parent="info" unique_id=1547375141]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -320.0
 offset_top = -148.0
@@ -2104,7 +2108,8 @@ text = "Bo"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="num" type="Label" parent="info" unique_id=317619252]
+[node name="InfoNum" type="Label" parent="info" unique_id=317619252]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -40.0
 offset_top = -112.0
@@ -2117,7 +2122,8 @@ theme_override_font_sizes/font_size = 16
 text = "X"
 vertical_alignment = 1
 
-[node name="mass" type="Label" parent="info" unique_id=12393707]
+[node name="InfoMass" type="Label" parent="info" unique_id=12393707]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -40.0
 offset_top = -144.0
@@ -2129,7 +2135,8 @@ theme_override_font_sizes/font_size = 16
 text = "X"
 vertical_alignment = 1
 
-[node name="electrons" type="Label" parent="info" unique_id=1544875943]
+[node name="InfoElectrons" type="Label" parent="info" unique_id=1544875943]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -40.0
 offset_top = -144.0
@@ -2143,7 +2150,8 @@ text = "1e"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="halflife" type="Label" parent="info" unique_id=768747577]
+[node name="InfoHalflife" type="Label" parent="info" unique_id=768747577]
+unique_name_in_owner = true
 texture_filter = 1
 offset_left = -128.0
 offset_top = -155.0

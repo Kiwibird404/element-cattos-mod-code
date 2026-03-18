@@ -15,7 +15,14 @@ extends CharacterBody2D
 
 class_name element_catto
 
-
+@onready var info_name: Label = %InfoName
+@onready var info_type: Label = %InfoType
+@onready var info_density: Label = %InfoDensity
+@onready var info_symbol: Label = %InfoSymbol
+@onready var info_num: Label = %InfoNum
+@onready var info_mass: Label = %InfoMass
+@onready var info_electrons: Label = %InfoElectrons
+@onready var info_halflife: Label = %InfoHalflife
 
 var player_spawned = false
 
@@ -140,15 +147,15 @@ func _process(delta: float) -> void:
 	#if glob.particles <= -1:
 	#	glob.particles = 0
 	
-	$info/electrons.text = str(int(electrons)) + "e"
-	$info/type.text = group + " (" + state + ")"
-	$info/density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
+	info_electrons.text = str(int(electrons)) + "e"
+	info_type.text = group + " (" + state + ")"
+	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
-	$info/halflife.visible = glob.weakforce
+	info_halflife.visible = glob.weakforce
 	
 	#lag prevention
 	#if protons < 0 or delta > 0.5:
-	#	print("  " + $info/name.text)
+	#	print("  " + info_name.text)
 	#	glob.cattos -= 1
 	#	queue_free()
 	$gas.visible = delta < 0.1 and electrons > 0
@@ -417,7 +424,7 @@ func _physics_process(delta: float) -> void:
 	$info.visible = $model/select.visible
 	$info.rotation = -rotation
 	
-	if halflife == INF or decay == INF: $info/halflife.text = "stable"
+	if halflife == INF or decay == INF: info_halflife.text = "stable"
 	else: 
 		var unit = ""
 		if decay > 86400*365.25: unit = str(snapped(decay/365.25/86400,0.1)) + "y"
@@ -429,7 +436,7 @@ func _physics_process(delta: float) -> void:
 		elif decay > pow(10,-6): unit = str(floor(decay*pow(10,6))) + "μs"
 		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))) + "ns"
 		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))) + "ps"
-		$info/halflife.text = "decays in " + unit
+		info_halflife.text = "decays in " + unit
 	
 	#gravity
 	if electrons > 0: 
@@ -1270,20 +1277,20 @@ func update():
 		$model/body.play("isotopes")
 		if [protons,mass] == [1,2]:
 			if antimuons == 0:
-				$info/name.text = "Deuterium"
-				$info/symbol.text = "D"
+				info_name.text = "Deuterium"
+				info_symbol.text = "D"
 			else:
-				$info/name.text = "Mu-Deuterium"
-				$info/symbol.text = "μD"
+				info_name.text = "Mu-Deuterium"
+				info_symbol.text = "μD"
 			$model/body.frame = 1
 		elif [protons,mass] == [1,3]:
 			halflife = 86400*365.25*12.32
 			if antimuons == 0:
-				$info/name.text = "Tritium"
-				$info/symbol.text = "T"
+				info_name.text = "Tritium"
+				info_symbol.text = "T"
 			else:
-				$info/name.text = "Mu-Tritium"
-				$info/symbol.text = "μT"
+				info_name.text = "Mu-Tritium"
+				info_symbol.text = "μT"
 			$model/body.frame = 2
 			eye1 = 1
 			eye2 = 1
@@ -1317,8 +1324,8 @@ func update():
 			$model/body.frame = 61
 		elif [protons,mass] == [6,14]:
 			halflife = 86400*365.25*5700
-			if antimuons == 0: $info/name.text = "Radiocarbon"
-			else: $info/name.text = "Mu-Radiocarbon"
+			if antimuons == 0: info_name.text = "Radiocarbon"
+			else: info_name.text = "Mu-Radiocarbon"
 			$model/body.frame = 9
 			$model/face/eye1.play("isotopes")
 			$model/face/eye2.play("isotopes")
@@ -2143,21 +2150,21 @@ func update_info() -> void:
 		
 		element_name += "ium"
 		
-		$info/name.text = antimuons_strings[0] + element_name
-		$info/symbol.text = antimuons_strings[1] + element_symbol
+		info_name.text = antimuons_strings[0] + element_name
+		info_symbol.text = antimuons_strings[1] + element_symbol
 	elif protons > 0:
-		$info/name.text = antimuons_strings[0] + elements[protons]
-		$info/symbol.text = antimuons_strings[1] + symbols[protons]
+		info_name.text = antimuons_strings[0] + elements[protons]
+		info_symbol.text = antimuons_strings[1] + symbols[protons]
 	else:
-		$info/name.text = elements[protons]
-		$info/symbol.text = symbols[protons]
+		info_name.text = elements[protons]
+		info_symbol.text = symbols[protons]
 	
-	$info/num.text = str(protons)
-	$info/mass.text = str(int(mass))
+	info_num.text = str(protons)
+	info_mass.text = str(int(mass))
 	
-	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: $info/name.text = "Antimuon"
-	if protons == 1 and neutrons == 0 and electrons == 0: $info/name.text = "Proton"
-	if protons == 2 and neutrons == 2 and electrons == 0: $info/name.text = "Alpha particle"
+	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: info_name.text = "Antimuon"
+	if protons == 1 and neutrons == 0 and electrons == 0: info_name.text = "Proton"
+	if protons == 2 and neutrons == 2 and electrons == 0: info_name.text = "Alpha particle"
 
 func _on_body_entered(body):
 	if body == null:
