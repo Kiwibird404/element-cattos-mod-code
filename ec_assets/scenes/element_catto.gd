@@ -2049,6 +2049,13 @@ func spawn_catto(p,n,e,mu):
 
 ## Updates the info labels
 func update_info() -> void:
+	# HACK: This exists because when spawn_catto is called in inventory,
+	# it modifies protons, which triggers this despite not being ready yet
+	# Further refactoring needed to remove this, but until then this acts
+	# as a guarantee it will not error/cause an error
+	if not is_node_ready():
+		await ready
+	
 	var antimuons_strings: Array[String]
 	
 	if antimuons != 0:
