@@ -1943,96 +1943,7 @@ func update():
 	@warning_ignore("integer_division")
 	$rift.modulate.a = (protons-120)/1000
 	
-	# Designer credits --- isotopes !! Don't use an array if theres only one isotope credited
-	if [protons,mass] in [[1,4],[1,6],[1,7]]:
-		credit = "CiaaiK"
-	elif [protons,mass] in [[1,5],[3,6],[7,13],[8,15],[13,26]]:
-		credit = "gammaray-burst"
-	elif [protons,mass] == [20,47]:
-		credit = "starri-cosmikat"
-	elif [protons,mass] in [[20,48],[60,163],[87,212],[95,243]]:
-		credit = "theticktock_ticky"
-	elif [protons,mass] in [[20,52],[36,81],[39,90],[53,135],[54,135],[54,136],[54,140],[55,137],[76,185],[90,230],[92,236],[96,242],[117,295]]:
-		credit = "Inky"
-	elif [protons,mass] in [[22,44],[26,60],[27,60],[33,71],[33,72],[33,73],[33,74],[33,76],[33,77],[42,92],[42,93],[42,94],[42,95],[42,96],[42,97],[42,99],[42,100],[76,186],[77,192],[78,190],[79,195],[79,196],[79,198],[79,199],[99,251]]:
-		credit = "SciphonPylon"
-	elif [protons,mass] in [[26,54],[26,58],[26,59]]:
-		credit = "thatmarkerdude"
-	elif [protons,mass] in [[26,57],[81,201],[81,203],[76,190]]:
-		credit = "ir1sh"
-	elif [protons,mass] == [37,87]:
-		credit = "T.S.Smith"
-	elif [protons,mass] == [49,114]:
-		credit = "ingrid-pulchrea"
-	elif [protons,mass] == [56,154]:
-		credit = "Nostuyx"
-	elif [protons,mass] in [[60,144],[60,146],[60,148],[60,150],[118,298],[118,299]]:
-		credit = "Mr.Media2K"
-	elif [protons,mass] == [63, 158]:
-		credit = "capitanerge"
-	elif [protons,mass] in [[76,188],[118,300]]:
-		credit = "Senchium"
-	elif [protons,mass] in [[76,187],[76,184]]:
-		credit = "Oxygendox"
-	elif [protons,mass] == [76,189]:
-		credit = "bhapydageek"
-	elif [protons,mass] in [[76,188],[76,194]]:
-		credit = "Amy Isolea"
-	elif [protons,mass] == [85,210]:
-		credit = "Shard"
-	elif [protons,mass] in [[87,221],[94,243],[112,277],[112,285],[112,288]]:
-		credit = "twitcheeer"
-	elif [protons,mass] in [95,228]:
-		credit = "The__Professional"
-	elif [protons,mass] in [96,248]:
-		credit = "alvy-ingenerum, haniszar36"
-	elif [protons,mass] in [117,292]:
-		credit = "Ruins"
-	elif [protons, mass] == [109, 270]:
-		credit = "flamebit, Oxygendox"
-	elif [protons, mass] in [107, 266]:
-		credit = "flamebit"
-	# Designer credits --- main
-	elif protons == 18: credit = "Oberorka & baltdev"
-	elif protons in [21,27]: credit = "mobropro"
-	elif protons == 24: credit = "Oberorka, carrera075 & sonnettheseacoat"
-	elif protons == 25: credit = "anonymous"
-	elif protons == 32: credit = "radonine"
-	elif protons in [34,91,100]: credit = "sonnettheseacoat"
-	elif protons == 38: credit = "baltdev"
-	elif protons == 39: credit = "Oberorka & abugidaithink"
-	elif protons in [40,48,59,69,96,102,103]: credit = "Shard"
-	elif protons == 42: credit = "ir1sh, SciphonPylon & Oberorka"
-	elif protons == 45: credit = "Oberorka & SED4906"
-	elif protons == 46: credit = "chessbird"
-	elif protons == 51: credit = "sylsoddsandends"
-	elif protons in [54,86,94]: credit = "Oberorka & SciphonPylon"
-	elif protons in [57,66]: credit = "clover-the-servine, SciphonPylon & Oberorka"
-	elif protons == 61: credit = "nonbinarymissingno & wk"
-	elif protons == 63: credit = "ir1sh, Velcrow101, SciphonPylon & Oberorka"
-	elif protons == 67: credit = "leaf404"
-	elif protons == 72: credit = "Shard & ir1sh"
-	elif protons == 73: credit = "derpy-jacob-903"
-	elif protons == 76: credit = "Lotus"
-	elif protons == 81: credit = "Velcrow101, chessbird & Oberorka"
-	elif protons == 83: credit = "Oberorka & jojostardustcrusaders"
-	elif protons == 85: credit = "Oberorka & Shard"
-	elif protons == 87: credit = "Oberorka & voodoo-economics"
-	elif protons == 89: credit = "clover-the-servine & ir1sh"
-	elif protons == 98: credit = "whail, ir1sh, thatmarkerdude, autism-detector, haniszar36 & lythic-felinementals"
-	elif protons == 101: credit = "03113"
-	elif protons == 104: credit = "Shard, vitasnova & Oberorka"
-	elif protons == 105: credit = "Cheez & ir1sh"
-	elif protons == 106: credit = "cosmosnaught"
-	elif protons == 107: credit = "hyperoperationfractallisation & Oberorka"
-	elif protons == 108: credit = "Lotus, cosmosnaught & Oberorka"
-	elif protons == 109: credit = "Shard, voodoo-economics, haniszar36 & ir1sh"
-	elif protons == 110: credit = "SciphonPylon"
-	elif protons == 114: credit = "starri-cosmikat & SciphonPylon"
-	elif protons == 115: credit = "The Wizard Slime, schoolshootingbyclover & Jupiter Stupider"
-	elif protons == 116: credit = "SciphonPylon, breadcharger61 & Oberorka"
-	elif protons == 118: credit = "bigpinkanimal & Oberorka"
-	else: credit = "Oberorka"
+	credit = get_designer_credit(protons, mass)
 	
 	$credit.visible = electrons > 0
 	if protons > 118: note = "In real life, this element has yet to be discovered.\nIt has a systematic name that quite literally means ''" + str(protons) + "-ium''."
@@ -2179,6 +2090,147 @@ func update_info() -> void:
 	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: info_name.text = "Antimuon"
 	if protons == 1 and neutrons == 0 and electrons == 0: info_name.text = "Proton"
 	if protons == 2 and neutrons == 2 and electrons == 0: info_name.text = "Alpha particle"
+
+## Returns the credited name of the designer
+func get_designer_credit(input_protons: int, input_mass: int) -> String:
+	# Isotopes. If no match occurs, moves on to Main designs
+	match [input_protons, input_mass]:
+		[1, 4], [1, 6], [1, 7]:
+			return "CiaaiK"
+		[1, 5], [3, 6], [7, 13], [8, 15], [13, 26]:
+			return "gammaray-burst"
+		[20, 47]:
+			return "starri-cosmikat"
+		[20, 48], [60, 163], [87, 212], [95, 243]:
+			return "theticktock_ticky"
+		[20, 52], [36, 81], [39, 90], [53, 135], [54, 135], [54, 136], [54, 140], \
+		[55, 137], [76, 185], [90, 230], [92, 236], [96, 242], [117,295]:
+			return "Inky"
+		[22, 44], [26, 60], [27, 60], [33, 71], [33, 72], [33, 73], [33, 74], \
+		[33, 76], [33, 77], [42, 92], [42, 93], [42, 94], [42, 95], [42, 96], \
+		[42, 97], [42, 99], [42, 100], [76, 186], [77, 192], [78, 190], [79, 195], \
+		[79, 196], [79, 198], [79, 199], [99,251]:
+			return "SciphonPylon"
+		[26, 54], [26, 58], [26, 59]:
+			return "thatmarkerdude"
+		[26, 57], [81, 201], [81, 203], [76,190]:
+			return "ir1sh"
+		[37, 87]:
+			return "T.S.Smith"
+		[49, 114]:
+			return "ingrid-pulchrea"
+		[56, 154]:
+			return "Nostuyx"
+		[60, 144], [60, 146], [60, 148], [60, 150], [118, 298], [118, 299]:
+			return "Mr.Media2K"
+		[63, 158]:
+			return "capitanerge"
+		[76, 188], [118, 300]:
+			return "Senchium"
+		[76, 187], [76, 184]:
+			return "Oxygendox"
+		[76, 189]:
+			return "bhapydageek"
+		[76, 188], [76, 194]:
+			return "Amy Isolea"
+		[85, 210]:
+			return "Shard"
+		[87, 221], [94, 243], [112, 277], [112, 285], [112, 288]:
+			return "twitcheeer"
+		[95, 228]:
+			return "The__Professional"
+		[96, 248]:
+			return "alvy-ingenerum, haniszar36"
+		[117, 292]:
+			return "Ruins"
+		[109, 270]:
+			return "flamebit, Oxygendox"
+		[107, 266]:
+			return "flamebit"
+	
+	# Main
+	match input_protons:
+		18:
+			return "Oberorka & baltdev"
+		21, 27:
+			return "mobropro"
+		24:
+			return "Oberorka, carrera075 & sonnettheseacoat"
+		25:
+			return "anonymous"
+		32:
+			return "radonine"
+		34, 91, 100:
+			return "sonnettheseacoat"
+		38:
+			return "baltdev"
+		39:
+			return "Oberorka & abugidaithink"
+		40, 48, 59, 69, 96, 102, 103:
+			return "Shard"
+		42:
+			return "ir1sh, SciphonPylon & Oberorka"
+		45:
+			return "Oberorka & SED4906"
+		46:
+			return "chessbird"
+		51:
+			return "sylsoddsandends"
+		54, 86, 94:
+			return "Oberorka & SciphonPylon"
+		57, 66:
+			return "clover-the-servine, SciphonPylon & Oberorka"
+		61:
+			return "nonbinarymissingno & wk"
+		63:
+			return "ir1sh, Velcrow101, SciphonPylon & Oberorka"
+		67:
+			return "leaf404"
+		72:
+			return "Shard & ir1sh"
+		73:
+			return "derpy-jacob-903"
+		76:
+			return "Lotus"
+		81:
+			return "Velcrow101, chessbird & Oberorka"
+		83:
+			return "Oberorka & jojostardustcrusaders"
+		85:
+			return "Oberorka & Shard"
+		87:
+			return "Oberorka & voodoo-economics"
+		89:
+			return "clover-the-servine & ir1sh"
+		98:
+			return "whail, ir1sh, thatmarkerdude, autism-detector, haniszar36 & lythic-felinementals"
+		101:
+			return "03113"
+		104:
+			return "Shard, vitasnova & Oberorka"
+		105:
+			return "Cheez & ir1sh"
+		106:
+			return "cosmosnaught"
+		107:
+			return "hyperoperationfractallisation & Oberorka"
+		108:
+			return "Lotus, cosmosnaught & Oberorka"
+		109:
+			return "Shard, voodoo-economics, haniszar36 & ir1sh"
+		110:
+			return "SciphonPylon"
+		114:
+			return "starri-cosmikat & SciphonPylon"
+		115:
+			return "The Wizard Slime, schoolshootingbyclover & Jupiter Stupider"
+		116:
+			return "SciphonPylon, breadcharger61 & Oberorka"
+		118:
+			return "bigpinkanimal & Oberorka"
+	
+	# No matches, default to Oberorka
+	return "Oberorka"
 
 func _on_body_entered(body):
 	if body == null:
