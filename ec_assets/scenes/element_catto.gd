@@ -155,7 +155,10 @@ var affinity: float = 73.0
 var affinities: Dictionary[int, float] = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
 
 func _ready() -> void:
-	#glob.cattos += 1
+	
+	if !OS.is_debug_build():
+		$verbose.hide()
+	
 	movetimer = randf_range(0,10)
 	if protons < 119 and player_spawned == true: neutrons = main_isotopes[protons]-protons
 	if protons == 0: antimuons = 1
@@ -177,22 +180,12 @@ func _ready() -> void:
 		87: pet_thresh = 5
 
 func _process(delta: float) -> void:
-	#if glob.cattos <= -1:
-	#	glob.cattos = 0
-	#if glob.particles <= -1:
-	#	glob.particles = 0
-	
 	info_electrons.text = str(int(electrons)) + "e"
 	info_type.text = group + " (" + MatterStateNames.get(state) + ")"
 	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
 	info_halflife.visible = glob.weakforce
 	
-	# lag prevention
-	#if protons < 0 or delta > 0.5:
-	#	print("  " + info_name.text)
-	#	glob.cattos -= 1
-	#	queue_free()
 	$gas.visible = delta < 0.1 and electrons > 0
 	$drip.visible = delta < 0.1 and electrons > 0
 	
@@ -239,6 +232,28 @@ func _process(delta: float) -> void:
 		queue_free()
 	
 	#print($model/tail.frame)
+	
+	# Print Verbose Information if verbose node is shown
+	if $verbose.visible:
+		$verbose/info/name.text = str(name) # Node Name
+		$verbose/info/position.text = str(position) # Node Position (x, y)
+		$verbose/info/vel.text = str(velocity) # Node Velocity (x, y)
+		$verbose/info/halflife.text = str(decay) # Raw Half Life Float
+		$verbose/info/movetimer.text = str(movetimer).pad_decimals(2) # Catto AI Move Timer Float
+		$verbose/info/looktimer.text = str(looktimer).pad_decimals(2) # Catto AI Look Timer Float
+		$verbose/info/interest.text = str(interest) # What is it interested from?
+		$verbose/info/disinterest.text = str(disinterest) # What does it not like?
+		$verbose/info/attract.text = str(attractor) # Who is attracting or repelling?
+		$verbose/info/magnetism.text = str(attr_force) # How strong is the attraction or repelling force?
+		
+		$verbose/sprite/body.text = str($model/body.animation) + ":" + str($model/body.frame) + "," + str($nucleus/body.animation) + ":" + str($nucleus/body.frame)
+		$verbose/sprite/eyes.text = str($model/face/eye1.animation) + ":" + str(eye1) + "-" + str(eye2) + "-" + str($model/face/eye3.frame) + "-" + str($model/face/eye4.frame)
+		$verbose/sprite/mouth.text = str($model/face/mouth.animation) + ":" + str(mouth)
+		$verbose/sprite/hair.text = str($model/hair.visible) + "," + str($model/hair.animation) + ":" + str($model/hair.frame)
+		$verbose/sprite/glasses.text = str($model/face/glasses.visible) + "," + str($model/face/glasses.animation) + ":" + str($model/face/glasses.frame)
+		$verbose/sprite/mt_glasses.text = str($model/face/mt_glasses.visible) + "," + str($model/face/mt_glasses.animation) + ":" + str($model/face/mt_glasses.frame)
+		$verbose/sprite/tail.text = str($model/tail.visible) + "," + str($model/tail.animation) + ":" + str($model/tail.frame)
+		$verbose/sprite/spot.text = str($model/face/spot.visible) + "," + str($model/face/spot.animation) + ":" + str($model/face/spot.frame)
 
 func spawn_ruth_hat() -> void:
 	var hat:CharacterBody2D = load("res://ec_assets/objects/ruth_hat.tscn").instantiate()
@@ -265,10 +280,6 @@ func _physics_process(delta: float) -> void:
 			$radiation.modulate.h += delta * 0.25
 		elif date == [3,31]:
 			$radiation.modulate = trans_gradient.texture.get_image().get_pixel(1, abs(sin(trans_gradient.rotation)) * 110.0)
-	
-	# out of bounds
-	#if abs(position.x) > 2500: position.x = 2500*sign(position.x)
-	#if position.y < -2048: position.y = -2048
 	
 	# states of matter
 	if glob.temperature > boiltemp: 
@@ -420,11 +431,11 @@ func _physics_process(delta: float) -> void:
 		elif decay > 86400: unit = str(snapped(decay/86400.0,0.1)) + "d"
 		elif decay > 3600: unit = str(snapped(decay/3600.0,0.1)) + "h"
 		elif decay > 60: unit = str(snapped(decay/60.0,0.1)) + "min"
-		elif decay > 1: unit = str(snapped(decay,0.1)) + "s"
-		elif decay > 0.001: unit = str(floor(decay*1000)) + "ms"
+		elif decay > 1: unit = str(snapped(decay,0.01)) + "s"
+		elif decay > 0.001: unit = str(floor(decay*1000)).pad_decimals(0) + "ms"
 		elif decay > pow(10,-6): unit = str(floor(decay*pow(10,6))) + "μs"
-		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))) + "ns"
-		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))) + "ps"
+		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))).pad_decimals(0) + "ns"
+		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))).pad_decimals(0) + "ps"
 		info_halflife.text = "decays in " + unit
 	
 	# gravity
@@ -655,8 +666,10 @@ func _physics_process(delta: float) -> void:
 		velocity.y -= sin((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
 	
 	# tail direction
-	if dragged == false: $model/tail.offset.x = -32 * sign(velocity.x+10)
-	else: $model/tail.offset.x = -32
+	if dragged == false:
+		$model/tail.offset.x = -32 * sign(velocity.x+10)
+	else:
+		$model/tail.offset.x = -32
 	$model/tail.flip_h = $model/tail.offset.x > 0
 	
 	# squishy fluid

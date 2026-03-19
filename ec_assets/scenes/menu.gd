@@ -1,34 +1,11 @@
 extends Node2D
 
-var facts = [ # Formatting yay :3
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	"",
-	""
-	]
-
 var base_vol = 0
 var volume_db = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	debug.caminfo = ""
 	base_vol = volume_db
 	$music.volume_db = base_vol - (1-glob.music_volume)**4 * 80
 	var bob = randi_range(0,1)
@@ -60,6 +37,8 @@ func _ready():
 		$particles.hide()
 		
 	$logo/version.text = str(ProjectSettings.get_setting("application/config/version"))
+	if OS.is_debug_build():
+		$logo/version.text += "\n(DEBUG Build)"
 	sync_options()
 	
 	$main/fact.text = tr("FACTS_TITLE") + tr("FACT_"+str(randi_range(1,22)))

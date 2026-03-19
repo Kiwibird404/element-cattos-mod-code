@@ -132,5 +132,5 @@ func _input(event: InputEvent) -> void:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if is_window else DisplayServer.WINDOW_MODE_WINDOWED)
 
 func _process(_delta):
-	if !OS.has_feature("movie"):
+	if !OS.has_feature("movie") and !OS.is_debug_build():
 		get_window().title = "Element Cattos (" + str(Engine.get_frames_per_second()).pad_decimals(0) + " FPS)"
