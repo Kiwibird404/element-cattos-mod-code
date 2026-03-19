@@ -284,8 +284,6 @@ func _physics_process(delta: float) -> void:
 	$model/face/pupils/pupil1.position.y = $model/face/eye1.position.y+4
 	
 	# element properties
-	atoms = 1 if group == "noble gas" else 2
-	
 	if protons < 121:
 		if state == MatterState.GAS: #gases follow the ideal gas law
 			if protons == 0:
@@ -1153,6 +1151,9 @@ func update() -> void:
 	elif protons < 95: group = "transition metal"
 	else: group = "synthetic element"
 	if antimuons > 0: group = "exotic element"
+	
+	# atoms
+	atoms = 1 if group == "noble gas" else 2
 	
 	# radioactivity
 	if protons <= 118 and mass == main_isotopes[protons]:
