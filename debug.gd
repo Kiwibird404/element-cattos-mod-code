@@ -1,11 +1,17 @@
 extends CanvasLayer
 
+var caminfo = ""
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	if !OS.is_debug_build():
+		queue_free()
+	$gui/fps/static.text = str(OS.get_name())
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	$gui/fps.text = str(Engine.get_frames_per_second()).pad_decimals(0) + " FPS " + str(Engine.get_frames_drawn()).pad_decimals(0)
+func _process(_delta: float) -> void:
+	$gui/fps.text = "Locale: " + str(TranslationServer.get_locale()) + " || FPS: " + str(Engine.get_frames_per_second()).pad_decimals(0) + " || Frames Processed: "\
+	+ str(Engine.get_frames_drawn()).pad_decimals(0)
+	
+	$gui_main/main.text = str(caminfo)

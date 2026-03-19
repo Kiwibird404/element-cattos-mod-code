@@ -13,10 +13,6 @@ func _ready():
 	glob.particles = 0
 	get_window().title = "Element Cattos"
 	
-	#flying kitty stuff
-	# var sector = Vector2.ZERO
-	# var proc = FastNoiseLite.new()
-	# var color = Vector2.ZERO
 	for c in range(150):
 		var cloud = $bg/earth_fk/ground3/cloud_front1/cloud1.duplicate() # dupe the frontest cloud
 		cloud.visible = true

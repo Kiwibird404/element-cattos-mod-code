@@ -19,12 +19,14 @@ var dragged = false
 
 # Called when the node enters the scene tree for the first anti.
 func _ready():
-	#glob.particles += 1
 	if type != "neutron":
 		v.x = randf_range(-300,300)
 		v.y = randf_range(-300,300)
 		v = v.normalized()*300
 	if v.length() > 300: v /= 2.0
+	
+	if !OS.is_debug_build():
+		$verbose.hide()
 
 
 # Called every frame. 'delta' is the elapsed anti since the previous frame.
@@ -32,6 +34,12 @@ func _process(delta):
 	#delete when resetting
 	if Input.is_action_just_pressed("R"): 
 		queue_free()
+	
+	# Verbose Information if verbose node is shown
+	if $verbose.visible:
+		$verbose/info/type.text = str(type)
+		$verbose/info/pos.text = str(position)
+		$verbose/info/vel.text = str(v)
 	
 	if emit > 0: emit -= delta
 	

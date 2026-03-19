@@ -170,6 +170,37 @@ text = "fermion +"
 horizontal_alignment = 1
 vertical_alignment = 2
 
+[node name="verbose" type="Node2D" parent="." unique_id=2061749344]
+
+[node name="info" type="VBoxContainer" parent="verbose" unique_id=722593260]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 24.0
+offset_right = 20.0
+offset_bottom = 64.0
+grow_horizontal = 2
+
+[node name="type" type="Label" parent="verbose/info" unique_id=1705045383]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "type"
+horizontal_alignment = 1
+
+[node name="pos" type="Label" parent="verbose/info" unique_id=1101809660]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "pos"
+horizontal_alignment = 1
+
+[node name="vel" type="Label" parent="verbose/info" unique_id=1178654581]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "vel"
+horizontal_alignment = 1
+
 [node name="desc" type="Label" parent="." unique_id=1750954223]
 process_mode = 3
 offset_left = -24.0

@@ -16,7 +16,7 @@ warnings/check_invalid_track_paths=false
 
 config/name="Element Cattos"
 config/description="Monatomic kitty sandbox!"
-config/version="0.14.1"
+config/version="Alpha 0.14.1"
 run/main_scene="res://ec_assets/scenes/menu.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 run/low_processor_mode=true
@@ -35,6 +35,7 @@ general/2d_panning_strength=1.0
 [autoload]
 
 glob="*res://glob.gd"
+debug="*uid://c87700utuotmf"
 
 [display]
 

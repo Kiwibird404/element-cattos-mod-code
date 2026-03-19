@@ -15,98 +15,158 @@ extends CharacterBody2D
 
 class_name element_catto
 
-var player_spawned = false
+enum MatterState {
+	SOLID,
+	LIQUID,
+	GAS,
+}
 
-var elements = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
-var symbols = ["Mu","H","He","Li","Be","B","C","N","O","F","Ne","Na","Mg","Al","Si","P","S","Cl","Ar","K","Ca","Sc","Ti","V","Cr","Mn","Fe","Co","Ni","Cu","Zn","Ga","Ge","As","Se","Br","Kr","Rb","Sr","Y","Zr","Nb","Mo","Tc","Ru","Rh","Pd","Ag","Cd","In","Sn","Sb","Te","I","Xe","Cs","Ba","La","Ce","Pr","Nd","Pm","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu","Hf","Ta","W","Re","Os","Ir","Pt","Au","Hg","Tl","Pb","Bi","Po","At","Rn","Fr","Ra","Ac","Th","Pa","U","Np","Pu","Am","Cm","Bk","Cf","Es","Fm","Md","No","Lr","Rf","Db","Sg","Bh","Hs","Mt","Ds","Rg","Cn","Nh","Fl","Mc","Lv","Ts","Og","Uue","Ubn"]
-var mt = [10,14,-5,454,1560,2349,3915,63.2,54.4,53.5,24.6,371,923,933.5,1687,317,388,172,83.8,337,1115,1814,1941,2183,2180,1519,1811,1768,1728,1358,693,303,1211,887,494,265.8,116,312.5,1050,1799,2125,2750,2896,2430,2607,2237,1828,1235,594,430,505,904,723,387,161.5,301.7,1000,1193,1068,1204,1295,1315,1345,1099,1585,1629,1680,1734,1802,1818,1097,1925,2506,3290,3695,3459,3306,2719,2041,1337,234.3,577,601,545,527,500,202,300,973,1500,2023,1841,1405,912,912.5,1449,1613,1259,1173,1133,1800,1100,1100,1900,2400,2000,2000,2000,2000,2000,2000,2000,283,700,284,670,700,700,325,288,953]
-var bt = [20,20.2,4.2,1617,2742,4200,3915,77.4,90.2,85,27.1,1156,1363,2743,3538,554,718,239,87.3,1031,1757,3109,3560,3680,2944,2334,3134,3200,3003,2835,1180,2676,3106,887,958,332,120,961,1650,3203,4650,5017,4912,4538,4423,3968,3236,2435,1040,2345,2875,1908,1261,457.5,165,944,2118,3737,3716,3403,3347,3273,2173,1802,3546,3396,2840,2873,3141,2223,1469,3675,4876,5731,6203,5903,5281,4403,4098,3243,630,1746,2022,1837,1235,1000,211.5,950,2010,3500,5061,4300,4404,4447,3505,2880,3383,2900,1743,1269,2000,2000,2000,3000,5800,5000,5000,5000,5000,5000,5000,5000,340,1430,350,1400,1100,883,450,903,1973]
-var densities = [0.1,0.09,0.18,530,1845,2300,2000,1.25,1.43,1.7,0.9,970,1737,2700,2330,1823,2070,3.2,1.78,860,1526,2990,4502,6100,7192,7476,7874,8834,8907,8935,7140,5907,5327,5782,4810,3103,3.75,1534,2582,4470,6505,8582,10223,11400,12364,12423,12007,10503,8650,7290,7000,6694,6237,4944,5.9,1886,3594,6145,6700,6773,7007,7200,7518,5246,7899,8229,8550,8795,9065,9320,6967,9840,13281,16678,19254,21010,22587,22562,21452,19283,13546,11873,11348,9807,9200,8930,9.73,2460,5500,10000,11725,15430,19050,20480,19850,12000,13510,13250,15100,8840,9700,10300,9900,14400,17000,21600,23500,26500,28000,27500,26500,23000,14000,16000,11400,13500,12900,7200,7200,3000,7000]
-var main_isotopes = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28,31,32,35,40,39,40,45,48,51,52,55,56,59,58,63,64,69,74,75,80,79,84,85,88,89,90,93,98,99,102,103,106,107,114,115,120,121,130,127,132,133,138,139,140,141,142,147,152,153,158,159,164,165,166,169,174,175,180,181,184,187,192,193,195,197,202,205,208,209,210,219,222,223,226,227,232,231,238,237,244,241,247,247,251,252,257,258,259,266,267,268,269,270,271,278,281,282,285,286,289,290,293,294,294,295,295]
-var type = "nonmetal"
-var group = "hydrogen"
-var atoms = 2
-var protons = 1
-var electrons = 1
-var neutrons = 0
-var antimuons = 0
-var charge = 0
-var mass = 1
-var density = 0.09
-var boiltemp = 20.2
-var melttemp = 14.0
-var halflife = INF
-var gender = 0
-var credit = ""
-var note = ""
+enum ElementType {
+	NONMETAL,
+	METALLOID,
+	METAL,
+}
 
-var max_electrons = 2
+const MatterStateNames: Dictionary[MatterState, String] = {
+	MatterState.SOLID: "solid",
+	MatterState.LIQUID: "liquid",
+	MatterState.GAS: "gas",
+}
 
-var state = "gas"
-var valence = 1
-var cloud = false
+const ElementTypeNames: Dictionary[ElementType, String] = {
+	ElementType.NONMETAL: "nonmetal",
+	ElementType.METALLOID: "metalloid",
+	ElementType.METAL: "metal",
+}
 
-var eye1 = 0
-var eye2 = 0
-var mouth = 0
-var spot = 0
-var pupil1 = 0
-var pupil2 = 0
-var glasses = 0
+const elements: PackedStringArray = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
+const symbols: PackedStringArray = ["Mu","H","He","Li","Be","B","C","N","O","F","Ne","Na","Mg","Al","Si","P","S","Cl","Ar","K","Ca","Sc","Ti","V","Cr","Mn","Fe","Co","Ni","Cu","Zn","Ga","Ge","As","Se","Br","Kr","Rb","Sr","Y","Zr","Nb","Mo","Tc","Ru","Rh","Pd","Ag","Cd","In","Sn","Sb","Te","I","Xe","Cs","Ba","La","Ce","Pr","Nd","Pm","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu","Hf","Ta","W","Re","Os","Ir","Pt","Au","Hg","Tl","Pb","Bi","Po","At","Rn","Fr","Ra","Ac","Th","Pa","U","Np","Pu","Am","Cm","Bk","Cf","Es","Fm","Md","No","Lr","Rf","Db","Sg","Bh","Hs","Mt","Ds","Rg","Cn","Nh","Fl","Mc","Lv","Ts","Og","Uue","Ubn"]
+const mt: PackedFloat64Array = [10,14,-5,454,1560,2349,3915,63.2,54.4,53.5,24.6,371,923,933.5,1687,317,388,172,83.8,337,1115,1814,1941,2183,2180,1519,1811,1768,1728,1358,693,303,1211,887,494,265.8,116,312.5,1050,1799,2125,2750,2896,2430,2607,2237,1828,1235,594,430,505,904,723,387,161.5,301.7,1000,1193,1068,1204,1295,1315,1345,1099,1585,1629,1680,1734,1802,1818,1097,1925,2506,3290,3695,3459,3306,2719,2041,1337,234.3,577,601,545,527,500,202,300,973,1500,2023,1841,1405,912,912.5,1449,1613,1259,1173,1133,1800,1100,1100,1900,2400,2000,2000,2000,2000,2000,2000,2000,283,700,284,670,700,700,325,288,953]
+const bt: PackedFloat64Array = [20,20.2,4.2,1617,2742,4200,3915,77.4,90.2,85,27.1,1156,1363,2743,3538,554,718,239,87.3,1031,1757,3109,3560,3680,2944,2334,3134,3200,3003,2835,1180,2676,3106,887,958,332,120,961,1650,3203,4650,5017,4912,4538,4423,3968,3236,2435,1040,2345,2875,1908,1261,457.5,165,944,2118,3737,3716,3403,3347,3273,2173,1802,3546,3396,2840,2873,3141,2223,1469,3675,4876,5731,6203,5903,5281,4403,4098,3243,630,1746,2022,1837,1235,1000,211.5,950,2010,3500,5061,4300,4404,4447,3505,2880,3383,2900,1743,1269,2000,2000,2000,3000,5800,5000,5000,5000,5000,5000,5000,5000,340,1430,350,1400,1100,883,450,903,1973]
+const densities: PackedFloat64Array = [0.1,0.09,0.18,530,1845,2300,2000,1.25,1.43,1.7,0.9,970,1737,2700,2330,1823,2070,3.2,1.78,860,1526,2990,4502,6100,7192,7476,7874,8834,8907,8935,7140,5907,5327,5782,4810,3103,3.75,1534,2582,4470,6505,8582,10223,11400,12364,12423,12007,10503,8650,7290,7000,6694,6237,4944,5.9,1886,3594,6145,6700,6773,7007,7200,7518,5246,7899,8229,8550,8795,9065,9320,6967,9840,13281,16678,19254,21010,22587,22562,21452,19283,13546,11873,11348,9807,9200,8930,9.73,2460,5500,10000,11725,15430,19050,20480,19850,12000,13510,13250,15100,8840,9700,10300,9900,14400,17000,21600,23500,26500,28000,27500,26500,23000,14000,16000,11400,13500,12900,7200,7200,3000,7000]
+const main_isotopes: PackedInt64Array = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28,31,32,35,40,39,40,45,48,51,52,55,56,59,58,63,64,69,74,75,80,79,84,85,88,89,90,93,98,99,102,103,106,107,114,115,120,121,130,127,132,133,138,139,140,141,142,147,152,153,158,159,164,165,166,169,174,175,180,181,184,187,192,193,195,197,202,205,208,209,210,219,222,223,226,227,232,231,238,237,244,241,247,247,251,252,257,258,259,266,267,268,269,270,271,278,281,282,285,286,289,290,293,294,294,295,295]
 
-var rad_color = [0.25,0.5,1]
+const NUCLIDE_MAP: Texture2D = preload("uid://e54n4exqj7yr")
+static var NUCLIDE_MAP_IMAGE := NUCLIDE_MAP.get_image()
 
-var onfire = false
+const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 
-var dragged = false
-var noise = 0
-var noisetimer = 0.0
+@onready var info_name: Label = %InfoName
+@onready var info_type: Label = %InfoType
+@onready var info_density: Label = %InfoDensity
+@onready var info_symbol: Label = %InfoSymbol
+@onready var info_num: Label = %InfoNum
+@onready var info_mass: Label = %InfoMass
+@onready var info_electrons: Label = %InfoElectrons
+@onready var info_halflife: Label = %InfoHalflife
 
-var look_x = 0.0
-var look_y = 0.0
-var looktimer = 5.0
-var movetimer = 10.0
-var nearby = null
-var interest = null
-var disinterest = null
-var attractor = null
-var attr_force = 1.0
+@onready var trans_gradient: Sprite2D = %TransGradient
 
-var expression = "normal"
-var knocked_out = 0.0
+var player_spawned := false
 
-var id = randf_range(0,1000)
+var type := ElementType.NONMETAL
+var group := "hydrogen"
+var atoms: int = 2
 
-var decay = INF
-var nuclidemap_value = 0.0
-var decaymap_value = 0.0
+var protons: int = 1:
+	set(value):
+		if value != protons:
+			protons = value
+			set_max_electrons()
+			update_info()
+var electrons: int = 1:
+	set(value):
+		if value != electrons:
+			electrons = value
+			update_info()
+var neutrons: int = 0:
+	set(value):
+		if value != neutrons:
+			neutrons = value
+			update_info()
+var antimuons: int = 0:
+	set(value):
+		if value != antimuons:
+			antimuons = value
+			update_info()
 
-var eu_glassesdown = false
-var ruth_hat_off = false
-var rad_level = 0.1
+var charge: int = 0
+var mass: int = 1
+var density := 0.09
+var boiltemp := 20.2
+var melttemp := 14.0
+var halflife := INF
+var gender: int = 0
+var credit := ""
+var note := ""
 
-var date = [Time.get_datetime_dict_from_system().month,Time.get_datetime_dict_from_system().day]
+var max_electrons: int = 2
 
-var proc = FastNoiseLite.new() #for procedural synthetic elements later down the line
-var petted = false
-var pet_thresh:int = 0
-var pet_num:int = 0
-var affinity:float = 73
-var affinities:Dictionary = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
-func _ready():
-	#glob.cattos += 1
+var state := MatterState.GAS
+var valence: int = 1
+var cloud := false
+
+var eye1: int = 0
+var eye2: int = 0
+var mouth: int = 0
+var spot: int = 0
+var pupil1: int = 0
+var pupil2: int = 0
+var glasses: int = 0
+
+var rad_color := Color(0.25, 0.5, 1.0)
+
+var onfire := false
+
+var dragged := false
+var noise := 0
+var noisetimer := 0.0
+
+var look_x := 0.0
+var look_y := 0.0
+var looktimer := 5.0
+var movetimer := 10.0
+var nearby
+var interest
+var disinterest
+var attractor
+var attr_force := 1.0
+
+var expression := "normal"
+var knocked_out := 0.0
+
+var id := randf_range(0,1000)
+
+var decay := INF
+var nuclidemap_value := 0.0
+var decaymap_value := 0.0
+
+var eu_glassesdown := false
+var ruth_hat_off := false
+var rad_level := 0.1
+
+var date = [Time.get_datetime_dict_from_system().month, Time.get_datetime_dict_from_system().day]
+
+var proc := FastNoiseLite.new() # for procedural synthetic elements later down the line
+var petted := false
+var pet_thresh: int = 0
+var pet_num: int = 0
+var affinity: float = 73.0
+var affinities: Dictionary[int, float] = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
+
+func _ready() -> void:
+	
+	if !OS.is_debug_build():
+		$verbose.hide()
+	
 	movetimer = randf_range(0,10)
 	if protons < 119 and player_spawned == true: neutrons = main_isotopes[protons]-protons
 	if protons == 0: antimuons = 1
 	flash()
-
-	if affinities.has(protons):
-		affinity = affinities[protons]
-	else:
-		affinity = 0
 	
-	if protons == 110:
-		pass
+	affinity = affinities.get(protons, 0.0)
+	
+	#if protons == 110:
 		#var https:HTTPRequest = HTTPRequest.new()
 		#add_child(https)
 		#https.request("https://wttr.in/Darmstadt?format=%t")
@@ -118,52 +178,23 @@ func _ready():
 		27: pet_thresh = 8
 		37, 55: pet_thresh = protons
 		87: pet_thresh = 5
-		
 
 func _process(delta: float) -> void:
-	#if glob.cattos <= -1:
-	#	glob.cattos = 0
-	#if glob.particles <= -1:
-	#	glob.particles = 0
+	info_electrons.text = str(int(electrons)) + "e"
+	info_type.text = group + " (" + MatterStateNames.get(state) + ")"
+	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
-	$info/electrons.text = str(int(electrons)) + "e"
-	$info/type.text = group + " (" + state + ")"
-	$info/density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
+	info_halflife.visible = glob.weakforce
 	
-	$info/halflife.visible = glob.weakforce
-	
-	#lag prevention
-	#if protons < 0 or delta > 0.5:
-	#	print("  " + $info/name.text)
-	#	glob.cattos -= 1
-	#	queue_free()
 	$gas.visible = delta < 0.1 and electrons > 0
 	$drip.visible = delta < 0.1 and electrons > 0
 	
-	#fire color based on element
-	if protons == 9:
-		$model/fire.color = Color(0.35, 0.41, 0.0, 1.0)
-	elif protons == 17:
-		$model/fire.color = Color(0.198, 0.426, 0.0, 1.0)
-	elif protons == 35:
-		$model/fire.color = Color(1.0, 0.192, 0.0, 1.0)
-	elif protons == 53:
-		$model/fire.color = Color(0.608, 0.102, 0.486, 1.0)
-	elif protons == 85:
-		$model/fire.color = Color(0.361, 0.122, 0.353, 1.0)
-	else:
-		#$model/fire.color = Color(1, 0.37, 0, 1)
-		if protons == 55:
-			$model/fire.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
-		elif protons >= 0:
-			$model/fire.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
-		
 	if glob.cattos > 30 and $model/face/anim.is_playing(): $model/face/anim.stop()
 	elif !$model/face/anim.is_playing(): $model/face/anim.play()
 	
 	$range.monitoring = glob.cattos < 100
 	
-	#extra effects
+	# extra effects
 	$model/face/eye1/sonar.visible = protons == 65
 	$model/effects/orbit.visible = protons in [107,112]
 	$model/effects/rf_electrons.visible = protons == 104
@@ -196,13 +227,35 @@ func _process(delta: float) -> void:
 	if protons == 44:
 		if absf(rotation_degrees) > 90 and !ruth_hat_off and glob.catto_rotat:
 			spawn_ruth_hat()
-	#delete when resetting
+	# delete when resetting
 	if Input.is_action_just_pressed("R"):
 		queue_free()
 	
 	#print($model/tail.frame)
+	
+	# Print Verbose Information if verbose node is shown
+	if $verbose.visible:
+		$verbose/info/name.text = str(name) # Node Name
+		$verbose/info/position.text = str(position) # Node Position (x, y)
+		$verbose/info/vel.text = str(velocity) # Node Velocity (x, y)
+		$verbose/info/halflife.text = str(decay) # Raw Half Life Float
+		$verbose/info/movetimer.text = str(movetimer).pad_decimals(2) # Catto AI Move Timer Float
+		$verbose/info/looktimer.text = str(looktimer).pad_decimals(2) # Catto AI Look Timer Float
+		$verbose/info/interest.text = str(interest) # What is it interested from?
+		$verbose/info/disinterest.text = str(disinterest) # What does it not like?
+		$verbose/info/attract.text = str(attractor) # Who is attracting or repelling?
+		$verbose/info/magnetism.text = str(attr_force) # How strong is the attraction or repelling force?
+		
+		$verbose/sprite/body.text = str($model/body.animation) + ":" + str($model/body.frame) + "," + str($nucleus/body.animation) + ":" + str($nucleus/body.frame)
+		$verbose/sprite/eyes.text = str($model/face/eye1.animation) + ":" + str(eye1) + "-" + str(eye2) + "-" + str($model/face/eye3.frame) + "-" + str($model/face/eye4.frame)
+		$verbose/sprite/mouth.text = str($model/face/mouth.animation) + ":" + str(mouth)
+		$verbose/sprite/hair.text = str($model/hair.visible) + "," + str($model/hair.animation) + ":" + str($model/hair.frame)
+		$verbose/sprite/glasses.text = str($model/face/glasses.visible) + "," + str($model/face/glasses.animation) + ":" + str($model/face/glasses.frame)
+		$verbose/sprite/mt_glasses.text = str($model/face/mt_glasses.visible) + "," + str($model/face/mt_glasses.animation) + ":" + str($model/face/mt_glasses.frame)
+		$verbose/sprite/tail.text = str($model/tail.visible) + "," + str($model/tail.animation) + ":" + str($model/tail.frame)
+		$verbose/sprite/spot.text = str($model/face/spot.visible) + "," + str($model/face/spot.animation) + ":" + str($model/face/spot.frame)
 
-func spawn_ruth_hat():
+func spawn_ruth_hat() -> void:
 	var hat:CharacterBody2D = load("res://ec_assets/objects/ruth_hat.tscn").instantiate()
 	hat.rotation = rotation
 	hat.position = position
@@ -215,59 +268,56 @@ func spawn_ruth_hat():
 
 func _physics_process(delta: float) -> void:
 	#print(delta)
-	#funny astatine thing
+	# funny astatine thing
 	if protons == 85 and glob.camera.zoom.x < 4.0 and Time.get_time_dict_from_system().hour < 6:
 		if abs(global_position.x-glob.camera.global_position.x) > get_window().size.x/glob.camera.zoom.x:
 			destroy("poof")
 	
-	#pride month
-	$transgrad.rotate(delta*0.5)
-	if date[0] == 6:
-		$radiation.modulate.h += delta*0.25
-	elif date == [3,31]:
-		$radiation.modulate = $transgrad.texture.get_image().get_pixel(1,abs(sin($transgrad.rotation))*110.0)
+	# pride month
+	if trans_gradient.visible:
+		trans_gradient.rotate(delta * 0.5)
+		if date[0] == 6:
+			$radiation.modulate.h += delta * 0.25
+		elif date == [3,31]:
+			$radiation.modulate = trans_gradient.texture.get_image().get_pixel(1, abs(sin(trans_gradient.rotation)) * 110.0)
 	
-	#out of bounds
-	#if abs(position.x) > 2500: position.x = 2500*sign(position.x)
-	#if position.y < -2048: position.y = -2048
-	
-	#states of matter
+	# states of matter
 	if glob.temperature > boiltemp: 
-		state = "gas"
+		state = MatterState.GAS
 	elif glob.temperature > melttemp:
-		state = "liquid"
+		state = MatterState.LIQUID
 		$drip.gravity.y = glob.gravity*10
 	else: 
-		state = "solid"
-	$gas.emitting = state == "gas"
-	$drip.emitting = state == "liquid"
+		state = MatterState.SOLID
+	$gas.emitting = state == MatterState.GAS
+	$drip.emitting = state == MatterState.LIQUID
 	$heat.advance((glob.temperature-293.15)/1000.0-$heat.current_animation_position)
 	if glob.temperature > 2000+boiltemp and protons-electrons < glob.temperature/boiltemp and electrons > 0:
 		electrons -= 1
 		emit("electron")
-	if state == "liquid" and protons != 114: $model/face/eye1.position.y /= 1+delta*2
+	if state == MatterState.LIQUID and protons != 114: $model/face/eye1.position.y /= 1+delta*2
 	else: $model/face/eye1.position.y += (-4-$model/face/eye1.position.y)*delta*2
 	$model/face/pupils/pupil1.position.y = $model/face/eye1.position.y+4
 	
-	#element properties
-	if group == "noble gas": atoms = 1
-	else: atoms = 2
-	
+	# element properties
 	if protons < 121:
-		if state == "gas": #gases follow the ideal gas law
-			if protons == 0: density = pow(10,-6)+(glob.pressure*10000*0.114*atoms/1000.0)/(8.314*glob.temperature)*10
-			else: density = pow(10,-6)+(glob.pressure*10000*mass*1.068*atoms/1000.0)/(8.314*glob.temperature)*10
-		else: density = (densities[protons]*mass/main_isotopes[protons]) / pow(glob.temperature/293.15,0.1)
+		if state == MatterState.GAS: #gases follow the ideal gas law
+			if protons == 0:
+				density = pow(10,-6)+(glob.pressure*10000*0.114*atoms/1000.0)/(8.314*glob.temperature)*10
+			else:
+				density = pow(10,-6)+(glob.pressure*10000*mass*1.068*atoms/1000.0)/(8.314*glob.temperature)*10
+		else:
+			density = (densities[protons]*mass/main_isotopes[protons]) / pow(glob.temperature/293.15,0.1)
 		melttemp = mt[protons]
 		if glob.pressure == 0: boiltemp = melttemp
 		else: boiltemp = bt[protons]
 	else:
 		@warning_ignore("integer_division")
-		density = 1000*mass/(protons*2) / pow(glob.temperature/293.15,0.1)
+		density = 1000 * mass / (protons * 2) / pow(glob.temperature / 293.15, 0.1)
 		melttemp = 1500
 		boiltemp = 3000
 	
-	#ions & nuclei
+	# ions & nuclei
 	charge = protons-electrons
 	$model.visible = electrons > 0 and cloud == false
 	$nucleus.visible = electrons == 0 and cloud == false
@@ -282,7 +332,7 @@ func _physics_process(delta: float) -> void:
 	$nucleus/clock/s.rotation = Time.get_time_dict_from_system().second*PI/30.0
 	$nucleus/body/glow.visible = antimuons > 0
 	
-	#radioactive decay
+	# radioactive decay
 	if protons > 0 and antimuons > 0 and glob.weakforce == true:
 		emit("positron")
 		emit("neutrino")
@@ -326,45 +376,16 @@ func _physics_process(delta: float) -> void:
 				else: decay_into(1,true)
 		$radiation.modulate.a = clamp(10.0/sqrt(halflife),0,10)
 	
-	#electron capacity
-	if protons in range(0,3): 
-		max_electrons = 2
-	elif protons in range(3,11): 
-		max_electrons = 10
-	elif protons in range(11,19): 
-		max_electrons = 18
-	elif protons in range(19,37): 
-		max_electrons = 36
-	elif protons in range(37,55): 
-		max_electrons = 54
-	elif protons in range(55,87): 
-		max_electrons = 86
-	elif protons in range(87,119): 
-		max_electrons = 118
-	else: 
-		@warning_ignore("integer_division")
-		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
+	# electron capacity
 	if electrons > max_electrons:
 		electrons -= 1
 		emit("electron")
-	
-	#valence
-	if group == "alkali metal" or protons in [0,1,9]: valence = 1
-	elif group == "alkaline earth metal" or protons in [8,30,36,48,80,112]: valence = 2
-	elif group == "triel" or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
-	elif group == "tetrel" or protons in [22,28,29,40,58,60,65,66,72,90,99,104]: valence = 4
-	elif group == "pnictogen" or protons in [27,46,59,73,79,91,97,98,105]: valence = 5
-	elif group == "chalcogen" or protons in [24,42,74,78,86,92,96,106]: valence = 6
-	elif group == "halogen" or protons in [25,26,43,45,75,93,95,107]: valence = 7
-	elif protons in [44,54,76,94,108]: valence = 8
-	elif protons == 77: valence = 9
-	else: valence = 0
 	
 	# fire color
 	#if protons == 17:
 		#$model/fir
 	
-	#becoming quark-gluon plasma
+	# becoming quark-gluon plasma
 	if glob.t_power > 5:
 		if protons > (9-glob.t_power)**2+1: 
 			protons -= 1
@@ -373,7 +394,7 @@ func _physics_process(delta: float) -> void:
 			flash()
 	if glob.t_power >= 9.5: destroy("quark_gluon_plasma")
 	
-	#text display
+	# text display
 	$model/face/facetext.visible = protons in [71,110]
 	if protons == 71: 
 		$model/face/facetext.modulate = Color.from_rgba8(0,255,0)
@@ -398,37 +419,37 @@ func _physics_process(delta: float) -> void:
 		if petted:
 			$model/face/facetext.text = "<3"
 	
-	#info
+	# info
 	$model/select.visible = glob.selected == self
 	$info.visible = $model/select.visible
 	$info.rotation = -rotation
 	
-	if halflife == INF or decay == INF: $info/halflife.text = "stable"
+	if halflife == INF or decay == INF: info_halflife.text = "stable"
 	else: 
 		var unit = ""
 		if decay > 86400*365.25: unit = str(snapped(decay/365.25/86400,0.1)) + "y"
 		elif decay > 86400: unit = str(snapped(decay/86400.0,0.1)) + "d"
 		elif decay > 3600: unit = str(snapped(decay/3600.0,0.1)) + "h"
 		elif decay > 60: unit = str(snapped(decay/60.0,0.1)) + "min"
-		elif decay > 1: unit = str(snapped(decay,0.1)) + "s"
-		elif decay > 0.001: unit = str(floor(decay*1000)) + "ms"
+		elif decay > 1: unit = str(snapped(decay,0.01)) + "s"
+		elif decay > 0.001: unit = str(floor(decay*1000)).pad_decimals(0) + "ms"
 		elif decay > pow(10,-6): unit = str(floor(decay*pow(10,6))) + "μs"
-		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))) + "ns"
-		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))) + "ps"
-		$info/halflife.text = "decays in " + unit
+		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))).pad_decimals(0) + "ns"
+		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))).pad_decimals(0) + "ps"
+		info_halflife.text = "decays in " + unit
 	
-	#gravity
+	# gravity
 	if electrons > 0: 
 		if !is_on_floor(): velocity.y += glob.gravity*100 * delta * glob.rate
-		if density < 1.3 and state == "gas": velocity.y -= (glob.air_density/density)*glob.pressure*glob.gravity*100 * delta * glob.rate
+		if density < 1.3 and state == MatterState.GAS: velocity.y -= (glob.air_density/density)*glob.pressure*glob.gravity*100 * delta * glob.rate
 	elif !is_on_floor(): velocity.y += glob.gravity*100*delta * glob.rate
 	velocity.y = clamp(velocity.y,-1000,5000)
 	if is_on_floor() or is_on_ceiling():
 		velocity.x /= 1+delta*10
 	
-	#rotation
+	# rotation
 	if glob.catto_rotat == true:
-		if state == "solid" and glob.temperature <= melttemp-200 and dragged == true: 
+		if state == MatterState.SOLID and glob.temperature <= melttemp-200 and dragged == true: 
 			rotation_degrees += velocity.x*0.5*delta
 			rotation /= 1+delta*glob.gravity
 		elif knocked_out <= 0 and (abs(rotation_degrees) < 30 or velocity.y < 0): rotation /= 1+delta*3*glob.gravity
@@ -448,7 +469,7 @@ func _physics_process(delta: float) -> void:
 				colliding_body.velocity = velocity
 				velocity /= 2
 
-	#dragging the catto
+	# dragging the catto
 	if glob.selected == self and Input.is_action_pressed("lmb"):
 		if glob.tool == 8: # thanks flamebium <3
 			dragged = false
@@ -466,7 +487,7 @@ func _physics_process(delta: float) -> void:
 	
 	var speed = clamp(sqrt(glob.temperature/293.15),0,5) * glob.rate
 	
-	#looking around
+	# looking around
 	if knocked_out <= 0:
 		if group == "noble gas" or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy" or (protons == 87 and mass == 212): 
 			$model/face/anim.play("RESET")
@@ -504,7 +525,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		$model/face/anim.play("RESET")
 	
-	#facial expressions
+	# facial expressions
 	if knocked_out > 0: knocked_out -= delta
 	if knocked_out < 0: 
 		update()
@@ -596,7 +617,7 @@ func _physics_process(delta: float) -> void:
 	elif disinterest != null: mouth = 2
 	$model/face/mouth.frame = mouth
 	
-	#fangs
+	# fangs
 	$model/face/mouth/fangs.visible = (group == "halogen" or protons == 117) and $model/face/mouth.frame == 0
 	$model/body/ca_fangs.visible = protons == 20
 	if [protons,mass] == [20,47]: $model/body/ca_fangs.frame = 1
@@ -614,7 +635,7 @@ func _physics_process(delta: float) -> void:
 	else: $model/face/eye2/bolt.flip_h = true
 	$model/face/eye2/bolt.frame = $model/face/eye1/bolt.frame
 	
-	#adding radioactivity scars & removing eyelashes
+	# adding radioactivity scars & removing eyelashes
 	if protons in [2,3,5,6,11,13,14,15,21,23,26,27,28,30,31,32,33,34,39,42,49,50,52,55,56,57,62,69,74,75,76,81]: gender = 1
 	elif protons in [18,20,25,35,37,40,41,45,53,54,60,63,64,68,70,72,80,83]: gender = 2
 	else: gender = 0
@@ -627,12 +648,12 @@ func _physics_process(delta: float) -> void:
 		else: $model/body/scars.visible = false
 	else: $model/body/scars.visible = false
 	
-	#movement
+	# movement
 	if group != "noble gas" and glob.catto_ai == true and knocked_out <= 0:
 		if interest != null or disinterest != null: movetimer -= delta * 5 * speed
 		else: movetimer -= delta * speed
 		if movetimer <= 0:
-			if state == "gas" or electrons != protons:
+			if state == MatterState.GAS or electrons != protons:
 				velocity = Vector2(look_x,look_y)*20 * speed
 			elif is_on_floor():
 				velocity.x = look_x*20 * speed
@@ -644,12 +665,14 @@ func _physics_process(delta: float) -> void:
 		velocity.x -= cos((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
 		velocity.y -= sin((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
 	
-	#tail direction
-	if dragged == false: $model/tail.offset.x = -32 * sign(velocity.x+10)
-	else: $model/tail.offset.x = -32
+	# tail direction
+	if dragged == false:
+		$model/tail.offset.x = -32 * sign(velocity.x+10)
+	else:
+		$model/tail.offset.x = -32
 	$model/tail.flip_h = $model/tail.offset.x > 0
 	
-	#squishy fluid
+	# squishy fluid
 	if glob.temperature > melttemp-200 and !is_on_ceiling() and cloud == false:
 		scale.y = move_toward(scale.y,1+velocity.y/2000.0,scale.y*delta*10)
 		scale.x = 2-scale.y
@@ -660,11 +683,11 @@ func _physics_process(delta: float) -> void:
 	scale.x = clamp(scale.x,0.5,2)
 	scale.y = clamp(scale.y,0.25,2)
 	
-	#cloud
+	# cloud
 	if cloud == true: 
 		$col_head.disabled = true
 		$col_body.disabled = true
-		if state != "gas": cloud = false
+		if state != MatterState.GAS: cloud = false
 		
 		collision_mask = 2
 		$col_cloud.disabled = false
@@ -689,10 +712,10 @@ func _physics_process(delta: float) -> void:
 	$cloud/face/eye3.visible = protons in [77,98,114]
 	$cloud/face/eye_mu.visible = protons == 0 and antimuons > 0
 	
-	#being on fire
+	# being on fire
 	$model/fire.emitting = onfire
 	
-	#sounds
+	# sounds
 	if abs(velocity.y) > 50:
 		noise = 1
 	if abs(velocity.y) > 250:
@@ -700,15 +723,15 @@ func _physics_process(delta: float) -> void:
 	if abs(velocity.y) > 1000:
 		noise = randi_range(5,7)
 	if (is_on_floor() or is_on_ceiling()) and noise > 0 and noisetimer <= 0:
-		if state == "solid":
+		if state == MatterState.SOLID:
 			if type in ["metal","metalloid"]: get_node("clank"+str(noise)).play()
 			else: 
 				$clank1.pitch_scale = 1.5+abs(velocity.y)/500.0
 				$clank1.play(0.05)
-		if state == "liquid":
+		if state == MatterState.LIQUID:
 			$splash.pitch_scale = clamp(abs(velocity.y)/100.0,0.5,4)
 			$splash.play(0.05)
-		if state == "gas": 
+		if state == MatterState.GAS: 
 			if glob.poof == true and noise >= 3:
 				poof()
 				cloud = true
@@ -718,7 +741,7 @@ func _physics_process(delta: float) -> void:
 		noisetimer = randf_range(0,0.5)
 	if noisetimer > 0: noisetimer -= delta
 	
-	#cool things they do when they absorb a photon (this part of the code removes those things if the element changes)
+	# cool things they do when they absorb a photon (this part of the code removes those things if the element changes)
 	if protons != 21 and $model/sc_glow.visible == true: $model/sc_glow.hide()
 	if protons != 58 and $model/ce_flame.emitting == true: $model/ce_flame.emitting = false
 	if protons != 63 and $model/face/glasses.position.y != 0: $model/face/glasses.position.y = 0
@@ -734,7 +757,7 @@ func _physics_process(delta: float) -> void:
 				$model/ra223_glow.hide()
 	if protons != 102 and $model/tail/no_fuse.emitting == true: $model/tail/no_fuse.emitting = false
 	
-	#dysprosium's dosimeter
+	# dysprosium's dosimeter
 	if nearby != null and nearby is element_catto: rad_level += ((0.1+pow(10,14)/nearby.halflife*randf_range(0.9,1.1))-rad_level)*delta*5
 	else: rad_level += (0.1-rad_level)*delta*5
 	
@@ -746,10 +769,10 @@ func _physics_process(delta: float) -> void:
 	if petted:
 		$model/face/spot/dy_dosi.text = ":3"
 	
-	#AI range thing
+	# AI range thing
 	if $range.scale < Vector2.ONE: $range.scale += Vector2.ONE*delta
 	
-	#using tools
+	# using tools
 	if glob.selected == self and Input.is_action_just_pressed("lmb"):
 		if glob.tool == 1: 
 			if protons > 2: decay_into(4,true)
@@ -865,12 +888,13 @@ func _physics_process(delta: float) -> void:
 		velocity += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
 		if (get_global_mouse_position()-position).length() < 64: destroy("poof")
 
-func _on_mouse_entered():
+func _on_mouse_entered() -> void:
 	glob.selected = self
-func _on_mouse_exited():
+
+func _on_mouse_exited() -> void:
 	glob.selected = null
 
-func flash():
+func flash() -> void:
 	if protons >= 0 and mass >= 0:
 		calculate_mass()
 		calculate_stability()
@@ -880,7 +904,7 @@ func flash():
 	var tween: Tween = create_tween()
 	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
 
-func destroy(eff):
+func destroy(eff) -> void:
 	#glob.cattos -= 1
 	if Engine.get_frames_per_second() < 20: eff = "poof"
 	var scene = load("res://ec_assets/objects/"+eff+".tscn")
@@ -890,7 +914,7 @@ func destroy(eff):
 	add_sibling.call_deferred(instance)
 	queue_free()
 
-func poof():
+func poof() -> void:
 	velocity = Vector2.ZERO
 	var scene = load("res://ec_assets/objects/poof.tscn")
 	var instance = scene.instantiate()
@@ -898,8 +922,8 @@ func poof():
 	instance.color = $gas.color
 	add_sibling.call_deferred(instance)
 
-func generate_features():
-	#reset face
+func generate_features() -> void:
+	# reset face
 	$model/face/eye1.play("default")
 	$model/face/eye2.play("default")
 	$model/face/eye3.play("default")
@@ -907,7 +931,7 @@ func generate_features():
 	$model/face/spot.modulate = Color.from_rgba8(255,255,255)
 	$model/hair.play("default")
 	
-	#eyes
+	# eyes
 	if (group == "noble gas" or protons == 118) and !protons in [10,86]: eye1 = 1
 	elif protons in [3,8]: eye1 = 2
 	elif protons in [4,80]: eye1 = 3
@@ -981,7 +1005,7 @@ func generate_features():
 	else: $model/face/eye_mu.position.y = -6
 	$model/face/eye4.visible = [protons,mass] == [77,192]
 	
-	#mouths
+	# mouths
 	$model/face/mouth.visible = !(protons in [2,20,22,97,105,111,114,120] or [protons,mass] == [79,199] or knocked_out > 0)
 	if protons == 10: $model/face/mouth.animation = "neon"
 	elif protons == 63:
@@ -999,7 +1023,7 @@ func generate_features():
 		$model/face/mouth.self_modulate = Color.from_rgba8(0,0,0)
 	if protons == 91: $model/face/mouth.self_modulate.b = 1
 	
-	#spots
+	# spots
 	if protons in [14,17,22,23,26,27,29,30,42,47,54,66,70,75,78,81,88,94,113]: 
 		if $model/ra_glow.visible == false and $model/ra223_glow.visible == false:
 			$model/face/spot.visible = 1
@@ -1033,7 +1057,7 @@ func generate_features():
 		$model/face/es251_snout.visible = 0
 		$model/face/es_snout.visible = protons == 99
 	
-	#tails
+	# tails
 	if protons in [45,47,48,57,63,66,97,98,102]:
 		$model/tail.visible = true
 		$model/tail.play("default")
@@ -1066,7 +1090,7 @@ func generate_features():
 	else:
 		$model/tail.visible = false
 	
-	#glasses
+	# glasses
 	if protons in [2,14,63,69,71,101,103,110,114] and mass == main_isotopes[protons]:
 		$model/face/glasses.visible = true
 		if protons == 2: glasses = 0
@@ -1085,16 +1109,16 @@ func generate_features():
 	else: $model/face/glasses.visible = false
 	$model/face/glasses.frame = glasses
 	
-	#other accessories
+	# other accessories
 	$model/db_rings.visible = protons == 105 and mass == main_isotopes[protons]
 	
-	#hair
+	# hair
 	$model/hair.visible = (protons == 42 and mass in [92,95,100]) or protons in [76,83]
 	if protons == 76: $model/hair.frame = 0
 	if protons == 83: $model/hair.frame = 1
 
-func update():
-	#catto appearance
+func update() -> void:
+	# catto appearance
 	if protons < $model/body.sprite_frames.get_frame_count("default"):
 		if protons == 44 and ruth_hat_off:
 			$model/body.play("alternate")
@@ -1110,12 +1134,17 @@ func update():
 	else:
 		$nucleus/body.play("placeholder")
 	
-	#types
-	if protons in [0,1,2,6,7,8,9,10,13,15,16,17,18,31,34,35,36,49,50,53,54,81,82,83,84,85,86]: type = "nonmetal"
-	elif protons in [5,14,32,33,51,52]: type = "metalloid"
-	else: type = "metal"
+	# types
+	match protons:
+		0, 1, 2, 6, 7, 8, 9, 10, 13, 15, 16, 17, 18, 31, 34, 35, 36, 49, 50, 53, \
+		54, 81, 82, 83, 84, 85, 86:
+			type = ElementType.NONMETAL
+		5, 14, 32, 33, 51, 52:
+			type = ElementType.METALLOID
+		_:
+			type = ElementType.METAL
 	
-	#groups
+	# groups
 	if protons in [3,11,19,37,55,87]: group = "alkali metal"
 	elif protons in [4,12,20,38,56,88]: group = "alkaline earth metal"
 	elif protons in range(57,72): group = "lanthanoid"
@@ -1132,7 +1161,24 @@ func update():
 	else: group = "synthetic element"
 	if antimuons > 0: group = "exotic element"
 	
-	#radioactivity
+	# valence
+	# NOTE: valence might be conflicting with groups because of proton check.
+	# Additionally, valence is not used anywhere right now
+	if group == "alkali metal" or protons in [0,1,9]: valence = 1
+	elif group == "alkaline earth metal" or protons in [8,30,36,48,80,112]: valence = 2
+	elif group == "triel" or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
+	elif group == "tetrel" or protons in [22,28,29,40,58,60,65,66,72,90,99,104]: valence = 4
+	elif group == "pnictogen" or protons in [27,46,59,73,79,91,97,98,105]: valence = 5
+	elif group == "chalcogen" or protons in [24,42,74,78,86,92,96,106]: valence = 6
+	elif group == "halogen" or protons in [25,26,43,45,75,93,95,107]: valence = 7
+	elif protons in [44,54,76,94,108]: valence = 8
+	elif protons == 77: valence = 9
+	else: valence = 0
+	
+	# atoms
+	atoms = 1 if group == "noble gas" else 2
+	
+	# radioactivity
 	if protons <= 118 and mass == main_isotopes[protons]:
 		if protons == 0: 
 			if neutrons > 0: halflife = 900
@@ -1223,22 +1269,20 @@ func update():
 	elif protons <= 118 and nuclidemap_value == 1: halflife = INF
 	elif protons > 118: halflife = 0.1/mass
 	
-	#radiation color
-	if protons in [61,118]: rad_color = [0,1,0.5]
-	elif protons == 86: rad_color = [1,1,0]
-	elif protons in [88,92]: rad_color = [0,1,0]
-	elif protons == 96: rad_color = [1,0.5,0.75]
-	elif protons == 112: rad_color = [0,1,1]
-	elif protons == 114: rad_color = [1,0.75,0.25]
-	else: rad_color = [0.25,0.5,1]
+	# radiation color
+	if protons in [61,118]: rad_color = Color(0.0, 1.0, 0.5)
+	elif protons == 86: rad_color = Color(1.0, 1.0, 0.0)
+	elif protons in [88,92]: rad_color = Color(0.0, 1.0, 0.0)
+	elif protons == 96: rad_color = Color(1.0, 0.5, 0.75)
+	elif protons == 112: rad_color = Color(0.0, 1.0, 1.0)
+	elif protons == 114: rad_color = Color(1.0, 0.75, 0.25)
+	else: rad_color = Color(0.25, 0.5, 1.0)
 	if date[0] != 6 and date != [3,31]:
-		$radiation.modulate.r = rad_color[0]
-		$radiation.modulate.g = rad_color[1]
-		$radiation.modulate.b = rad_color[2]
+		$radiation.modulate = rad_color
 	
 	generate_features()
 	
-	#collision
+	# collision
 	if protons == 2 and not mass == 2: 
 		$col_body.position.y = 1
 	elif protons == 42: 
@@ -1252,63 +1296,19 @@ func update():
 	else: 
 		$col_body.position.y = 4
 	
-	#info
-	if protons <= 118 and protons >= 0: 
-		if antimuons == 0 or protons == 0:
-			$info/name.text = elements[protons]
-			$info/symbol.text = symbols[protons]
-		else:
-			$info/name.text = "Mu-" + elements[protons]
-			$info/symbol.text = "μ" + symbols[protons]
-	elif protons > 118: 
-		var numstr = str(protons)
-		var syl1 = ["Nil","Un","Bi","Tri","Quad","Pent","Hex","Sept","Oct","Enn"]
-		var syl2 = ["nil","un","bi","tri","quad","pent","hex","sept","oct","enn"]
-		var syl3 = ["nil","un","b","tr","quad","pent","hex","sept","oct","enn"]
-		var result = syl1[int(numstr[0])] + syl2[int(numstr[1])]
-		var l1 = "NUBTQPHSOE"
-		var l2 = "nubtqphsoe"
-		var sym = l1[int(numstr[0])]
-		for s in (str(protons).length()):
-			if s >= 0:
-				if s > 2: result += syl2[int(numstr[s-1])]
-				if s > 0: sym += l2[int(numstr[s])]
-				s -= 1
-				if s == str(protons).length()-2:
-					result += syl3[int(numstr[str(protons).length()-1])] + "ium"
-		if antimuons == 0:
-			$info/name.text = result
-			$info/symbol.text = sym
-		else:
-			$info/name.text = "Mu-" + result
-			$info/symbol.text = "μ" + sym
-	$info/num.text = str(int(protons))
-	$info/mass.text = str(int(mass))
-	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: $info/name.text = "Antimuon"
-	if protons == 1 and neutrons == 0 and electrons == 0: $info/name.text = "Proton"
-	if protons == 2 and neutrons == 2 and electrons == 0: $info/name.text = "Alpha particle"
-	
-	#isotopes
+	# isotopes
 	
 	# oh my goodness this needs a rewrite - flamebit / flamebium (might add my isotpes on there too?) :eyes:
 	if protons < 119 and mass != main_isotopes[protons]:
 		$model/body.play("isotopes")
 		if [protons,mass] == [1,2]:
-			if antimuons == 0:
-				$info/name.text = "Deuterium"
-				$info/symbol.text = "D"
-			else:
-				$info/name.text = "Mu-Deuterium"
-				$info/symbol.text = "μD"
+			info_name.text = get_antimuon_name("Deuterium")
+			info_symbol.text = get_antimuon_name("D", true)
 			$model/body.frame = 1
 		elif [protons,mass] == [1,3]:
 			halflife = 86400*365.25*12.32
-			if antimuons == 0:
-				$info/name.text = "Tritium"
-				$info/symbol.text = "T"
-			else:
-				$info/name.text = "Mu-Tritium"
-				$info/symbol.text = "μT"
+			info_name.text = get_antimuon_name("Tritium")
+			info_symbol.text = get_antimuon_name("T", true)
 			$model/body.frame = 2
 			eye1 = 1
 			eye2 = 1
@@ -1342,8 +1342,7 @@ func update():
 			$model/body.frame = 61
 		elif [protons,mass] == [6,14]:
 			halflife = 86400*365.25*5700
-			if antimuons == 0: $info/name.text = "Radiocarbon"
-			else: $info/name.text = "Mu-Radiocarbon"
+			info_name.text = get_antimuon_name("Radiocarbon")
 			$model/body.frame = 9
 			$model/face/eye1.play("isotopes")
 			$model/face/eye2.play("isotopes")
@@ -1908,7 +1907,7 @@ func update():
 	$nucleus/face/eye1.animation = $model/face/eye1.animation
 	$nucleus/face/eye2.animation = $model/face/eye2.animation
 	
-	#geiger counter noise
+	# geiger counter noise
 	if halflife > 86400*365.25*1000000: $geiger.base_vol = -30
 	elif halflife > 86400*365.25*1000: $geiger.base_vol = -20
 	elif halflife > 86400*365.25*10: $geiger.base_vol = -15
@@ -1916,9 +1915,28 @@ func update():
 	elif halflife > 86400: $geiger.base_vol = -5
 	else: $geiger.base_vol = 0
 	
+	# fire color based on element
+	match protons:
+		9:
+			$model/fire.color = Color(0.35, 0.41, 0.0, 1.0)
+		17:
+			$model/fire.color = Color(0.198, 0.426, 0.0, 1.0)
+		35:
+			$model/fire.color = Color(1.0, 0.192, 0.0, 1.0)
+		53:
+			$model/fire.color = Color(0.608, 0.102, 0.486, 1.0)
+		55:
+			$model/fire.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
+		85:
+			$model/fire.color = Color(0.361, 0.122, 0.353, 1.0)
+		var x when x >= 0:
+			$model/fire.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
+		_:
+			#$model/fire.color = Color(1, 0.37, 0, 1)
+			pass
 	
 	
-	#eyes & spots again
+	# eyes & spots again
 	if protons in [6,25,35,85,86,97,118,119]: 
 		if eye1 == 1: $model/face/eye1.self_modulate.v = 1
 	elif protons == 64: 
@@ -1931,112 +1949,23 @@ func update():
 	$nucleus/face/eye2.self_modulate.v = $model/face/eye1.self_modulate.v
 	$model/face/spot.frame = spot
 	
-	#update AI
+	# update AI
 	$range.scale = Vector2.ONE*0.001
 	
-	#gas & drip colors
+	# gas & drip colors
 	if protons == 55: $gas.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
 	elif protons >= 0: $gas.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
 	$drip.color = $gas.color
 	
-	#Horrid Miasma
+	# Horrid Miasma
 	$br_miasma.emitting = protons == 35
 	
-	#spacetime rifts around insanely heavy guys
+	# spacetime rifts around insanely heavy guys
 	$rift.emitting = protons > 120
 	@warning_ignore("integer_division")
 	$rift.modulate.a = (protons-120)/1000
 	
-	# Designer credits --- isotopes !! Don't use an array if theres only one isotope credited
-	if [protons,mass] in [[1,4],[1,6],[1,7]]:
-		credit = "CiaaiK"
-	elif [protons,mass] in [[1,5],[3,6],[7,13],[8,15],[13,26]]:
-		credit = "gammaray-burst"
-	elif [protons,mass] == [20,47]:
-		credit = "starri-cosmikat"
-	elif [protons,mass] in [[20,48],[60,163],[87,212],[95,243]]:
-		credit = "theticktock_ticky"
-	elif [protons,mass] in [[20,52],[36,81],[39,90],[53,135],[54,135],[54,136],[54,140],[55,137],[76,185],[90,230],[92,236],[96,242],[117,295]]:
-		credit = "Inky"
-	elif [protons,mass] in [[22,44],[26,60],[27,60],[33,71],[33,72],[33,73],[33,74],[33,76],[33,77],[42,92],[42,93],[42,94],[42,95],[42,96],[42,97],[42,99],[42,100],[76,186],[77,192],[78,190],[79,195],[79,196],[79,198],[79,199],[99,251]]:
-		credit = "SciphonPylon"
-	elif [protons,mass] in [[26,54],[26,58],[26,59]]:
-		credit = "thatmarkerdude"
-	elif [protons,mass] in [[26,57],[81,201],[81,203],[76,190]]:
-		credit = "ir1sh"
-	elif [protons,mass] == [37,87]:
-		credit = "T.S.Smith"
-	elif [protons,mass] == [49,114]:
-		credit = "ingrid-pulchrea"
-	elif [protons,mass] == [56,154]:
-		credit = "Nostuyx"
-	elif [protons,mass] in [[60,144],[60,146],[60,148],[60,150],[118,298],[118,299]]:
-		credit = "Mr.Media2K"
-	elif [protons,mass] == [63, 158]:
-		credit = "capitanerge"
-	elif [protons,mass] in [[76,188],[118,300]]:
-		credit = "Senchium"
-	elif [protons,mass] in [[76,187],[76,184]]:
-		credit = "Oxygendox"
-	elif [protons,mass] == [76,189]:
-		credit = "bhapydageek"
-	elif [protons,mass] in [[76,188],[76,194]]:
-		credit = "Amy Isolea"
-	elif [protons,mass] == [85,210]:
-		credit = "Shard"
-	elif [protons,mass] in [[87,221],[94,243],[112,277],[112,285],[112,288]]:
-		credit = "twitcheeer"
-	elif [protons,mass] in [95,228]:
-		credit = "The__Professional"
-	elif [protons,mass] in [96,248]:
-		credit = "alvy-ingenerum, haniszar36"
-	elif [protons,mass] in [117,292]:
-		credit = "Ruins"
-	elif [protons, mass] == [109, 270]:
-		credit = "flamebit, Oxygendox"
-	elif [protons, mass] in [107, 266]:
-		credit = "flamebit"
-	# Designer credits --- main
-	elif protons == 18: credit = "Oberorka & baltdev"
-	elif protons in [21,27]: credit = "mobropro"
-	elif protons == 24: credit = "Oberorka, carrera075 & sonnettheseacoat"
-	elif protons == 25: credit = "anonymous"
-	elif protons == 32: credit = "radonine"
-	elif protons in [34,91,100]: credit = "sonnettheseacoat"
-	elif protons == 38: credit = "baltdev"
-	elif protons == 39: credit = "Oberorka & abugidaithink"
-	elif protons in [40,48,59,69,96,102,103]: credit = "Shard"
-	elif protons == 42: credit = "ir1sh, SciphonPylon & Oberorka"
-	elif protons == 45: credit = "Oberorka & SED4906"
-	elif protons == 46: credit = "chessbird"
-	elif protons == 51: credit = "sylsoddsandends"
-	elif protons in [54,86,94]: credit = "Oberorka & SciphonPylon"
-	elif protons in [57,66]: credit = "clover-the-servine, SciphonPylon & Oberorka"
-	elif protons == 61: credit = "nonbinarymissingno & wk"
-	elif protons == 63: credit = "ir1sh, Velcrow101, SciphonPylon & Oberorka"
-	elif protons == 67: credit = "leaf404"
-	elif protons == 72: credit = "Shard & ir1sh"
-	elif protons == 73: credit = "derpy-jacob-903"
-	elif protons == 76: credit = "Lotus"
-	elif protons == 81: credit = "Velcrow101, chessbird & Oberorka"
-	elif protons == 83: credit = "Oberorka & jojostardustcrusaders"
-	elif protons == 85: credit = "Oberorka & Shard"
-	elif protons == 87: credit = "Oberorka & voodoo-economics"
-	elif protons == 89: credit = "clover-the-servine & ir1sh"
-	elif protons == 98: credit = "whail, ir1sh, thatmarkerdude, autism-detector, haniszar36 & lythic-felinementals"
-	elif protons == 101: credit = "03113"
-	elif protons == 104: credit = "Shard, vitasnova & Oberorka"
-	elif protons == 105: credit = "Cheez & ir1sh"
-	elif protons == 106: credit = "cosmosnaught"
-	elif protons == 107: credit = "hyperoperationfractallisation & Oberorka"
-	elif protons == 108: credit = "Lotus, cosmosnaught & Oberorka"
-	elif protons == 109: credit = "Shard, voodoo-economics, haniszar36 & ir1sh"
-	elif protons == 110: credit = "SciphonPylon"
-	elif protons == 114: credit = "starri-cosmikat & SciphonPylon"
-	elif protons == 115: credit = "The Wizard Slime, schoolshootingbyclover & Jupiter Stupider"
-	elif protons == 116: credit = "SciphonPylon, breadcharger61 & Oberorka"
-	elif protons == 118: credit = "bigpinkanimal & Oberorka"
-	else: credit = "Oberorka"
+	credit = get_designer_credit(protons, mass)
 	
 	$credit.visible = electrons > 0
 	if protons > 118: note = "In real life, this element has yet to be discovered.\nIt has a systematic name that quite literally means ''" + str(protons) + "-ium''."
@@ -2044,23 +1973,23 @@ func update():
 	if protons > 120: $credit.tooltip_text = note
 	else: $credit.tooltip_text = "design by " + credit + "\n\n" + note
 	
-	#jump to prevent bugs
+	# jump to prevent bugs
 	if glob.catto_ai == true:
 		if group != "noble gas" and is_on_floor(): 
 			if protons in [3,27]: velocity.y -= 300 * sqrt(glob.temperature/273.15) * glob.rate
 			else: velocity.y -= 100 * sqrt(glob.temperature/273.15) * glob.rate
 		else: velocity.y -= 10 * sqrt(glob.temperature/273.15) * glob.rate
 
-func calculate_mass():
+func calculate_mass() -> void:
 	mass = protons+neutrons
 
-func calculate_stability():
+func calculate_stability() -> void:
 	if protons < 118 and neutrons < 178 and protons >= 0 and neutrons >= 0: 
-		nuclidemap_value = load("res://ec_assets/textures/nuclidemap.png").get_image().get_pixel(protons,neutrons).v
+		nuclidemap_value = NUCLIDE_MAP_IMAGE.get_pixel(protons,neutrons).v
 	else: 
 		nuclidemap_value = 0
 
-func decay_into(mode,explode):
+func decay_into(mode,explode) -> void:
 	if glob.endable_world == true:
 		if protons > 10000: get_tree().change_scene_to_file("res://ec_assets/scenes/big_crunch.tscn")
 		elif protons > 2000:
@@ -2070,8 +1999,7 @@ func decay_into(mode,explode):
 		elif protons > 200 and glob.camera.preset == 2: get_tree().change_scene_to_file("res://ec_assets/scenes/moon_explodes.tscn")
 	
 	if explode == true:
-		var scene = load("res://ec_assets/objects/explosion.tscn")
-		var instance = scene.instantiate()
+		var instance = EXPLOSION_SCENE.instantiate()
 		instance.position = position
 		add_sibling(instance)
 	
@@ -2119,7 +2047,7 @@ func decay_into(mode,explode):
 	
 	if explode == false: flash()
 
-func emit(prt):
+func emit(prt) -> void:
 	var scene = load("res://ec_assets/objects/particle.tscn")
 	var instance = scene.instantiate()
 	instance.position = position
@@ -2129,9 +2057,8 @@ func emit(prt):
 	add_sibling(instance)
 	$flash.modulate.a = 0.5
 
-func spawn_catto(p,n,e,mu):
-	var scene = load("res://ec_assets/objects/element_catto.tscn")
-	var instance = scene.instantiate()
+func spawn_catto(p,n,e,mu) -> void:
+	var instance = load("res://ec_assets/objects/element_catto.tscn").instantiate()
 	instance.player_spawned = false
 	instance.position.x = position.x
 	instance.position.y = position.y-100
@@ -2144,261 +2071,482 @@ func spawn_catto(p,n,e,mu):
 	if instance.protons == 0: instance.electrons = 1
 	add_sibling(instance)
 
-func _on_body_entered(body):
-	if body != null:
-		if (body is element_catto or body is purrcent or body is bungy) and body.position.y < position.y-16:
-			if state == "gas" and body.density > density and glob.poof == true and cloud == false:
-				poof()
-				cloud = true
-		if body is element_catto and body != self:
-			if (protons == 1 or group in ["alkali metal","halogen"]) and body.onfire == true: onfire = true
-			if (velocity.length() > 5000*glob.fusion_threshold or body.velocity.length() > 5000*glob.fusion_threshold or (glob.t_power > 3 and protons+body.protons <= 26)) and glob.fusion_threshold < 3 and body.id < id and !(protons == 0 and body.protons == 0):
-				if body.protons == 0 or protons == 0: 
-					if glob.weakforce == true:
-						emit("positron")
-						emit("neutrino")
-						emit("neutrino")
-					else:
-						antimuons += body.antimuons
-				decay = INF
-				protons += body.protons
-				neutrons += body.neutrons
-				electrons += body.electrons
-				antimuons += body.antimuons
-				flash()
-				position += (body.position-position)/2
-				#glob.cattos -= 1
-				body.queue_free()
-			if body.protons != protons:
-				if protons == 27 and body.protons == 60:
-					$model/face/eye1.play("shut")
-				if protons in [27,62] and body.protons in [27,62]:
-					$model/face/eye1.play("happy")
-				if protons == 33 and body.protons == 30:
-					destroy("poof")
-				if protons in [43,75] and body.protons in [43,75]:
-					$model/face/eye1.play("happy")
-				if protons in [45,46] and body.protons in [45,46]:
-					$model/face/eye1.play("happy")
-				if protons == 60 and body.protons in [26,27,28]:
-					$model/face/eye1.play("happy")
-				if protons in [76,78] and body.protons in [76,78]:
-					$model/face/eye1.play("happy")
-				if protons in [97,117] and body.protons in [97,117]:
-					$model/face/eye1.play("happy")
-			else:
-				if [protons,mass] == [33,75] and body.protons == 33 and body.mass != mass:
-					$model/face/eye1.play("shut")
-		if body is bungy and protons == 43:
-			$model/face/eye1.play("happy")
+
+## Updates the info labels
+func update_info() -> void:
+	# HACK: This exists because when spawn_catto is called in inventory,
+	# it modifies protons, which triggers this despite not being ready yet
+	# Further refactoring needed to remove this, but until then this acts
+	# as a guarantee it will not error/cause an error
+	if not is_node_ready():
+		await ready
+	
+	if protons > 118:
+		var num_str := str(protons)
+		var syllables: Array[String] = ["Nil", "Un", "Bi", "Tri", "Quad", "Pent", "Hex", "Sept", "Oct", "Enn"]
+		var element_name := ""
+		var element_symbol := ""
 		
-		if body is particle_ball:
-			if body.velocity.length() > 1500:
-				$punch.play()
-				if group != "noble gas": 
-					knocked_out = randf_range(10,20)
-				if glob.catto_rotat: 
-					rotation_degrees += randf_range(30,180) * [-1,1].pick_random()
-		if body is ruthenium_hat:
-			if protons == 44:
-				if !absf(rotation_degrees) > 90:
-					body.queue_free()
-					$model/body.play("default")
-					$model/body.frame = protons
-					ruth_hat_off = false
+		for i in range(num_str.length()):
+			element_name += syllables[int(num_str[i])] if i == 0 else syllables[int(num_str[i])].to_lower()
+			element_symbol += syllables[int(num_str[i])][0]
+		
+		if element_name.ends_with("i"):
+			element_name = element_name.left(-1)
+		
+		element_name += "ium"
+		
+		info_name.text = get_antimuon_name(element_name)
+		info_symbol.text = get_antimuon_name(element_symbol, true)
+	elif protons > 0:
+		info_name.text = get_antimuon_name(elements[protons])
+		info_symbol.text = get_antimuon_name(symbols[protons], true)
+	else:
+		info_name.text = elements[protons]
+		info_symbol.text = symbols[protons]
+	
+	info_num.text = str(protons)
+	info_mass.text = str(int(mass))
+	
+	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: info_name.text = "Antimuon"
+	if protons == 1 and neutrons == 0 and electrons == 0: info_name.text = "Proton"
+	if protons == 2 and neutrons == 2 and electrons == 0: info_name.text = "Alpha particle"
 
-func _on_body_exited(body):
-	if body != null:
-		if body is element_catto or body is bungy: update()
+## Sets max electrons based on the current amount of [member protons]
+func set_max_electrons() -> void:
+	if protons in range(0,3): 
+		max_electrons = 2
+	elif protons in range(3,11): 
+		max_electrons = 10
+	elif protons in range(11,19): 
+		max_electrons = 18
+	elif protons in range(19,37): 
+		max_electrons = 36
+	elif protons in range(37,55): 
+		max_electrons = 54
+	elif protons in range(55,87): 
+		max_electrons = 86
+	elif protons in range(87,119): 
+		max_electrons = 118
+	else: 
+		@warning_ignore("integer_division")
+		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
+	
 
-func _on_area_entered(area):
-	if area != null:
-		if area is particle and area.emit <= 0:
-			if area.type == "electron" and electrons < max_electrons:
-				electrons += 1
-				flash()
-				#glob.particles -= 1
-				area.queue_free()
-				if protons != 25: $meow.play()
-			if area.type == "neutron":
-				if protons == 0: emit("neutron")
-				else: 
-					neutrons += 1
-					decay = INF
-				flash()
-				#glob.particles -= 1
-				area.queue_free()
-				if protons != 25: $meow.play()
-			if area.type == "positron" and electrons > 0:
-				electrons -= 1
-				emit("photon")
-				emit("photon")
-				area.destroy("explosion")
-			if area.type == "photon":
-				#photoelectric effect
-				if area.v.length() > 1000: 
-					for e in floor(clamp(area.v.length(),0,250000)/1000):
-						velocity += area.v
-						if electrons > 0:
-							emit("electron")
-							electrons -= 1
-				
-				#interactions
-				if group in ["alkali metal","halogen"]: onfire = true
-				if protons == 21: $model/sc_glow.show()
-				if protons == 58: $model/ce_flame.emitting = true
-				if protons == 63: 
-					$model/face/glasses.position.y = 0
-					eu_glassesdown = true
-				if protons == 66: $model/tail/dy_laser.show()
-				if protons == 88 and mass == 223:
-					$model/ra223_glow.show()
-					$model/ra_glow.hide()
-				elif protons == 88:
-					$model/ra_glow.show()
-					$model/ra223_glow.hide()
-				if protons == 102: $model/tail/no_fuse.emitting = true
-				
-				#if one of the shiny fellas, reflect photons; otherwise absorb them
-				if protons in [13,24,45,47,78,79]:
-					if abs(area.position.x-position.x) < 16: area.v.y *= -1
-					else: area.v.x *= -1
-					$sparkle.play()
-					flash()
+## Returns the Mu- name of an element or symbol. Returns itself if not applicable
+func get_antimuon_name(element_name: String, is_symbol: bool = false) -> String:
+	return element_name if antimuons == 0 else (("μ" if is_symbol else "Mu-") + element_name)
+
+## Returns the credited name of the designer
+func get_designer_credit(input_protons: int, input_mass: int) -> String:
+	# Isotopes. If no match occurs, moves on to Main designs
+	match [input_protons, input_mass]:
+		[1, 4], [1, 6], [1, 7]:
+			return "CiaaiK"
+		[1, 5], [3, 6], [7, 13], [8, 15], [13, 26]:
+			return "gammaray-burst"
+		[20, 47]:
+			return "starri-cosmikat"
+		[20, 48], [60, 163], [87, 212], [95, 243]:
+			return "theticktock_ticky"
+		[20, 52], [36, 81], [39, 90], [53, 135], [54, 135], [54, 136], [54, 140], \
+		[55, 137], [76, 185], [90, 230], [92, 236], [96, 242], [117,295]:
+			return "Inky"
+		[22, 44], [26, 60], [27, 60], [33, 71], [33, 72], [33, 73], [33, 74], \
+		[33, 76], [33, 77], [42, 92], [42, 93], [42, 94], [42, 95], [42, 96], \
+		[42, 97], [42, 99], [42, 100], [76, 186], [77, 192], [78, 190], [79, 195], \
+		[79, 196], [79, 198], [79, 199], [99,251]:
+			return "SciphonPylon"
+		[26, 54], [26, 58], [26, 59]:
+			return "thatmarkerdude"
+		[26, 57], [81, 201], [81, 203], [76,190]:
+			return "ir1sh"
+		[37, 87]:
+			return "T.S.Smith"
+		[49, 114]:
+			return "ingrid-pulchrea"
+		[56, 154]:
+			return "Nostuyx"
+		[60, 144], [60, 146], [60, 148], [60, 150], [118, 298], [118, 299]:
+			return "Mr.Media2K"
+		[63, 158]:
+			return "capitanerge"
+		[76, 188], [118, 300]:
+			return "Senchium"
+		[76, 187], [76, 184]:
+			return "Oxygendox"
+		[76, 189]:
+			return "bhapydageek"
+		[76, 188], [76, 194]:
+			return "Amy Isolea"
+		[85, 210]:
+			return "Shard"
+		[87, 221], [94, 243], [112, 277], [112, 285], [112, 288]:
+			return "twitcheeer"
+		[95, 228]:
+			return "The__Professional"
+		[96, 248]:
+			return "alvy-ingenerum, haniszar36"
+		[117, 292]:
+			return "Ruins"
+		[109, 270]:
+			return "flamebit, Oxygendox"
+		[107, 266]:
+			return "flamebit"
+	
+	# Main
+	match input_protons:
+		18:
+			return "Oberorka & baltdev"
+		21, 27:
+			return "mobropro"
+		24:
+			return "Oberorka, carrera075 & sonnettheseacoat"
+		25:
+			return "anonymous"
+		32:
+			return "radonine"
+		34, 91, 100:
+			return "sonnettheseacoat"
+		38:
+			return "baltdev"
+		39:
+			return "Oberorka & abugidaithink"
+		40, 48, 59, 69, 96, 102, 103:
+			return "Shard"
+		42:
+			return "ir1sh, SciphonPylon & Oberorka"
+		45:
+			return "Oberorka & SED4906"
+		46:
+			return "chessbird"
+		51:
+			return "sylsoddsandends"
+		54, 86, 94:
+			return "Oberorka & SciphonPylon"
+		57, 66:
+			return "clover-the-servine, SciphonPylon & Oberorka"
+		61:
+			return "nonbinarymissingno & wk"
+		63:
+			return "ir1sh, Velcrow101, SciphonPylon & Oberorka"
+		67:
+			return "leaf404"
+		72:
+			return "Shard & ir1sh"
+		73:
+			return "derpy-jacob-903"
+		76:
+			return "Lotus"
+		81:
+			return "Velcrow101, chessbird & Oberorka"
+		83:
+			return "Oberorka & jojostardustcrusaders"
+		85:
+			return "Oberorka & Shard"
+		87:
+			return "Oberorka & voodoo-economics"
+		89:
+			return "clover-the-servine & ir1sh"
+		98:
+			return "whail, ir1sh, thatmarkerdude, autism-detector, haniszar36 & lythic-felinementals"
+		101:
+			return "03113"
+		104:
+			return "Shard, vitasnova & Oberorka"
+		105:
+			return "Cheez & ir1sh"
+		106:
+			return "cosmosnaught"
+		107:
+			return "hyperoperationfractallisation & Oberorka"
+		108:
+			return "Lotus, cosmosnaught & Oberorka"
+		109:
+			return "Shard, voodoo-economics, haniszar36 & ir1sh"
+		110:
+			return "SciphonPylon"
+		114:
+			return "starri-cosmikat & SciphonPylon"
+		115:
+			return "The Wizard Slime, schoolshootingbyclover & Jupiter Stupider"
+		116:
+			return "SciphonPylon, breadcharger61 & Oberorka"
+		118:
+			return "bigpinkanimal & Oberorka"
+	
+	# No matches, default to Oberorka
+	return "Oberorka"
+
+func _on_body_entered(body) -> void:
+	if body == null:
+		return
+	
+	if (body is element_catto or body is purrcent or body is bungy) and body.position.y < position.y-16:
+		if state == MatterState.GAS and body.density > density and glob.poof == true and cloud == false:
+			poof()
+			cloud = true
+	if body is element_catto and body != self:
+		if (protons == 1 or group in ["alkali metal","halogen"]) and body.onfire == true: onfire = true
+		if (velocity.length() > 5000*glob.fusion_threshold or body.velocity.length() > 5000*glob.fusion_threshold or (glob.t_power > 3 and protons+body.protons <= 26)) and glob.fusion_threshold < 3 and body.id < id and !(protons == 0 and body.protons == 0):
+			if body.protons == 0 or protons == 0: 
+				if glob.weakforce == true:
+					emit("positron")
+					emit("neutrino")
+					emit("neutrino")
 				else:
-					#glob.particles -= 1
-					area.queue_free()
-					flash()
-					velocity.y -= 1000 * glob.rate
-				if protons != 25: $meow.play()
+					antimuons += body.antimuons
+			decay = INF
+			protons += body.protons
+			neutrons += body.neutrons
+			electrons += body.electrons
+			antimuons += body.antimuons
+			flash()
+			position += (body.position-position)/2
+			#glob.cattos -= 1
+			body.queue_free()
+		if body.protons != protons:
+			if protons == 27 and body.protons == 60:
+				$model/face/eye1.play("shut")
+			if protons in [27,62] and body.protons in [27,62]:
+				$model/face/eye1.play("happy")
+			if protons == 33 and body.protons == 30:
+				destroy("poof")
+			if protons in [43,75] and body.protons in [43,75]:
+				$model/face/eye1.play("happy")
+			if protons in [45,46] and body.protons in [45,46]:
+				$model/face/eye1.play("happy")
+			if protons == 60 and body.protons in [26,27,28]:
+				$model/face/eye1.play("happy")
+			if protons in [76,78] and body.protons in [76,78]:
+				$model/face/eye1.play("happy")
+			if protons in [97,117] and body.protons in [97,117]:
+				$model/face/eye1.play("happy")
+		else:
+			if [protons,mass] == [33,75] and body.protons == 33 and body.mass != mass:
+				$model/face/eye1.play("shut")
+	if body is bungy and protons == 43:
+		$model/face/eye1.play("happy")
+	
+	if body is particle_ball:
+		if body.velocity.length() > 1500:
+			$punch.play()
+			if group != "noble gas": 
+				knocked_out = randf_range(10,20)
+			if glob.catto_rotat: 
+				rotation_degrees += randf_range(30,180) * [-1,1].pick_random()
+	if body is ruthenium_hat:
+		if protons == 44:
+			if !absf(rotation_degrees) > 90:
+				body.queue_free()
+				$model/body.play("default")
+				$model/body.frame = protons
+				ruth_hat_off = false
 
-func _on_range_body_entered(body):
-	if body != null and body != self and knocked_out <= 0:
-		if body is tool:
-			if glob.tool == 6: attractor = body
-			if group != "noble gas" and glob.catto_ai == true:
-				if glob.tool in [1,7] and protons > 1: disinterest = body
-				if glob.tool == 8 and protons in [3,11,19,27,33,37]:
-					match protons:
-						3, 11, 19, 27, 37:
-							if pet_num < pet_thresh:
-								disinterest = body
-							else:
-								disinterest = null
-						_: disinterest = body
-				if glob.tool == 8 and protons == 27: 
-					if pet_num < pet_thresh: eye1 = 2
-				if [protons,mass] == [33,75] and glob.tool == 2: disinterest = body
-				if glob.tool == 8 and protons in [60]: interest = body
-		if body is particle and glob.catto_ai == true:
-			if [protons,mass] == [33,75] and body.type == "neutron": disinterest = body
-			if body.type == "electron" and electrons < protons: interest = body
-		if body is element_catto and body.electrons-body.protons != 0 and electrons-protons != 0:
-			attractor = body
-		elif body is element_catto and group != "noble gas" and glob.catto_ai == true:
-			look_x = clamp(body.position.x-position.x,-8,8)
-			look_y = clamp(body.position.y-position.y,-8,4)
+func _on_body_exited(body) -> void:
+	if body == null:
+		return
+	
+	if body is element_catto or body is bungy: update()
+
+func _on_area_entered(area) -> void:
+	if area == null:
+		return
+	
+	if area is particle and area.emit <= 0:
+		if area.type == "electron" and electrons < max_electrons:
+			electrons += 1
+			flash()
+			#glob.particles -= 1
+			area.queue_free()
+			if protons != 25: $meow.play()
+		if area.type == "neutron":
+			if protons == 0: emit("neutron")
+			else: 
+				neutrons += 1
+				decay = INF
+			flash()
+			#glob.particles -= 1
+			area.queue_free()
+			if protons != 25: $meow.play()
+		if area.type == "positron" and electrons > 0:
+			electrons -= 1
+			emit("photon")
+			emit("photon")
+			area.destroy("explosion")
+		if area.type == "photon":
+			#photoelectric effect
+			if area.v.length() > 1000: 
+				for e in floor(clamp(area.v.length(),0,250000)/1000):
+					velocity += area.v
+					if electrons > 0:
+						emit("electron")
+						electrons -= 1
 			
-			nearby = body
-			if electrons > 0 and body.electrons > 0:
-				if protons < 119 and body.protons < 119 and body.protons != protons:
-					if protons == 1 and body.protons in [0,1,6,8]:
+			#interactions
+			if group in ["alkali metal","halogen"]: onfire = true
+			if protons == 21: $model/sc_glow.show()
+			if protons == 58: $model/ce_flame.emitting = true
+			if protons == 63: 
+				$model/face/glasses.position.y = 0
+				eu_glassesdown = true
+			if protons == 66: $model/tail/dy_laser.show()
+			if protons == 88 and mass == 223:
+				$model/ra223_glow.show()
+				$model/ra_glow.hide()
+			elif protons == 88:
+				$model/ra_glow.show()
+				$model/ra223_glow.hide()
+			if protons == 102: $model/tail/no_fuse.emitting = true
+			
+			#if one of the shiny fellas, reflect photons; otherwise absorb them
+			if protons in [13,24,45,47,78,79]:
+				if abs(area.position.x-position.x) < 16: area.v.y *= -1
+				else: area.v.x *= -1
+				$sparkle.play()
+				flash()
+			else:
+				#glob.particles -= 1
+				area.queue_free()
+				flash()
+				velocity.y -= 1000 * glob.rate
+			if protons != 25: $meow.play()
+
+func _on_range_body_entered(body) -> void:
+	if body == null or body == self or knocked_out > 0:
+		return
+	
+	if body is tool:
+		if glob.tool == 6: attractor = body
+		if group != "noble gas" and glob.catto_ai == true:
+			if glob.tool in [1,7] and protons > 1: disinterest = body
+			if glob.tool == 8 and protons in [3,11,19,27,33,37]:
+				match protons:
+					3, 11, 19, 27, 37:
+						if pet_num < pet_thresh:
+							disinterest = body
+						else:
+							disinterest = null
+					_: disinterest = body
+			if glob.tool == 8 and protons == 27: 
+				if pet_num < pet_thresh: eye1 = 2
+			if [protons,mass] == [33,75] and glob.tool == 2: disinterest = body
+			if glob.tool == 8 and protons in [60]: interest = body
+	if body is particle and glob.catto_ai == true:
+		if [protons,mass] == [33,75] and body.type == "neutron": disinterest = body
+		if body.type == "electron" and electrons < protons: interest = body
+	if body is element_catto and body.electrons-body.protons != 0 and electrons-protons != 0:
+		attractor = body
+	elif body is element_catto and group != "noble gas" and glob.catto_ai == true:
+		look_x = clamp(body.position.x-position.x,-8,8)
+		look_y = clamp(body.position.y-position.y,-8,4)
+		
+		nearby = body
+		if electrons > 0 and body.electrons > 0:
+			if protons < 119 and body.protons < 119 and body.protons != protons:
+				if protons == 1 and body.protons in [0,1,6,8]:
+					interest = body
+				if protons == 26 and body.protons == 8:
+					interest = null
+					disinterest = body
+					body.interest = self
+				if body.protons == 33:
+					if protons == 30: interest = body
+					elif !(protons == 43 and body.mass == 72): disinterest = body
+				if protons == 39 and body.protons == 77:
+					disinterest = body
+				if [protons,mass] == [42,94]:
+					eye1 = 19
+					eye2 = 19
+				if protons == 47 and body.protons == 79:
+					interest = body
+					body.interest = self
+				
+				if mass == main_isotopes[protons] and body.mass == body.main_isotopes[body.protons]:
+					if [protons,body.protons] in [[3,27],[11,17],[24,8],[24,64],[27,62],[35,80],[43,75],[45,46],[47,29],[63,64],[76,78],[83,8],[84,88],[97,117]]:
 						interest = body
-					if protons == 26 and body.protons == 8:
-						interest = null
-						disinterest = body
 						body.interest = self
-					if body.protons == 33:
-						if protons == 30: interest = body
-						elif !(protons == 43 and body.mass == 72): disinterest = body
-					if protons == 39 and body.protons == 77:
+					if [protons,body.protons] in [[31,13],[33,30]]:
 						disinterest = body
-					if [protons,mass] == [42,94]:
-						eye1 = 19
-						eye2 = 19
-					if protons == 47 and body.protons == 79:
+					if protons == 6 and body.protons in [1,7,8,14,26]:
+						interest = body
+						if body.protons == 14: body.interest = self
+					if protons == 26 and body.protons == 30 and disinterest == null:
 						interest = body
 						body.interest = self
-					
-					if mass == main_isotopes[protons] and body.mass == body.main_isotopes[body.protons]:
-						if [protons,body.protons] in [[3,27],[11,17],[24,8],[24,64],[27,62],[35,80],[43,75],[45,46],[47,29],[63,64],[76,78],[83,8],[84,88],[97,117]]:
-							interest = body
-							body.interest = self
-						if [protons,body.protons] in [[31,13],[33,30]]:
-							disinterest = body
-						if protons == 6 and body.protons in [1,7,8,14,26]:
-							interest = body
-							if body.protons == 14: body.interest = self
-						if protons == 26 and body.protons == 30 and disinterest == null:
-							interest = body
-							body.interest = self
-						if protons == 27 and body.protons == 62:
-							interest = body
-							body.interest = self
-						if protons == 60 and body.protons in [26,27,28]:
-							interest = body
-							attractor = body
-							body.interest = null
-							body.disinterest = self
-							body.attractor = self
-						if protons == 110 and body.protons <= 118: 
-							$model/face/facetext.text = "HI " + symbols[body.protons]
-				else:
-					if protons == 33:
-						if mass == 75 and body.mass != 75: 
-							disinterest = body
-						if mass != 75 and body.mass == 75:
-							body.disinterest = self
-						if body.mass in [74,77]:
-							disinterest = body
-						if !(mass in [73,74,75,77]):
-							interest = body
-		if body is bungy and glob.catto_ai == true:
-			if protons == 33: disinterest = body
-			if protons == 43: interest = body
-		if body is purrcent and $flash.modulate.a > 0.9: 
-			body.spawn_catto(8,8,8)
-			body.spawn_catto(7,7,7)
-			body.spawn_catto(6,6,6)
-			body.spawn_catto(1,0,1)
-			body.destroy("poof")
-		if body is particle_ball:
-			interest = body
-		if body is ruthenium_hat:
-			if protons == 44:
-				interest = body
-
-func _on_range_body_exited(body):
-	if body != null:
-		if (body is element_catto or body is particle or body is tool) and body != self:
-			nearby = null
-			attractor = null
-			interest = null
-			disinterest = null
-			if group != "noble gas": update()
-			if [protons,mass] == [42,94]:
-				eye1 = 0
-				eye2 = 0
-		elif body is particle_ball and body != self:
-			interest = null
-		elif body is ruthenium_hat and body != self and protons == 44:
+					if protons == 27 and body.protons == 62:
+						interest = body
+						body.interest = self
+					if protons == 60 and body.protons in [26,27,28]:
+						interest = body
+						attractor = body
+						body.interest = null
+						body.disinterest = self
+						body.attractor = self
+					if protons == 110 and body.protons <= 118: 
+						$model/face/facetext.text = "HI " + symbols[body.protons]
+			else:
+				if protons == 33:
+					if mass == 75 and body.mass != 75: 
+						disinterest = body
+					if mass != 75 and body.mass == 75:
+						body.disinterest = self
+					if body.mass in [74,77]:
+						disinterest = body
+					if !(mass in [73,74,75,77]):
+						interest = body
+	if body is bungy and glob.catto_ai == true:
+		if protons == 33: disinterest = body
+		if protons == 43: interest = body
+	if body is purrcent and $flash.modulate.a > 0.9: 
+		body.spawn_catto(8,8,8)
+		body.spawn_catto(7,7,7)
+		body.spawn_catto(6,6,6)
+		body.spawn_catto(1,0,1)
+		body.destroy("poof")
+	if body is particle_ball:
+		interest = body
+	if body is ruthenium_hat:
+		if protons == 44:
 			interest = body
 
-func _on_veryclose_body_entered(body):
-	if body != null:
-		if body is tool:
-			if [protons,mass] == [33,75] and glob.tool == 2:
-				$model/face/eye1.play("shut")
-				$model/face/eye2.play("shut")
-		if body is particle:
-			if [protons,mass] == [33,75] and body.type == "neutron":
-				$model/face/eye1.play("shut")
-				$model/face/eye2.play("shut")
+func _on_range_body_exited(body) -> void:
+	if body == null:
+		return
+	
+	if (body is element_catto or body is particle or body is tool) and body != self:
+		nearby = null
+		attractor = null
+		interest = null
+		disinterest = null
+		if group != "noble gas": update()
+		if [protons,mass] == [42,94]:
+			eye1 = 0
+			eye2 = 0
+	elif body is particle_ball and body != self:
+		interest = null
+	elif body is ruthenium_hat and body != self and protons == 44:
+		interest = body
 
-func _on_veryclose_body_exited(body):
-	if body != null:
-		if (body is element_catto or body is particle or body is tool) and body != self:
-			if group != "noble gas": update()
+func _on_veryclose_body_entered(body) -> void:
+	if body == null:
+		return
+	
+	if body is tool:
+		if [protons,mass] == [33,75] and glob.tool == 2:
+			$model/face/eye1.play("shut")
+			$model/face/eye2.play("shut")
+	if body is particle:
+		if [protons,mass] == [33,75] and body.type == "neutron":
+			$model/face/eye1.play("shut")
+			$model/face/eye2.play("shut")
+
+func _on_veryclose_body_exited(body) -> void:
+	if body == null:
+		return
+	
+	if (body is element_catto or body is particle or body is tool) and body != self:
+		if group != "noble gas": update()
 
 
 func _on_pet_finished() -> void:
