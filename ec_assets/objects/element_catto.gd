@@ -1,4 +1,4 @@
-extends CharacterBody2D
+class_name element_catto extends CharacterBody2D
 
 # THE SCARY FUCKING SKELETON
 #            __________________
@@ -12,8 +12,6 @@ extends CharacterBody2D
 #         \                      /
 #          |   |   |    |   |   |
 #          |   |   |    |   |   |
-
-class_name element_catto
 
 enum MatterState {
 	SOLID,

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dvflfi5dbjpsy"]
 
-[ext_resource type="Script" uid="uid://c0jv2s5ep0li5" path="res://ec_assets/scenes/element_catto.gd" id="1"]
+[ext_resource type="Script" uid="uid://c0jv2s5ep0li5" path="res://ec_assets/objects/element_catto.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://dq4cdqjfyo7xp" path="res://ec_assets/textures/trans_grad.png" id="2"]
 [ext_resource type="Material" uid="uid://d0gel3gux24hq" path="res://ec_assets/additive.tres" id="3"]
 [ext_resource type="Texture2D" uid="uid://bw1er140k0iuj" path="res://ec_assets/textures/effects/33.png" id="4"]
