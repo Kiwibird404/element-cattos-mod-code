@@ -135,7 +135,7 @@ var rad_level := 0.1
 
 var date = [Time.get_datetime_dict_from_system().month, Time.get_datetime_dict_from_system().day]
 
-var proc := FastNoiseLite.new() #for procedural synthetic elements later down the line
+var proc := FastNoiseLite.new() # for procedural synthetic elements later down the line
 var petted := false
 var pet_thresh: int = 0
 var pet_num: int = 0
@@ -176,7 +176,7 @@ func _process(delta: float) -> void:
 	
 	info_halflife.visible = glob.weakforce
 	
-	#lag prevention
+	# lag prevention
 	#if protons < 0 or delta > 0.5:
 	#	print("  " + info_name.text)
 	#	glob.cattos -= 1
@@ -189,7 +189,7 @@ func _process(delta: float) -> void:
 	
 	$range.monitoring = glob.cattos < 100
 	
-	#extra effects
+	# extra effects
 	$model/face/eye1/sonar.visible = protons == 65
 	$model/effects/orbit.visible = protons in [107,112]
 	$model/effects/rf_electrons.visible = protons == 104
@@ -222,7 +222,7 @@ func _process(delta: float) -> void:
 	if protons == 44:
 		if absf(rotation_degrees) > 90 and !ruth_hat_off and glob.catto_rotat:
 			spawn_ruth_hat()
-	#delete when resetting
+	# delete when resetting
 	if Input.is_action_just_pressed("R"):
 		queue_free()
 	
@@ -241,23 +241,23 @@ func spawn_ruth_hat() -> void:
 
 func _physics_process(delta: float) -> void:
 	#print(delta)
-	#funny astatine thing
+	# funny astatine thing
 	if protons == 85 and glob.camera.zoom.x < 4.0 and Time.get_time_dict_from_system().hour < 6:
 		if abs(global_position.x-glob.camera.global_position.x) > get_window().size.x/glob.camera.zoom.x:
 			destroy("poof")
 	
-	#pride month
+	# pride month
 	$transgrad.rotate(delta*0.5)
 	if date[0] == 6:
 		$radiation.modulate.h += delta*0.25
 	elif date == [3,31]:
 		$radiation.modulate = $transgrad.texture.get_image().get_pixel(1,abs(sin($transgrad.rotation))*110.0)
 	
-	#out of bounds
+	# out of bounds
 	#if abs(position.x) > 2500: position.x = 2500*sign(position.x)
 	#if position.y < -2048: position.y = -2048
 	
-	#states of matter
+	# states of matter
 	if glob.temperature > boiltemp: 
 		state = MatterState.GAS
 	elif glob.temperature > melttemp:
@@ -275,7 +275,7 @@ func _physics_process(delta: float) -> void:
 	else: $model/face/eye1.position.y += (-4-$model/face/eye1.position.y)*delta*2
 	$model/face/pupils/pupil1.position.y = $model/face/eye1.position.y+4
 	
-	#element properties
+	# element properties
 	if group == "noble gas": atoms = 1
 	else: atoms = 2
 	
@@ -293,7 +293,7 @@ func _physics_process(delta: float) -> void:
 		melttemp = 1500
 		boiltemp = 3000
 	
-	#ions & nuclei
+	# ions & nuclei
 	charge = protons-electrons
 	$model.visible = electrons > 0 and cloud == false
 	$nucleus.visible = electrons == 0 and cloud == false
@@ -308,7 +308,7 @@ func _physics_process(delta: float) -> void:
 	$nucleus/clock/s.rotation = Time.get_time_dict_from_system().second*PI/30.0
 	$nucleus/body/glow.visible = antimuons > 0
 	
-	#radioactive decay
+	# radioactive decay
 	if protons > 0 and antimuons > 0 and glob.weakforce == true:
 		emit("positron")
 		emit("neutrino")
@@ -352,7 +352,7 @@ func _physics_process(delta: float) -> void:
 				else: decay_into(1,true)
 		$radiation.modulate.a = clamp(10.0/sqrt(halflife),0,10)
 	
-	#electron capacity
+	# electron capacity
 	if protons in range(0,3): 
 		max_electrons = 2
 	elif protons in range(3,11): 
@@ -374,7 +374,7 @@ func _physics_process(delta: float) -> void:
 		electrons -= 1
 		emit("electron")
 	
-	#valence
+	# valence
 	if group == "alkali metal" or protons in [0,1,9]: valence = 1
 	elif group == "alkaline earth metal" or protons in [8,30,36,48,80,112]: valence = 2
 	elif group == "triel" or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
@@ -390,7 +390,7 @@ func _physics_process(delta: float) -> void:
 	#if protons == 17:
 		#$model/fir
 	
-	#becoming quark-gluon plasma
+	# becoming quark-gluon plasma
 	if glob.t_power > 5:
 		if protons > (9-glob.t_power)**2+1: 
 			protons -= 1
@@ -399,7 +399,7 @@ func _physics_process(delta: float) -> void:
 			flash()
 	if glob.t_power >= 9.5: destroy("quark_gluon_plasma")
 	
-	#text display
+	# text display
 	$model/face/facetext.visible = protons in [71,110]
 	if protons == 71: 
 		$model/face/facetext.modulate = Color.from_rgba8(0,255,0)
@@ -424,7 +424,7 @@ func _physics_process(delta: float) -> void:
 		if petted:
 			$model/face/facetext.text = "<3"
 	
-	#info
+	# info
 	$model/select.visible = glob.selected == self
 	$info.visible = $model/select.visible
 	$info.rotation = -rotation
@@ -443,7 +443,7 @@ func _physics_process(delta: float) -> void:
 		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))) + "ps"
 		info_halflife.text = "decays in " + unit
 	
-	#gravity
+	# gravity
 	if electrons > 0: 
 		if !is_on_floor(): velocity.y += glob.gravity*100 * delta * glob.rate
 		if density < 1.3 and state == MatterState.GAS: velocity.y -= (glob.air_density/density)*glob.pressure*glob.gravity*100 * delta * glob.rate
@@ -452,7 +452,7 @@ func _physics_process(delta: float) -> void:
 	if is_on_floor() or is_on_ceiling():
 		velocity.x /= 1+delta*10
 	
-	#rotation
+	# rotation
 	if glob.catto_rotat == true:
 		if state == MatterState.SOLID and glob.temperature <= melttemp-200 and dragged == true: 
 			rotation_degrees += velocity.x*0.5*delta
@@ -474,7 +474,7 @@ func _physics_process(delta: float) -> void:
 				colliding_body.velocity = velocity
 				velocity /= 2
 
-	#dragging the catto
+	# dragging the catto
 	if glob.selected == self and Input.is_action_pressed("lmb"):
 		if glob.tool == 8: # thanks flamebium <3
 			dragged = false
@@ -492,7 +492,7 @@ func _physics_process(delta: float) -> void:
 	
 	var speed = clamp(sqrt(glob.temperature/293.15),0,5) * glob.rate
 	
-	#looking around
+	# looking around
 	if knocked_out <= 0:
 		if group == "noble gas" or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy" or (protons == 87 and mass == 212): 
 			$model/face/anim.play("RESET")
@@ -530,7 +530,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		$model/face/anim.play("RESET")
 	
-	#facial expressions
+	# facial expressions
 	if knocked_out > 0: knocked_out -= delta
 	if knocked_out < 0: 
 		update()
@@ -622,7 +622,7 @@ func _physics_process(delta: float) -> void:
 	elif disinterest != null: mouth = 2
 	$model/face/mouth.frame = mouth
 	
-	#fangs
+	# fangs
 	$model/face/mouth/fangs.visible = (group == "halogen" or protons == 117) and $model/face/mouth.frame == 0
 	$model/body/ca_fangs.visible = protons == 20
 	if [protons,mass] == [20,47]: $model/body/ca_fangs.frame = 1
@@ -640,7 +640,7 @@ func _physics_process(delta: float) -> void:
 	else: $model/face/eye2/bolt.flip_h = true
 	$model/face/eye2/bolt.frame = $model/face/eye1/bolt.frame
 	
-	#adding radioactivity scars & removing eyelashes
+	# adding radioactivity scars & removing eyelashes
 	if protons in [2,3,5,6,11,13,14,15,21,23,26,27,28,30,31,32,33,34,39,42,49,50,52,55,56,57,62,69,74,75,76,81]: gender = 1
 	elif protons in [18,20,25,35,37,40,41,45,53,54,60,63,64,68,70,72,80,83]: gender = 2
 	else: gender = 0
@@ -653,7 +653,7 @@ func _physics_process(delta: float) -> void:
 		else: $model/body/scars.visible = false
 	else: $model/body/scars.visible = false
 	
-	#movement
+	# movement
 	if group != "noble gas" and glob.catto_ai == true and knocked_out <= 0:
 		if interest != null or disinterest != null: movetimer -= delta * 5 * speed
 		else: movetimer -= delta * speed
@@ -670,12 +670,12 @@ func _physics_process(delta: float) -> void:
 		velocity.x -= cos((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
 		velocity.y -= sin((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
 	
-	#tail direction
+	# tail direction
 	if dragged == false: $model/tail.offset.x = -32 * sign(velocity.x+10)
 	else: $model/tail.offset.x = -32
 	$model/tail.flip_h = $model/tail.offset.x > 0
 	
-	#squishy fluid
+	# squishy fluid
 	if glob.temperature > melttemp-200 and !is_on_ceiling() and cloud == false:
 		scale.y = move_toward(scale.y,1+velocity.y/2000.0,scale.y*delta*10)
 		scale.x = 2-scale.y
@@ -686,7 +686,7 @@ func _physics_process(delta: float) -> void:
 	scale.x = clamp(scale.x,0.5,2)
 	scale.y = clamp(scale.y,0.25,2)
 	
-	#cloud
+	# cloud
 	if cloud == true: 
 		$col_head.disabled = true
 		$col_body.disabled = true
@@ -715,10 +715,10 @@ func _physics_process(delta: float) -> void:
 	$cloud/face/eye3.visible = protons in [77,98,114]
 	$cloud/face/eye_mu.visible = protons == 0 and antimuons > 0
 	
-	#being on fire
+	# being on fire
 	$model/fire.emitting = onfire
 	
-	#sounds
+	# sounds
 	if abs(velocity.y) > 50:
 		noise = 1
 	if abs(velocity.y) > 250:
@@ -744,7 +744,7 @@ func _physics_process(delta: float) -> void:
 		noisetimer = randf_range(0,0.5)
 	if noisetimer > 0: noisetimer -= delta
 	
-	#cool things they do when they absorb a photon (this part of the code removes those things if the element changes)
+	# cool things they do when they absorb a photon (this part of the code removes those things if the element changes)
 	if protons != 21 and $model/sc_glow.visible == true: $model/sc_glow.hide()
 	if protons != 58 and $model/ce_flame.emitting == true: $model/ce_flame.emitting = false
 	if protons != 63 and $model/face/glasses.position.y != 0: $model/face/glasses.position.y = 0
@@ -760,7 +760,7 @@ func _physics_process(delta: float) -> void:
 				$model/ra223_glow.hide()
 	if protons != 102 and $model/tail/no_fuse.emitting == true: $model/tail/no_fuse.emitting = false
 	
-	#dysprosium's dosimeter
+	# dysprosium's dosimeter
 	if nearby != null and nearby is element_catto: rad_level += ((0.1+pow(10,14)/nearby.halflife*randf_range(0.9,1.1))-rad_level)*delta*5
 	else: rad_level += (0.1-rad_level)*delta*5
 	
@@ -772,10 +772,10 @@ func _physics_process(delta: float) -> void:
 	if petted:
 		$model/face/spot/dy_dosi.text = ":3"
 	
-	#AI range thing
+	# AI range thing
 	if $range.scale < Vector2.ONE: $range.scale += Vector2.ONE*delta
 	
-	#using tools
+	# using tools
 	if glob.selected == self and Input.is_action_just_pressed("lmb"):
 		if glob.tool == 1: 
 			if protons > 2: decay_into(4,true)
@@ -923,7 +923,7 @@ func poof() -> void:
 	add_sibling.call_deferred(instance)
 
 func generate_features() -> void:
-	#reset face
+	# reset face
 	$model/face/eye1.play("default")
 	$model/face/eye2.play("default")
 	$model/face/eye3.play("default")
@@ -931,7 +931,7 @@ func generate_features() -> void:
 	$model/face/spot.modulate = Color.from_rgba8(255,255,255)
 	$model/hair.play("default")
 	
-	#eyes
+	# eyes
 	if (group == "noble gas" or protons == 118) and !protons in [10,86]: eye1 = 1
 	elif protons in [3,8]: eye1 = 2
 	elif protons in [4,80]: eye1 = 3
@@ -1005,7 +1005,7 @@ func generate_features() -> void:
 	else: $model/face/eye_mu.position.y = -6
 	$model/face/eye4.visible = [protons,mass] == [77,192]
 	
-	#mouths
+	# mouths
 	$model/face/mouth.visible = !(protons in [2,20,22,97,105,111,114,120] or [protons,mass] == [79,199] or knocked_out > 0)
 	if protons == 10: $model/face/mouth.animation = "neon"
 	elif protons == 63:
@@ -1023,7 +1023,7 @@ func generate_features() -> void:
 		$model/face/mouth.self_modulate = Color.from_rgba8(0,0,0)
 	if protons == 91: $model/face/mouth.self_modulate.b = 1
 	
-	#spots
+	# spots
 	if protons in [14,17,22,23,26,27,29,30,42,47,54,66,70,75,78,81,88,94,113]: 
 		if $model/ra_glow.visible == false and $model/ra223_glow.visible == false:
 			$model/face/spot.visible = 1
@@ -1057,7 +1057,7 @@ func generate_features() -> void:
 		$model/face/es251_snout.visible = 0
 		$model/face/es_snout.visible = protons == 99
 	
-	#tails
+	# tails
 	if protons in [45,47,48,57,63,66,97,98,102]:
 		$model/tail.visible = true
 		$model/tail.play("default")
@@ -1090,7 +1090,7 @@ func generate_features() -> void:
 	else:
 		$model/tail.visible = false
 	
-	#glasses
+	# glasses
 	if protons in [2,14,63,69,71,101,103,110,114] and mass == main_isotopes[protons]:
 		$model/face/glasses.visible = true
 		if protons == 2: glasses = 0
@@ -1109,16 +1109,16 @@ func generate_features() -> void:
 	else: $model/face/glasses.visible = false
 	$model/face/glasses.frame = glasses
 	
-	#other accessories
+	# other accessories
 	$model/db_rings.visible = protons == 105 and mass == main_isotopes[protons]
 	
-	#hair
+	# hair
 	$model/hair.visible = (protons == 42 and mass in [92,95,100]) or protons in [76,83]
 	if protons == 76: $model/hair.frame = 0
 	if protons == 83: $model/hair.frame = 1
 
 func update() -> void:
-	#catto appearance
+	# catto appearance
 	if protons < $model/body.sprite_frames.get_frame_count("default"):
 		if protons == 44 and ruth_hat_off:
 			$model/body.play("alternate")
@@ -1134,7 +1134,7 @@ func update() -> void:
 	else:
 		$nucleus/body.play("placeholder")
 	
-	#types
+	# types
 	match protons:
 		0, 1, 2, 6, 7, 8, 9, 10, 13, 15, 16, 17, 18, 31, 34, 35, 36, 49, 50, 53, \
 		54, 81, 82, 83, 84, 85, 86:
@@ -1144,7 +1144,7 @@ func update() -> void:
 		_:
 			type = ElementType.METAL
 	
-	#groups
+	# groups
 	if protons in [3,11,19,37,55,87]: group = "alkali metal"
 	elif protons in [4,12,20,38,56,88]: group = "alkaline earth metal"
 	elif protons in range(57,72): group = "lanthanoid"
@@ -1161,7 +1161,7 @@ func update() -> void:
 	else: group = "synthetic element"
 	if antimuons > 0: group = "exotic element"
 	
-	#radioactivity
+	# radioactivity
 	if protons <= 118 and mass == main_isotopes[protons]:
 		if protons == 0: 
 			if neutrons > 0: halflife = 900
@@ -1252,7 +1252,7 @@ func update() -> void:
 	elif protons <= 118 and nuclidemap_value == 1: halflife = INF
 	elif protons > 118: halflife = 0.1/mass
 	
-	#radiation color
+	# radiation color
 	if protons in [61,118]: rad_color = Color(0.0, 1.0, 0.5)
 	elif protons == 86: rad_color = Color(1.0, 1.0, 0.0)
 	elif protons in [88,92]: rad_color = Color(0.0, 1.0, 0.0)
@@ -1265,7 +1265,7 @@ func update() -> void:
 	
 	generate_features()
 	
-	#collision
+	# collision
 	if protons == 2 and not mass == 2: 
 		$col_body.position.y = 1
 	elif protons == 42: 
@@ -1279,7 +1279,7 @@ func update() -> void:
 	else: 
 		$col_body.position.y = 4
 	
-	#isotopes
+	# isotopes
 	
 	# oh my goodness this needs a rewrite - flamebit / flamebium (might add my isotpes on there too?) :eyes:
 	if protons < 119 and mass != main_isotopes[protons]:
@@ -1899,7 +1899,7 @@ func update() -> void:
 	$nucleus/face/eye1.animation = $model/face/eye1.animation
 	$nucleus/face/eye2.animation = $model/face/eye2.animation
 	
-	#geiger counter noise
+	# geiger counter noise
 	if halflife > 86400*365.25*1000000: $geiger.base_vol = -30
 	elif halflife > 86400*365.25*1000: $geiger.base_vol = -20
 	elif halflife > 86400*365.25*10: $geiger.base_vol = -15
@@ -1907,7 +1907,7 @@ func update() -> void:
 	elif halflife > 86400: $geiger.base_vol = -5
 	else: $geiger.base_vol = 0
 	
-	#fire color based on element
+	# fire color based on element
 	match protons:
 		9:
 			$model/fire.color = Color(0.35, 0.41, 0.0, 1.0)
@@ -1928,7 +1928,7 @@ func update() -> void:
 			pass
 	
 	
-	#eyes & spots again
+	# eyes & spots again
 	if protons in [6,25,35,85,86,97,118,119]: 
 		if eye1 == 1: $model/face/eye1.self_modulate.v = 1
 	elif protons == 64: 
@@ -1941,18 +1941,18 @@ func update() -> void:
 	$nucleus/face/eye2.self_modulate.v = $model/face/eye1.self_modulate.v
 	$model/face/spot.frame = spot
 	
-	#update AI
+	# update AI
 	$range.scale = Vector2.ONE*0.001
 	
-	#gas & drip colors
+	# gas & drip colors
 	if protons == 55: $gas.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
 	elif protons >= 0: $gas.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
 	$drip.color = $gas.color
 	
-	#Horrid Miasma
+	# Horrid Miasma
 	$br_miasma.emitting = protons == 35
 	
-	#spacetime rifts around insanely heavy guys
+	# spacetime rifts around insanely heavy guys
 	$rift.emitting = protons > 120
 	@warning_ignore("integer_division")
 	$rift.modulate.a = (protons-120)/1000
@@ -1965,7 +1965,7 @@ func update() -> void:
 	if protons > 120: $credit.tooltip_text = note
 	else: $credit.tooltip_text = "design by " + credit + "\n\n" + note
 	
-	#jump to prevent bugs
+	# jump to prevent bugs
 	if glob.catto_ai == true:
 		if group != "noble gas" and is_on_floor(): 
 			if protons in [3,27]: velocity.y -= 300 * sqrt(glob.temperature/273.15) * glob.rate
