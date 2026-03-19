@@ -281,20 +281,22 @@ func _physics_process(delta: float) -> void:
 	$model/face/pupils/pupil1.position.y = $model/face/eye1.position.y+4
 	
 	# element properties
-	if group == "noble gas": atoms = 1
-	else: atoms = 2
+	atoms = 1 if group == "noble gas" else 2
 	
 	if protons < 121:
 		if state == MatterState.GAS: #gases follow the ideal gas law
-			if protons == 0: density = pow(10,-6)+(glob.pressure*10000*0.114*atoms/1000.0)/(8.314*glob.temperature)*10
-			else: density = pow(10,-6)+(glob.pressure*10000*mass*1.068*atoms/1000.0)/(8.314*glob.temperature)*10
-		else: density = (densities[protons]*mass/main_isotopes[protons]) / pow(glob.temperature/293.15,0.1)
+			if protons == 0:
+				density = pow(10,-6)+(glob.pressure*10000*0.114*atoms/1000.0)/(8.314*glob.temperature)*10
+			else:
+				density = pow(10,-6)+(glob.pressure*10000*mass*1.068*atoms/1000.0)/(8.314*glob.temperature)*10
+		else:
+			density = (densities[protons]*mass/main_isotopes[protons]) / pow(glob.temperature/293.15,0.1)
 		melttemp = mt[protons]
 		if glob.pressure == 0: boiltemp = melttemp
 		else: boiltemp = bt[protons]
 	else:
 		@warning_ignore("integer_division")
-		density = 1000*mass/(protons*2) / pow(glob.temperature/293.15,0.1)
+		density = 1000 * mass / (protons * 2) / pow(glob.temperature / 293.15, 0.1)
 		melttemp = 1500
 		boiltemp = 3000
 	
