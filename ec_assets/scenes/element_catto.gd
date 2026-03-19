@@ -49,7 +49,6 @@ const main_isotopes: PackedInt64Array = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28
 const NUCLIDE_MAP: Texture2D = preload("uid://e54n4exqj7yr")
 static var NUCLIDE_MAP_IMAGE := NUCLIDE_MAP.get_image()
 
-const ELEMENT_CATTO_SCENE := preload("uid://dvflfi5dbjpsy")
 const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 
 @onready var info_name: Label = %InfoName
@@ -2043,7 +2042,7 @@ func emit(prt) -> void:
 	$flash.modulate.a = 0.5
 
 func spawn_catto(p,n,e,mu) -> void:
-	var instance = ELEMENT_CATTO_SCENE.instantiate()
+	var instance = load("res://ec_assets/objects/element_catto.tscn").instantiate()
 	instance.player_spawned = false
 	instance.position.x = position.x
 	instance.position.y = position.y-100
