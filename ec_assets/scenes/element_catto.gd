@@ -63,20 +63,25 @@ var atoms: int = 2
 
 var protons: int = 1:
 	set(value):
-		protons = value
-		update_info()
+		if value != protons:
+			protons = value
+			set_max_electrons()
+			update_info()
 var electrons: int = 1:
 	set(value):
-		electrons = value
-		update_info()
+		if value != electrons:
+			electrons = value
+			update_info()
 var neutrons: int = 0:
 	set(value):
-		neutrons = value
-		update_info()
+		if value != neutrons:
+			neutrons = value
+			update_info()
 var antimuons: int = 0:
 	set(value):
-		antimuons = value
-		update_info()
+		if value != antimuons:
+			antimuons = value
+			update_info()
 
 var charge: int = 0
 var mass: int = 1
@@ -353,23 +358,6 @@ func _physics_process(delta: float) -> void:
 		$radiation.modulate.a = clamp(10.0/sqrt(halflife),0,10)
 	
 	# electron capacity
-	if protons in range(0,3): 
-		max_electrons = 2
-	elif protons in range(3,11): 
-		max_electrons = 10
-	elif protons in range(11,19): 
-		max_electrons = 18
-	elif protons in range(19,37): 
-		max_electrons = 36
-	elif protons in range(37,55): 
-		max_electrons = 54
-	elif protons in range(55,87): 
-		max_electrons = 86
-	elif protons in range(87,119): 
-		max_electrons = 118
-	else: 
-		@warning_ignore("integer_division")
-		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
 	if electrons > max_electrons:
 		electrons -= 1
 		emit("electron")
@@ -2111,6 +2099,27 @@ func update_info() -> void:
 	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: info_name.text = "Antimuon"
 	if protons == 1 and neutrons == 0 and electrons == 0: info_name.text = "Proton"
 	if protons == 2 and neutrons == 2 and electrons == 0: info_name.text = "Alpha particle"
+
+## Sets max electrons based on the current amount of [member protons]
+func set_max_electrons() -> void:
+	if protons in range(0,3): 
+		max_electrons = 2
+	elif protons in range(3,11): 
+		max_electrons = 10
+	elif protons in range(11,19): 
+		max_electrons = 18
+	elif protons in range(19,37): 
+		max_electrons = 36
+	elif protons in range(37,55): 
+		max_electrons = 54
+	elif protons in range(55,87): 
+		max_electrons = 86
+	elif protons in range(87,119): 
+		max_electrons = 118
+	else: 
+		@warning_ignore("integer_division")
+		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
+	
 
 ## Returns the credited name of the designer
 func get_designer_credit(input_protons: int, input_mass: int) -> String:
