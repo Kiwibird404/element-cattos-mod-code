@@ -803,7 +803,10 @@ func _physics_process(delta: float) -> void:
 				$geiger.base_vol = 0
 				$geiger.pitch_scale = 2
 			else:
-				decay -= decay
+				if decay == INF:
+					pass
+				else:
+					decay -= decay
 		if glob.tool == 8 and Input.is_action_just_pressed("lmb"): # thanks flamebium <3
 			if (get_global_mouse_position() - position).length() < 128:
 				petted = true
