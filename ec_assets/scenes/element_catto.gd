@@ -365,18 +365,6 @@ func _physics_process(delta: float) -> void:
 		electrons -= 1
 		emit("electron")
 	
-	# valence
-	if group == "alkali metal" or protons in [0,1,9]: valence = 1
-	elif group == "alkaline earth metal" or protons in [8,30,36,48,80,112]: valence = 2
-	elif group == "triel" or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
-	elif group == "tetrel" or protons in [22,28,29,40,58,60,65,66,72,90,99,104]: valence = 4
-	elif group == "pnictogen" or protons in [27,46,59,73,79,91,97,98,105]: valence = 5
-	elif group == "chalcogen" or protons in [24,42,74,78,86,92,96,106]: valence = 6
-	elif group == "halogen" or protons in [25,26,43,45,75,93,95,107]: valence = 7
-	elif protons in [44,54,76,94,108]: valence = 8
-	elif protons == 77: valence = 9
-	else: valence = 0
-	
 	# fire color
 	#if protons == 17:
 		#$model/fir
@@ -1151,6 +1139,20 @@ func update() -> void:
 	elif protons < 95: group = "transition metal"
 	else: group = "synthetic element"
 	if antimuons > 0: group = "exotic element"
+	
+	# valence
+	# NOTE: valence might be conflicting with groups because of proton check.
+	# Additionally, valence is not used anywhere right now
+	if group == "alkali metal" or protons in [0,1,9]: valence = 1
+	elif group == "alkaline earth metal" or protons in [8,30,36,48,80,112]: valence = 2
+	elif group == "triel" or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
+	elif group == "tetrel" or protons in [22,28,29,40,58,60,65,66,72,90,99,104]: valence = 4
+	elif group == "pnictogen" or protons in [27,46,59,73,79,91,97,98,105]: valence = 5
+	elif group == "chalcogen" or protons in [24,42,74,78,86,92,96,106]: valence = 6
+	elif group == "halogen" or protons in [25,26,43,45,75,93,95,107]: valence = 7
+	elif protons in [44,54,76,94,108]: valence = 8
+	elif protons == 77: valence = 9
+	else: valence = 0
 	
 	# atoms
 	atoms = 1 if group == "noble gas" else 2
