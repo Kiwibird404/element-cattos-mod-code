@@ -1275,21 +1275,13 @@ func update() -> void:
 	if protons < 119 and mass != main_isotopes[protons]:
 		$model/body.play("isotopes")
 		if [protons,mass] == [1,2]:
-			if antimuons == 0:
-				info_name.text = "Deuterium"
-				info_symbol.text = "D"
-			else:
-				info_name.text = "Mu-Deuterium"
-				info_symbol.text = "μD"
+			info_name.text = get_antimuon_name("Deuterium")
+			info_symbol.text = get_antimuon_name("D", true)
 			$model/body.frame = 1
 		elif [protons,mass] == [1,3]:
 			halflife = 86400*365.25*12.32
-			if antimuons == 0:
-				info_name.text = "Tritium"
-				info_symbol.text = "T"
-			else:
-				info_name.text = "Mu-Tritium"
-				info_symbol.text = "μT"
+			info_name.text = get_antimuon_name("Tritium")
+			info_symbol.text = get_antimuon_name("T", true)
 			$model/body.frame = 2
 			eye1 = 1
 			eye2 = 1
@@ -1323,8 +1315,7 @@ func update() -> void:
 			$model/body.frame = 61
 		elif [protons,mass] == [6,14]:
 			halflife = 86400*365.25*5700
-			if antimuons == 0: info_name.text = "Radiocarbon"
-			else: info_name.text = "Mu-Radiocarbon"
+			info_name.text = get_antimuon_name("Radiocarbon")
 			$model/body.frame = 9
 			$model/face/eye1.play("isotopes")
 			$model/face/eye2.play("isotopes")
@@ -2064,13 +2055,6 @@ func update_info() -> void:
 	if not is_node_ready():
 		await ready
 	
-	var antimuons_strings: Array[String]
-	
-	if antimuons != 0:
-		antimuons_strings.assign(["Mu-", "μ"])
-	else:
-		antimuons_strings.assign(["", ""])
-	
 	if protons > 118:
 		var num_str := str(protons)
 		var syllables: Array[String] = ["Nil", "Un", "Bi", "Tri", "Quad", "Pent", "Hex", "Sept", "Oct", "Enn"]
@@ -2086,11 +2070,11 @@ func update_info() -> void:
 		
 		element_name += "ium"
 		
-		info_name.text = antimuons_strings[0] + element_name
-		info_symbol.text = antimuons_strings[1] + element_symbol
+		info_name.text = get_antimuon_name(element_name)
+		info_symbol.text = get_antimuon_name(element_symbol, true)
 	elif protons > 0:
-		info_name.text = antimuons_strings[0] + elements[protons]
-		info_symbol.text = antimuons_strings[1] + symbols[protons]
+		info_name.text = get_antimuon_name(elements[protons])
+		info_symbol.text = get_antimuon_name(symbols[protons], true)
 	else:
 		info_name.text = elements[protons]
 		info_symbol.text = symbols[protons]
@@ -2122,6 +2106,10 @@ func set_max_electrons() -> void:
 		@warning_ignore("integer_division")
 		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
 	
+
+## Returns the Mu- name of an element or symbol. Returns itself if not applicable
+func get_antimuon_name(element_name: String, is_symbol: bool = false) -> String:
+	return element_name if antimuons == 0 else (("μ" if is_symbol else "Mu-") + element_name)
 
 ## Returns the credited name of the designer
 func get_designer_credit(input_protons: int, input_mass: int) -> String:
