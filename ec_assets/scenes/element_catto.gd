@@ -55,6 +55,8 @@ const main_isotopes: PackedInt64Array = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28
 @onready var info_electrons: Label = %InfoElectrons
 @onready var info_halflife: Label = %InfoHalflife
 
+@onready var trans_gradient: Sprite2D = %TransGradient
+
 var player_spawned := false
 
 var type := ElementType.NONMETAL
@@ -252,11 +254,12 @@ func _physics_process(delta: float) -> void:
 			destroy("poof")
 	
 	# pride month
-	$transgrad.rotate(delta*0.5)
-	if date[0] == 6:
-		$radiation.modulate.h += delta*0.25
-	elif date == [3,31]:
-		$radiation.modulate = $transgrad.texture.get_image().get_pixel(1,abs(sin($transgrad.rotation))*110.0)
+	if trans_gradient.visible:
+		trans_gradient.rotate(delta * 0.5)
+		if date[0] == 6:
+			$radiation.modulate.h += delta * 0.25
+		elif date == [3,31]:
+			$radiation.modulate = trans_gradient.texture.get_image().get_pixel(1, abs(sin(trans_gradient.rotation)) * 110.0)
 	
 	# out of bounds
 	#if abs(position.x) > 2500: position.x = 2500*sign(position.x)
@@ -2045,6 +2048,7 @@ func spawn_catto(p,n,e,mu) -> void:
 	instance.antimuons = mu
 	if instance.protons == 0: instance.electrons = 1
 	add_sibling(instance)
+
 
 ## Updates the info labels
 func update_info() -> void:

@@ -1449,7 +1449,8 @@ radius = 400.0
 input_pickable = true
 script = ExtResource("1")
 
-[node name="transgrad" type="Sprite2D" parent="." unique_id=1705412530]
+[node name="TransGradient" type="Sprite2D" parent="." unique_id=1705412530]
+unique_name_in_owner = true
 visible = false
 texture = ExtResource("2")
 
