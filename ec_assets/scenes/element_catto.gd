@@ -724,7 +724,7 @@ func _physics_process(delta: float) -> void:
 		noise = randi_range(5,7)
 	if (is_on_floor() or is_on_ceiling()) and noise > 0 and noisetimer <= 0:
 		if state == MatterState.SOLID:
-			if type in [ElementType.METAL,ElementType.NONMETAL]: get_node("clank"+str(noise)).play()
+			if type in [ElementType.METAL,ElementType.METALLOID]: get_node("clank"+str(noise)).play()
 			else: 
 				$clank1.pitch_scale = 1.5+abs(velocity.y)/500.0
 				$clank1.play(0.05)
