@@ -28,15 +28,15 @@ enum ElementType {
 }
 
 const MatterStateNames: Dictionary[MatterState, String] = {
-	MatterState.SOLID: "solid",
-	MatterState.LIQUID: "liquid",
-	MatterState.GAS: "gas",
+	MatterState.SOLID: "STATE_SOLID",
+	MatterState.LIQUID: "STATE_LIQUID",
+	MatterState.GAS: "STATE_GAS",
 }
 
 const ElementTypeNames: Dictionary[ElementType, String] = {
-	ElementType.NONMETAL: "nonmetal",
-	ElementType.METALLOID: "metalloid",
-	ElementType.METAL: "metal",
+	ElementType.NONMETAL: "ETYPE_NONMETAL",
+	ElementType.METALLOID: "ETYPE_METALLOID",
+	ElementType.METAL: "ETYPE_METAL",
 }
 
 const elements: PackedStringArray = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
@@ -182,7 +182,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	info_electrons.text = str(int(electrons)) + "e"
-	info_type.text = group + " (" + MatterStateNames.get(state) + ")"
+	info_type.text = group + " (" + tr(MatterStateNames.get(state)) + ")"
 	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
 	info_halflife.visible = glob.weakforce

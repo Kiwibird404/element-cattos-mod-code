@@ -1328,11 +1328,7 @@ offset_right = 338.0
 offset_bottom = 114.0
 theme_override_fonts/font = ExtResource("31_3s43j")
 theme_override_font_sizes/font_size = 21
-text = "Middle/right mouse button to drag screen
-Scroll to zoom
-Space to open/close the periodic table
-Esc to open/close settings
-R to clear and reset Catto and Particle count"
+text = "MAIN_HINT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
