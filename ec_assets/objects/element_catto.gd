@@ -2095,6 +2095,9 @@ func update_info() -> void:
 			element_name += syllables[int(num_str[i])] if i == 0 else syllables[int(num_str[i])].to_lower()
 			element_symbol += syllables[int(num_str[i])][0]
 		
+		# Follow chemical naming convention for symbols
+		element_symbol = element_symbol.to_pascal_case()
+		
 		if element_name.ends_with("i"):
 			element_name = element_name.left(-1)
 		
