@@ -631,6 +631,20 @@ mouse_default_cursor_shape = 10
 min_value = -10.0
 max_value = 0.0
 
+[node name="rate" type="Label" parent="ui/topright/rateslider" unique_id=1058331148]
+texture_filter = 1
+layout_mode = 0
+offset_left = 60.0
+offset_top = 17.0
+offset_right = 278.0
+offset_bottom = 44.0
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "time rate: 1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
 [node name="tempslider" type="HSlider" parent="ui/topright" unique_id=1280203014]
 texture_filter = 1
 layout_mode = 0
@@ -641,6 +655,19 @@ offset_bottom = 56.0
 mouse_default_cursor_shape = 10
 min_value = -10.0
 max_value = 10.0
+
+[node name="temp" type="Label" parent="ui/topright/tempslider" unique_id=11774986]
+texture_filter = 1
+layout_mode = 0
+offset_left = -111.5
+offset_top = 17.0
+offset_right = 347.0
+offset_bottom = 44.0
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "temperature: 300K"
+horizontal_alignment = 2
 
 [node name="presslider" type="HSlider" parent="ui/topright" unique_id=1071056577]
 texture_filter = 1
@@ -654,6 +681,20 @@ max_value = 5.0
 step = 0.05
 value = 1.0
 
+[node name="pres" type="Label" parent="ui/topright/presslider" unique_id=978493096]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1.5
+offset_top = 17.0
+offset_right = 234.5
+offset_bottom = 44.0
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "pressure: 1 atm"
+horizontal_alignment = 2
+vertical_alignment = 1
+
 [node name="gravslider" type="HSlider" parent="ui/topright" unique_id=1682718706]
 texture_filter = 1
 layout_mode = 0
@@ -666,12 +707,26 @@ max_value = 5.0
 step = 0.01
 value = 1.0
 
+[node name="grav" type="Label" parent="ui/topright/gravslider" unique_id=1779576093]
+texture_filter = 1
+layout_mode = 0
+offset_left = 3.5
+offset_top = 18.0
+offset_right = 232.5
+offset_bottom = 45.0
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "gravity: 1g"
+horizontal_alignment = 2
+vertical_alignment = 1
+
 [node name="preset" type="OptionButton" parent="ui/topright" unique_id=1443029033]
 texture_filter = 1
 layout_mode = 0
-offset_left = -88.0
+offset_left = -94.0
 offset_top = 136.0
-offset_right = 72.0
+offset_right = 77.0
 offset_bottom = 171.0
 scale = Vector2(0.5, 0.5)
 tooltip_text = "Background Presets
@@ -684,25 +739,25 @@ expand_icon = true
 selected = 0
 allow_reselect = true
 item_count = 7
-popup/item_0/text = "None"
+popup/item_0/text = "PRESET_NONE"
 popup/item_0/icon = ExtResource("36_1eqwi")
 popup/item_0/id = 0
-popup/item_1/text = "Earth"
+popup/item_1/text = "PRESET_EARTH"
 popup/item_1/icon = ExtResource("36_eup1h")
 popup/item_1/id = 1
-popup/item_2/text = "The Moon"
+popup/item_2/text = "PRESET_MOON"
 popup/item_2/icon = ExtResource("37_ujqsv")
 popup/item_2/id = 2
-popup/item_3/text = "Deep Space"
+popup/item_3/text = "PRESET_SPACE"
 popup/item_3/icon = ExtResource("38_ujqsv")
 popup/item_3/id = 3
-popup/item_4/text = "Sun Core"
+popup/item_4/text = "PRESET_SUNCORE"
 popup/item_4/icon = ExtResource("39_yh276")
 popup/item_4/id = 4
 popup/item_5/id = 5
 popup/item_5/disabled = true
 popup/item_5/separator = true
-popup/item_6/text = "Frank"
+popup/item_6/text = "PRESET_FRANK"
 popup/item_6/icon = ExtResource("41_ojmd4")
 popup/item_6/id = 6
 
@@ -730,59 +785,8 @@ anchor_bottom = 0.020831943
 offset_right = 160.0
 offset_bottom = 32.0
 theme = ExtResource("40_25m3f")
-text = "Reset Conditions"
+text = "HUD_RESETCOND"
 horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="rate" type="Label" parent="ui/topright" unique_id=1058331148]
-texture_filter = 1
-layout_mode = 0
-offset_left = -119.5
-offset_top = 25.0
-offset_right = 98.5
-offset_bottom = 52.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-text = "time rate: 1"
-horizontal_alignment = 2
-vertical_alignment = 1
-
-[node name="temp" type="Label" parent="ui/topright" unique_id=11774986]
-texture_filter = 1
-layout_mode = 0
-offset_left = -239.5
-offset_top = 49.0
-offset_right = 219.0
-offset_bottom = 76.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-text = "temperature: 300K"
-horizontal_alignment = 2
-
-[node name="pres" type="Label" parent="ui/topright" unique_id=978493096]
-texture_filter = 1
-layout_mode = 0
-offset_left = -96.5
-offset_top = 73.0
-offset_right = 76.5
-offset_bottom = 100.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-text = "pressure: 1 atm"
-horizontal_alignment = 2
-vertical_alignment = 1
-
-[node name="grav" type="Label" parent="ui/topright" unique_id=1779576093]
-texture_filter = 1
-layout_mode = 0
-offset_left = -70.0
-offset_top = 98.0
-offset_right = 50.0
-offset_bottom = 125.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-text = "gravity: 1g"
-horizontal_alignment = 2
 vertical_alignment = 1
 
 [node name="center" type="Control" parent="ui" unique_id=498649191]
@@ -804,6 +808,7 @@ visible = false
 
 [node name="pause" type="Control" parent="ui" unique_id=723045570]
 process_mode = 3
+visible = false
 z_index = 20
 texture_filter = 1
 layout_mode = 3

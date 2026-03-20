@@ -265,3 +265,13 @@ INV_BOX_DESC,A black square. Janky physics. Build whatever you want with it!,TBT
 PURR_CLOSE,Close Table,TBT
 PURR_SUMMON,Click a catto to summon it!,TBT
 PURR_NUCLEUS_TOGGLE,Nucleus,TBT
+HUD_TIMERATE,Time Rate: ,TBT
+HUD_AIRPRESSURE,Air Pressure: ,TBT
+HUD_GRAVITY,Gravity: ,TBT
+HUD_RESETCOND,Reset Conditions,TBT
+PRESET_NONE,None,TBT
+PRESET_EARTH,Earth,TBT
+PRESET_MOON,Moon,TBT
+PRESET_SPACE,Deep Space,TBT
+PRESET_SUNCORE,Sun Core,TBT
+PRESET_FRANK,Frank,
