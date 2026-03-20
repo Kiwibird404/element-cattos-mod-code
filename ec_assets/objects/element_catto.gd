@@ -83,6 +83,7 @@ var neutrons: int = 0:
 	set(value):
 		if value != neutrons:
 			neutrons = value
+			calculate_mass()
 			update_info()
 var antimuons: int = 0:
 	set(value):
@@ -247,7 +248,7 @@ func _process(delta: float) -> void:
 		$verbose/info/magnetism.text = str(attr_force) # How strong is the attraction or repelling force?
 		
 		$verbose/sprite/body.text = str($model/body.animation) + ":" + str($model/body.frame) + "," + str($nucleus/body.animation) + ":" + str($nucleus/body.frame)
-		$verbose/sprite/eyes.text = str($model/face/eye1.animation) + ":" + str(eye1) + "-" + str(eye2) + "-" + str($model/face/eye3.frame) + "-" + str($model/face/eye4.frame)
+		$verbose/sprite/eyes.text = str($model/face/eye1.animation) + ":" + str($model/face/eye1.frame) + "-" + str($model/face/eye2.frame) + "-" + str($model/face/eye3.frame) + "-" + str($model/face/eye4.frame)
 		$verbose/sprite/mouth.text = str($model/face/mouth.animation) + ":" + str(mouth)
 		$verbose/sprite/hair.text = str($model/hair.visible) + "," + str($model/hair.animation) + ":" + str($model/hair.frame)
 		$verbose/sprite/glasses.text = str($model/face/glasses.visible) + "," + str($model/face/glasses.animation) + ":" + str($model/face/glasses.frame)
