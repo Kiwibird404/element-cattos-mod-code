@@ -65,6 +65,7 @@ func sync_settings():
 	$ui/pause/tab/Gameplay/Vert/poof.button_pressed = glob.poof
 	$ui/pause/tab/Gameplay/Vert/weak.button_pressed = glob.weakforce
 	$ui/pause/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
+	$ui/pause/tab/Gameplay/Vert/weakray.button_pressed = glob.weak_ray_instant
 	$ui/pause/tab/Video/Vert/scale.button_pressed = glob.hudscaling
 	$ui/pause/tab/Gameplay/Vert/drag.button_pressed = glob.lcdrag
 	$ui/pause/tab/Gameplay/Vert/ai.button_pressed = glob.catto_ai
@@ -210,6 +211,8 @@ func _on_gaspoof_toggled(button_pressed):
 	glob.poof = button_pressed
 func _on_weakforce_toggled(button_pressed):
 	glob.weakforce = button_pressed
+func _on_weakray_instant_toggled(button_pressed):
+	glob.weak_ray_instant = button_pressed
 func _on_end_world_toggled(button_pressed):
 	glob.endable_world = button_pressed
 func _on_hud_scale_toggled(button_pressed):

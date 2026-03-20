@@ -49,7 +49,8 @@ z_index = 2
 
 [node name="bg" type="Sprite2D" parent="desc" unique_id=807056906]
 modulate = Color(1, 1, 1, 0.941176)
-position = Vector2(0, 233)
+position = Vector2(1.0000069, 232.5)
+scale = Vector2(1, 0.99375)
 texture = SubResource("GradientTexture2D_4n70a")
 
 [node name="name" type="Label" parent="desc" unique_id=1479874921]
@@ -119,10 +120,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="hint" type="Label" parent="." unique_id=1529157277]
-offset_left = -322.0
-offset_top = -188.0
-offset_right = 143.0
-offset_bottom = -140.0
+offset_left = -326.0
+offset_top = -187.0
+offset_right = 124.0
+offset_bottom = -156.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_40jm5")
 theme_override_font_sizes/font_size = 22

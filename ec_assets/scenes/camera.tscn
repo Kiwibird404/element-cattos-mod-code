@@ -804,7 +804,6 @@ visible = false
 
 [node name="pause" type="Control" parent="ui" unique_id=723045570]
 process_mode = 3
-visible = false
 z_index = 20
 texture_filter = 1
 layout_mode = 3
@@ -831,13 +830,12 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("38_pe5jw")
 theme_override_font_sizes/font_size = 16
-current_tab = 1
+current_tab = 0
 tab_0/title = "SETTINGS_TAB_GAME"
 tab_1/title = "SETTINGS_TAB_VIDEO"
 tab_2/title = "SETTINGS_TAB_AUDIO"
 
 [node name="Gameplay" type="ScrollContainer" parent="ui/pause/tab" unique_id=775928277]
-visible = false
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 0
@@ -902,6 +900,17 @@ theme_override_colors/font_disabled_color = Color(0.8745098, 0, 0, 0.5019608)
 theme_override_font_sizes/font_size = 21
 button_pressed = true
 text = "SETTINGS_G_ENDWORLD"
+icon_alignment = 2
+
+[node name="weakray" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=529049575]
+layout_mode = 2
+tooltip_text = "Toggles world destruction scenes."
+theme_override_colors/font_pressed_color = Color(0.39607844, 0, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.39607844, 0, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.39607844, 0, 1, 0.5019608)
+theme_override_font_sizes/font_size = 21
+button_pressed = true
+text = "SETTINGS_G_INSTANTWEAKRAY"
 icon_alignment = 2
 
 [node name="drag" type="CheckButton" parent="ui/pause/tab/Gameplay/Vert" unique_id=450677087]
@@ -970,6 +979,7 @@ max_value = 10000.1
 step = 0.1
 
 [node name="Video" type="ScrollContainer" parent="ui/pause/tab" unique_id=1751712161]
+visible = false
 layout_mode = 2
 theme = ExtResource("40_25m3f")
 metadata/_tab_index = 1
@@ -1313,6 +1323,7 @@ texture_hover = ExtResource("35")
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/ai" to="." method="_on_catto_ai_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/rotate" to="." method="_on_rotat_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/endworld" to="." method="_on_end_world_toggled"]
+[connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/weakray" to="." method="_on_weakray_instant_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/drag" to="." method="_on_lcdrag_toggled"]
 [connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/fusethres" to="." method="_on_fus_thres_value_changed"]
 [connection signal="value_changed" from="ui/pause/tab/Gameplay/Vert/temp" to="." method="_on_t_speed_value_changed"]

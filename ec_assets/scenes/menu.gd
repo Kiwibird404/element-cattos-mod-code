@@ -208,6 +208,9 @@ func _on_drag_toggled(button_pressed):
 func _on_endworld_toggled(button_pressed):
 	glob.endable_world = button_pressed
 	
+func _on_weakray_instant_pressed(button_pressed):
+	glob.weak_ray_instant = button_pressed
+	
 func _on_fusethres_value_changed(value):
 	glob.fusion_threshold = value
 
@@ -260,6 +263,7 @@ func sync_options():
 	$settings/tab/Audio/Vert/svol.value = glob.sfx_volume
 	$settings/tab/Audio/Vert/mvol.value = glob.music_volume
 	$settings/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
+	$settings/tab/Gameplay/Vert/ray.button_pressed = glob.weak_ray_instant
 	$settings/tab/Video/Vert/hudtrans.value = glob.hudparency
 	$settings/tab/Gameplay/Vert/box_x.value = glob.box_x
 	$settings/tab/Gameplay/Vert/box_y.value = glob.box_y

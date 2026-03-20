@@ -39,6 +39,7 @@ var hudscaling = true
 var poof = true
 var catto_ai = true
 var catto_rotat = true
+var weak_ray_instant = false
 
 var chemistry = false
 
@@ -88,6 +89,7 @@ func save():
 	config.set_value("Gameplay", "catto_rotat", catto_rotat)
 	config.set_value("Gameplay", "tutorialpressed", tutorial)
 	config.set_value("Gameplay", "endable_world", endable_world)
+	config.set_value("Gameplay", "weak_ray_instant", weak_ray_instant)
 	config.set_value("Gameplay", "weakforce", weakforce)
 	config.set_value("Gameplay", "box_x", box_x)
 	config.set_value("Gameplay", "box_y", box_y)
@@ -112,6 +114,7 @@ func load_cfg():
 	catto_rotat = config.get_value("Gameplay", "catto_rotat", true)
 	tutorial = config.get_value("Gameplay", "tutorialpressed", true)
 	endable_world = config.get_value("Gameplay", "endable_world", true)
+	weak_ray_instant = config.get_value("Gameplay", "weak_ray_instant", false)
 	weakforce = config.get_value("Gameplay", "weakforce", true)
 	box_x = config.get_value("Gameplay", "box_x", 2500.0)
 	box_y = config.get_value("Gameplay", "box_y", 0.0)

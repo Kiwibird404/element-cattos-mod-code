@@ -3206,6 +3206,16 @@ button_pressed = true
 text = "SETTINGS_G_ENDWORLD"
 icon_alignment = 2
 
+[node name="ray" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1605630322]
+layout_mode = 2
+tooltip_text = "Toggles radioactive decay."
+theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_INSTANTWEAKRAY"
+icon_alignment = 2
+
 [node name="drag" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1408412953]
 layout_mode = 2
 tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
@@ -3899,6 +3909,7 @@ texture = ExtResource("37")
 [connection signal="toggled" from="settings/tab/Gameplay/Vert/ai" to="." method="_on_ai_toggled"]
 [connection signal="toggled" from="settings/tab/Gameplay/Vert/rotate" to="." method="_on_rotate_toggled"]
 [connection signal="toggled" from="settings/tab/Gameplay/Vert/endworld" to="." method="_on_endworld_toggled"]
+[connection signal="pressed" from="settings/tab/Gameplay/Vert/ray" to="." method="_on_weakray_instant_pressed"]
 [connection signal="toggled" from="settings/tab/Gameplay/Vert/drag" to="." method="_on_drag_toggled"]
 [connection signal="value_changed" from="settings/tab/Gameplay/Vert/fusethres" to="." method="_on_fusethres_value_changed"]
 [connection signal="value_changed" from="settings/tab/Gameplay/Vert/temp" to="." method="_on_temp_value_changed"]

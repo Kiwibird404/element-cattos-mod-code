@@ -797,7 +797,13 @@ func _physics_process(delta: float) -> void:
 			spawn_catto(protons,neutrons,electrons,antimuons)
 	if glob.selected == self and Input.is_action_pressed("lmb"):
 		if glob.tool == 5:
-			decay /= 1+delta*5
+			if !glob.weak_ray_instant:
+				decay /= 1+delta*5
+			else:
+				if decay == INF:
+					pass
+				else:
+					decay -= decay
 			$radiation.modulate.a = 1
 			$geiger.base_vol = 0
 			$geiger.pitch_scale = 2
