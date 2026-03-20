@@ -27,6 +27,23 @@ enum ElementType {
 	METAL,
 }
 
+enum ElementGroup {
+	ALKALI_METAL,
+	ALKALINE_EARTH_METAL,
+	LANTHANOID,
+	ACTINOID,
+	TRIEL,
+	TETREL,
+	PNICTOGEN,
+	CHALCOGEN,
+	HALOGEN,
+	NOBLE_GAS,
+	NONMETAL,
+	EXOTIC_ELEMENT,
+	TRANSITION_METAL,
+	SYNTHETIC_ELEMENT,
+}
+
 const MatterStateNames: Dictionary[MatterState, String] = {
 	MatterState.SOLID: "STATE_SOLID",
 	MatterState.LIQUID: "STATE_LIQUID",
@@ -37,6 +54,23 @@ const ElementTypeNames: Dictionary[ElementType, String] = {
 	ElementType.NONMETAL: "ETYPE_NONMETAL",
 	ElementType.METALLOID: "ETYPE_METALLOID",
 	ElementType.METAL: "ETYPE_METAL",
+}
+
+const ElementGroupNames: Dictionary[ElementGroup, String] = {
+	ElementGroup.ALKALI_METAL: "alkali metal",
+	ElementGroup.ALKALINE_EARTH_METAL: "alkaline earth metal",
+	ElementGroup.LANTHANOID: "lanthanoid",
+	ElementGroup.ACTINOID: "actinoid",
+	ElementGroup.TRIEL: "triel",
+	ElementGroup.TETREL: "tetrel",
+	ElementGroup.PNICTOGEN: "pnictogen",
+	ElementGroup.CHALCOGEN: "chalcogen",
+	ElementGroup.HALOGEN: "halogen",
+	ElementGroup.NOBLE_GAS: "noble gas",
+	ElementGroup.NONMETAL: "nonmetal",
+	ElementGroup.EXOTIC_ELEMENT: "exotic element",
+	ElementGroup.TRANSITION_METAL: "transition metal",
+	ElementGroup.SYNTHETIC_ELEMENT: "synthetic element",
 }
 
 const elements: PackedStringArray = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
@@ -65,7 +99,7 @@ const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 var player_spawned := false
 
 var type := ElementType.NONMETAL
-var group := "hydrogen"
+var group := ElementGroup.NONMETAL
 var atoms: int = 2
 
 var protons: int = 1:
@@ -182,7 +216,7 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	info_electrons.text = str(int(electrons)) + "e"
-	info_type.text = group + " (" + tr(MatterStateNames.get(state)) + ")"
+	info_type.text = ElementGroupNames.get(group) + " (" + tr(MatterStateNames.get(state)) + ")"
 	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
 	info_halflife.visible = glob.weakforce
@@ -490,7 +524,7 @@ func _physics_process(delta: float) -> void:
 	
 	# looking around
 	if knocked_out <= 0:
-		if group == "noble gas" or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy" or (protons == 87 and mass == 212): 
+		if group == ElementGroup.NOBLE_GAS or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy" or (protons == 87 and mass == 212): 
 			$model/face/anim.play("RESET")
 		else:
 				$model/face/anim.play("blink")
@@ -505,7 +539,7 @@ func _physics_process(delta: float) -> void:
 				look_y = randf_range(-8,4)
 				looktimer = randf_range(1,7)
 				$model/face/anim.speed_scale = randf_range(0.5,1.5)
-			if (get_global_mouse_position()-position).length() < 100 and group != "noble gas":
+			if (get_global_mouse_position()-position).length() < 100 and group != ElementGroup.NOBLE_GAS:
 				look_x = (get_global_mouse_position().x-position.x)/8.0
 				look_y = (get_global_mouse_position().y-position.y)/16.0
 		elif interest != null:
@@ -605,7 +639,7 @@ func _physics_process(delta: float) -> void:
 	
 	if interest == null and disinterest == null:
 		if !petted:
-			if group == "noble gas" or protons in [15,27,38]: mouth = 1
+			if group == ElementGroup.NOBLE_GAS or protons in [15,27,38]: mouth = 1
 			elif [protons,mass] in [[33,72],[42,95]]: mouth = 1
 			elif protons in [3,33,55,87,96,102,106] or [protons,mass] == [79,195]: mouth = 2
 			elif protons == 42 and mass != 92: mouth = 2
@@ -619,7 +653,7 @@ func _physics_process(delta: float) -> void:
 	$model/face/mouth.frame = mouth
 	
 	# fangs
-	$model/face/mouth/fangs.visible = (group == "halogen" or protons == 117) and $model/face/mouth.frame == 0
+	$model/face/mouth/fangs.visible = (group == ElementGroup.HALOGEN or protons == 117) and $model/face/mouth.frame == 0
 	$model/body/ca_fangs.visible = protons == 20
 	if [protons,mass] == [20,47]: $model/body/ca_fangs.frame = 1
 	elif [protons,mass] == [20,48]: $model/body/ca_fangs.frame = 2
@@ -650,7 +684,7 @@ func _physics_process(delta: float) -> void:
 	else: $model/body/scars.visible = false
 	
 	# movement
-	if group != "noble gas" and glob.catto_ai == true and knocked_out <= 0:
+	if group != ElementGroup.NOBLE_GAS and glob.catto_ai == true and knocked_out <= 0:
 		if interest != null or disinterest != null: movetimer -= delta * 5 * speed
 		else: movetimer -= delta * speed
 		if movetimer <= 0:
@@ -817,7 +851,7 @@ func _physics_process(delta: float) -> void:
 					
 				if protons == 110:
 					$model/face/facetext.text = "<3"
-				if group == "alkali metal":
+				if group == ElementGroup.ALKALI_METAL:
 					if pet_num < pet_thresh:
 						match protons:
 							3: #lithium
@@ -842,7 +876,7 @@ func _physics_process(delta: float) -> void:
 						pass
 					else:
 						$purr.play()
-					if group != "noble gas":
+					if group != ElementGroup.NOBLE_GAS:
 						$model/face/eye1.play("happy")
 						$nucleus/face/eye1.play("happy")
 						$nucleus/face/eye2.play("happy")
@@ -936,7 +970,7 @@ func generate_features() -> void:
 	$model/hair.play("default")
 	
 	# eyes
-	if (group == "noble gas" or protons == 118) and !protons in [10,86]: eye1 = 1
+	if (group == ElementGroup.NOBLE_GAS or protons == 118) and !protons in [10,86]: eye1 = 1
 	elif protons in [3,8]: eye1 = 2
 	elif protons in [4,80]: eye1 = 3
 	elif protons == 9: eye1 = 4
@@ -1149,38 +1183,37 @@ func update() -> void:
 			type = ElementType.METAL
 	
 	# groups
-	if protons in [3,11,19,37,55,87]: group = "alkali metal"
-	elif protons in [4,12,20,38,56,88]: group = "alkaline earth metal"
-	elif protons in range(57,72): group = "lanthanoid"
-	elif protons in range(89,95): group = "actinoid"
-	elif protons in [5,13,31,49,81]: group = "triel"
-	elif protons in [6,14,32,50,82]: group = "tetrel"
-	elif protons in [7,15,33,51,83]: group = "pnictogen"
-	elif protons in [8,16,34,52,84]: group = "chalcogen"
-	elif protons in [9,17,35,53,85]: group = "halogen"
-	elif protons in [2,10,18,36,54,86]: group = "noble gas"
-	elif protons == 1: group = "nonmetal"
-	elif protons == 0: group = "exotic element"
-	elif protons < 95: group = "transition metal"
-	else: group = "synthetic element"
-	if antimuons > 0: group = "exotic element"
+	if protons in [3,11,19,37,55,87]: group = ElementGroup.ALKALI_METAL
+	elif protons in [4,12,20,38,56,88]: group = ElementGroup.ALKALINE_EARTH_METAL
+	elif protons in range(57,72): group = ElementGroup.LANTHANOID
+	elif protons in range(89,95): group = ElementGroup.ACTINOID
+	elif protons in [5,13,31,49,81]: group = ElementGroup.TRIEL
+	elif protons in [6,14,32,50,82]: group = ElementGroup.TETREL
+	elif protons in [7,15,33,51,83]: group = ElementGroup.PNICTOGEN
+	elif protons in [8,16,34,52,84]: group = ElementGroup.CHALCOGEN
+	elif protons in [9,17,35,53,85]: group = ElementGroup.HALOGEN
+	elif protons in [2,10,18,36,54,86]: group = ElementGroup.NOBLE_GAS
+	elif protons == 1: group = ElementGroup.NONMETAL
+	elif protons == 0 or antimuons > 0: group = ElementGroup.EXOTIC_ELEMENT
+	elif protons < 95: group = ElementGroup.TRANSITION_METAL
+	else: group = ElementGroup.SYNTHETIC_ELEMENT
 	
 	# valence
 	# NOTE: valence might be conflicting with groups because of proton check.
 	# Additionally, valence is not used anywhere right now
-	if group == "alkali metal" or protons in [0,1,9]: valence = 1
-	elif group == "alkaline earth metal" or protons in [8,30,36,48,80,112]: valence = 2
-	elif group == "triel" or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
-	elif group == "tetrel" or protons in [22,28,29,40,58,60,65,66,72,90,99,104]: valence = 4
-	elif group == "pnictogen" or protons in [27,46,59,73,79,91,97,98,105]: valence = 5
-	elif group == "chalcogen" or protons in [24,42,74,78,86,92,96,106]: valence = 6
-	elif group == "halogen" or protons in [25,26,43,45,75,93,95,107]: valence = 7
+	if group == ElementGroup.ALKALI_METAL or protons in [0,1,9]: valence = 1
+	elif group == ElementGroup.ALKALINE_EARTH_METAL or protons in [8,30,36,48,80,112]: valence = 2
+	elif group == ElementGroup.TRIEL or protons in [21,39,47,57,61,62,63,64,67,68,69,70,71,89,100,101,102,103]: valence = 3
+	elif group == ElementGroup.TETREL or protons in [22,28,29,40,58,60,65,66,72,90,99,104]: valence = 4
+	elif group == ElementGroup.PNICTOGEN or protons in [27,46,59,73,79,91,97,98,105]: valence = 5
+	elif group == ElementGroup.CHALCOGEN or protons in [24,42,74,78,86,92,96,106]: valence = 6
+	elif group == ElementGroup.HALOGEN or protons in [25,26,43,45,75,93,95,107]: valence = 7
 	elif protons in [44,54,76,94,108]: valence = 8
 	elif protons == 77: valence = 9
 	else: valence = 0
 	
 	# atoms
-	atoms = 1 if group == "noble gas" else 2
+	atoms = 1 if group == ElementGroup.NOBLE_GAS else 2
 	
 	# radioactivity
 	if protons <= 118 and mass == main_isotopes[protons]:
@@ -1979,7 +2012,7 @@ func update() -> void:
 	
 	# jump to prevent bugs
 	if glob.catto_ai == true:
-		if group != "noble gas" and is_on_floor(): 
+		if group != ElementGroup.NOBLE_GAS and is_on_floor(): 
 			if protons in [3,27]: velocity.y -= 300 * sqrt(glob.temperature/273.15) * glob.rate
 			else: velocity.y -= 100 * sqrt(glob.temperature/273.15) * glob.rate
 		else: velocity.y -= 10 * sqrt(glob.temperature/273.15) * glob.rate
@@ -2338,7 +2371,7 @@ func _on_body_entered(body) -> void:
 	if body is particle_ball:
 		if body.velocity.length() > 1500:
 			$punch.play()
-			if group != "noble gas": 
+			if group != ElementGroup.NOBLE_GAS: 
 				knocked_out = randf_range(10,20)
 			if glob.catto_rotat: 
 				rotation_degrees += randf_range(30,180) * [-1,1].pick_random()
@@ -2425,7 +2458,7 @@ func _on_range_body_entered(body) -> void:
 	
 	if body is tool:
 		if glob.tool == 6: attractor = body
-		if group != "noble gas" and glob.catto_ai == true:
+		if group != ElementGroup.NOBLE_GAS and glob.catto_ai == true:
 			if glob.tool in [1,7] and protons > 1: disinterest = body
 			if glob.tool == 8 and protons in [3,11,19,27,33,37]:
 				match protons:
@@ -2444,7 +2477,7 @@ func _on_range_body_entered(body) -> void:
 		if body.type == "electron" and electrons < protons: interest = body
 	if body is element_catto and body.electrons-body.protons != 0 and electrons-protons != 0:
 		attractor = body
-	elif body is element_catto and group != "noble gas" and glob.catto_ai == true:
+	elif body is element_catto and group != ElementGroup.NOBLE_GAS and glob.catto_ai == true:
 		look_x = clamp(body.position.x-position.x,-8,8)
 		look_y = clamp(body.position.y-position.y,-8,4)
 		
@@ -2526,7 +2559,7 @@ func _on_range_body_exited(body) -> void:
 		attractor = null
 		interest = null
 		disinterest = null
-		if group != "noble gas": update()
+		if group != ElementGroup.NOBLE_GAS: update()
 		if [protons,mass] == [42,94]:
 			eye1 = 0
 			eye2 = 0
@@ -2553,7 +2586,7 @@ func _on_veryclose_body_exited(body) -> void:
 		return
 	
 	if (body is element_catto or body is particle or body is tool) and body != self:
-		if group != "noble gas": update()
+		if group != ElementGroup.NOBLE_GAS: update()
 
 
 func _on_pet_finished() -> void:
