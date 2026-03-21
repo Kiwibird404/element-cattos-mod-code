@@ -1999,8 +1999,11 @@ func update() -> void:
 	
 	# spacetime rifts around insanely heavy guys
 	$rift.emitting = protons > 120
-	@warning_ignore("integer_division")
-	$rift.modulate.a = (protons-120)/1000
+	if $rift.emitting:
+		if protons >= 1000:
+			$rift.modulate.a = 1
+		else:
+			$rift.modulate.a = (protons - 120.0) / 1000.0
 	
 	credit = get_designer_credit(protons, mass)
 	
