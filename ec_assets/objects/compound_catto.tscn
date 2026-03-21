@@ -939,6 +939,15 @@ visible = false
 [node name="magnetism" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="9" unique_id=1896002263]
 visible = false
 
+[node name="body" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="0" unique_id=1239334891]
+visible = false
+
+[node name="mt_glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="5" unique_id=766387501]
+visible = false
+
+[node name="spot" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="7" unique_id=1521428161]
+visible = false
+
 [node name="anim" type="AnimationPlayer" parent="." unique_id=1219280617]
 libraries/ = SubResource("AnimationLibrary_nj5qn")
 autoplay = &"idle"

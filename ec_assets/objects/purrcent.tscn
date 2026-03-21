@@ -735,7 +735,28 @@ visible = false
 [node name="magnetism" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="9" unique_id=1896002263]
 visible = false
 
+[node name="body" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="0" unique_id=1239334891]
+visible = false
+
+[node name="eyes" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="1" unique_id=592939156]
+visible = false
+
 [node name="mouth" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="2" unique_id=1445236473]
+visible = false
+
+[node name="hair" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="3" unique_id=1687631837]
+visible = false
+
+[node name="glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="4" unique_id=421020902]
+visible = false
+
+[node name="mt_glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="5" unique_id=766387501]
+visible = false
+
+[node name="tail" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="6" unique_id=436354445]
+visible = false
+
+[node name="spot" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="7" unique_id=1521428161]
 visible = false
 
 [connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
