@@ -494,7 +494,7 @@ func _physics_process(delta: float) -> void:
 				velocity /= 2
 
 	# dragging the catto
-	if glob.selected == self and Input.is_action_pressed("lmb"):
+	if glob.selected == self and Input.is_action_pressed("lmb") and not glob.inv_open:
 		if glob.tool == 8: # thanks flamebium <3
 			dragged = false
 		else:
