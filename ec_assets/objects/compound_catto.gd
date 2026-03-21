@@ -123,8 +123,6 @@ func _physics_process(delta):
 		if Input.is_action_pressed("Q"): rotation -= delta
 		if Input.is_action_pressed("E"): rotation += delta
 	
-	move_and_slide()
-	
 	#dragging the catto
 	if $model/select.visible and Input.is_action_pressed("lmb"):
 		dragged = true
@@ -244,6 +242,8 @@ func _physics_process(delta):
 		noise = 0
 		noisetimer = randf_range(0,0.5)
 	if noisetimer > 0: noisetimer -= delta
+	
+	move_and_slide()
 
 func update():
 	#gas & drip colors

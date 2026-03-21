@@ -24,8 +24,6 @@ func _physics_process(_delta):
 		glob.dragging = false
 	if dragged == true: velocity = (get_global_mouse_position() - position)*10
 
-	move_and_slide()
-
 	if glob.t_power < 13.5: plasma()
 	
 	#using tools
@@ -36,6 +34,8 @@ func _physics_process(_delta):
 			add_sibling(newlem)
 		if glob.tool == 7:
 			queue_free()
+
+	move_and_slide()
 
 func plasma():
 	var scene = load("res://ec_assets/objects/quark_gluon_plasma.tscn")

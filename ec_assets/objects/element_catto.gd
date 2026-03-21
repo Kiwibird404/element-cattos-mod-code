@@ -484,8 +484,7 @@ func _physics_process(delta: float) -> void:
 		if Input.is_action_pressed("Q"): rotation -= delta
 		if Input.is_action_pressed("E"): rotation += delta
 	
-	var collision = move_and_slide()
-	if collision:
+	if get_last_slide_collision() != null:
 		var col:KinematicCollision2D = get_last_slide_collision()
 		var colliding_body = col.get_collider()
 		if colliding_body is particle_ball:
@@ -912,6 +911,8 @@ func _physics_process(delta: float) -> void:
 	if glob.tool == 7 and Input.is_action_pressed("lmb"):
 		velocity += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
 		if (get_global_mouse_position()-position).length() < 64: destroy("poof")
+	
+	move_and_slide()
 
 func _on_mouse_entered() -> void:
 	glob.selected = self
