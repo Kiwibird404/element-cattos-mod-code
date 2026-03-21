@@ -11,7 +11,7 @@ func _ready():
 	$flash.modulate.a = 1
 	
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	# Verbose Information if verbose node is shown
 	if $verbose_par.visible:
 		$verbose_par/info/pos.text = str(position)

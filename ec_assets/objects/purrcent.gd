@@ -33,7 +33,7 @@ func _ready():
 	var tween: Tween = create_tween()
 	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	
 	# Print Verbose Information if verbose node is shown
 	if $verbose.visible:

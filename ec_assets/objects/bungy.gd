@@ -33,7 +33,7 @@ func _ready():
 	movetimer = randf_range(0,10)
 	$model/body.frame = 1
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	
 	# Print Verbose Information if verbose node is shown
 	if $verbose.visible:
