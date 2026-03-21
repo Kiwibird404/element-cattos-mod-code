@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://c8d77tm8wup8m"]
+
+[node name="verbose" type="Node2D" unique_id=1948246441]
+
+[node name="info" type="VBoxContainer" parent="." unique_id=2109002279]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 40.0
+offset_top = -108.0
+offset_right = 128.0
+offset_bottom = 88.0
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="name" type="Label" parent="info" unique_id=425290487]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.7529412, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "name"
+
+[node name="position" type="Label" parent="info" unique_id=1889964617]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "pos"
+
+[node name="vel" type="Label" parent="info" unique_id=473753993]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "vel"
+
+[node name="halflife" type="Label" parent="info" unique_id=1637150720]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.69803923, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "halflife"
+
+[node name="movetimer" type="Label" parent="info" unique_id=1707263443]
+layout_mode = 2
+theme_override_colors/font_color = Color(2.695322e-06, 0.6882293, 0.77438724, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "movetimer"
+
+[node name="looktimer" type="Label" parent="info" unique_id=340519874]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.13333334, 0.63529414, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "looktimer"
+
+[node name="interest" type="Label" parent="info" unique_id=1469307429]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.69803923, 1, 0.30980393, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "interest"
+
+[node name="disinterest" type="Label" parent="info" unique_id=1281273192]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.11764706, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "disinterest"
+
+[node name="attract" type="Label" parent="info" unique_id=1985298923]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8784314, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "attract"
+
+[node name="magnetism" type="Label" parent="info" unique_id=1896002263]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.74509805, 0.20784314, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "magnetism"
+
+[node name="sprite" type="VBoxContainer" parent="." unique_id=376176029]
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -546.0
+offset_top = -88.5
+offset_right = -42.0
+offset_bottom = 67.5
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="body" type="Label" parent="sprite" unique_id=1239334891]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "body.animation:body.frame,nucleus_body.animation:nucleus_body.frame"
+horizontal_alignment = 2
+
+[node name="eyes" type="Label" parent="sprite" unique_id=592939156]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45490196, 0.7372549, 0.7372549, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "eyes.animation:eyes1.frame-eyes2.frame-eyes3.frame-eyes4.frame"
+horizontal_alignment = 2
+
+[node name="mouth" type="Label" parent="sprite" unique_id=1445236473]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8980392, 0.8352941, 0.8039216, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "mouth.animation:mouth.frame"
+horizontal_alignment = 2
+
+[node name="hair" type="Label" parent="sprite" unique_id=1687631837]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.69803923, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "hair.visible,hair.ani,ation:hair.frame"
+horizontal_alignment = 2
+
+[node name="glasses" type="Label" parent="sprite" unique_id=421020902]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.3936122, 0.5959233, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "glasses.visible,glasses.animation:glasses.frame"
+horizontal_alignment = 2
+
+[node name="mt_glasses" type="Label" parent="sprite" unique_id=766387501]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65520686, 0.92797935, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "mt_glasses.visible,mt_glasses.animation:mt_glasses.frame"
+horizontal_alignment = 2
+
+[node name="tail" type="Label" parent="sprite" unique_id=436354445]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.86757636, 0.7295707, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "tail.visible,tail.animation:tail.frame"
+horizontal_alignment = 2
+
+[node name="spot" type="Label" parent="sprite" unique_id=1521428161]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85811234, 0.53364325, 2.9070974e-05, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "spot.visible,spot.animation:spot.frame"
+horizontal_alignment = 2

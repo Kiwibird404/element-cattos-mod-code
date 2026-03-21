@@ -2,6 +2,16 @@ extends CharacterBody2D
 
 var dragged = false
 
+func _ready() -> void:
+	if !OS.is_debug_build():
+		$verbose_par.hide()
+	
+
+func _process(_delta: float) -> void:
+	# Verbose Information if verbose node is shown
+	if $verbose_par.visible:
+		$verbose_par/info/pos.text = str(position)
+
 func _physics_process(_delta):
 	#delete when resetting
 	if Input.is_action_just_pressed("R"): queue_free()

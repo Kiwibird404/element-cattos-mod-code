@@ -5,7 +5,16 @@ class_name QGP
 var dragged = false
 
 func _ready():
+	if !OS.is_debug_build():
+		$verbose_par.hide()
+	
 	$flash.modulate.a = 1
+	
+
+func _process(delta: float) -> void:
+	# Verbose Information if verbose node is shown
+	if $verbose_par.visible:
+		$verbose_par/info/pos.text = str(position)
 
 func _physics_process(_delta):
 	#delete when resetting

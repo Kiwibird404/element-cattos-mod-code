@@ -8,6 +8,7 @@
 [ext_resource type="FontFile" uid="uid://cqb672ltyq5wd" path="res://ec_assets/fonts/PIXEARG_.TTF" id="5_ja753"]
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="6"]
 [ext_resource type="Script" uid="uid://dya55vroy053d" path="res://ec_assets/objects/exp_tooltip.gd" id="7"]
+[ext_resource type="PackedScene" uid="uid://c715apco1qyhn" path="res://ec_assets/objects/verbose_par.tscn" id="9_jugoj"]
 
 [sub_resource type="Gradient" id="Gradient_5uyda"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
@@ -149,6 +150,16 @@ mouse_filter = 1
 theme_override_fonts/font = ExtResource("5_ja753")
 script = ExtResource("7")
 
+[node name="verbose_par" parent="." unique_id=1483080901 instance=ExtResource("9_jugoj")]
+
+[node name="type" parent="verbose_par/info" parent_id_path=PackedInt32Array(1483080901, 2110060379) index="0" unique_id=285754597]
+visible = false
+
+[node name="vel" parent="verbose_par/info" parent_id_path=PackedInt32Array(1483080901, 2110060379) index="2" unique_id=1572721291]
+visible = false
+
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
+
+[editable path="verbose_par"]

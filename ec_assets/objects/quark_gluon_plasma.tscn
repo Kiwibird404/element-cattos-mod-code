@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="7"]
 [ext_resource type="AudioStream" uid="uid://ce63gcpsh7sm1" path="res://ec_assets/sounds/cartoonsplort.mp3" id="8"]
 [ext_resource type="Script" uid="uid://dya55vroy053d" path="res://ec_assets/objects/exp_tooltip.gd" id="9"]
+[ext_resource type="PackedScene" uid="uid://c715apco1qyhn" path="res://ec_assets/objects/verbose_par.tscn" id="11_q3uuf"]
 
 [sub_resource type="Curve" id="Curve_amr68"]
 _data = [Vector2(0, 0), 0.0, 1.0, 0, 1, Vector2(1, 1), 1.0, 0.0, 1, 0]
@@ -201,6 +202,16 @@ theme_override_fonts/font = ExtResource("6_0vfqc")
 theme_override_font_sizes/font_size = 16
 script = ExtResource("9")
 
+[node name="verbose_par" parent="." unique_id=1483080901 instance=ExtResource("11_q3uuf")]
+
+[node name="type" parent="verbose_par/info" parent_id_path=PackedInt32Array(1483080901, 2110060379) index="0" unique_id=285754597]
+visible = false
+
+[node name="vel" parent="verbose_par/info" parent_id_path=PackedInt32Array(1483080901, 2110060379) index="2" unique_id=1572721291]
+visible = false
+
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
+
+[editable path="verbose_par"]
