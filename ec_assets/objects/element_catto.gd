@@ -290,17 +290,6 @@ func _process(delta: float) -> void:
 		$verbose/sprite/tail.text = str($model/tail.visible) + "," + str($model/tail.animation) + ":" + str($model/tail.frame)
 		$verbose/sprite/spot.text = str($model/face/spot.visible) + "," + str($model/face/spot.animation) + ":" + str($model/face/spot.frame)
 
-func spawn_ruth_hat() -> void:
-	var hat:CharacterBody2D = load("res://ec_assets/objects/ruth_hat.tscn").instantiate()
-	hat.rotation = rotation
-	hat.position = position
-	hat.velocity = velocity / 2
-	hat.velocity.y *= 10
-	hat.velocity.x *= [-1, 1].pick_random()
-	add_sibling.call_deferred(hat)
-	ruth_hat_off = true
-	update()
-
 func _physics_process(delta: float) -> void:
 	#print(delta)
 	# funny astatine thing
@@ -931,6 +920,17 @@ func _on_mouse_entered() -> void:
 
 func _on_mouse_exited() -> void:
 	glob.selected = null
+
+func spawn_ruth_hat() -> void:
+	var hat:CharacterBody2D = load("res://ec_assets/objects/ruth_hat.tscn").instantiate()
+	hat.rotation = rotation
+	hat.position = position
+	hat.velocity = velocity / 2
+	hat.velocity.y *= 10
+	hat.velocity.x *= [-1, 1].pick_random()
+	add_sibling.call_deferred(hat)
+	ruth_hat_off = true
+	update()
 
 func flash() -> void:
 	if protons >= 0 and mass >= 0:
