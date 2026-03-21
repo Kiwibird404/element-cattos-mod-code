@@ -290,6 +290,7 @@ func _process(delta: float) -> void:
 		$verbose/sprite/tail.text = str($model/tail.visible) + "," + str($model/tail.animation) + ":" + str($model/tail.frame)
 		$verbose/sprite/spot.text = str($model/face/spot.visible) + "," + str($model/face/spot.animation) + ":" + str($model/face/spot.frame)
 
+# NOTE: Based on profiling, #1 in slowest time (at peak of 40-60 cattos, 200-300ms processing time
 func _physics_process(delta: float) -> void:
 	#print(delta)
 	# funny astatine thing
@@ -2028,6 +2029,7 @@ func calculate_stability() -> void:
 	else: 
 		nuclidemap_value = 0
 
+# NOTE: Based on profiling, #2 in slowest time (at peak of 40-60 cattos, 180-240ms processing time
 func decay_into(mode,explode) -> void:
 	if glob.endable_world == true:
 		if protons > 10000: get_tree().change_scene_to_file("res://ec_assets/scenes/big_crunch.tscn")
@@ -2096,6 +2098,7 @@ func emit(prt) -> void:
 	add_sibling(instance)
 	$flash.modulate.a = 0.5
 
+# NOTE: Based on profiling, #3 in slowest time (at peak of 40-60 cattos, 60-120ms processing time
 func spawn_catto(p,n,e,mu) -> void:
 	var instance = load("res://ec_assets/objects/element_catto.tscn").instantiate()
 	instance.player_spawned = false
