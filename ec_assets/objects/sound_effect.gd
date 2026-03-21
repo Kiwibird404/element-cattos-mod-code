@@ -5,8 +5,8 @@ var base_vol = 0
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	base_vol = volume_db
+	update_volume_db()
+	glob.sfx_volume_changed.connect(update_volume_db)
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta):
+func update_volume_db() -> void:
 	volume_db = base_vol - (1-glob.sfx_volume)**4 * 80

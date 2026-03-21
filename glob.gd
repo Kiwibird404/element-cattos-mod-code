@@ -1,5 +1,7 @@
 extends Node
 
+signal sfx_volume_changed
+
 var config = ConfigFile.new() # Config values
 var path = "user://settings.cfg"
 var err = config.load("user://settings.cfg")
@@ -30,7 +32,11 @@ var pause = false
 var explosions = true
 var opaquewalls = false
 var music_volume = 1.0
-var sfx_volume = 1.0
+var sfx_volume = 1.0:
+	set(value):
+		if value != sfx_volume:
+			sfx_volume = value
+			sfx_volume_changed.emit()
 var t_speed = 1.0
 var fusion_threshold = 1.0
 var weakforce = true
