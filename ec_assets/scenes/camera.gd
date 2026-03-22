@@ -426,7 +426,7 @@ func reset_settings():
 	glob.catto_rotat = true
 	glob.hudscaling = true
 	glob.hudparency = 1.0
-	glob.box_x = 0.0
+	glob.box_x = 2500.0
 	glob.box_y = 0.0
 
 func _on_settings_reset_pressed():
