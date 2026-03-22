@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+# NOTE: To Inherit from Catto
 class_name compound_catto
 
 var compounds = ["Water"]

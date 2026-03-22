@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+# NOTE: To Inherit from Particle
 var dragged = false
 
 func _ready() -> void:

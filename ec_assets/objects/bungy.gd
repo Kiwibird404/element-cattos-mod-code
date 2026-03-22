@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+# NOTE: To Inherit from Catto
 class_name bungy
 
 var dens_noise = FastNoiseLite.new()

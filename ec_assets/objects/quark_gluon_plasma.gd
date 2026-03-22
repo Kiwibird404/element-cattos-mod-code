@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+# NOTE: To Inherit from Particle
 class_name QGP
 
 var dragged = false

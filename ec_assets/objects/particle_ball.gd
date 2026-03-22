@@ -1,5 +1,5 @@
 class_name particle_ball extends CharacterBody2D
-
+# NOTE: To Inherit from Prop
 enum particle_type {ELECTRON, POSITRON}
 var dragged:bool = false
 var sound_played:bool = false

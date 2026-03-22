@@ -1,5 +1,5 @@
 class_name ruthenium_hat extends CharacterBody2D
-
+# NOTE: To Inherit from Prop
 var dragged:bool
 
 func _physics_process(delta: float) -> void:

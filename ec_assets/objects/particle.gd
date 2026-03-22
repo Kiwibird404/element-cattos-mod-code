@@ -1,5 +1,5 @@
 extends Area2D
-
+# NOTE: To Inherit from CattoObject
 class_name particle
 
 var v = Vector2.ZERO

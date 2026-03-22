@@ -1,4 +1,5 @@
 extends CharacterBody2D
+# NOTE: To Inherit from Catto
 
 # THE SCARY FUCKING SKELETON
 #            __________________
