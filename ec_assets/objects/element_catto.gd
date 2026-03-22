@@ -14,7 +14,7 @@ extends CharacterBody2D
 #          |   |   |    |   |   |
 #          |   |   |    |   |   |
 
-class_name element_catto
+class_name ElementCatto
 
 enum MatterState {
 	SOLID,
@@ -558,11 +558,11 @@ func _physics_process(delta: float) -> void:
 	if knocked_out > 1.0: $model/face/eye1.play("shut")
 	else:
 		if interest != null:
-			if interest is element_catto:
+			if interest is ElementCatto:
 				if protons == 8 and interest.protons == 26: eye1 = 11
 				if protons == 11 and interest.protons == 17: eye1 = 20
 		if disinterest != null: 
-			if disinterest is element_catto:
+			if disinterest is ElementCatto:
 				if protons == 27 and disinterest.protons == 60: eye1 = 2
 				if protons == 33 and mass == 75:
 					if disinterest.protons == 33 and disinterest.mass != 75: eye1 = 11
@@ -685,7 +685,7 @@ func _physics_process(delta: float) -> void:
 				velocity.y -= 500 * glob.rate
 			movetimer = randf_range(1,10)
 	if attractor != null:
-		if attractor is element_catto: attr_force = -(charge*attractor.charge)*0.01
+		if attractor is ElementCatto: attr_force = -(charge*attractor.charge)*0.01
 		else: attr_force = 1.0
 		velocity.x -= cos((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
 		velocity.y -= sin((position-attractor.position).angle()) * 20000/position.distance_squared_to(attractor.position) * attr_force * glob.rate
@@ -783,7 +783,7 @@ func _physics_process(delta: float) -> void:
 	if protons != 102 and $model/tail/no_fuse.emitting == true: $model/tail/no_fuse.emitting = false
 	
 	# dysprosium's dosimeter
-	if nearby != null and nearby is element_catto: rad_level += ((0.1+pow(10,14)/nearby.halflife*randf_range(0.9,1.1))-rad_level)*delta*5
+	if nearby != null and nearby is ElementCatto: rad_level += ((0.1+pow(10,14)/nearby.halflife*randf_range(0.9,1.1))-rad_level)*delta*5
 	else: rad_level += (0.1-rad_level)*delta*5
 	
 	$model/face/spot/dy_dosi.visible = protons == 66
@@ -2328,11 +2328,11 @@ func _on_body_entered(body) -> void:
 	if body == null:
 		return
 	
-	if (body is element_catto or body is purrcent or body is bungy) and body.position.y < position.y-16:
+	if (body is ElementCatto or body is purrcent or body is bungy) and body.position.y < position.y-16:
 		if state == MatterState.GAS and body.density > density and glob.poof == true and cloud == false:
 			poof()
 			cloud = true
-	if body is element_catto and body != self:
+	if body is ElementCatto and body != self:
 		if (protons == 1 or group in ["alkali metal","halogen"]) and body.onfire == true: onfire = true
 		if (velocity.length() > 5000*glob.fusion_threshold or body.velocity.length() > 5000*glob.fusion_threshold or (glob.t_power > 3 and protons+body.protons <= 26)) and glob.fusion_threshold < 3 and body.id < id and !(protons == 0 and body.protons == 0):
 			if body.protons == 0 or protons == 0: 
@@ -2393,7 +2393,7 @@ func _on_body_exited(body) -> void:
 	if body == null:
 		return
 	
-	if body is element_catto or body is bungy: update()
+	if body is ElementCatto or body is bungy: update()
 
 func _on_area_entered(area) -> void:
 	if area == null:
@@ -2481,9 +2481,9 @@ func _on_range_body_entered(body) -> void:
 	if body is particle and glob.catto_ai == true:
 		if [protons,mass] == [33,75] and body.type == "neutron": disinterest = body
 		if body.type == "electron" and electrons < protons: interest = body
-	if body is element_catto and body.electrons-body.protons != 0 and electrons-protons != 0:
+	if body is ElementCatto and body.electrons-body.protons != 0 and electrons-protons != 0:
 		attractor = body
-	elif body is element_catto and group != ElementGroup.NOBLE_GAS and glob.catto_ai == true:
+	elif body is ElementCatto and group != ElementGroup.NOBLE_GAS and glob.catto_ai == true:
 		look_x = clamp(body.position.x-position.x,-8,8)
 		look_y = clamp(body.position.y-position.y,-8,4)
 		
@@ -2560,7 +2560,7 @@ func _on_range_body_exited(body) -> void:
 	if body == null:
 		return
 	
-	if (body is element_catto or body is particle or body is tool) and body != self:
+	if (body is ElementCatto or body is particle or body is tool) and body != self:
 		nearby = null
 		attractor = null
 		interest = null
@@ -2591,7 +2591,7 @@ func _on_veryclose_body_exited(body) -> void:
 	if body == null:
 		return
 	
-	if (body is element_catto or body is particle or body is tool) and body != self:
+	if (body is ElementCatto or body is particle or body is tool) and body != self:
 		if group != ElementGroup.NOBLE_GAS: update()
 
 

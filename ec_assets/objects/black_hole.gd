@@ -18,7 +18,7 @@ func _on_mouse_exited():
 
 func _on_body_entered(body):
 	if body != null:
-		if body is element_catto: body.queue_free()
+		if body is ElementCatto: body.queue_free()
 func _on_area_entered(area):
 	if area != null:
 		if area is particle: area.queue_free()

@@ -291,8 +291,8 @@ func _on_area_entered(_area):
 func _on_body_entered(body):
 	#glob.selected == self
 	if body != null:
-		if body is element_catto:
-			if group == "base/acid" and body.group == element_catto.ElementGroup.ALKALI_METAL: body.destroy("explosion")
+		if body is ElementCatto:
+			if group == "base/acid" and body.group == ElementCatto.ElementGroup.ALKALI_METAL: body.destroy("explosion")
 
 func _on_body_exited(_body):
 	pass # Replace with function body.

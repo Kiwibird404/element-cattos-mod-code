@@ -237,7 +237,7 @@ func sponchsplosion():
 
 func _on_range_body_entered(body):
 	if body != null:
-		if body is element_catto:
+		if body is ElementCatto:
 			look_x = clamp(body.position.x-position.x,-8,8)
 			look_y = clamp(body.position.y-position.y,-8,4)
 			if body.halflife < pow(10,18) and glob.weakforce == true:

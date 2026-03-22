@@ -37,10 +37,10 @@ func _on_range_body_entered(body):
 			body.spawn_catto(6,6,6)
 			body.spawn_catto(1,0,1)
 			body.destroy("poof")
-		if body is element_catto:
+		if body is ElementCatto:
 			body.position.y -= 5
 			body.velocity = -(global_position-body.global_position).normalized() * 1000 * glob.rate
-			if body.group != element_catto.ElementGroup.NOBLE_GAS: body.knocked_out = randf_range(2,6)
+			if body.group != ElementCatto.ElementGroup.NOBLE_GAS: body.knocked_out = randf_range(2,6)
 			if glob.catto_rotat == true: body.rotation_degrees += randf_range(30,180) * [-1,1].pick_random()
 		if body is compound_catto:
 			body.position.y -= 5

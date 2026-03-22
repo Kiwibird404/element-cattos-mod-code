@@ -29,8 +29,8 @@ func _physics_process(delta: float) -> void:
 			var collbody:StaticBody2D = collision.get_collider()
 			if collbody.name != "floor":
 				velocity = velocity.slide(collision.get_normal())
-		if collision.get_collider() is element_catto:
-			var collbody:element_catto = collision.get_collider()
+		if collision.get_collider() is ElementCatto:
+			var collbody: ElementCatto = collision.get_collider()
 			velocity = collbody.velocity
 			
 		rotation = collision.get_angle()

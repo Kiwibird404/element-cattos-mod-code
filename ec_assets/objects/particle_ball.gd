@@ -58,7 +58,7 @@ func _physics_process(delta: float) -> void:
 
 	var collision = move_and_collide(velocity * delta)
 	if collision:
-		if collision.get_collider() is element_catto:
+		if collision.get_collider() is ElementCatto:
 			var col = collision.get_collider()
 			col.velocity = velocity / 100
 		velocity = velocity.bounce(collision.get_normal())
@@ -70,14 +70,14 @@ func _on_mouse_exited() -> void:
 	glob.selected = null
 
 func _on_range_body_entered(body: Node2D) -> void:
-	if body is element_catto:
+	if body is ElementCatto:
 		if balltype == particle_type.ELECTRON:
 			match int(sign(body.affinity)):
 				-1: repel = body
 				1: attract = body
 
 func _on_range_body_exited(body: Node2D) -> void:
-	if body is element_catto:
+	if body is ElementCatto:
 		if balltype == particle_type.ELECTRON:
 			match int(sign(body.affinity)):
 				-1: repel = null

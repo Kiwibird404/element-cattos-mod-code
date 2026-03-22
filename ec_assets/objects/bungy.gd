@@ -207,7 +207,7 @@ func destroy(eff):
 
 func _on_range_body_entered(body):
 	if body != null:
-		if body is element_catto and glob.catto_ai == true:
+		if body is ElementCatto and glob.catto_ai == true:
 			if body.protons == 43:
 				tech = body
 			if body.protons < 119 and body.mass == body.main_isotopes[body.protons]:
