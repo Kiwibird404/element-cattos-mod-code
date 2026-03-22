@@ -46,10 +46,10 @@ func _input(event):
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	glob.camera = self
-	$ui/topright.scale = Vector2.ONE*0.75
+	#$ui/botright/sliders.scale = Vector2.ONE*0.75
 	#$ui/center/inventory/inventory_main/nucleus.button_pressed = glob.spawn_nucleus
-	$ui/topright/presslider.value = glob.pressure
-	$ui/topright/gravslider.value = glob.gravity/9.81
+	$ui/botright/sliders/presslider.value = glob.pressure
+	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
 	sync_settings()
 	# transparent test
 	#get_tree().get_root().set_transparent_background(true)
@@ -88,48 +88,47 @@ func _process(delta):
 	if Input.is_action_just_pressed("wheeldown") and zoom.x > 0.1 and !glob.pause: zoom /= 1.1
 	
 	# Debug Information
-	debug.caminfo = str(position) + " " + str(zoom)
+	debug.caminfo = str(position) + " " + str(zoom) + " " + str(glob.tool)
 	
 	
-	if get_window().size.x <= 1010 && glob.hudscaling == false :
-		$ui/topright.position.y = 64
-	else:
-		$ui/topright.position.y = 0
+	#if get_window().size.x <= 1010 && glob.hudscaling == false :
+	#	$ui/botright/sliders.position.y = 64
+	#else:
+	#	$ui/botright/sliders.position.y = 0
 	# Change camera scale based on window size -- from ec+
-	var smult = min(get_window().size.x / 1024.0, get_window().size.y / 768.0)
+	#var smult = min(get_window().size.x / 1024.0, get_window().size.y / 768.0)
 	#$ui/pause.scale = (Vector2.ONE*2) * smult
-	if glob.hudscaling == true:
-		$ui/topleft.scale = (Vector2.ONE*2) * smult
-		$ui/topright.scale = (Vector2.ONE*2) * smult
-		$ui/center.scale = (Vector2.ONE*2) * smult
-		$ui/botleft.scale = (Vector2.ONE*2) * smult
-		$ui/botright.scale = (Vector2.ONE*2) * smult
-	else:
-		$ui/topleft.scale = (Vector2.ONE*2)
-		$ui/topright.scale = (Vector2.ONE*2)
-		$ui/center.scale = (Vector2.ONE*2)
-		$ui/botleft.scale = (Vector2.ONE*2)
-		$ui/botright.scale = (Vector2.ONE*2)
+	#if glob.hudscaling == true:
+	#	$ui/tools.scale = (Vector2.ONE*2) * smult
+	#	$ui/botright/sliders.scale = (Vector2.ONE*2) * smult
+	#	$ui/center.scale = (Vector2.ONE*2) * smult
+	#	$ui/botleft.scale = (Vector2.ONE*2) * smult
+	#	$ui/botright.scale = (Vector2.ONE*2) * smult
+	#else:
+	#	$ui/tools.scale = (Vector2.ONE * 2)
+	#	$ui/botright/sliders.scale = (Vector2.ONE * 2)
+	#	$ui/center.scale = (Vector2.ONE * 2)
+	#	$ui/botleft.scale = (Vector2.ONE * 2)
+	#	$ui/botright.scale = (Vector2.ONE * 2)
 		
-	$ui/topleft.modulate = Color(1,1,1,glob.hudparency)
-	$ui/topright.modulate = Color(1,1,1,glob.hudparency)
+	$ui/tools.modulate = Color(1,1,1,glob.hudparency)
+	$ui/botright/sliders.modulate = Color(1,1,1,glob.hudparency)
 	$ui/center.modulate = Color(1,1,1,glob.hudparency)
 	$ui/botleft.modulate = Color(1,1,1,glob.hudparency)
-	$ui/botright.modulate = Color(1,1,1,glob.hudparency)
 	
-	$ui/topright/rateslider/rate.text = tr("HUD_TIMERATE") + str(glob.rate)
+	$ui/botright/sliders/rateslider/rate.text = tr("HUD_TIMERATE") + str(glob.rate)
 	if glob.temperature < 100000:
-		$ui/topright/tempslider/temp.text = "T=" + str(snapped(glob.temperature,0.01)) + "°K (" + str(snapped(glob.temperature-273.15,0.01)) + "°C)"
+		$ui/botright/sliders/tempslider/temp.text = "T=" + str(snapped(glob.temperature,0.01)) + "°K (" + str(snapped(glob.temperature-273.15,0.01)) + "°C)"
 	else:
-		$ui/topright/tempslider/temp.text = "T=1e" + str(snapped(glob.t_power+2.5,0.1)) + "K"
-	$ui/topright/presslider/pres.text = tr("HUD_AIRPRESSURE") + str(snapped(glob.pressure,0.01)) + " bar"
-	$ui/topright/gravslider/grav.text = tr("HUD_GRAVITY") + str(snapped(glob.gravity/9.81,0.01)) + "g"
+		$ui/botright/sliders/tempslider/temp.text = "T=1e" + str(snapped(glob.t_power+2.5,0.1)) + "K"
+	$ui/botright/sliders/presslider/pres.text = tr("HUD_AIRPRESSURE") + str(snapped(glob.pressure,0.01)) + " bar"
+	$ui/botright/sliders/gravslider/grav.text = tr("HUD_GRAVITY") + str(snapped(glob.gravity/9.81,0.01)) + "g"
   
-	$ui/topleft/cattocount.text = str(glob.cattos)
-	$ui/topleft/particlecount.text = str(glob.particles)
+	$ui/botleft/elementpicker/cattocount.text = str(glob.cattos)
+	$ui/botleft/elementpicker/particlecount.text = str(glob.particles)
 	
-	if not Input.is_action_pressed("lmb"): $ui/topright/tempslider.value = 0
-	glob.t_power += $ui/topright/tempslider.value * delta / 200.0 * glob.t_speed
+	if not Input.is_action_pressed("lmb"): $ui/botright/sliders/tempslider.value = 0
+	glob.t_power += $ui/botright/sliders/tempslider.value * delta / 200.0 * glob.t_speed
 	glob.temperature = 293.15*pow(10,glob.t_power)
 	
 	if Input.is_action_just_pressed("space") and !glob.pause:
@@ -143,10 +142,10 @@ func _process(delta):
 	$spawning.global_position = get_global_mouse_position()
 	$spawning.visible = glob.spawning != null
 	
-	$ui/topleft.visible = !glob.inv_open and !glob.pause
-	$ui/topright.visible = !glob.inv_open and !glob.pause
-	$ui/botleft.visible = !glob.inv_open and !glob.pause
+	$ui/tools.visible = !glob.inv_open and !glob.pause
 	$ui/botright.visible = !glob.inv_open and !glob.pause
+	$ui/botleft.visible = !glob.inv_open and !glob.pause
+	$ui/preset.visible = !glob.inv_open and !glob.pause
 	
 	$tool.global_position = get_global_mouse_position()
 	$tool.visible = glob.tool != 0
@@ -157,6 +156,7 @@ func _process(delta):
 	$tool/weakray.visible = glob.tool == 5
 	$tool/cloner.visible = glob.tool == 6
 	$tool/blackhole.visible = glob.tool == 7
+	$tool/ball.visible = glob.tool == 9
 	if Input.is_action_just_pressed("lmb"): 
 		$tool/anim.play("RESET")
 		$tool/anim.play("use")
@@ -281,8 +281,8 @@ func _on_reset_button_pressed(): # reset button
 	glob.t_power = 0
 	glob.pressure = 1
 	glob.gravity = 9.81
-	$ui/topright/presslider.value = glob.pressure
-	$ui/topright/gravslider.value = glob.gravity/9.81
+	$ui/botright/sliders/presslider.value = glob.pressure
+	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
 
 func _on_anim_animation_finished(_anim_name):
 	$tool/anim.play("idle")
@@ -323,8 +323,8 @@ func _on_preset_item_selected(index):
 		$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 		$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 	
-	$ui/topright/presslider.value = glob.pressure
-	$ui/topright/gravslider.value = glob.gravity/9.81
+	$ui/botright/sliders/presslider.value = glob.pressure
+	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
 
 func _on_reset_pressed():
 	if preset == 1:
@@ -344,34 +344,32 @@ func _on_reset_pressed():
 		glob.pressure = 5
 		glob.gravity = 0
 	
-	$ui/topright/presslider.value = glob.pressure
-	$ui/topright/gravslider.value = glob.gravity/9.81
+	$ui/botright/sliders/presslider.value = glob.pressure
+	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
 
 func _on_button_hover():
-	$ui/topleft/tooldesc.show()
+	$ui/tooldesc.show()
 func _on_button_unhover():
-	$ui/topleft/tooldesc.hide()
+	$ui/tooldesc.hide()
 
 func _on_hammer_mouse_entered():
-	$ui/topleft/tooldesc.text = "Fission Hammer\nSplits an element's mass in half."
+	$ui/tooldesc.text = "Fission Hammer\nSplits an element's mass in half."
 func _on_tweezers_mouse_entered():
-	$ui/topleft/tooldesc.text = "Tweezers\nRemoves one neutron."
+	$ui/tooldesc.text = "Tweezers\nRemoves one neutron."
 func _on_emagnet_mouse_entered():
-	$ui/topleft/tooldesc.text = "Electromagnet\nRemoves one electron."
+	$ui/tooldesc.text = "Electromagnet\nRemoves one electron."
 func _on_flashlight_mouse_entered():
-	$ui/topleft/tooldesc.text = "Light Bulb\nCreates photons."
+	$ui/tooldesc.text = "Light Bulb\nCreates photons."
 func _on_weakray_mouse_entered():
-	$ui/topleft/tooldesc.text = "Weak Ray\nVastly accelerates nuclear decay."
+	$ui/tooldesc.text = "Weak Ray\nVastly accelerates nuclear decay."
 func _on_clone_mouse_entered():
-	$ui/topleft/tooldesc.text = "Matter Duplicator\nViolates the law of conservation of mass."
+	$ui/tooldesc.text = "Matter Duplicator\nViolates the law of conservation of mass."
 func _on_blackhole_mouse_entered():
-	$ui/topleft/tooldesc.text = "Black Hole\nDestroys matter."
-func _on_elementpicker_mouse_entered():
-	$ui/topleft/tooldesc.text = "Purriodic Table\nSpawn element cattos!"
+	$ui/tooldesc.text = "Black Hole\nDestroys matter."
 func _on_pet_mouse_entered():
-	$ui/topleft/tooldesc.text = "Pet Cattos\nPet pet pet..."
+	$ui/tooldesc.text = "Pet Cattos\nPet pet pet..."
 func _on_electrontoy_mouse_entered():
-	$ui/topleft/tooldesc.text = "Fake Electron Ball\nSpawns a fake electron toy the cattos can play with."
+	$ui/tooldesc.text = "Fake Electron Ball\nSpawns a fake electron toy the cattos can play with."
 
 func _on_quit_pressed():
 	get_tree().paused = false
@@ -380,19 +378,27 @@ func _on_quit_pressed():
 	glob.save()
 	get_tree().change_scene_to_file("res://ec_assets/scenes/menu.tscn")
 
-func _on_quit_mouse_entered():
-	$ui/botleft/quit_hint.show()
-func _on_quit_mouse_exited():
-	$ui/botleft/quit_hint.hide()
 func _on_pause_mouse_entered():
-	$ui/botleft/pause_hint.show()
+	$ui/botdesc.show()
+	$ui/botdesc.text = "Pause\nPause the game and show settings."
 func _on_pause_mouse_exited():
-	$ui/botleft/pause_hint.hide()
+	$ui/botdesc.hide()
 func _on_reset_button_mouse_entered():
-	$ui/botleft/reset_hint.show()
+	$ui/botdesc.show()
+	$ui/botdesc.text = "Reload Scene\nFully reloads the scene, unlike the R key."
 func _on_reset_button_mouse_exited():
-	$ui/botleft/reset_hint.hide()
-
+	$ui/botdesc.hide()
+func _on_help_mouse_entered():
+	$ui/botdesc.show()
+	$ui/botdesc.text = "Help\nShows the help graphic from the bottom center of the play area."
+func _on_help_mouse_exited():
+	$ui/botdesc.hide()
+func _on_elementpicker_mouse_entered():
+	$ui/botdesc.show()
+	$ui/botdesc.text = "Purriodic Table\nOpens the purriodic table to spawn cattos."
+func _on_elementpicker_mouse_exited():
+	$ui/botdesc.hide()
+	
 func _on_back_pressed():
 	get_tree().paused = false
 	glob.pause = false
@@ -409,8 +415,8 @@ func reset_conditions():
 	glob.t_power = 0
 	glob.pressure = 1
 	glob.gravity = 9.81
-	$ui/topright/presslider.value = glob.pressure
-	$ui/topright/gravslider.value = glob.gravity/9.81
+	$ui/botright/sliders/presslider.value = glob.pressure
+	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
 
 func reset_settings():
 	glob.explosions = true

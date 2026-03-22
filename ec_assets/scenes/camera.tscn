@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://vrllpt3m13aj" path="res://ec_assets/textures/effects/star0.png" id="10"]
 [ext_resource type="Texture2D" uid="uid://x48ailxk38hb" path="res://ec_assets/textures/items/cloner.png" id="11"]
 [ext_resource type="AudioStream" uid="uid://bmcapqnwttkn0" path="res://ec_assets/sounds/BFDI big hit.wav" id="12"]
+[ext_resource type="Texture2D" uid="uid://c6701ajltr22l" path="res://ec_assets/textures/particles/electron.png" id="12_yh276"]
 [ext_resource type="AudioStream" uid="uid://br6jdtf30ogv2" path="res://ec_assets/sounds/atom.mp3" id="13"]
 [ext_resource type="Texture2D" uid="uid://drgneidl3epp7" path="res://ec_assets/textures/ui/button_blackhole1.png" id="14"]
 [ext_resource type="Texture2D" uid="uid://bxgjk3g8x2ro4" path="res://ec_assets/textures/ui/button_hammer1.png" id="15"]
@@ -32,10 +33,8 @@
 [ext_resource type="FontFile" uid="uid://brdellfwi1f81" path="res://ec_assets/fonts/catarchean.ttf" id="30_618eh"]
 [ext_resource type="FontFile" uid="uid://cqb672ltyq5wd" path="res://ec_assets/fonts/PIXEARG_.TTF" id="31_aenir"]
 [ext_resource type="Texture2D" uid="uid://br03ogf8ehpqi" path="res://ec_assets/textures/ui/button_pet1.png" id="31_pe5jw"]
-[ext_resource type="Texture2D" uid="uid://rg7wnj45dxpp" path="res://ec_assets/textures/ui/button_quit1.png" id="32"]
 [ext_resource type="Texture2D" uid="uid://d1bnil3lvcs2b" path="res://ec_assets/textures/ui/button_pet2.png" id="32_enj2x"]
 [ext_resource type="Texture2D" uid="uid://coxkkmvate66l" path="res://ec_assets/textures/ui/button_reset1.png" id="32_knf1o"]
-[ext_resource type="Texture2D" uid="uid://0c81hxyt4upe" path="res://ec_assets/textures/ui/button_quit2.png" id="33"]
 [ext_resource type="Texture2D" uid="uid://drdbd43vfxqft" path="res://ec_assets/textures/ui/button_balls.png" id="33_25m3f"]
 [ext_resource type="Texture2D" uid="uid://1bi34hdn172g" path="res://ec_assets/textures/ui/button_reset2.png" id="33_ybjw0"]
 [ext_resource type="Texture2D" uid="uid://ovki6bifytjh" path="res://ec_assets/textures/ui/button_help1.png" id="34"]
@@ -244,6 +243,83 @@ metadata/_snap_enabled = true
 [sub_resource type="CircleShape2D" id="CircleShape2D_sdojg"]
 radius = 16.0
 
+[sub_resource type="InputEventKey" id="InputEventKey_ujqsv"]
+keycode = 49
+unicode = 49
+
+[sub_resource type="Shortcut" id="Shortcut_yh276"]
+events = [SubResource("InputEventKey_ujqsv")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_yh276"]
+device = -1
+keycode = 50
+unicode = 50
+
+[sub_resource type="Shortcut" id="Shortcut_1eqwi"]
+events = [SubResource("InputEventKey_yh276")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_ojmd4"]
+device = -1
+keycode = 51
+unicode = 51
+
+[sub_resource type="Shortcut" id="Shortcut_tuss5"]
+events = [SubResource("InputEventKey_ojmd4")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_6yro2"]
+device = -1
+keycode = 52
+unicode = 52
+
+[sub_resource type="Shortcut" id="Shortcut_jlhq6"]
+events = [SubResource("InputEventKey_6yro2")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_dirab"]
+device = -1
+keycode = 53
+unicode = 53
+
+[sub_resource type="Shortcut" id="Shortcut_12qhi"]
+events = [SubResource("InputEventKey_dirab")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_c38ql"]
+device = -1
+keycode = 54
+unicode = 54
+
+[sub_resource type="Shortcut" id="Shortcut_n0k4n"]
+events = [SubResource("InputEventKey_c38ql")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_yv1io"]
+device = -1
+keycode = 55
+unicode = 55
+
+[sub_resource type="Shortcut" id="Shortcut_t6i74"]
+events = [SubResource("InputEventKey_yv1io")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_ejql0"]
+device = -1
+keycode = 56
+unicode = 56
+
+[sub_resource type="Shortcut" id="Shortcut_8h1ho"]
+events = [SubResource("InputEventKey_ejql0")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_kxotm"]
+device = -1
+keycode = 57
+unicode = 57
+
+[sub_resource type="Shortcut" id="Shortcut_j1k5w"]
+events = [SubResource("InputEventKey_kxotm")]
+
+[sub_resource type="Gradient" id="Gradient_tuss5"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_r7ohn"]
+gradient = SubResource("Gradient_tuss5")
+fill_from = Vector2(1, 1)
+
 [sub_resource type="Gradient" id="Gradient_aenir"]
 offsets = PackedFloat32Array(0.9, 1)
 colors = PackedColorArray(0, 0, 0, 0.784314, 0, 0, 0, 0)
@@ -267,12 +343,6 @@ height = 32
 fill = 2
 fill_from = Vector2(0.5, 0.5)
 metadata/_snap_enabled = true
-
-[sub_resource type="Gradient" id="Gradient_tuss5"]
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_r7ohn"]
-gradient = SubResource("Gradient_tuss5")
-fill_from = Vector2(1, 1)
 
 [node name="camera" type="Camera2D" unique_id=1926335180]
 process_mode = 3
@@ -352,6 +422,12 @@ visible = false
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("11")
 
+[node name="ball" type="Sprite2D" parent="tool" unique_id=930654472]
+visible = false
+modulate = Color(1, 1, 1, 0.5882353)
+scale = Vector2(2, 2)
+texture = ExtResource("12_yh276")
+
 [node name="anim" type="AnimationPlayer" parent="tool" unique_id=1506591764]
 libraries/ = SubResource("AnimationLibrary_6rhjh")
 autoplay = &"idle"
@@ -408,327 +484,220 @@ shape = SubResource("CircleShape2D_sdojg")
 
 [node name="ui" type="CanvasLayer" parent="." unique_id=1475951491]
 
-[node name="topleft" type="Control" parent="ui" unique_id=1660513714]
+[node name="tooldesc" type="Label" parent="ui" unique_id=2015836275]
+visible = false
+offset_left = 36.0
+offset_top = 88.0
+offset_right = 340.0
+offset_bottom = 135.0
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "FISSION HAMMER
+Splits an element's mass in half."
+vertical_alignment = 2
+
+[node name="botdesc" type="Label" parent="ui" unique_id=1569303266]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_top = -115.0
+offset_right = 70.0
+offset_bottom = -88.0
+grow_vertical = 0
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "test"
+
+[node name="tools" type="HBoxContainer" parent="ui" unique_id=1938797231]
 z_index = 10
-layout_mode = 3
-anchors_preset = 0
+offset_left = 32.0
+offset_top = 16.0
+offset_right = 388.0
+offset_bottom = 48.0
 scale = Vector2(2, 2)
 
-[node name="hammer" type="TextureButton" parent="ui/topleft" unique_id=1281677667]
-layout_mode = 0
-offset_left = 8.0
-offset_top = 8.0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="hammer" type="TextureButton" parent="ui/tools" unique_id=1281677667]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_yh276")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("15")
 texture_pressed = ExtResource("16")
 texture_hover = ExtResource("16")
 
-[node name="tweezers" type="TextureButton" parent="ui/topleft" unique_id=4551397]
+[node name="bind" type="Label" parent="ui/tools/hammer" unique_id=1017120897]
 layout_mode = 0
-offset_left = 48.0
-offset_top = 8.0
-offset_right = 80.0
-offset_bottom = 40.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "1"
+horizontal_alignment = 2
+
+[node name="tweezers" type="TextureButton" parent="ui/tools" unique_id=4551397]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_1eqwi")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("17")
 texture_pressed = ExtResource("18")
 texture_hover = ExtResource("18")
 
-[node name="emagnet" type="TextureButton" parent="ui/topleft" unique_id=2054073613]
+[node name="bind" type="Label" parent="ui/tools/tweezers" unique_id=912661611]
 layout_mode = 0
-offset_left = 88.0
-offset_top = 8.0
-offset_right = 120.0
-offset_bottom = 40.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "2"
+horizontal_alignment = 2
+
+[node name="emagnet" type="TextureButton" parent="ui/tools" unique_id=2054073613]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_tuss5")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("19")
 texture_pressed = ExtResource("20")
 texture_hover = ExtResource("20")
 
-[node name="flashlight" type="TextureButton" parent="ui/topleft" unique_id=743086481]
+[node name="bind" type="Label" parent="ui/tools/emagnet" unique_id=1318766035]
 layout_mode = 0
-offset_left = 128.0
-offset_top = 8.0
-offset_right = 160.0
-offset_bottom = 40.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "3"
+horizontal_alignment = 2
+
+[node name="flashlight" type="TextureButton" parent="ui/tools" unique_id=743086481]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_jlhq6")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("21")
 texture_pressed = ExtResource("22")
 texture_hover = ExtResource("22")
 
-[node name="weakray" type="TextureButton" parent="ui/topleft" unique_id=1313888022]
+[node name="bind" type="Label" parent="ui/tools/flashlight" unique_id=368866584]
 layout_mode = 0
-offset_left = 168.0
-offset_top = 8.0
-offset_right = 200.0
-offset_bottom = 40.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "4"
+horizontal_alignment = 2
+
+[node name="weakray" type="TextureButton" parent="ui/tools" unique_id=1313888022]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_12qhi")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("23")
 texture_pressed = ExtResource("24")
 texture_hover = ExtResource("24")
 
-[node name="clone" type="TextureButton" parent="ui/topleft" unique_id=1346864536]
+[node name="bind" type="Label" parent="ui/tools/weakray" unique_id=90226790]
 layout_mode = 0
-offset_left = 208.0
-offset_top = 8.0
-offset_right = 240.0
-offset_bottom = 40.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "5"
+horizontal_alignment = 2
+
+[node name="clone" type="TextureButton" parent="ui/tools" unique_id=1346864536]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_n0k4n")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("25")
 texture_pressed = ExtResource("26")
 texture_hover = ExtResource("26")
 
-[node name="elementpicker" type="TextureButton" parent="ui/topleft" unique_id=221781030]
+[node name="bind" type="Label" parent="ui/tools/clone" unique_id=503187942]
 layout_mode = 0
-offset_left = 287.0
-offset_top = 8.0
-offset_right = 319.0
-offset_bottom = 40.0
-mouse_default_cursor_shape = 2
-texture_normal = ExtResource("27_xysan")
-texture_pressed = ExtResource("27_ybjw0")
-texture_hover = ExtResource("27_ybjw0")
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "6"
+horizontal_alignment = 2
 
-[node name="blackhole" type="TextureButton" parent="ui/topleft" unique_id=64926509]
-layout_mode = 0
-offset_left = 248.0
-offset_top = 8.0
-offset_right = 280.0
-offset_bottom = 40.0
+[node name="blackhole" type="TextureButton" parent="ui/tools" unique_id=64926509]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_t6i74")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("14")
 texture_pressed = ExtResource("27")
 texture_hover = ExtResource("27")
 
-[node name="pet" type="TextureButton" parent="ui/topleft" unique_id=1503875402]
+[node name="bind" type="Label" parent="ui/tools/blackhole" unique_id=703664219]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 48.0
-offset_right = 40.0
-offset_bottom = 80.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "7"
+horizontal_alignment = 2
+
+[node name="pet" type="TextureButton" parent="ui/tools" unique_id=1503875402]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_8h1ho")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("31_pe5jw")
 texture_pressed = ExtResource("32_enj2x")
 texture_hover = ExtResource("32_enj2x")
 
-[node name="electrontoy" type="TextureButton" parent="ui/topleft" unique_id=1364936248]
+[node name="bind" type="Label" parent="ui/tools/pet" unique_id=1428067065]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 88.0
-offset_right = 40.0
-offset_bottom = 120.0
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "8"
+horizontal_alignment = 2
+
+[node name="electrontoy" type="TextureButton" parent="ui/tools" unique_id=1364936248]
+layout_mode = 2
 mouse_default_cursor_shape = 2
+shortcut = SubResource("Shortcut_j1k5w")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("33_25m3f")
 texture_pressed = ExtResource("18")
 texture_hover = ExtResource("18")
 
-[node name="particlecount" type="Label" parent="ui/topleft" unique_id=1073584284]
+[node name="bind" type="Label" parent="ui/tools/electrontoy" unique_id=1213683050]
 layout_mode = 0
-offset_left = 291.0
-offset_top = 30.0
-offset_right = 317.0
-offset_bottom = 42.0
-theme_override_fonts/font = ExtResource("30_618eh")
-theme_override_font_sizes/font_size = 8
-text = "0"
+offset_left = 9.0
+offset_top = 21.5
+offset_right = 49.0
+offset_bottom = 37.5
+scale = Vector2(0.5, 0.5)
+text = "9"
 horizontal_alignment = 2
 
-[node name="cattocount" type="Label" parent="ui/topleft" unique_id=1288670338]
-layout_mode = 0
-offset_left = 290.0
-offset_top = 9.0
-offset_right = 315.0
-offset_bottom = 22.0
-theme_override_fonts/font = ExtResource("30_618eh")
-theme_override_font_sizes/font_size = 8
-text = "0"
-
-[node name="tooldesc" type="Label" parent="ui/topleft" unique_id=2015836275]
-visible = false
-layout_mode = 0
-offset_left = 50.5
-offset_top = 49.5
-offset_right = 330.5
-offset_bottom = 161.5
-theme_override_fonts/font = ExtResource("31_aenir")
-theme_override_font_sizes/font_size = 8
-text = "FISSION HAMMER
-Splits an element's mass in half."
-autowrap_mode = 2
-
-[node name="camerapos" type="Label" parent="ui/topleft" unique_id=1893750734]
-visible = false
+[node name="preset" type="OptionButton" parent="ui" unique_id=1443029033]
 texture_filter = 1
-layout_mode = 0
-offset_left = 0.5
-offset_top = 16.5
-offset_right = 238.5
-offset_bottom = 32.5
-theme_override_colors/font_color = Color(1, 1, 1, 0.39215687)
-theme_override_fonts/font = ExtResource("30_618eh")
-theme_override_font_sizes/font_size = 8
-text = "cam pos: "
-
-[node name="touchevent" type="Label" parent="ui/topleft" unique_id=1850189223]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 1.0
-offset_top = 33.0
-offset_right = 239.0
-offset_bottom = 49.0
-theme_override_colors/font_color = Color(1, 1, 1, 0.39215687)
-theme_override_fonts/font = ExtResource("30_618eh")
-theme_override_font_sizes/font_size = 8
-text = "touches:"
-
-[node name="zoom" type="Label" parent="ui/topleft" unique_id=1360178743]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 0.5
-offset_top = 24.5
-offset_right = 238.5
-offset_bottom = 40.5
-theme_override_colors/font_color = Color(1, 1, 1, 0.39215687)
-theme_override_fonts/font = ExtResource("30_618eh")
-theme_override_font_sizes/font_size = 8
-text = "zoom: "
-
-[node name="frame" type="Label" parent="ui/topleft" unique_id=618097718]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 0.5
-offset_top = 8.5
-offset_right = 238.5
-offset_bottom = 24.5
-theme_override_colors/font_color = Color(1, 1, 1, 0.39215687)
-theme_override_fonts/font = ExtResource("30_618eh")
-theme_override_font_sizes/font_size = 8
-text = "frame:"
-
-[node name="topright" type="Control" parent="ui" unique_id=1024494621]
-z_index = 10
-texture_filter = 2
-layout_mode = 3
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
+offset_left = -203.0
+offset_top = 26.0
+offset_right = -32.0
+offset_bottom = 61.0
 grow_horizontal = 0
-scale = Vector2(2, 2)
-
-[node name="rateslider" type="HSlider" parent="ui/topright" unique_id=2005686890]
-texture_filter = 1
-layout_mode = 0
-offset_left = -179.5
-offset_top = 8.0
-offset_right = -8.0
-offset_bottom = 32.0
-mouse_default_cursor_shape = 10
-min_value = -10.0
-max_value = 0.0
-
-[node name="rate" type="Label" parent="ui/topright/rateslider" unique_id=1058331148]
-texture_filter = 1
-layout_mode = 0
-offset_left = 60.0
-offset_top = 17.0
-offset_right = 278.0
-offset_bottom = 44.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "time rate: 1"
-horizontal_alignment = 2
-vertical_alignment = 1
-
-[node name="tempslider" type="HSlider" parent="ui/topright" unique_id=1280203014]
-texture_filter = 1
-layout_mode = 0
-offset_left = -128.0
-offset_top = 32.0
-offset_right = -8.0
-offset_bottom = 56.0
-mouse_default_cursor_shape = 10
-min_value = -10.0
-max_value = 10.0
-
-[node name="temp" type="Label" parent="ui/topright/tempslider" unique_id=11774986]
-texture_filter = 1
-layout_mode = 0
-offset_left = -111.5
-offset_top = 17.0
-offset_right = 347.0
-offset_bottom = 44.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "temperature: 300K"
-horizontal_alignment = 2
-
-[node name="presslider" type="HSlider" parent="ui/topright" unique_id=1071056577]
-texture_filter = 1
-layout_mode = 0
-offset_left = -128.0
-offset_top = 56.0
-offset_right = -8.0
-offset_bottom = 80.0
-mouse_default_cursor_shape = 10
-max_value = 5.0
-step = 0.05
-value = 1.0
-
-[node name="pres" type="Label" parent="ui/topright/presslider" unique_id=978493096]
-texture_filter = 1
-layout_mode = 0
-offset_left = 1.5
-offset_top = 17.0
-offset_right = 234.5
-offset_bottom = 44.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "pressure: 1 atm"
-horizontal_alignment = 2
-vertical_alignment = 1
-
-[node name="gravslider" type="HSlider" parent="ui/topright" unique_id=1682718706]
-texture_filter = 1
-layout_mode = 0
-offset_left = -128.0
-offset_top = 80.0
-offset_right = -8.0
-offset_bottom = 104.0
-mouse_default_cursor_shape = 10
-max_value = 5.0
-step = 0.01
-value = 1.0
-
-[node name="grav" type="Label" parent="ui/topright/gravslider" unique_id=1779576093]
-texture_filter = 1
-layout_mode = 0
-offset_left = 3.5
-offset_top = 18.0
-offset_right = 232.5
-offset_bottom = 45.0
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-text = "gravity: 1g"
-horizontal_alignment = 2
-vertical_alignment = 1
-
-[node name="preset" type="OptionButton" parent="ui/topright" unique_id=1443029033]
-texture_filter = 1
-layout_mode = 0
-offset_left = -94.0
-offset_top = 136.0
-offset_right = 77.0
-offset_bottom = 171.0
-scale = Vector2(0.5, 0.5)
 tooltip_text = "Background Presets
 (Also changes conditions)"
 mouse_default_cursor_shape = 2
@@ -737,7 +706,6 @@ theme_override_font_sizes/font_size = 21
 alignment = 1
 expand_icon = true
 selected = 0
-allow_reselect = true
 item_count = 7
 popup/item_0/text = "PRESET_NONE"
 popup/item_0/icon = ExtResource("36_1eqwi")
@@ -760,34 +728,6 @@ popup/item_5/separator = true
 popup/item_6/text = "PRESET_FRANK"
 popup/item_6/icon = ExtResource("41_ojmd4")
 popup/item_6/id = 6
-
-[node name="reset" type="TextureButton" parent="ui/topright" unique_id=1476896210]
-texture_filter = 1
-layout_mode = 0
-offset_left = -88.0
-offset_top = 116.0
-offset_right = 72.0
-offset_bottom = 148.0
-scale = Vector2(0.5, 0.5)
-tooltip_text = "Reset conditions to whatever preset you have selected"
-mouse_default_cursor_shape = 2
-theme = ExtResource("40_25m3f")
-texture_normal = SubResource("GradientTexture2D_hpdug")
-texture_hover = SubResource("GradientTexture2D_8ke6j")
-
-[node name="text" type="Label" parent="ui/topright/reset" unique_id=637511438]
-texture_filter = 1
-layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.020831943
-anchor_right = 0.0125
-anchor_bottom = 0.020831943
-offset_right = 160.0
-offset_bottom = 32.0
-theme = ExtResource("40_25m3f")
-text = "HUD_RESETCOND"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="center" type="Control" parent="ui" unique_id=498649191]
 z_index = 10
@@ -1173,101 +1113,32 @@ text = "PAUSE_RESET"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="botleft" type="Control" parent="ui" unique_id=275255804]
+[node name="botleft" type="HBoxContainer" parent="ui" unique_id=1701560200]
 texture_filter = 1
-layout_mode = 3
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -80.0
+offset_right = 172.0
+offset_bottom = -48.0
 grow_vertical = 0
 scale = Vector2(2, 2)
 
-[node name="reset_button" type="TextureButton" parent="ui/botleft" unique_id=1346864321]
-layout_mode = 0
-offset_left = 48.0
-offset_top = -40.0
-offset_right = 80.0
-offset_bottom = -8.0
-texture_normal = ExtResource("32_knf1o")
-texture_pressed = ExtResource("33_ybjw0")
-texture_hover = ExtResource("33_ybjw0")
-
 [node name="pause" type="TextureButton" parent="ui/botleft" unique_id=1384682796]
-layout_mode = 0
-offset_left = 8.0
-offset_top = -40.0
-offset_right = 40.0
-offset_bottom = -8.0
+layout_mode = 2
 texture_normal = ExtResource("34_2158e")
 texture_pressed = ExtResource("35_arbcm")
 texture_hover = ExtResource("35_arbcm")
 
-[node name="quit" type="TextureButton" parent="ui/botleft" unique_id=283084619]
-visible = false
-layout_mode = 0
-offset_left = 8.0
-offset_top = -40.0
-offset_right = 40.0
-offset_bottom = -8.0
-texture_normal = ExtResource("32")
-texture_pressed = ExtResource("33")
-texture_hover = ExtResource("33")
-metadata/_edit_use_anchors_ = true
+[node name="reset_button" type="TextureButton" parent="ui/botleft" unique_id=1346864321]
+layout_mode = 2
+texture_normal = ExtResource("32_knf1o")
+texture_pressed = ExtResource("33_ybjw0")
+texture_hover = ExtResource("33_ybjw0")
 
-[node name="reset_hint" type="Label" parent="ui/botleft" unique_id=898006437]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 8.0
-offset_top = -56.0
-offset_right = 86.0
-offset_bottom = -33.0
-theme_override_fonts/font = ExtResource("31_aenir")
-theme_override_font_sizes/font_size = 8
-text = "Reset Scene"
-
-[node name="pause_hint" type="Label" parent="ui/botleft" unique_id=81158321]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 9.0
-offset_top = -56.0
-offset_right = 90.0
-offset_bottom = -33.0
-theme_override_fonts/font = ExtResource("31_aenir")
-theme_override_font_sizes/font_size = 8
-text = "Pause Game"
-
-[node name="quit_hint" type="Label" parent="ui/botleft" unique_id=1096727863]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 8.0
-offset_top = -56.0
-offset_right = 86.0
-offset_bottom = -33.0
-theme_override_fonts/font = ExtResource("31_aenir")
-theme_override_font_sizes/font_size = 8
-text = "Quit to Menu"
-
-[node name="botright" type="Control" parent="ui" unique_id=209607113]
-texture_filter = 1
-layout_mode = 3
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 0
-grow_vertical = 0
-scale = Vector2(2, 2)
-
-[node name="help" type="TextureButton" parent="ui/botright" unique_id=1657672646]
-layout_mode = 0
-offset_left = -40.0
-offset_top = -40.0
-offset_right = -8.0
-offset_bottom = -8.0
+[node name="help" type="TextureButton" parent="ui/botleft" unique_id=1657672646]
+layout_mode = 2
 tooltip_text = "Shows the tutorial graphic in the center of the play area."
 mouse_default_cursor_shape = 16
 theme = ExtResource("40_25m3f")
@@ -1275,52 +1146,246 @@ texture_normal = ExtResource("34")
 texture_pressed = ExtResource("35")
 texture_hover = ExtResource("35")
 
+[node name="elementpicker" type="TextureButton" parent="ui/botleft" unique_id=221781030]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("27_xysan")
+texture_pressed = ExtResource("27_ybjw0")
+texture_hover = ExtResource("27_ybjw0")
+
+[node name="particlecount" type="Label" parent="ui/botleft/elementpicker" unique_id=1073584284]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 22.0
+offset_right = 30.0
+offset_bottom = 34.0
+theme_override_fonts/font = ExtResource("30_618eh")
+theme_override_font_sizes/font_size = 8
+text = "0"
+horizontal_alignment = 2
+
+[node name="cattocount" type="Label" parent="ui/botleft/elementpicker" unique_id=1288670338]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 1.0
+offset_right = 28.0
+offset_bottom = 14.0
+theme_override_fonts/font = ExtResource("30_618eh")
+theme_override_font_sizes/font_size = 8
+text = "0"
+
+[node name="reset_hint" type="Label" parent="ui/botleft" unique_id=898006437]
+visible = false
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("31_aenir")
+theme_override_font_sizes/font_size = 8
+text = "Reset Scene"
+
+[node name="pause_hint" type="Label" parent="ui/botleft" unique_id=81158321]
+visible = false
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("31_aenir")
+theme_override_font_sizes/font_size = 8
+text = "Pause Game"
+
+[node name="quit_hint" type="Label" parent="ui/botleft" unique_id=1096727863]
+visible = false
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("31_aenir")
+theme_override_font_sizes/font_size = 8
+text = "Quit to Menu"
+
+[node name="botright" type="Control" parent="ui" unique_id=1937324980]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -395.0
+offset_top = -263.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="sliders" type="VBoxContainer" parent="ui/botright" unique_id=1116292881]
+z_index = 10
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -238.0
+offset_top = -136.0
+offset_right = -111.0
+offset_bottom = -60.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(1.75, 1.75)
+
+[node name="rateslider" type="HSlider" parent="ui/botright/sliders" unique_id=2005686890]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 10
+min_value = -10.0
+max_value = 0.0
+
+[node name="rate" type="Label" parent="ui/botright/sliders/rateslider" unique_id=1058331148]
+texture_filter = 1
+layout_mode = 0
+offset_left = 0.5716553
+offset_top = -0.6428528
+offset_right = 218.57166
+offset_bottom = 26.357147
+scale = Vector2(0.57, 0.57)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "time rate: 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tempslider" type="HSlider" parent="ui/botright/sliders" unique_id=1280203014]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 10
+min_value = -10.0
+max_value = 10.0
+
+[node name="temp" type="Label" parent="ui/botright/sliders/tempslider" unique_id=11774986]
+texture_filter = 1
+layout_mode = 0
+offset_left = -23.428406
+offset_top = -0.14285278
+offset_right = 279.03442
+offset_bottom = 26.857147
+scale = Vector2(0.57, 0.57)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "temperature: 300K"
+horizontal_alignment = 1
+
+[node name="presslider" type="HSlider" parent="ui/botright/sliders" unique_id=1071056577]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 10
+max_value = 5.0
+step = 0.05
+value = 1.0
+
+[node name="pres" type="Label" parent="ui/botright/sliders/presslider" unique_id=978493096]
+texture_filter = 1
+layout_mode = 0
+offset_left = -0.6427002
+offset_top = 0.42858887
+offset_right = 232.3573
+offset_bottom = 27.428589
+scale = Vector2(0.57, 0.57)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "pressure: 1 atm"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="gravslider" type="HSlider" parent="ui/botright/sliders" unique_id=1682718706]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 10
+max_value = 5.0
+step = 0.01
+value = 1.0
+
+[node name="grav" type="Label" parent="ui/botright/sliders/gravslider" unique_id=1779576093]
+texture_filter = 1
+layout_mode = 0
+offset_left = -0.49978638
+offset_top = -0.28570557
+offset_right = 228.50021
+offset_bottom = 26.714294
+scale = Vector2(0.57, 0.57)
+theme = ExtResource("40_25m3f")
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "gravity: 1g"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="reset" type="TextureButton" parent="ui/botright" unique_id=1476896210]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -176.0
+offset_top = -176.0
+offset_right = -16.0
+offset_bottom = -144.0
+grow_horizontal = 0
+grow_vertical = 0
+tooltip_text = "Reset conditions to whatever preset you have selected"
+mouse_default_cursor_shape = 2
+theme = ExtResource("40_25m3f")
+texture_normal = SubResource("GradientTexture2D_hpdug")
+texture_hover = SubResource("GradientTexture2D_8ke6j")
+
+[node name="text" type="Label" parent="ui/botright/reset" unique_id=637511438]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.020831943
+anchor_right = 0.0125
+anchor_bottom = 0.020831943
+offset_right = 160.0
+offset_bottom = 32.0
+theme = ExtResource("40_25m3f")
+text = "HUD_RESETCOND"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [connection signal="animation_finished" from="tool/anim" to="." method="_on_anim_animation_finished"]
-[connection signal="mouse_entered" from="ui/topleft/hammer" to="." method="_on_hammer_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/hammer" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/hammer" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/hammer" to="." method="_on_hammer_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/tweezers" to="." method="_on_tweezers_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/tweezers" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/tweezers" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/tweezers" to="." method="_on_tweezers_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/emagnet" to="." method="_on_emagnet_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/emagnet" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/emagnet" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/emagnet" to="." method="_on_emagnet_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/flashlight" to="." method="_on_flashlight_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/flashlight" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/flashlight" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/flashlight" to="." method="_on_flashlight_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/weakray" to="." method="_on_weakray_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/weakray" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/weakray" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/weakray" to="." method="_on_weakray_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/clone" to="." method="_on_clone_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/clone" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/clone" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/clone" to="." method="_on_clone_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/elementpicker" to="." method="_on_elementpicker_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/elementpicker" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/elementpicker" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/elementpicker" to="." method="_on_elementpicker_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/blackhole" to="." method="_on_blackhole_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/blackhole" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/blackhole" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/blackhole" to="." method="_on_blackhole_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/pet" to="." method="_on_pet_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/pet" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/pet" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/pet" to="." method="_on_pet_pressed"]
-[connection signal="mouse_entered" from="ui/topleft/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
-[connection signal="mouse_entered" from="ui/topleft/electrontoy" to="." method="_on_button_hover"]
-[connection signal="mouse_exited" from="ui/topleft/electrontoy" to="." method="_on_button_unhover"]
-[connection signal="pressed" from="ui/topleft/electrontoy" to="." method="_on_electron_toy_pressed"]
-[connection signal="value_changed" from="ui/topright/rateslider" to="." method="_on_rateslider_value_changed"]
-[connection signal="value_changed" from="ui/topright/presslider" to="." method="_on_presslider_value_changed"]
-[connection signal="value_changed" from="ui/topright/gravslider" to="." method="_on_gravslider_value_changed"]
-[connection signal="item_selected" from="ui/topright/preset" to="." method="_on_preset_item_selected"]
-[connection signal="pressed" from="ui/topright/reset" to="." method="_on_reset_pressed"]
+[connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_hammer_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/hammer" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/hammer" to="." method="_on_hammer_pressed"]
+[connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/tweezers" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/tweezers" to="." method="_on_tweezers_pressed"]
+[connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/emagnet" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/emagnet" to="." method="_on_emagnet_pressed"]
+[connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/flashlight" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/flashlight" to="." method="_on_flashlight_pressed"]
+[connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_weakray_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/weakray" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/weakray" to="." method="_on_weakray_pressed"]
+[connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_clone_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/clone" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/clone" to="." method="_on_clone_pressed"]
+[connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/blackhole" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/blackhole" to="." method="_on_blackhole_pressed"]
+[connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_pet_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/pet" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/pet" to="." method="_on_pet_pressed"]
+[connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_button_hover"]
+[connection signal="mouse_exited" from="ui/tools/electrontoy" to="." method="_on_button_unhover"]
+[connection signal="pressed" from="ui/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
+[connection signal="item_selected" from="ui/preset" to="." method="_on_preset_item_selected"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/explode" to="." method="_on_explosions_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/opaque" to="." method="_on_opaquewalls_toggled"]
 [connection signal="toggled" from="ui/pause/tab/Gameplay/Vert/poof" to="." method="_on_gaspoof_toggled"]
@@ -1343,13 +1408,19 @@ texture_hover = ExtResource("35")
 [connection signal="pressed" from="ui/pause/mainmenu" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="ui/pause/back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="ui/pause/settings_reset" to="." method="_on_settings_reset_pressed"]
-[connection signal="mouse_entered" from="ui/botleft/reset_button" to="." method="_on_reset_button_mouse_entered"]
-[connection signal="mouse_exited" from="ui/botleft/reset_button" to="." method="_on_reset_button_mouse_exited"]
-[connection signal="pressed" from="ui/botleft/reset_button" to="." method="_on_reset_button_pressed"]
 [connection signal="mouse_entered" from="ui/botleft/pause" to="." method="_on_pause_mouse_entered"]
 [connection signal="mouse_exited" from="ui/botleft/pause" to="." method="_on_pause_mouse_exited"]
 [connection signal="pressed" from="ui/botleft/pause" to="." method="_on_pause_pressed"]
-[connection signal="mouse_entered" from="ui/botleft/quit" to="." method="_on_quit_mouse_entered"]
-[connection signal="mouse_exited" from="ui/botleft/quit" to="." method="_on_quit_mouse_exited"]
-[connection signal="pressed" from="ui/botleft/quit" to="." method="_on_quit_pressed"]
-[connection signal="pressed" from="ui/botright/help" to="." method="_on_help_pressed"]
+[connection signal="mouse_entered" from="ui/botleft/reset_button" to="." method="_on_reset_button_mouse_entered"]
+[connection signal="mouse_exited" from="ui/botleft/reset_button" to="." method="_on_reset_button_mouse_exited"]
+[connection signal="pressed" from="ui/botleft/reset_button" to="." method="_on_reset_button_pressed"]
+[connection signal="mouse_entered" from="ui/botleft/help" to="." method="_on_help_mouse_entered"]
+[connection signal="mouse_exited" from="ui/botleft/help" to="." method="_on_help_mouse_exited"]
+[connection signal="pressed" from="ui/botleft/help" to="." method="_on_help_pressed"]
+[connection signal="mouse_entered" from="ui/botleft/elementpicker" to="." method="_on_elementpicker_mouse_entered"]
+[connection signal="mouse_exited" from="ui/botleft/elementpicker" to="." method="_on_elementpicker_mouse_exited"]
+[connection signal="pressed" from="ui/botleft/elementpicker" to="." method="_on_elementpicker_pressed"]
+[connection signal="value_changed" from="ui/botright/sliders/rateslider" to="." method="_on_rateslider_value_changed"]
+[connection signal="value_changed" from="ui/botright/sliders/presslider" to="." method="_on_presslider_value_changed"]
+[connection signal="value_changed" from="ui/botright/sliders/gravslider" to="." method="_on_gravslider_value_changed"]
+[connection signal="pressed" from="ui/botright/reset" to="." method="_on_reset_pressed"]
