@@ -2,6 +2,16 @@ extends CharacterBody2D
 
 var dragged = false
 
+func _ready() -> void:
+	if !OS.is_debug_build():
+		$verbose_par.hide()
+	
+
+func _process(_delta: float) -> void:
+	# Verbose Information if verbose node is shown
+	if $verbose_par.visible:
+		$verbose_par/info/pos.text = str(position)
+
 func _physics_process(_delta):
 	#delete when resetting
 	if Input.is_action_just_pressed("R"): queue_free()
@@ -14,8 +24,6 @@ func _physics_process(_delta):
 		glob.dragging = false
 	if dragged == true: velocity = (get_global_mouse_position() - position)*10
 
-	move_and_slide()
-
 	if glob.t_power < 13.5: plasma()
 	
 	#using tools
@@ -26,6 +34,8 @@ func _physics_process(_delta):
 			add_sibling(newlem)
 		if glob.tool == 7:
 			queue_free()
+
+	move_and_slide()
 
 func plasma():
 	var scene = load("res://ec_assets/objects/quark_gluon_plasma.tscn")

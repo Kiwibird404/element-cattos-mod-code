@@ -5,7 +5,16 @@ class_name QGP
 var dragged = false
 
 func _ready():
+	if !OS.is_debug_build():
+		$verbose_par.hide()
+	
 	$flash.modulate.a = 1
+	
+
+func _process(_delta: float) -> void:
+	# Verbose Information if verbose node is shown
+	if $verbose_par.visible:
+		$verbose_par/info/pos.text = str(position)
 
 func _physics_process(_delta):
 	#delete when resetting
@@ -23,8 +32,6 @@ func _physics_process(_delta):
 		dragged = false
 		glob.dragging = false
 	if dragged == true: velocity = (get_global_mouse_position() - position)*10
-
-	move_and_slide()
 	
 	if glob.t_power < 9.5: hydrogenize()
 	if glob.t_power > 13.5: ylem()
@@ -37,6 +44,8 @@ func _physics_process(_delta):
 			add_sibling(newqgp)
 		if glob.tool == 7:
 			queue_free()
+
+	move_and_slide()
 
 func hydrogenize():
 	var scene = load("res://ec_assets/objects/element_catto.tscn")

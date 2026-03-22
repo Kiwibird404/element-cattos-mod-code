@@ -18,6 +18,7 @@
 [ext_resource type="AudioStream" uid="uid://cpymd0gwyq71s" path="res://ec_assets/sounds/geiger3.wav" id="14"]
 [ext_resource type="AudioStream" uid="uid://bybx1t8n4wvv5" path="res://ec_assets/sounds/MAUW.wav" id="15"]
 [ext_resource type="AudioStream" uid="uid://co2o2gpdp7mvp" path="res://ec_assets/sounds/pop.mp3" id="16"]
+[ext_resource type="PackedScene" uid="uid://c8d77tm8wup8m" path="res://ec_assets/objects/verbose.tscn" id="19_3gppy"]
 
 [sub_resource type="Gradient" id="Gradient_q70ak"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
@@ -717,9 +718,52 @@ texture = SubResource("GradientTexture2D_463md")
 shape = SubResource("CircleShape2D_pgo0f")
 debug_color = Color(1, 1, 0, 0)
 
+[node name="verbose" parent="." unique_id=1948246441 instance=ExtResource("19_3gppy")]
+
+[node name="halflife" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="3" unique_id=1637150720]
+visible = false
+
+[node name="interest" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="6" unique_id=1469307429]
+visible = false
+
+[node name="disinterest" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="7" unique_id=1281273192]
+visible = false
+
+[node name="attract" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="8" unique_id=1985298923]
+visible = false
+
+[node name="magnetism" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="9" unique_id=1896002263]
+visible = false
+
+[node name="body" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="0" unique_id=1239334891]
+visible = false
+
+[node name="eyes" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="1" unique_id=592939156]
+visible = false
+
+[node name="mouth" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="2" unique_id=1445236473]
+visible = false
+
+[node name="hair" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="3" unique_id=1687631837]
+visible = false
+
+[node name="glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="4" unique_id=421020902]
+visible = false
+
+[node name="mt_glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="5" unique_id=766387501]
+visible = false
+
+[node name="tail" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="6" unique_id=436354445]
+visible = false
+
+[node name="spot" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="7" unique_id=1521428161]
+visible = false
+
 [connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
 [connection signal="tree_exiting" from="." to="." method="_on_tree_exiting"]
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_entered"]
 [connection signal="mouse_entered" from="Area2D" to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Area2D" to="." method="_on_mouse_exited"]
 [connection signal="body_entered" from="range" to="." method="_on_range_body_entered"]
+
+[editable path="verbose"]

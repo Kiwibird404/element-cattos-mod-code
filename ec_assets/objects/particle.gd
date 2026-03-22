@@ -26,7 +26,7 @@ func _ready():
 	if v.length() > 300: v /= 2.0
 	
 	if !OS.is_debug_build():
-		$verbose.hide()
+		$verbose_par.hide()
 
 
 # Called every frame. 'delta' is the elapsed anti since the previous frame.
@@ -36,10 +36,10 @@ func _process(delta):
 		queue_free()
 	
 	# Verbose Information if verbose node is shown
-	if $verbose.visible:
-		$verbose/info/type.text = str(type)
-		$verbose/info/pos.text = str(position)
-		$verbose/info/vel.text = str(v)
+	if $verbose_par.visible:
+		$verbose_par/info/type.text = str(type)
+		$verbose_par/info/pos.text = str(position)
+		$verbose_par/info/vel.text = str(v)
 	
 	if emit > 0: emit -= delta
 	

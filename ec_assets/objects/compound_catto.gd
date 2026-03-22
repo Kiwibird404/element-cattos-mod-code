@@ -50,9 +50,29 @@ var id = randf_range(0,1000)
 
 var pet_thresh = 0
 func _ready():
+	if !OS.is_debug_build():
+		$verbose.hide()
+	
 	flash()
 	#glob.cattos += 1	
 	update()
+
+func _process(_delta: float) -> void:
+	
+	# Print Verbose Information if verbose node is shown
+	if $verbose.visible:
+		$verbose/info/name.text = str(name) # Node Name
+		$verbose/info/position.text = str(position) # Node Position (x, y)
+		$verbose/info/vel.text = str(velocity) # Node Velocity (x, y)
+		$verbose/info/movetimer.text = str(movetimer).pad_decimals(2) # Catto AI Move Timer Float
+		$verbose/info/looktimer.text = str(looktimer).pad_decimals(2) # Catto AI Look Timer Float
+		$verbose/info/attract.text = str(attractor) # Who is attracting or repelling?
+		
+		$verbose/sprite/eyes.text = str($model/face/eye1.animation) + ":" + str($model/face/eye1.frame) + "-" + str($model/face/eye2.frame) + "-" + str($model/face/eye3.frame)
+		$verbose/sprite/mouth.text = str($model/face/mouth.animation) + ":" + str(mouth)
+		$verbose/sprite/hair.text = str($model/hair.visible) + "," + str($model/hair.animation) + ":" + str($model/hair.frame)
+		$verbose/sprite/glasses.text = str($model/face/glasses.visible) + "," + str($model/face/glasses.animation) + ":" + str($model/face/glasses.frame)
+		$verbose/sprite/tail.text = str($model/tail.visible) + "," + str($model/tail.animation) + ":" + str($model/tail.frame)
 
 func _physics_process(delta):
 	if Input.is_action_just_pressed("R"):
@@ -102,8 +122,6 @@ func _physics_process(delta):
 	elif dragged == true:
 		if Input.is_action_pressed("Q"): rotation -= delta
 		if Input.is_action_pressed("E"): rotation += delta
-	
-	move_and_slide()
 	
 	#dragging the catto
 	if $model/select.visible and Input.is_action_pressed("lmb"):
@@ -224,6 +242,8 @@ func _physics_process(delta):
 		noise = 0
 		noisetimer = randf_range(0,0.5)
 	if noisetimer > 0: noisetimer -= delta
+	
+	move_and_slide()
 
 func update():
 	#gas & drip colors
@@ -272,7 +292,7 @@ func _on_body_entered(body):
 	#glob.selected == self
 	if body != null:
 		if body is element_catto:
-			if group == "base/acid" and body.group == "alkali metal": body.destroy("explosion")
+			if group == "base/acid" and body.group == element_catto.ElementGroup.ALKALI_METAL: body.destroy("explosion")
 
 func _on_body_exited(_body):
 	pass # Replace with function body.

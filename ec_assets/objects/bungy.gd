@@ -24,11 +24,25 @@ var tech = null
 var squish = 1.0
 
 func _ready():
+	if !OS.is_debug_build():
+		$verbose.hide()
+	
 	$model/select.hide()
 	$info.hide()
 	flash()
 	movetimer = randf_range(0,10)
 	$model/body.frame = 1
+
+func _process(_delta: float) -> void:
+	
+	# Print Verbose Information if verbose node is shown
+	if $verbose.visible:
+		$verbose/info/name.text = str(name) # Node Name
+		$verbose/info/position.text = str(position) # Node Position (x, y)
+		$verbose/info/vel.text = str(velocity) # Node Velocity (x, y)
+		$verbose/info/movetimer.text = str(movetimer).pad_decimals(2) # Catto AI Move Timer Float
+		$verbose/info/looktimer.text = str(looktimer).pad_decimals(2) # Catto AI Look Timer Float
+		
 
 func _physics_process(delta):
 	#delete when resetting
@@ -40,8 +54,6 @@ func _physics_process(delta):
 	velocity.y = clamp(velocity.y,-1.0/glob.pressure*1000,5000)
 	if is_on_floor() or is_on_ceiling():
 		velocity.x /= 1+delta*10
-
-	move_and_slide()
 	
 	density = (850+dens_noise.get_noise_1d(movetimer+looktimer)*10) / pow(glob.temperature/293.15,0.1)
 	
@@ -171,6 +183,8 @@ func _physics_process(delta):
 	if glob.tool == 7 and Input.is_action_pressed("lmb"):
 		velocity += (get_global_mouse_position()-position).normalized()/(get_global_mouse_position()-position).length()*delta*100000
 		if (get_global_mouse_position()-position).length() < 64: destroy("poof")
+
+	move_and_slide()
 
 func _on_mouse_entered():
 	glob.selected = self
