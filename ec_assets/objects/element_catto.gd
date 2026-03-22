@@ -2271,10 +2271,10 @@ func update_info() -> void:
 		info_name.text = get_antimuon_name(element_name)
 		info_symbol.text = get_antimuon_name(element_symbol, true)
 	elif protons > 0:
-		info_name.text = get_antimuon_name(elements[protons])
+		info_name.text = get_antimuon_name(tr(get_name_of(protons)))
 		info_symbol.text = get_antimuon_name(symbols[protons], true)
 	else:
-		info_name.text = elements[protons]
+		info_name.text = tr(get_name_of(protons))
 		info_symbol.text = symbols[protons]
 	
 	info_num.text = str(protons)
@@ -2304,6 +2304,16 @@ func set_max_electrons() -> void:
 		@warning_ignore("integer_division")
 		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
 	
+
+## Takes protons as input, returns a translation-friendly string of the element's name. 
+## Errors and defaults to Muonium's name if protons given are invalid
+static func get_name_of(input_protons: int) -> String:
+	if input_protons >= 0:
+		return "ELEMENT_NAME_" + str(input_protons)
+	else:
+		push_error("Error occured: negative element was passed into Element.get_name_of")
+		print_stack()
+		return "ELEMENT_NAME_0"
 
 ## Returns the Mu- name of an element or symbol. Returns itself if not applicable
 func get_antimuon_name(element_name: String, is_symbol: bool = false) -> String:
