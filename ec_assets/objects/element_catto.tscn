@@ -1447,6 +1447,8 @@ metadata/_snap_enabled = true
 radius = 400.0
 
 [node name="element_catto" type="CharacterBody2D" unique_id=1931923626]
+process_priority = 1
+process_physics_priority = 1
 input_pickable = true
 script = ExtResource("1")
 

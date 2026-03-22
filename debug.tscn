@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://bw5uxqfv3sxe3" path="res://debug.gd" id="1_1uwqr"]
 
 [node name="Debug" type="CanvasLayer" unique_id=1670321914]
+process_mode = 3
+process_priority = 100
+process_physics_priority = 100
 layer = 5
 script = ExtResource("1_1uwqr")
 
@@ -51,6 +54,7 @@ offset_bottom = -1.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_vertical = 8
+metadata/_edit_use_anchors_ = true
 
 [node name="main" type="Label" parent="gui_main" unique_id=742496162]
 layout_mode = 2
