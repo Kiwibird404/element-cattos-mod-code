@@ -281,10 +281,6 @@ var onfire := false
 var noise := 0
 var noisetimer := 0.0
 
-var look_x := 0.0
-var look_y := 0.0
-var looktimer := 5.0
-var movetimer := 10.0
 var nearby
 var interest
 var disinterest
@@ -648,28 +644,28 @@ func _physics_process(delta: float) -> void:
 					position.y -= 64
 					poof()
 					cloud = false
-				look_x = randf_range(-8,8)
-				look_y = randf_range(-8,4)
+				look_target.x = randf_range(-8,8)
+				look_target.y = randf_range(-8,4)
 				looktimer = randf_range(1,7)
 				$model/face/anim.speed_scale = randf_range(0.5,1.5)
 			if (get_global_mouse_position()-position).length() < 100 and group != ElementGroup.NOBLE_GAS:
-				look_x = (get_global_mouse_position().x-position.x)/8.0
-				look_y = (get_global_mouse_position().y-position.y)/16.0
+				look_target.x = (get_global_mouse_position().x-position.x)/8.0
+				look_target.y = (get_global_mouse_position().y-position.y)/16.0
 		elif interest != null:
-			look_x = clamp(interest.position.x-position.x,-8,8)
-			look_y = clamp(interest.position.y-position.y,-8,4)
+			look_target.x = clamp(interest.position.x-position.x,-8,8)
+			look_target.y = clamp(interest.position.y-position.y,-8,4)
 		elif disinterest != null:
-			look_x = -clamp(disinterest.global_position.x-global_position.x,-8,8)
-			look_y = -clamp(disinterest.global_position.y-global_position.y,-8,4)
-		$model/face.position.x = move_toward($model/face.position.x,look_x,abs(look_x-$model/face.position.x)*delta*10*glob.temperature/273.15)
-		if protons == 114: $model/face.position.y = look_y+30
-		else: $model/face.position.y = move_toward($model/face.position.y,look_y+24,abs(look_y+24-$model/face.position.y)*delta*10*glob.temperature/273.15)
+			look_target.x = -clamp(disinterest.global_position.x-global_position.x,-8,8)
+			look_target.y = -clamp(disinterest.global_position.y-global_position.y,-8,4)
+		$model/face.position.x = move_toward($model/face.position.x,look_target.x,abs(look_target.x-$model/face.position.x)*delta*10*glob.temperature/273.15)
+		if protons == 114: $model/face.position.y = look_target.y+30
+		else: $model/face.position.y = move_toward($model/face.position.y,look_target.y+24,abs(look_target.y+24-$model/face.position.y)*delta*10*glob.temperature/273.15)
 		$model/face/spot.position.x = -$model/face.position.x/2.0
 		$model/face/spot.position.y = -$model/face.position.y/2.0+8
 		$nucleus/face.position.x = $model/face.position.x/2.0
 		$nucleus/face.position.y = ($model/face.position.y-24)/2.0
-		$model/face/pupils.position.x = look_x/3.0
-		$model/face/pupils.position.y = look_y/6.0-4
+		$model/face/pupils.position.x = look_target.x/3.0
+		$model/face/pupils.position.y = look_target.y/6.0-4
 	else:
 		$model/face/anim.play("RESET")
 	
@@ -802,9 +798,9 @@ func _physics_process(delta: float) -> void:
 		else: movetimer -= delta * speed
 		if movetimer <= 0:
 			if state == MatterState.GAS or electrons != protons:
-				velocity = Vector2(look_x,look_y)*20 * speed
+				velocity = Vector2(look_target.x,look_target.y)*20 * speed
 			elif is_on_floor():
-				velocity.x = look_x*20 * speed
+				velocity.x = look_target.x*20 * speed
 				velocity.y -= 500 * glob.rate
 			movetimer = randf_range(1,10)
 	if attractor != null:
@@ -1570,8 +1566,8 @@ func update() -> void:
 		elif [protons,mass] == [22,44]:
 			halflife = 86400*365.25*59.1
 			$model/body.frame = 15
-			look_x = clamp(look_x,-2,2)
-			look_y = clamp(look_y,-2,1)
+			look_target.x = clamp(look_target.x,-2,2)
+			look_target.y = clamp(look_target.y,-2,1)
 			$model/face/eye1.play("isotopes")
 			$model/face/eye2.play("default")
 			eye1 = 6
@@ -2617,8 +2613,8 @@ func _on_range_body_entered(body) -> void:
 	if body is ElementCatto and body.electrons-body.protons != 0 and electrons-protons != 0:
 		attractor = body
 	elif body is ElementCatto and group != ElementGroup.NOBLE_GAS and glob.catto_ai == true:
-		look_x = clamp(body.position.x-position.x,-8,8)
-		look_y = clamp(body.position.y-position.y,-8,4)
+		look_target.x = clamp(body.position.x-position.x,-8,8)
+		look_target.y = clamp(body.position.y-position.y,-8,4)
 		
 		nearby = body
 		if electrons > 0 and body.electrons > 0:
