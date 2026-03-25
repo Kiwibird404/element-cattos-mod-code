@@ -573,7 +573,7 @@ func _physics_process(delta: float) -> void:
 			elif protons == 73: eye2 = 29
 			elif protons == 107: eye2 = 52
 			else: eye2 = 0
-		elif !([protons,mass] in [[22,44],[26,57],[56,154],[81,201],[87,212]]): eye2 = eye1
+		elif !([protons,mass] in [[22,44],[26,57],[56,154],[81,201],[62,149],[87,212]]): eye2 = eye1
 	if protons == 87 and mass == 212 and electrons != 0:
 		$model/face/eye1.offset.y = -18
 		$model/face/eye2.offset.y = -18
@@ -1452,6 +1452,8 @@ func update() -> void:
 			$model/face/eye2.play("default")
 			eye1 = 6
 			eye2 = 8
+        elif [protons,mass] == [24,53]:
+			$model/body.frame = 106
 		elif [protons,mass] == [26,54]:
 			$model/body.frame = 16
 			$model/face/spot.play("isotopes")
@@ -1600,6 +1602,12 @@ func update() -> void:
 			eye2 = 23
 		elif [protons,mass] == [49,114]:
 			$model/body.frame = 60
+        elif [protons,mass] == [52,126]:
+			$model/body.frame = 110
+			$model/face/eye1.play("isotopes")
+			$model/face/eye2.play("isotopes")
+			eye1 = 56
+			eye2 = 56
 		elif [protons,mass] == [52,128]:
 			halflife = 86400*365.25*2.25*pow(10,24)
 			$model/body.frame = 95
@@ -1637,6 +1645,9 @@ func update() -> void:
 			$model/face/eye2.play("isotopes")
 			eye1 = 45
 			eye2 = 45
+        elif [protons,mass] == [54,129]:
+			$model/body.frame = 108
+			$model/face/spot.visible = false
 		elif [protons,mass] == [55,137]:
 			$model/body.frame = 57
 			$nucleus/body.frame = 121
@@ -1673,12 +1684,20 @@ func update() -> void:
 			$model/body.frame = 64
 		elif [protons,mass] == [60,150]:
 			$model/body.frame = 65
+        elif [protons,mass] == [60,151]:
+			$model/body.frame = 107
 		elif [protons,mass] == [60,163]:
 			$model/body.frame = 81
 			$model/face/eye1.play("isotopes")
 			$model/face/eye2.play("isotopes")
 			eye1 = 39
 			eye2 = 39
+        elif [protons,mass] == [62,149]:
+			$model/body.frame = 109
+			$model/face/eye2.play("default")
+			eye2 = 0
+			$model/face/eye1.play("isotopes")
+			eye1 = 55
 		elif [protons,mass] == [63,158]:
 			$model/body.frame = 104
 			$model/face/eye1.play("isotopes")
