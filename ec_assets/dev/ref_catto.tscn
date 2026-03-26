@@ -1435,7 +1435,7 @@ _data = {
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m0gkw"]
-size = Vector2(30, 40)
+size = Vector2(40, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iv1ir"]
 size = Vector2(16, 56)
@@ -2067,7 +2067,6 @@ autoplay = &"glow"
 
 [node name="col_head" type="CollisionShape2D" parent="." unique_id=1223632229]
 position = Vector2(0, -12)
-rotation = 1.5708
 shape = SubResource("RectangleShape2D_m0gkw")
 debug_color = Color(1, 1, 1, 0)
 
@@ -2077,7 +2076,6 @@ shape = SubResource("RectangleShape2D_iv1ir")
 debug_color = Color(1, 1, 1, 0)
 
 [node name="col_cloud" type="CollisionShape2D" parent="." unique_id=694272344]
-rotation = 1.5708
 shape = SubResource("RectangleShape2D_m0gkw")
 debug_color = Color(1, 1, 1, 0)
 
