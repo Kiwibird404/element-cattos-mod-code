@@ -825,14 +825,14 @@ func _physics_process(delta: float) -> void:
 	
 	# squishy fluid
 	if glob.temperature > melttemp-200 and !is_on_ceiling() and cloud == false:
-		scale.y = move_toward(scale.y,1+velocity.y/2000.0,scale.y*delta*10)
-		scale.x = 2-scale.y
+		$model.scale.y = move_toward($model.scale.y,1+velocity.y/2000.0,$model.scale.y*delta*10)
+		$model.scale.x = 2-scale.y
 		$model.skew = clamp(-velocity.x/2000.0,-1,1) * sign(velocity.y)
 	else: 
-		scale += (Vector2.ONE-scale)*delta*10
+		$model.scale += (Vector2.ONE-scale)*delta*10
 		$model.skew /= 1+delta*5
-	scale.x = clamp(scale.x,0.5,2)
-	scale.y = clamp(scale.y,0.25,2)
+	$model.scale.x = clamp($model.scale.x,0.5,2)
+	$model.scale.y = clamp($model.scale.y,0.25,2)
 	
 	# cloud
 	if cloud == true: 
