@@ -221,6 +221,12 @@ const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 
 @onready var trans_gradient: Sprite2D = %TransGradient
 
+@onready var bg_effect_rift: CPUParticles2D = %Rift
+@onready var bg_effect_radiation: CPUParticles2D = %Radiation
+@onready var bg_effect_gas: CPUParticles2D = %Gas
+@onready var bg_effect_miasma: CPUParticles2D = %Miasma
+@onready var bg_effect_drip: CPUParticles2D = %Drip
+
 var player_spawned := false
 
 var type := ElementType.NONMETAL
@@ -310,6 +316,7 @@ var affinity: float = 73.0
 var affinities: Dictionary[int, float] = {1: 72.769, 2: -48, 3: 59.6326, 4: -48, 5: 26.989, 6: 121.7763, 7: -6.8, 8: 140.97597, 9: 328.1649, 10: -116, 11: 52.867, 12: -40, 13: 41.762, 14: 134.0684, 15: 72.037, 16: 200.411, 17: 348.575, 18: -96, 19: 48.383, 20: 2.37, 21: 17.3076, 22: 7.289, 23: 50.911, 24: 65.2172, 25: -50, 26: 14.785, 27: 63.8979, 28: 111.65, 29: 119.235, 30: -58, 31: 29.0581, 32: 118.9352, 33: 77.6211, 34: 194.9587, 35: 324.5369, 36: -96, 37: 46.884, 38: 5.023, 39: 30.035, 40: 41.806, 41: 88.516, 42: 72.097, 43: 53, 44: 100.95, 45: 110.27, 46: 54.24, 47: 125.862, 48: -68, 49: 37.043, 50: 107.2984, 51: 101.059, 52: 190.161, 53: 295.1531, 54: -77, 55: 45.5023, 56: 13.954, 57: 53.795, 58: 57.9067, 59: 10.539, 60: 9.406, 61: 12.45, 62: 15.63, 63: 11.2, 64: 20.5, 65: 12.67, 66: 1.45, 67: 32.61, 68: 30.1, 69: 99, 70: -1.93, 71: 23.04, 72: 17.18, 73: 31.731, 74: 78.783, 75: 5.8273, 76: 103.9785, 77: 150.9086, 78: 205.041, 79: 222.747, 80: -48, 81: 30.884, 82: 34.4183, 83: 90.924, 84: 136, 85: 233.087, 86: -68, 87: 46.89, 88: 9.6485, 89: 33.77, 90: 58.633, 91: 53.03, 92: 30.39, 93: 45.85, 94: -48.33, 95: 9.93, 96: 27.17, 97: -165.24, 98: -97.31, 99: -28.6, 100: 33.96, 101: 93.91, 102: -223.22, 103: -30.04, 104: 0, 105: 0, 106: 0, 107: 0, 108: 0, 109: 0, 110: 0, 111: 151, 112: 0, 113: 66.6, 114: 0, 115: 35.3, 116: 74.9, 117: 165.9, 118: 7.72, 119: 63.87, 120: 2.03, 121: 55}
 
 func _ready() -> void:
+	background_effects = %BackgroundEffects
 	
 	if !OS.is_debug_build():
 		$verbose.hide()
@@ -341,8 +348,8 @@ func _process(delta: float) -> void:
 	
 	info_halflife.visible = glob.weakforce
 	
-	$gas.visible = delta < 0.1 and electrons > 0
-	$drip.visible = delta < 0.1 and electrons > 0
+	bg_effect_gas.visible = delta < 0.1 and electrons > 0
+	bg_effect_drip.visible = delta < 0.1 and electrons > 0
 	
 	if glob.cattos > 30 and $model/face/anim.is_playing(): $model/face/anim.stop()
 	elif !$model/face/anim.is_playing(): $model/face/anim.play()
@@ -422,20 +429,20 @@ func _physics_process(delta: float) -> void:
 	if trans_gradient.visible:
 		trans_gradient.rotate(delta * 0.5)
 		if date[0] == 6:
-			$radiation.modulate.h += delta * 0.25
+			bg_effect_radiation.modulate.h += delta * 0.25
 		elif date == [3,31]:
-			$radiation.modulate = trans_gradient.texture.get_image().get_pixel(1, abs(sin(trans_gradient.rotation)) * 110.0)
+			bg_effect_radiation.modulate = trans_gradient.texture.get_image().get_pixel(1, abs(sin(trans_gradient.rotation)) * 110.0)
 	
 	# states of matter
 	if glob.temperature > boiltemp: 
 		state = MatterState.GAS
 	elif glob.temperature > melttemp:
 		state = MatterState.LIQUID
-		$drip.gravity.y = glob.gravity*10
+		bg_effect_drip.gravity.y = glob.gravity*10
 	else: 
 		state = MatterState.SOLID
-	$gas.emitting = state == MatterState.GAS
-	$drip.emitting = state == MatterState.LIQUID
+	bg_effect_gas.emitting = state == MatterState.GAS
+	bg_effect_drip.emitting = state == MatterState.LIQUID
 	$heat.advance((glob.temperature-293.15)/1000.0-$heat.current_animation_position)
 	if glob.temperature > 2000+boiltemp and protons-electrons < glob.temperature/boiltemp and electrons > 0:
 		electrons -= 1
@@ -486,12 +493,12 @@ func _physics_process(delta: float) -> void:
 	$model/face/eye_mu.visible = antimuons > 0
 	
 	if halflife == INF or glob.weakforce == false: 
-		$radiation.emitting = false
+		bg_effect_radiation.emitting = false
 	else: 
 		if decay == INF: decay = tan(deg_to_rad(randf_range(0,90)))*halflife
 		if $geiger.playing == false: $geiger.play(randf_range(0,0.2))
 		$geiger.pitch_scale = clamp(1.5 + 1/decay,1.5,3)
-		$radiation.emitting = true
+		bg_effect_radiation.emitting = true
 		decay -= delta * glob.rate
 		if decay <= 0: 
 			if protons == 0: 
@@ -519,7 +526,7 @@ func _physics_process(delta: float) -> void:
 					if nuclidemap_value == 0: decay_into(7,false)
 					else: decay_into(3,false)
 				else: decay_into(1,true)
-		$radiation.modulate.a = clamp(10.0/sqrt(halflife),0,10)
+		bg_effect_radiation.modulate.a = clamp(10.0/sqrt(halflife),0,10)
 	
 	# electron capacity
 	if electrons > max_electrons:
@@ -841,7 +848,7 @@ func _physics_process(delta: float) -> void:
 		$col_cloud.disabled = true
 	collision_layer = collision_mask
 	$cloud.emitting = cloud
-	$cloud.color = $gas.color
+	$cloud.color = bg_effect_gas.color
 	$cloud/face.visible = cloud
 	$cloud/face.position = $nucleus/face.position
 	$cloud/face/eye1.animation = $model/face/eye1.animation
@@ -946,7 +953,7 @@ func _physics_process(delta: float) -> void:
 					decay -= decay
 			else:
 				decay /= 1 + delta * 5
-			$radiation.modulate.a = 1
+			bg_effect_radiation.modulate.a = 1
 			$geiger.base_vol = 0
 			$geiger.pitch_scale = 2
 		if glob.tool == 8 and Input.is_action_just_pressed("lmb"): # thanks flamebium <3
@@ -1068,7 +1075,7 @@ func destroy(eff) -> void:
 	var scene = load("res://ec_assets/objects/"+eff+".tscn")
 	var instance = scene.instantiate()
 	instance.position = position
-	if instance.name == "poof": instance.color = $gas.color
+	if instance.name == "poof": instance.color = bg_effect_gas.color
 	add_sibling.call_deferred(instance)
 	queue_free()
 
@@ -1077,7 +1084,7 @@ func poof() -> void:
 	var scene = load("res://ec_assets/objects/poof.tscn")
 	var instance = scene.instantiate()
 	instance.position = position
-	instance.color = $gas.color
+	instance.color = bg_effect_gas.color
 	add_sibling.call_deferred(instance)
 
 func generate_features() -> void:
@@ -1435,7 +1442,7 @@ func update() -> void:
 	elif protons == 114: rad_color = Color(1.0, 0.75, 0.25)
 	else: rad_color = Color(0.25, 0.5, 1.0)
 	if date[0] != 6 and date != [3,31]:
-		$radiation.modulate = rad_color
+		bg_effect_radiation.modulate = rad_color
 	
 	generate_features()
 	
@@ -2110,20 +2117,20 @@ func update() -> void:
 	$range.scale = Vector2.ONE*0.001
 	
 	# gas & drip colors
-	if protons == 55: $gas.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
-	elif protons >= 0: $gas.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
-	$drip.color = $gas.color
+	if protons == 55: bg_effect_gas.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
+	elif protons >= 0: bg_effect_gas.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
+	bg_effect_drip.color = bg_effect_gas.color
 	
 	# Horrid Miasma
-	$br_miasma.emitting = protons == 35
+	bg_effect_miasma.emitting = protons == 35
 	
 	# spacetime rifts around insanely heavy guys
-	$rift.emitting = protons > 120
-	if $rift.emitting:
+	bg_effect_rift.emitting = protons > 120
+	if bg_effect_rift.emitting:
 		if protons >= 1000:
-			$rift.modulate.a = 1
+			bg_effect_rift.modulate.a = 1
 		else:
-			$rift.modulate.a = (protons - 120.0) / 1000.0
+			bg_effect_rift.modulate.a = (protons - 120.0) / 1000.0
 	
 	credit = get_designer_credit(protons, mass)
 	

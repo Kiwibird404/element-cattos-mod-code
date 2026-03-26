@@ -8,6 +8,9 @@ var looktimer := 5.0
 ## Catto AI. Time in seconds left before the catto will attempt to move
 var movetimer := 10.0
 
+## Helper node for managing particles, may be null
+var background_effects: Node2D
+
 # The offset applied to the face node to make it look like the catto is looking somewhere
 # Automatically handled by the update_face_offset function
 var _face_offset := Vector2(0.0, 0.0)
