@@ -234,6 +234,24 @@ const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 @onready var bg_effect_miasma: CPUParticles2D = %Miasma
 @onready var bg_effect_drip: CPUParticles2D = %Drip
 
+@onready var model: Node2D = %model
+@onready var model_face_spot: AnimatedSprite2D = %spot
+@onready var model_face_anim: AnimationPlayer = %anim
+@onready var model_eye_1: AnimatedSprite2D = %eye1
+@onready var model_eye_2: AnimatedSprite2D = %eye2
+@onready var model_eye_3: AnimatedSprite2D = %eye3
+@onready var model_eye_4: AnimatedSprite2D = %eye4
+@onready var model_mouth: AnimatedSprite2D = %mouth
+@onready var model_body: AnimatedSprite2D = %body
+@onready var model_tail: AnimatedSprite2D = %tail
+@onready var model_hair: AnimatedSprite2D = %hair
+
+@onready var flash_sprite: Sprite2D = %flash
+
+@onready var verbose: Node2D = %verbose
+
+@onready var area_range: Area2D = %range
+
 var player_spawned := false
 
 var type := ElementType.NONMETAL
@@ -326,7 +344,7 @@ func _ready() -> void:
 	background_effects = %BackgroundEffects
 	
 	if !OS.is_debug_build():
-		$verbose.hide()
+		verbose.hide()
 	
 	movetimer = randf_range(0,10)
 	if protons < 119 and player_spawned == true: neutrons = main_isotopes[protons]-protons
@@ -358,10 +376,10 @@ func _process(delta: float) -> void:
 	bg_effect_gas.visible = delta < 0.1 and electrons > 0
 	bg_effect_drip.visible = delta < 0.1 and electrons > 0
 	
-	if glob.cattos > 30 and $model/face/anim.is_playing(): $model/face/anim.stop()
-	elif !$model/face/anim.is_playing(): $model/face/anim.play()
+	if glob.cattos > 30 and model_face_anim.is_playing(): model_face_anim.stop()
+	elif !model_face_anim.is_playing(): model_face_anim.play()
 	
-	$range.monitoring = glob.cattos < 100
+	area_range.monitoring = glob.cattos < 100
 	
 	# extra effects
 	$model/face/eye1/sonar.visible = protons == 65
@@ -403,7 +421,7 @@ func _process(delta: float) -> void:
 	#print($model/tail.frame)
 	
 	# Print Verbose Information if verbose node is shown
-	if $verbose.visible:
+	if verbose.visible:
 		$verbose/info/name.text = str(name) # Node Name
 		$verbose/info/position.text = str(position) # Node Position (x, y)
 		$verbose/info/vel.text = str(velocity) # Node Velocity (x, y)
@@ -415,14 +433,14 @@ func _process(delta: float) -> void:
 		$verbose/info/attract.text = str(attractor) # Who is attracting or repelling?
 		$verbose/info/magnetism.text = str(attr_force) # How strong is the attraction or repelling force?
 		
-		$verbose/sprite/body.text = str($model/body.animation) + ":" + str($model/body.frame) + "," + str($nucleus/body.animation) + ":" + str($nucleus/body.frame)
-		$verbose/sprite/eyes.text = str($model/face/eye1.animation) + ":" + str($model/face/eye1.frame) + "-" + str($model/face/eye2.frame) + "-" + str($model/face/eye3.frame) + "-" + str($model/face/eye4.frame)
-		$verbose/sprite/mouth.text = str($model/face/mouth.animation) + ":" + str(mouth)
-		$verbose/sprite/hair.text = str($model/hair.visible) + "," + str($model/hair.animation) + ":" + str($model/hair.frame)
+		$verbose/sprite/body.text = str(model_body.animation) + ":" + str(model_body.frame) + "," + str($nucleus/body.animation) + ":" + str($nucleus/body.frame)
+		$verbose/sprite/eyes.text = str(model_eye_1.animation) + ":" + str(model_eye_1.frame) + "-" + str(model_eye_2.frame) + "-" + str(model_eye_3.frame) + "-" + str(model_eye_4.frame)
+		$verbose/sprite/mouth.text = str(model_mouth.animation) + ":" + str(mouth)
+		$verbose/sprite/hair.text = str(model_hair.visible) + "," + str(model_hair.animation) + ":" + str(model_hair.frame)
 		$verbose/sprite/glasses.text = str($model/face/glasses.visible) + "," + str($model/face/glasses.animation) + ":" + str($model/face/glasses.frame)
 		$verbose/sprite/mt_glasses.text = str($model/face/mt_glasses.visible) + "," + str($model/face/mt_glasses.animation) + ":" + str($model/face/mt_glasses.frame)
-		$verbose/sprite/tail.text = str($model/tail.visible) + "," + str($model/tail.animation) + ":" + str($model/tail.frame)
-		$verbose/sprite/spot.text = str($model/face/spot.visible) + "," + str($model/face/spot.animation) + ":" + str($model/face/spot.frame)
+		$verbose/sprite/tail.text = str(model_tail.visible) + "," + str(model_tail.animation) + ":" + str(model_tail.frame)
+		$verbose/sprite/spot.text = str(model_face_spot.visible) + "," + str(model_face_spot.animation) + ":" + str(model_face_spot.frame)
 
 # NOTE: Based on profiling, #1 in slowest time (at peak of 40-60 cattos, 200-300ms processing time
 func _physics_process(delta: float) -> void:
@@ -454,9 +472,9 @@ func _physics_process(delta: float) -> void:
 	if glob.temperature > 2000+boiltemp and protons-electrons < glob.temperature/boiltemp and electrons > 0:
 		electrons -= 1
 		emit("electron")
-	if state == MatterState.LIQUID and protons != 114: $model/face/eye1.position.y /= 1+delta*2
-	else: $model/face/eye1.position.y += (-4-$model/face/eye1.position.y)*delta*2
-	$model/face/pupils/pupil1.position.y = $model/face/eye1.position.y+4
+	if state == MatterState.LIQUID and protons != 114: model_eye_1.position.y /= 1+delta*2
+	else: model_eye_1.position.y += (-4-model_eye_1.position.y)*delta*2
+	$model/face/pupils/pupil1.position.y = model_eye_1.position.y+4
 	
 	# element properties
 	if protons < 121:
@@ -478,12 +496,12 @@ func _physics_process(delta: float) -> void:
 	
 	# ions & nuclei
 	charge = protons-electrons
-	$model.visible = electrons > 0 and cloud == false
+	model.visible = electrons > 0 and cloud == false
 	$nucleus.visible = electrons == 0 and cloud == false
 	$col_body.disabled = electrons == 0 and cloud == false
 	$model/face/charge.visible = charge != 0 and protons > 0
 	$model/face/charge/v.visible = charge > 0 and protons > 0
-	$model/face/charge.modulate.v = $model/face/mouth.self_modulate.v
+	$model/face/charge.modulate.v = model_mouth.self_modulate.v
 	$nucleus/face.visible = protons > 0 and protons != 71
 	$nucleus/clock.visible = protons == 71
 	$nucleus/clock/h.rotation = Time.get_time_dict_from_system().hour*PI/6.0
@@ -647,10 +665,10 @@ func _physics_process(delta: float) -> void:
 	
 	# looking around
 	if knocked_out <= 0:
-		if group == ElementGroup.NOBLE_GAS or protons == 22 or $model/face/eye1.animation == "shut" or $model/face/eye1.animation == "happy" or (protons == 87 and mass == 212): 
-			$model/face/anim.play("RESET")
+		if group == ElementGroup.NOBLE_GAS or protons == 22 or model_eye_1.animation == "shut" or model_eye_1.animation == "happy" or (protons == 87 and mass == 212): 
+			model_face_anim.play("RESET")
 		else:
-				$model/face/anim.play("blink")
+				model_face_anim.play("blink")
 		looktimer -= delta * speed
 		if interest == null and disinterest == null:
 			if looktimer <= 0:
@@ -661,7 +679,7 @@ func _physics_process(delta: float) -> void:
 				look_target.x = randf_range(-8,8)
 				look_target.y = randf_range(-8,4)
 				looktimer = randf_range(1,7)
-				$model/face/anim.speed_scale = randf_range(0.5,1.5)
+				model_face_anim.speed_scale = randf_range(0.5,1.5)
 			if (get_global_mouse_position()-position).length() < 100 and group != ElementGroup.NOBLE_GAS:
 				look_target.x = (get_global_mouse_position().x-position.x)/8.0
 				look_target.y = (get_global_mouse_position().y-position.y)/16.0
@@ -674,21 +692,21 @@ func _physics_process(delta: float) -> void:
 		$model/face.position.x = move_toward($model/face.position.x,look_target.x,abs(look_target.x-$model/face.position.x)*delta*10*glob.temperature/273.15)
 		if protons == 114: $model/face.position.y = look_target.y+30
 		else: $model/face.position.y = move_toward($model/face.position.y,look_target.y+24,abs(look_target.y+24-$model/face.position.y)*delta*10*glob.temperature/273.15)
-		$model/face/spot.position.x = -$model/face.position.x/2.0
-		$model/face/spot.position.y = -$model/face.position.y/2.0+8
+		model_face_spot.position.x = -$model/face.position.x/2.0
+		model_face_spot.position.y = -$model/face.position.y/2.0+8
 		$nucleus/face.position.x = $model/face.position.x/2.0
 		$nucleus/face.position.y = ($model/face.position.y-24)/2.0
 		$model/face/pupils.position.x = look_target.x/3.0
 		$model/face/pupils.position.y = look_target.y/6.0-4
 	else:
-		$model/face/anim.play("RESET")
+		model_face_anim.play("RESET")
 	
 	# facial expressions
 	if knocked_out > 0: knocked_out -= delta
 	if knocked_out < 0: 
 		update()
 		knocked_out = 0
-	if knocked_out > 1.0: $model/face/eye1.play("shut")
+	if knocked_out > 1.0: model_eye_1.play("shut")
 	else:
 		if interest != null:
 			if interest is ElementCatto:
@@ -709,53 +727,53 @@ func _physics_process(delta: float) -> void:
 			else: eye2 = 0
 		elif !([protons,mass] in [[22,44],[26,57],[56,154],[81,201],[87,212]]): eye2 = eye1
 	if protons == 87 and mass == 212 and electrons != 0:
-		$model/face/eye1.offset.y = -18
-		$model/face/eye2.offset.y = -18
-		$model/face/eye1.offset.x = 2
-		$model/face/eye2.offset.x = -2
-		$model/face/mouth.offset.y = -14
-		#$model/face/mouth.offset.x = -1
+		model_eye_1.offset.y = -18
+		model_eye_2.offset.y = -18
+		model_eye_1.offset.x = 2
+		model_eye_2.offset.x = -2
+		model_mouth.offset.y = -14
+		#model_mouth.offset.x = -1
 	elif protons == 56 and mass == 154 and electrons != 0:
-		$model/face/eye1.offset.y = -16
-		$model/face/eye2.offset.y = -16
-		$model/face/mouth.offset.y = -19
-		$model/face/eye1.offset.x = 3
-		$model/face/eye2.offset.x = -3
-		#$model/face/mouth.offset.x = -1
+		model_eye_1.offset.y = -16
+		model_eye_2.offset.y = -16
+		model_mouth.offset.y = -19
+		model_eye_1.offset.x = 3
+		model_eye_2.offset.x = -3
+		#model_mouth.offset.x = -1
 	elif protons == 63 and mass == 158 and electrons != 0:
-		$model/face/eye1.offset.y = -2
-		$model/face/eye2.offset.y = -2
-		$model/face/eye1.offset.x = 3
-		$model/face/eye2.offset.x = -2
+		model_eye_1.offset.y = -2
+		model_eye_2.offset.y = -2
+		model_eye_1.offset.x = 3
+		model_eye_2.offset.x = -2
 	else:
-		$model/face/eye1.offset.y = 0
-		$model/face/eye2.offset.y = 0
-		$model/face/mouth.offset.y = 0
-		$model/face/eye1.offset.x = 0
-		$model/face/eye2.offset.x = 0
-		#$model/face/mouth.offset.x = 0
+		model_eye_1.offset.y = 0
+		model_eye_2.offset.y = 0
+		model_mouth.offset.y = 0
+		model_eye_1.offset.x = 0
+		model_eye_2.offset.x = 0
+		#model_mouth.offset.x = 0
 	if !protons in [3,8,33,101]:
 		$nucleus/face/eye1.frame = eye1
 		$nucleus/face/eye2.frame = eye2
-	$model/face/eye1.frame = eye1
-	$model/face/eye2.frame = eye2
-	if $model/face/eye1.animation in ["happy","shut"]:
-		$model/face/eye2.animation = $model/face/eye1.animation
-		if protons in [6,34,35,63,64,75,85,86,97,109,111,118]: $model/face/eye1.frame = 1
-		elif protons == 117 and mass == 292: $model/face/eye1.frame = 1
-		else: $model/face/eye1.frame = 0
-		if protons == 63 and not mass == 158: $model/face/eye1.modulate = Color.from_rgba8(255,0,0)
-		elif protons == 64: $model/face/eye1.modulate = Color.from_rgba8(128,128,128)
-		elif protons == 111: $model/face/eye1.modulate = Color.from_rgba8(128,200,255)
-		else: $model/face/eye1.modulate = Color.from_rgba8(255,255,255)
-		$model/face/eye2.frame = $model/face/eye1.frame
-		$model/face/eye2.modulate = $model/face/eye1.modulate
-		$model/face/eye3.modulate = $model/face/eye1.modulate
-		$model/face/eye4.modulate = $model/face/eye1.modulate
-	if protons == 77: $model/face/eye3.frame = 57
-	elif protons == 98: $model/face/eye3.frame = 56
-	elif protons == 114: $model/face/eye3.frame = 39
-	else: $model/face/eye3.frame = eye1
+	model_eye_1.frame = eye1
+	model_eye_2.frame = eye2
+	if model_eye_1.animation in ["happy","shut"]:
+		model_eye_2.animation = model_eye_1.animation
+		if protons in [6,34,35,63,64,75,85,86,97,109,111,118]: model_eye_1.frame = 1
+		elif protons == 117 and mass == 292: model_eye_1.frame = 1
+		else: model_eye_1.frame = 0
+		if protons == 63 and not mass == 158: model_eye_1.modulate = Color.from_rgba8(255,0,0)
+		elif protons == 64: model_eye_1.modulate = Color.from_rgba8(128,128,128)
+		elif protons == 111: model_eye_1.modulate = Color.from_rgba8(128,200,255)
+		else: model_eye_1.modulate = Color.from_rgba8(255,255,255)
+		model_eye_2.frame = model_eye_1.frame
+		model_eye_2.modulate = model_eye_1.modulate
+		model_eye_3.modulate = model_eye_1.modulate
+		model_eye_4.modulate = model_eye_1.modulate
+	if protons == 77: model_eye_3.frame = 57
+	elif protons == 98: model_eye_3.frame = 56
+	elif protons == 114: model_eye_3.frame = 39
+	else: model_eye_3.frame = eye1
 	$model/face/pupils/pupil1.frame = pupil1
 	$model/face/pupils/pupil2.frame = pupil2
 	$model/face/pupils/pupil3.frame = pupil1
@@ -773,10 +791,10 @@ func _physics_process(delta: float) -> void:
 			elif [protons,mass] != [6,14]: mouth = 0
 	elif interest != null: mouth = 0
 	elif disinterest != null: mouth = 2
-	$model/face/mouth.frame = mouth
+	model_mouth.frame = mouth
 	
 	# fangs
-	$model/face/mouth/fangs.visible = (group == ElementGroup.HALOGEN or protons == 117) and $model/face/mouth.frame == 0
+	$model/face/mouth/fangs.visible = (group == ElementGroup.HALOGEN or protons == 117) and model_mouth.frame == 0
 	$model/body/ca_fangs.visible = protons == 20
 	if [protons,mass] == [20,47]: $model/body/ca_fangs.frame = 1
 	elif [protons,mass] == [20,48]: $model/body/ca_fangs.frame = 2
@@ -797,12 +815,12 @@ func _physics_process(delta: float) -> void:
 	if protons in [2,3,5,6,11,13,14,15,21,23,26,27,28,30,31,32,33,34,39,42,49,50,52,55,56,57,62,69,74,75,76,81]: gender = 1
 	elif protons in [18,20,25,35,37,40,41,45,53,54,60,63,64,68,70,72,80,83]: gender = 2
 	else: gender = 0
-	if protons < 120 and mass != main_isotopes[protons] and $model/body.animation == "default":
+	if protons < 120 and mass != main_isotopes[protons] and model_body.animation == "default":
 		if gender == 0 and !(protons in [43,49,52,61,75] or protons > 82) and halflife != INF: 
 			$model/body/scars.visible = true
 			if !(protons in [8,10,22,36,38,47,48,59,65,67,71,73,77,78]):
-				$model/face/eye1.frame = 0
-				$model/face/eye2.frame = 0
+				model_eye_1.frame = 0
+				model_eye_2.frame = 0
 		else: $model/body/scars.visible = false
 	else: $model/body/scars.visible = false
 	
@@ -825,21 +843,21 @@ func _physics_process(delta: float) -> void:
 	
 	# tail direction
 	if dragged == false:
-		$model/tail.offset.x = -32 * sign(velocity.x+10)
+		model_tail.offset.x = -32 * sign(velocity.x+10)
 	else:
-		$model/tail.offset.x = -32
-	$model/tail.flip_h = $model/tail.offset.x > 0
+		model_tail.offset.x = -32
+	model_tail.flip_h = model_tail.offset.x > 0
 	
 	# squishy fluid
 	if glob.temperature > melttemp-200 and !is_on_ceiling() and cloud == false:
-		$model.scale.y = move_toward($model.scale.y,1+velocity.y/2000.0,$model.scale.y*delta*10)
-		$model.scale.x = 2-scale.y
-		$model.skew = clamp(-velocity.x/2000.0,-1,1) * sign(velocity.y)
+		model.scale.y = move_toward(model.scale.y,1+velocity.y/2000.0,model.scale.y*delta*10)
+		model.scale.x = 2-scale.y
+		model.skew = clamp(-velocity.x/2000.0,-1,1) * sign(velocity.y)
 	else: 
-		$model.scale += (Vector2.ONE-scale)*delta*10
-		$model.skew /= 1+delta*5
-	$model.scale.x = clamp($model.scale.x,0.5,2)
-	$model.scale.y = clamp($model.scale.y,0.25,2)
+		model.scale += (Vector2.ONE-scale)*delta*10
+		model.skew /= 1+delta*5
+	model.scale.x = clamp(model.scale.x,0.5,2)
+	model.scale.y = clamp(model.scale.y,0.25,2)
 	
 	# cloud
 	if cloud == true: 
@@ -858,13 +876,13 @@ func _physics_process(delta: float) -> void:
 	$cloud.color = bg_effect_gas.color
 	$cloud/face.visible = cloud
 	$cloud/face.position = $nucleus/face.position
-	$cloud/face/eye1.animation = $model/face/eye1.animation
-	$cloud/face/eye2.animation = $model/face/eye2.animation
-	$cloud/face/eye3.animation = $model/face/eye3.animation
-	$cloud/face/eye1.frame = $model/face/eye1.frame
-	$cloud/face/eye2.frame = $model/face/eye2.frame
-	$cloud/face/eye3.frame = $model/face/eye3.frame
-	$cloud/face.modulate = $model/face/eye1.self_modulate
+	$cloud/face/eye1.animation = model_eye_1.animation
+	$cloud/face/eye2.animation = model_eye_2.animation
+	$cloud/face/eye3.animation = model_eye_3.animation
+	$cloud/face/eye1.frame = model_eye_1.frame
+	$cloud/face/eye2.frame = model_eye_2.frame
+	$cloud/face/eye3.frame = model_eye_3.frame
+	$cloud/face.modulate = model_eye_1.self_modulate
 	$cloud/face/eye1.visible = protons > 0
 	$cloud/face/eye2.visible = protons > 0
 	$cloud/face/eye3.visible = protons in [77,98,114]
@@ -928,7 +946,7 @@ func _physics_process(delta: float) -> void:
 		$model/face/spot/dy_dosi.text = ":3"
 	
 	# AI range thing
-	if $range.scale < Vector2.ONE: $range.scale += Vector2.ONE*delta
+	if area_range.scale < Vector2.ONE: area_range.scale += Vector2.ONE*delta
 	
 	# using tools
 	if glob.selected == self and Input.is_action_just_pressed("lmb"):
@@ -987,7 +1005,7 @@ func _physics_process(delta: float) -> void:
 						$hiss.play()
 					else:
 						$purr.play()
-						$model/face/eye1.play("happy")
+						model_eye_1.play("happy")
 						$nucleus/face/eye1.play("happy")
 						$nucleus/face/eye2.play("happy")
 						if mouth != 0 and not [protons,mass] == [63,158]:
@@ -998,7 +1016,7 @@ func _physics_process(delta: float) -> void:
 					else:
 						$purr.play()
 					if group != ElementGroup.NOBLE_GAS:
-						$model/face/eye1.play("happy")
+						model_eye_1.play("happy")
 						$nucleus/face/eye1.play("happy")
 						$nucleus/face/eye2.play("happy")
 						if mouth != 0 and not [protons,mass] == [63,158]:
@@ -1006,36 +1024,36 @@ func _physics_process(delta: float) -> void:
 						match protons:
 							protons when protons in [25,85,94,101,109,114]:
 								$model/face/pupils.visible = false
-						if $model/face/eye3.visible:
-							$model/face/eye3.play("happy")
+						if model_eye_3.visible:
+							model_eye_3.play("happy")
 						match protons:
 							33: # arsenic
 								$hiss.play()
-								$model/face/eye1.play("shut")
+								model_eye_1.play("shut")
 								$nucleus/face/eye1.play("shut")
 								$nucleus/face/eye2.play("shut")
 								mouth = 2
 							27: # cobalt
 								$purr.play()
 								if pet_num < pet_thresh:
-									$model/face/eye1.play("shut")
+									model_eye_1.play("shut")
 									$nucleus/face/eye1.play("shut")
 									$nucleus/face/eye2.play("shut")
 									if mouth != 1 and not [protons,mass] == [63,158]: mouth = 1
 								else:
 									mouth = 0
 							38: # strontium, only one eye closes
-								$model/face/eye1.play("happy")
+								model_eye_1.play("happy")
 								$nucleus/face/eye1.play("happy")
 								$nucleus/face/eye2.play("default")
-								$model/face/eye2.play("default")
+								model_eye_2.play("default")
 							109: # meitnerium
-								$model/face/eye1.visible = true
-								$model/face/eye2.visible = true
+								model_eye_1.visible = true
+								model_eye_2.visible = true
 					else: # catto is noble gassy
 						if protons not in [2, 10]:
 							mouth = 0
-				$model/face/mouth.frame = mouth
+				model_mouth.frame = mouth
 		if electrons == 0:
 			$purr.pitch_scale = 1.4
 			$hiss.pitch_scale = 1.4
@@ -1071,10 +1089,10 @@ func flash() -> void:
 		calculate_mass()
 		calculate_stability()
 		update()
-	$flash.modulate.a = 1
+	flash_sprite.modulate.a = 1
 	$spawn.play()
 	var tween: Tween = create_tween()
-	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
+	tween.tween_property(flash_sprite, "modulate", Color(1,1,1,0), 0.25)
 
 func destroy(eff) -> void:
 	#glob.cattos -= 1
@@ -1096,12 +1114,12 @@ func poof() -> void:
 
 func generate_features() -> void:
 	# reset face
-	$model/face/eye1.play("default")
-	$model/face/eye2.play("default")
-	$model/face/eye3.play("default")
-	$model/face/spot.play("default")
-	$model/face/spot.modulate = Color.from_rgba8(255,255,255)
-	$model/hair.play("default")
+	model_eye_1.play("default")
+	model_eye_2.play("default")
+	model_eye_3.play("default")
+	model_face_spot.play("default")
+	model_face_spot.modulate = Color.from_rgba8(255,255,255)
+	model_hair.play("default")
 	
 	# eyes
 	if (group == ElementGroup.NOBLE_GAS or protons == 118) and !protons in [10,86]: eye1 = 1
@@ -1168,39 +1186,39 @@ func generate_features() -> void:
 			pupil2 = 3
 		else: pupil2 = pupil1
 	else: $model/face/pupils.visible = false
-	$model/face/eye3.visible = protons in [77,98,114] or [protons,mass] == [2,3]
+	model_eye_3.visible = protons in [77,98,114] or [protons,mass] == [2,3]
 	$model/face/pupils/pupil3.visible = protons == 114
-	$model/face/eye1.visible = (protons == 109 and knocked_out > 1.0) or !protons in [0,71,109,110]
-	$model/face/eye2.visible = (protons == 109 and knocked_out > 1.0) or ($model/face/eye1.visible and !protons in [40,109])
+	model_eye_1.visible = (protons == 109 and knocked_out > 1.0) or !protons in [0,71,109,110]
+	model_eye_2.visible = (protons == 109 and knocked_out > 1.0) or (model_eye_1.visible and !protons in [40,109])
 	$model/face/mt_glasses.visible = protons == 109
-	if antimuons > 0 and protons != 0 and $model/face/eye3.visible == false: $model/face/eye_mu.position.y = -14
+	if antimuons > 0 and protons != 0 and model_eye_3.visible == false: $model/face/eye_mu.position.y = -14
 	else: $model/face/eye_mu.position.y = -6
-	$model/face/eye4.visible = [protons,mass] == [77,192]
+	model_eye_4.visible = [protons,mass] == [77,192]
 	
 	# mouths
-	$model/face/mouth.visible = !(protons in [2,20,22,97,105,111,114,120] or [protons,mass] == [79,199] or knocked_out > 0)
-	if protons == 10: $model/face/mouth.animation = "neon"
+	model_mouth.visible = !(protons in [2,20,22,97,105,111,114,120] or [protons,mass] == [79,199] or knocked_out > 0)
+	if protons == 10: model_mouth.animation = "neon"
 	elif protons == 63:
-		$model/face/mouth.animation = "europium"
-	else: $model/face/mouth.animation = "default"
+		model_mouth.animation = "europium"
+	else: model_mouth.animation = "default"
 	if protons == 63 and mass == 158:
-		$model/face/mouth.self_modulate = Color.from_rgba8(255,255,255)
+		model_mouth.self_modulate = Color.from_rgba8(255,255,255)
 	elif protons == 63:
-		$model/face/mouth.self_modulate = Color.from_rgba8(255,0,0)
+		model_mouth.self_modulate = Color.from_rgba8(255,0,0)
 	elif protons in [6,10,25,35,85,86,118,119]: 
-		$model/face/mouth.self_modulate = Color.from_rgba8(255,255,255)
+		model_mouth.self_modulate = Color.from_rgba8(255,255,255)
 	elif protons == 64: 
-		$model/face/mouth.self_modulate = Color.from_rgba8(192,192,192)
+		model_mouth.self_modulate = Color.from_rgba8(192,192,192)
 	else: 
-		$model/face/mouth.self_modulate = Color.from_rgba8(0,0,0)
-	if protons == 91: $model/face/mouth.self_modulate.b = 1
+		model_mouth.self_modulate = Color.from_rgba8(0,0,0)
+	if protons == 91: model_mouth.self_modulate.b = 1
 	
 	# spots
 	if protons in [14,17,22,23,26,27,29,30,42,47,54,66,70,75,78,81,88,94,113]: 
 		if $model/ra_glow.visible == false and $model/ra223_glow.visible == false:
-			$model/face/spot.visible = 1
+			model_face_spot.visible = 1
 		else:
-			$model/face/spot.visible = 0
+			model_face_spot.visible = 0
 		if protons == 14: spot = 0
 		if protons == 17: spot = 1
 		if protons == 22: spot = 2
@@ -1221,7 +1239,7 @@ func generate_features() -> void:
 		if protons == 94: spot = 17
 		if protons == 113: spot = 18
 		if protons == 117: spot = 19
-	else: $model/face/spot.visible = false
+	else: model_face_spot.visible = false
 	if mass == 251:
 		$model/face/es251_snout.visible = protons == 99
 		$model/face/es_snout.visible = 0
@@ -1231,36 +1249,36 @@ func generate_features() -> void:
 	
 	# tails
 	if protons in [45,47,48,57,63,66,97,98,102]:
-		$model/tail.visible = true
-		$model/tail.play("default")
-		if protons == 45: $model/tail.frame = 0
-		if protons == 47: $model/tail.frame = 1
-		if protons == 48: $model/tail.frame = 2
-		if protons == 57: $model/tail.frame = 3
+		model_tail.visible = true
+		model_tail.play("default")
+		if protons == 45: model_tail.frame = 0
+		if protons == 47: model_tail.frame = 1
+		if protons == 48: model_tail.frame = 2
+		if protons == 57: model_tail.frame = 3
 		if [protons,mass] == [63,158]:
-			$model/tail.play("isotopes")
-			$model/tail.frame = 9
-		elif protons == 63: $model/tail.frame = 4
-		if protons == 66: $model/tail.frame = 5
-		if protons == 97: $model/tail.frame = 6
-		if protons == 98: $model/tail.frame = 7
-		if protons == 102: $model/tail.frame = 8
+			model_tail.play("isotopes")
+			model_tail.frame = 9
+		elif protons == 63: model_tail.frame = 4
+		if protons == 66: model_tail.frame = 5
+		if protons == 97: model_tail.frame = 6
+		if protons == 98: model_tail.frame = 7
+		if protons == 102: model_tail.frame = 8
 	elif [protons,mass] in [[1,4],[1,5],[10,22],[13,26],[20,47],[60,163],[76,189],[76,190],[77,192]]:
-		$model/tail.visible = true
-		$model/tail.play("isotopes")
-		if mass == 4: $model/tail.frame = 0
-		if mass == 5: $model/tail.frame = 1
-		if mass == 22: $model/tail.frame = 8
-		if mass == 26: $model/tail.frame = 2
-		if mass == 47: $model/tail.frame = 3
-		if mass == 163: $model/tail.frame = 7
-		if mass == 189: $model/tail.frame = 5
-		if mass == 190: $model/tail.frame = 6
-		if mass == 192: $model/tail.frame = 4
+		model_tail.visible = true
+		model_tail.play("isotopes")
+		if mass == 4: model_tail.frame = 0
+		if mass == 5: model_tail.frame = 1
+		if mass == 22: model_tail.frame = 8
+		if mass == 26: model_tail.frame = 2
+		if mass == 47: model_tail.frame = 3
+		if mass == 163: model_tail.frame = 7
+		if mass == 189: model_tail.frame = 5
+		if mass == 190: model_tail.frame = 6
+		if mass == 192: model_tail.frame = 4
 	elif [protons, mass] == [109, 270]:
-		$model/tail.frame = 10
+		model_tail.frame = 10
 	else:
-		$model/tail.visible = false
+		model_tail.visible = false
 	
 	# glasses
 	if protons in [2,14,63,69,71,101,103,110,114] and mass == main_isotopes[protons]:
@@ -1285,20 +1303,20 @@ func generate_features() -> void:
 	$model/db_rings.visible = protons == 105 and mass == main_isotopes[protons]
 	
 	# hair
-	$model/hair.visible = (protons == 42 and mass in [92,95,100]) or protons in [76,83]
-	if protons == 76: $model/hair.frame = 0
-	if protons == 83: $model/hair.frame = 1
+	model_hair.visible = (protons == 42 and mass in [92,95,100]) or protons in [76,83]
+	if protons == 76: model_hair.frame = 0
+	if protons == 83: model_hair.frame = 1
 
 func update() -> void:
 	# catto appearance
-	if protons < $model/body.sprite_frames.get_frame_count("default"):
+	if protons < model_body.sprite_frames.get_frame_count("default"):
 		if protons == 44 and ruth_hat_off:
-			$model/body.play("alternate")
+			model_body.play("alternate")
 		else:
-			$model/body.play("default")
-			$model/body.frame = protons
+			model_body.play("default")
+			model_body.frame = protons
 	else: 
-		$model/body.play("placeholder")
+		model_body.play("placeholder")
 	
 	if protons <= $nucleus/body.sprite_frames.get_frame_count("default")-1:
 		$nucleus/body.play("default")
@@ -1471,612 +1489,612 @@ func update() -> void:
 	
 	# oh my goodness this needs a rewrite - flamebit / flamebium (might add my isotpes on there too?) :eyes:
 	if protons < 119 and mass != main_isotopes[protons]:
-		$model/body.play("isotopes")
+		model_body.play("isotopes")
 		if [protons,mass] == [1,2]:
 			info_name.text = get_antimuon_name("Deuterium")
 			info_symbol.text = get_antimuon_name("D", true)
-			$model/body.frame = 1
+			model_body.frame = 1
 		elif [protons,mass] == [1,3]:
 			halflife = 86400*365.25*12.32
 			info_name.text = get_antimuon_name("Tritium")
 			info_symbol.text = get_antimuon_name("T", true)
-			$model/body.frame = 2
+			model_body.frame = 2
 			eye1 = 1
 			eye2 = 1
 		elif protons == 1 and neutrons in range(2,7):
 			halflife = pow(10,-9)
-			$model/body.frame = neutrons
+			model_body.frame = neutrons
 		elif [protons,mass] == [2,2]:
 			halflife = pow(10,-9)
-			$model/body.frame = 7
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 7
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 1
 			eye2 = 1
 		elif [protons,mass] == [2,3]:
-			$model/body.frame = 8
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/eye3.play("isotopes")
+			model_body.frame = 8
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_eye_3.play("isotopes")
 			eye1 = 2
 			eye2 = 2
 		elif [protons,mass] == [3,3]:
-			$model/body.frame = 103
-			$model/face/eye4.visible = true
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/eye4.play("isotopes")
+			model_body.frame = 103
+			model_eye_4.visible = true
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_eye_4.play("isotopes")
 			eye1 = 49
 			eye2 = 49
-			$model/face/eye4.frame = 48
+			model_eye_4.frame = 48
 		elif [protons,mass] == [3,6]:
-			$model/body.frame = 61
+			model_body.frame = 61
 		elif [protons,mass] == [6,14]:
 			halflife = 86400*365.25*5700
 			info_name.text = get_antimuon_name("Radiocarbon")
-			$model/body.frame = 9
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 9
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 3
 			eye2 = 3
 			mouth = 2
 		elif [protons,mass] == [7,13]:
 			halflife = 60*9.965
-			$model/body.frame = 10
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 10
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 0
 			eye2 = 0
 		elif [protons,mass] == [8,15]:
 			halflife = 122.3
-			$model/body.frame = 11
+			model_body.frame = 11
 		elif [protons,mass] == [8,23]:
-			$model/body.frame = 93
+			model_body.frame = 93
 		elif [protons,mass] == [10,22]:
-			$model/body.frame = 88
+			model_body.frame = 88
 			$model/face/mouth/fangs.visible = true
-			$model/face/mouth.play("default")
-			$model/face/mouth.frame = 1
-			$model/face/eye1.play("default")
-			$model/face/eye2.play("default")
+			model_mouth.play("default")
+			model_mouth.frame = 1
+			model_eye_1.play("default")
+			model_eye_2.play("default")
 			eye1 = 0
 			eye2 = 0
-			$model/face/mouth.self_modulate = Color(0.0, 0.0, 0.0, 1.0)
+			model_mouth.self_modulate = Color(0.0, 0.0, 0.0, 1.0)
 		elif [protons,mass] == [13,26]:
 			halflife = 86400*365.25*717000
-			$model/body.frame = 12
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 12
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 4
 			eye2 = 4
 		elif [protons,mass] == [19,40]:
 			halflife = 86400*365.25*1.248*pow(10,9)
-			$model/body.frame = 13
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 13
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 0
 			eye2 = 0
 		elif [protons,mass] == [20,47]:
 			halflife = 86400*4.536
-			$model/body.frame = 14
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 14
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 5
 			eye2 = 5
 		elif [protons,mass] == [20,48]:
 			halflife = 86400*4.536
-			$model/body.frame = 52
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 52
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 30
 			eye2 = 30
 		elif [protons,mass] == [20,52]:
 			halflife = 86400*4.536
-			$model/body.frame = 53
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 53
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 31
 			eye2 = 31
 		elif [protons,mass] == [22,44]:
 			halflife = 86400*365.25*59.1
-			$model/body.frame = 15
+			model_body.frame = 15
 			look_target.x = clamp(look_target.x,-2,2)
 			look_target.y = clamp(look_target.y,-2,1)
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("default")
+			model_eye_1.play("isotopes")
+			model_eye_2.play("default")
 			eye1 = 6
 			eye2 = 8
 		elif [protons,mass] == [26,54]:
-			$model/body.frame = 16
-			$model/face/spot.play("isotopes")
+			model_body.frame = 16
+			model_face_spot.play("isotopes")
 			spot = 0
 			eye2 = 7
 		elif [protons,mass] == [26,55]:
 			halflife = 86400*365.25*2.73
-			$model/body.frame = 17
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 17
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 7
 			eye2 = 7
 		elif [protons,mass] == [26,57]:
-			$model/body.frame = 18
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 18
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 8
 			eye2 = 9
 		elif [protons,mass] == [26,58]:
-			$model/body.frame = 19
+			model_body.frame = 19
 		elif [protons,mass] == [26,59]:
-			$model/body.frame = 20
+			model_body.frame = 20
 		elif [protons,mass] == [26,60]:
 			halflife = 86400*365.25*2.73
-			$model/body.frame = 21
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/spot.play("isotopes")
+			model_body.frame = 21
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_face_spot.play("isotopes")
 			spot = 1
 			eye1 = 10
 			eye2 = 10
 		elif [protons,mass] == [27,60]:
 			halflife = 86400*365.25*5.2714
-			$model/body.frame = 22
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/spot.modulate = Color.from_rgba8(255,220,150)
+			model_body.frame = 22
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_face_spot.modulate = Color.from_rgba8(255,220,150)
 			eye1 = 11
 			eye2 = 11
 		elif [protons,mass] == [27,56]:
-			$model/body.frame = 92
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/spot.visible = false
+			model_body.frame = 92
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_face_spot.visible = false
 			eye1 = 11
 			eye2 = 11
 		elif [protons,mass] == [33,71]:
 			halflife = 3600*65.3
-			$model/body.frame = 23
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 23
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 12
 			eye2 = 12
 		elif [protons,mass] == [33,72]:
 			halflife = 3600*26
-			$model/body.frame = 24
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 24
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 13
 			eye2 = 13
 		elif [protons,mass] == [33,73]:
 			halflife = 86400*80.3
-			$model/body.frame = 25
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 25
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 14
 			eye2 = 14
 		elif [protons,mass] == [33,74]:
 			halflife = 86400*17.77
-			$model/body.frame = 26
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 26
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 15
 			eye2 = 15
 		elif [protons,mass] == [33,76]:
 			halflife = 86400*1.0933
-			$model/body.frame = 27
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 27
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 16
 			eye2 = 16
 		elif [protons,mass] == [33,77]:
 			halflife = 3600*38.79
-			$model/body.frame = 28
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 28
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 17
 			eye2 = 17
 		elif [protons,mass] == [36,81]:
-			$model/body.frame = 102
+			model_body.frame = 102
 		elif [protons,mass] == [37,87]:
-			$model/body.frame = 101
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 101
+			model_eye_2.play("isotopes")
 			eye2 = 47
 		elif [protons,mass] == [38,90]:
 			halflife = 86400*365.25*28.91
-			$model/body.frame = 29
-			$model/face/eye1.play("default")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 29
+			model_eye_1.play("default")
+			model_eye_2.play("isotopes")
 		elif [protons,mass] == [39,90]:
-			$model/body.frame = 80
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 80
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 36
 			eye2 = 36
 		elif [protons,mass] == [42,92]:
-			$model/body.frame = 30
-			$model/hair.play("isotopes")
-			$model/hair.frame = 0
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 30
+			model_hair.play("isotopes")
+			model_hair.frame = 0
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 19
 			eye2 = 19
 		elif [protons,mass] == [42,93]:
 			halflife = 86400*365.25*4839
-			$model/body.frame = 31
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 31
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 20
 			eye2 = 20
 		elif [protons,mass] == [42,94]:
-			$model/body.frame = 32
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 32
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 21
 			eye2 = 21
 		elif [protons,mass] == [42,95]:
-			$model/body.frame = 33
-			$model/hair.play("isotopes")
-			$model/hair.frame = 1
+			model_body.frame = 33
+			model_hair.play("isotopes")
+			model_hair.frame = 1
 		elif [protons,mass] == [42,96]:
-			$model/body.frame = 34
+			model_body.frame = 34
 		elif [protons,mass] == [42,99]:
-			$model/body.frame = 35
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 35
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 22
 			eye2 = 22
 		elif [protons,mass] == [42,100]:
-			$model/body.frame = 36
-			$model/hair.play("isotopes")
-			$model/hair.frame = 2
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 36
+			model_hair.play("isotopes")
+			model_hair.frame = 2
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 23
 			eye2 = 23
 		elif [protons,mass] == [49,114]:
-			$model/body.frame = 60
+			model_body.frame = 60
 		elif [protons,mass] == [52,128]:
 			halflife = 86400*365.25*2.25*pow(10,24)
-			$model/body.frame = 95
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+			model_body.frame = 95
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
 			eye1 = 44
 			eye2 = 44
 		elif [protons,mass] == [53,135]:
-			$model/body.frame = 59
+			model_body.frame = 59
 		elif [protons,mass] == [54,133]:
 			halflife = 86400*5.2474
-			$model/body.frame = 37
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/spot.visible = false
+			model_body.frame = 37
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_face_spot.visible = false
 			eye1 = 24
 			eye2 = 24
 		elif [protons,mass] == [54,135]:
-			$model/body.frame = 78
+			model_body.frame = 78
 			$nucleus/body.frame = 124
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/spot.visible = false
-			$model/face/mouth.frame = 0
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_face_spot.visible = false
+			model_mouth.frame = 0
 			eye1 = 35
 			eye2 = 35
 		elif [protons,mass] == [54,136]:
-			$model/body.frame = 79
-			$model/face/spot.visible = false
+			model_body.frame = 79
+			model_face_spot.visible = false
 		elif [protons,mass] == [54,140]:
-			$model/body.frame = 98
-			$model/face/spot.visible = false
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 98
+			model_face_spot.visible = false
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 45
 			eye2 = 45
 		elif [protons,mass] == [55,137]:
-			$model/body.frame = 57
+			model_body.frame = 57
 			$nucleus/body.frame = 121
 			$nucleus/face/eye1.frame = 36
 			$nucleus/face/eye1.play("isotopes")
 			$nucleus/face/eye2.visible = false
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.visible = false
-			$model/face/spot.play("isotopes")
-			$model/face/spot.visible = true
+			model_eye_1.play("isotopes")
+			model_eye_2.visible = false
+			model_face_spot.play("isotopes")
+			model_face_spot.visible = true
 			spot = 4
 			eye1 = 36
 		elif [protons,mass] == [56,154]:
-			$model/body.frame = 97
-			$model/face/spot.visible = false
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 97
+			model_face_spot.visible = false
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 50
 			eye2 = 51
 			mouth = 3
-			#$model/face/mouth.modulate = Color("ff5500")
-			$model/face/mouth.self_modulate = Color("ff5500ff")
+			#model_mouth.modulate = Color("ff5500")
+			model_mouth.self_modulate = Color("ff5500ff")
 		elif [protons,mass] == [59,142]:
 			halflife = 3600*19.12
-			$model/body.frame = 38
+			model_body.frame = 38
 		elif [protons,mass] == [59,143]:
 			halflife = 86400*13.57
-			$model/body.frame = 39
+			model_body.frame = 39
 		elif [protons,mass] == [60,144]:
-			$model/body.frame = 62
+			model_body.frame = 62
 		elif [protons,mass] == [60,146]:
-			$model/body.frame = 63
+			model_body.frame = 63
 		elif [protons,mass] == [60,148]:
-			$model/body.frame = 64
+			model_body.frame = 64
 		elif [protons,mass] == [60,150]:
-			$model/body.frame = 65
+			model_body.frame = 65
 		elif [protons,mass] == [60,163]:
-			$model/body.frame = 81
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 81
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 39
 			eye2 = 39
 		elif [protons,mass] == [63,158]:
-			$model/body.frame = 104
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/tail.play("isotopes")
+			model_body.frame = 104
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_tail.play("isotopes")
 			$model/face/glasses.frame = 9
 			$model/face/glasses.visible = true
 			$model/face/glasses.offset.y = -6
 			$model/face/glasses.offset.x = 1
-			$model/tail.frame = 9
+			model_tail.frame = 9
 			#print($model/tail.frame)
 			mouth = 1
 			eye1 = 54
 			eye2 = 54
 			glasses = 9
 		elif [protons,mass] == [64,160]:
-			$model/body.frame = 96
+			model_body.frame = 96
 		elif [protons,mass] == [76,184]:
-			$model/body.frame = 67
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 11
+			model_body.frame = 67
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 11
 		elif [protons,mass] == [76,185]:
-			$model/body.frame = 68
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 4
+			model_body.frame = 68
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 4
 		elif [protons,mass] == [76,186]:
-			$model/body.frame = 69
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 10
+			model_body.frame = 69
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 10
 		elif [protons,mass] == [76,187]:
-			$model/body.frame = 70
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 9
+			model_body.frame = 70
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 9
 		elif [protons,mass] == [76,188]:
-			$model/body.frame = 71
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 8
+			model_body.frame = 71
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 8
 		elif [protons,mass] == [76,189]:
-			$model/body.frame = 72
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 7
+			model_body.frame = 72
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 7
 		elif [protons,mass] == [76,190]:
-			$model/body.frame = 73
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 6
+			model_body.frame = 73
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 6
 		elif [protons,mass] == [76,194]:
-			$model/body.frame = 74
-			$model/hair.visible = 1
-			$model/hair.play("isotopes")
-			$model/hair.frame = 5
+			model_body.frame = 74
+			model_hair.visible = 1
+			model_hair.play("isotopes")
+			model_hair.frame = 5
 		elif [protons,mass] == [77,192]:
 			halflife = 86400*73.827
-			$model/body.frame = 40
-			$model/face/eye4.play("default")
-			$model/face/eye4.frame = 58
-			$model/face/eye3.visible = true
-			$model/face/spot.visible = false
+			model_body.frame = 40
+			model_eye_4.play("default")
+			model_eye_4.frame = 58
+			model_eye_3.visible = true
+			model_face_spot.visible = false
 			
 		elif [protons,mass] == [78,190]:
 			halflife = 86400*365.25*4.83*pow(10,11)
-			$model/body.frame = 41
+			model_body.frame = 41
 		elif [protons,mass] == [79,194]:
-			$model/body.frame = 94
-			$model/face/eye1.play("isotopes")
+			model_body.frame = 94
+			model_eye_1.play("isotopes")
 			eye1 = 43
 		elif [protons,mass] == [79,195]:
 			halflife = 86400*186.01
-			$model/body.frame = 42
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 42
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 25
 			eye2 = 25
 		elif [protons,mass] == [79,196]:
 			halflife = 86400*6.165
-			$model/body.frame = 43
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 43
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 26
 			eye2 = 26
 		elif [protons,mass] == [79,198]:
 			halflife = 86400*2.695
-			$model/body.frame = 45
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 45
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 27
 			eye2 = 27
 		elif [protons,mass] == [79,199]:
 			halflife = 86400*3.139
-			$model/body.frame = 44
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 44
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 28
 			eye2 = 28
 		elif [protons,mass] == [81,201]:
 			halflife = 86400*3.0421
-			$model/body.frame = 46
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/spot.play("isotopes")
+			model_body.frame = 46
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_face_spot.play("isotopes")
 			eye1 = 29
 			eye2 = 53	
 			spot = 2
 		elif [protons,mass] == [81,203]:
-			$model/body.frame = 47
+			model_body.frame = 47
 		elif [protons,mass] == [85,210]:
 			halflife = 3600*8.1
-			$model/body.frame = 48
+			model_body.frame = 48
 		elif [protons,mass] == [87,212]:
-			$model/body.frame = 82
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+			model_body.frame = 82
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
 			eye1 = 0
 			eye2 = 40
 		elif [protons,mass] == [87,221]:
-			$model/body.frame = 90
-			$model/face/mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+			model_body.frame = 90
+			model_mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
 		elif [protons,mass] == [88,223]:
 			halflife = 86400*11.4352
-			$model/body.frame = 49
+			model_body.frame = 49
 			if $model/ra_glow.visible == true:
 				$model/ra_glow.hide()
 				$model/ra223_glow.show()
 		elif [protons,mass] == [90,230]:
-			$model/body.frame = 75
+			model_body.frame = 75
 			$nucleus/body.frame = 122
-			$model/face/eye2.visible = false
+			model_eye_2.visible = false
 			$nucleus/face/eye2.visible = false
 		elif [protons,mass] == [90,234]:
-			$model/body.frame = 76
+			model_body.frame = 76
 		elif [protons,mass] == [91,230]:
 			halflife = 86400*17.4
-			$model/body.frame = 50
+			model_body.frame = 50
 		elif [protons,mass] == [91,233]:
 			halflife = 86400*26.975
-			$model/body.frame = 51
+			model_body.frame = 51
 		elif [protons,mass] == [92,236]:
-			$model/body.frame = 100
-			$model/face/eye2.visible = false
+			model_body.frame = 100
+			model_eye_2.visible = false
 		elif [protons,mass] == [94,243]:
-			$model/body.frame = 89
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/eye3.play("isotopes")
+			model_body.frame = 89
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_eye_3.play("isotopes")
 			eye1 = 42
 			eye2 = 42
 			pupil1 = 1
 			pupil2 = 1
-			$model/face/eye3.frame = 42
-			$model/face/eye3.offset.y = 6
-			$model/face/eye2.offset.y = 4
-			$model/face/eye3.visible = true
-			$model/face/spot.visible = false
-			$model/face/mouth.visible = false
+			model_eye_3.frame = 42
+			model_eye_3.offset.y = 6
+			model_eye_2.offset.y = 4
+			model_eye_3.visible = true
+			model_face_spot.visible = false
+			model_mouth.visible = false
 			$model/face/pupils.visible = true
 			$model/face/pupils/pupil3.visible = true
 			$model/face/pupils/pupil3.offset.y = 5
 			$model/face/pupils.modulate = Color(1.0, 1.0, 1.0, 0.5)
 		elif [protons,mass] == [95,228]:
-			$model/body.frame = 86
+			model_body.frame = 86
 		elif [protons,mass] == [95,243]:
-			$model/body.frame = 99
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 99
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 46
 			eye2 = 46
-			$model/face/mouth.self_modulate = Color("002147ff")
+			model_mouth.self_modulate = Color("002147ff")
 		elif [protons,mass] == [96,242]:
-			$model/body.frame = 54
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 54
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 38
 			eye2 = 38
 		elif [protons,mass] == [96,248]:
-			$model/body.frame = 55
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 55
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			eye1 = 32
 			eye2 = 32
 		elif [protons,mass] == [99,251]:
-			$model/body.frame = 58
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
+			model_body.frame = 58
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
 			$model/face/glasses.visible = true
-			$model/face/eye1.visible = false
-			$model/face/eye2.visible = false
+			model_eye_1.visible = false
+			model_eye_2.visible = false
 			glasses = 8
 			eye1 = 33
 			eye2 = 33
 		elif protons == 109:
 			if mass == 270:
-				$model/body.play("isotopes")
-				$model/body.frame = 105
-				$model/tail.visible = true
+				model_body.play("isotopes")
+				model_body.frame = 105
+				model_tail.visible = true
 				$model/face/mt_glasses.frame = 1
 			else: # this is fuckn stupid 
-				$model/body.play("default")
-				$model/body.frame = protons
+				model_body.play("default")
+				model_body.frame = protons
 				$model/face/mt_glasses.frame = 0
 		elif [protons,mass] == [112,277]:
-			$model/body.frame = 56
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.visible = false
+			model_body.frame = 56
+			model_eye_1.play("isotopes")
+			model_eye_2.visible = false
 			eye1 = 37
 		elif [protons,mass] == [112,288]:
-			$model/body.frame = 85
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/face/eye3.play("isotopes")
+			model_body.frame = 85
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_eye_3.play("isotopes")
 			eye1 = 52
 			eye2 = 52
-			$model/face/eye3.frame = 52
-			$model/face/eye3.offset.y = 6
-			$model/face/eye3.visible = true
+			model_eye_3.frame = 52
+			model_eye_3.offset.y = 6
+			model_eye_3.visible = true
 		elif [protons,mass] == [117,292]:
-			$model/body.frame = 87
-			$model/face/spot.play("isotopes")
-			$model/face/spot.visible = true
-			$model/face/mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
-			$model/face/eye1.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
-			$model/face/eye2.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+			model_body.frame = 87
+			model_face_spot.play("isotopes")
+			model_face_spot.visible = true
+			model_mouth.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+			model_eye_1.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
+			model_eye_2.self_modulate = Color(1.0, 1.0, 1.0, 1.0)
 			spot = 5
 		elif [protons,mass] == [117,293]:
-			$model/body.frame = 91
-			$model/face/spot.play("isotopes")
-			$model/face/spot.visible = true
-			$model/face/spot.play("isotopes")
-			$model/face/spot.visible = true
+			model_body.frame = 91
+			model_face_spot.play("isotopes")
+			model_face_spot.visible = true
+			model_face_spot.play("isotopes")
+			model_face_spot.visible = true
 			spot = 6
 		elif [protons,mass] == [117,295]:
-			$model/body.frame = 77
+			model_body.frame = 77
 			$nucleus/body.frame = 123
-			$model/face/eye1.play("isotopes")
-			$model/face/eye2.play("isotopes")
-			$model/hair.visible = true
-			$model/hair.play("isotopes")
-			$model/hair.frame = 3
-			$model/face/spot.play("isotopes")
-			$model/face/spot.visible = true
+			model_eye_1.play("isotopes")
+			model_eye_2.play("isotopes")
+			model_hair.visible = true
+			model_hair.play("isotopes")
+			model_hair.frame = 3
+			model_face_spot.play("isotopes")
+			model_face_spot.visible = true
 			spot = 3
 			eye1 = 34
 			eye2 = 34
 		elif [protons,mass] == [118,297]:
-			$model/body.frame = 83
+			model_body.frame = 83
 		elif [protons,mass] == [118,298]:
-			$model/body.frame = 84
+			model_body.frame = 84
 		elif [protons,mass] == [118,300]:
-			$model/body.frame = 66
+			model_body.frame = 66
 		else: 
 			if nuclidemap_value == 1: halflife = INF
 			else: halflife = 0.001 + (nuclidemap_value*20)**10
-			$model/body.play("default")
-			$model/body.frame = protons
-			$model/face/eye1.play("default")
-			$model/face/eye2.play("default")
-	$nucleus/face/eye1.animation = $model/face/eye1.animation
-	$nucleus/face/eye2.animation = $model/face/eye2.animation
+			model_body.play("default")
+			model_body.frame = protons
+			model_eye_1.play("default")
+			model_eye_2.play("default")
+	$nucleus/face/eye1.animation = model_eye_1.animation
+	$nucleus/face/eye2.animation = model_eye_2.animation
 	
 	# geiger counter noise
 	if halflife > 86400*365.25*1000000: $geiger.base_vol = -30
@@ -2097,11 +2115,11 @@ func update() -> void:
 		53:
 			$model/fire.color = Color(0.608, 0.102, 0.486, 1.0)
 		55:
-			$model/fire.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
+			$model/fire.color = model_body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
 		85:
 			$model/fire.color = Color(0.361, 0.122, 0.353, 1.0)
 		var x when x >= 0:
-			$model/fire.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
+			$model/fire.color = model_body.sprite_frames.get_frame_texture(model_body.animation,model_body.frame).get_image().get_pixel(64,84)
 		_:
 			#$model/fire.color = Color(1, 0.37, 0, 1)
 			pass
@@ -2109,23 +2127,23 @@ func update() -> void:
 	
 	# eyes & spots again
 	if protons in [6,25,35,85,86,97,118,119]: 
-		if eye1 == 1: $model/face/eye1.self_modulate.v = 1
+		if eye1 == 1: model_eye_1.self_modulate.v = 1
 	elif protons == 64: 
-		if eye1 == 1: $model/face/eye1.self_modulate.v = 0.75
+		if eye1 == 1: model_eye_1.self_modulate.v = 0.75
 	else: 
-		if eye1 == 1 or protons > 120: $model/face/eye1.self_modulate.v = 0
-		else: $model/face/eye1.self_modulate.v = 1
-	$model/face/eye2.self_modulate.v = $model/face/eye1.self_modulate.v
-	$nucleus/face/eye1.self_modulate.v = $model/face/eye1.self_modulate.v
-	$nucleus/face/eye2.self_modulate.v = $model/face/eye1.self_modulate.v
-	$model/face/spot.frame = spot
+		if eye1 == 1 or protons > 120: model_eye_1.self_modulate.v = 0
+		else: model_eye_1.self_modulate.v = 1
+	model_eye_2.self_modulate.v = model_eye_1.self_modulate.v
+	$nucleus/face/eye1.self_modulate.v = model_eye_1.self_modulate.v
+	$nucleus/face/eye2.self_modulate.v = model_eye_1.self_modulate.v
+	model_face_spot.frame = spot
 	
 	# update AI
-	$range.scale = Vector2.ONE*0.001
+	area_range.scale = Vector2.ONE*0.001
 	
 	# gas & drip colors
-	if protons == 55: bg_effect_gas.color = $model/body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
-	elif protons >= 0: bg_effect_gas.color = $model/body.sprite_frames.get_frame_texture($model/body.animation,$model/body.frame).get_image().get_pixel(64,84)
+	if protons == 55: bg_effect_gas.color = model_body.sprite_frames.get_frame_texture("default",protons).get_image().get_pixel(64,110)
+	elif protons >= 0: bg_effect_gas.color = model_body.sprite_frames.get_frame_texture(model_body.animation,model_body.frame).get_image().get_pixel(64,84)
 	bg_effect_drip.color = bg_effect_gas.color
 	
 	# Horrid Miasma
@@ -2230,7 +2248,7 @@ func emit(prt) -> void:
 	if instance.type == "neutron": decay = INF
 	instance.emit = 0.25
 	add_sibling(instance)
-	$flash.modulate.a = 0.5
+	flash_sprite.modulate.a = 0.5
 
 # NOTE: Based on profiling, #3 in slowest time (at peak of 40-60 cattos, 60-120ms processing time
 func spawn_catto(p,n,e,mu) -> void:
@@ -2496,26 +2514,26 @@ func _on_body_entered(body) -> void:
 			body.queue_free()
 		if body.protons != protons:
 			if protons == 27 and body.protons == 60:
-				$model/face/eye1.play("shut")
+				model_eye_1.play("shut")
 			if protons in [27,62] and body.protons in [27,62]:
-				$model/face/eye1.play("happy")
+				model_eye_1.play("happy")
 			if protons == 33 and body.protons == 30:
 				destroy("poof")
 			if protons in [43,75] and body.protons in [43,75]:
-				$model/face/eye1.play("happy")
+				model_eye_1.play("happy")
 			if protons in [45,46] and body.protons in [45,46]:
-				$model/face/eye1.play("happy")
+				model_eye_1.play("happy")
 			if protons == 60 and body.protons in [26,27,28]:
-				$model/face/eye1.play("happy")
+				model_eye_1.play("happy")
 			if protons in [76,78] and body.protons in [76,78]:
-				$model/face/eye1.play("happy")
+				model_eye_1.play("happy")
 			if protons in [97,117] and body.protons in [97,117]:
-				$model/face/eye1.play("happy")
+				model_eye_1.play("happy")
 		else:
 			if [protons,mass] == [33,75] and body.protons == 33 and body.mass != mass:
-				$model/face/eye1.play("shut")
+				model_eye_1.play("shut")
 	if body is bungy and protons == 43:
-		$model/face/eye1.play("happy")
+		model_eye_1.play("happy")
 	
 	if body is particle_ball:
 		if body.velocity.length() > 1500:
@@ -2528,8 +2546,8 @@ func _on_body_entered(body) -> void:
 		if protons == 44:
 			if !absf(rotation_degrees) > 90:
 				body.queue_free()
-				$model/body.play("default")
-				$model/body.frame = protons
+				model_body.play("default")
+				model_body.frame = protons
 				ruth_hat_off = false
 
 func _on_body_exited(body) -> void:
@@ -2687,7 +2705,7 @@ func _on_range_body_entered(body) -> void:
 	if body is bungy and glob.catto_ai == true:
 		if protons == 33: disinterest = body
 		if protons == 43: interest = body
-	if body is purrcent and $flash.modulate.a > 0.9: 
+	if body is purrcent and flash_sprite.modulate.a > 0.9: 
 		body.spawn_catto(8,8,8)
 		body.spawn_catto(7,7,7)
 		body.spawn_catto(6,6,6)
@@ -2723,12 +2741,12 @@ func _on_veryclose_body_entered(body) -> void:
 	
 	if body is tool:
 		if [protons,mass] == [33,75] and glob.tool == 2:
-			$model/face/eye1.play("shut")
-			$model/face/eye2.play("shut")
+			model_eye_1.play("shut")
+			model_eye_2.play("shut")
 	if body is particle:
 		if [protons,mass] == [33,75] and body.type == "neutron":
-			$model/face/eye1.play("shut")
-			$model/face/eye2.play("shut")
+			model_eye_1.play("shut")
+			model_eye_2.play("shut")
 
 func _on_veryclose_body_exited(body) -> void:
 	if body == null:

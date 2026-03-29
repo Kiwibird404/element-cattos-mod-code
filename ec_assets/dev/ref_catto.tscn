@@ -1673,6 +1673,7 @@ animation = &"isotopes"
 flip_h = true
 
 [node name="model" type="Node2D" parent="." unique_id=138311281]
+unique_name_in_owner = true
 position = Vector2(0, -32)
 
 [node name="select" type="Sprite2D" parent="model" unique_id=1314739250]
@@ -1686,6 +1687,7 @@ scale = Vector2(3, 3)
 texture = SubResource("GradientTexture2D_0hom1")
 
 [node name="tail" type="AnimatedSprite2D" parent="model" unique_id=55190854]
+unique_name_in_owner = true
 position = Vector2(0, 64)
 sprite_frames = SubResource("SpriteFrames_bhg3s")
 speed_scale = 0.0
@@ -1721,6 +1723,7 @@ texture = SubResource("GradientTexture1D_ojm1y")
 offset = Vector2(-250, 0)
 
 [node name="body" type="AnimatedSprite2D" parent="model" unique_id=1678524136]
+unique_name_in_owner = true
 sprite_frames = ExtResource("155_eol2p")
 animation = &"placeholder"
 speed_scale = 0.0
@@ -1834,6 +1837,7 @@ texture = ExtResource("166_en775")
 position = Vector2(0, 24)
 
 [node name="spot" type="AnimatedSprite2D" parent="model/face" unique_id=1146695334]
+unique_name_in_owner = true
 visible = false
 position = Vector2(0, -4)
 sprite_frames = ExtResource("167_5x0bu")
@@ -1874,6 +1878,7 @@ position = Vector2(0, -28)
 sprite_frames = SubResource("SpriteFrames_kaqhv")
 
 [node name="eye1" type="AnimatedSprite2D" parent="model/face" unique_id=1081601559]
+unique_name_in_owner = true
 position = Vector2(-14, -4)
 sprite_frames = ExtResource("7_yq0wr")
 speed_scale = 0.0
@@ -1899,6 +1904,7 @@ show_behind_parent = true
 sprite_frames = SubResource("SpriteFrames_tj16w")
 
 [node name="eye2" type="AnimatedSprite2D" parent="model/face" unique_id=1526202159]
+unique_name_in_owner = true
 position = Vector2(14, -4)
 sprite_frames = ExtResource("7_yq0wr")
 animation = &"isotopes"
@@ -1912,6 +1918,7 @@ sprite_frames = SubResource("SpriteFrames_tj16w")
 flip_h = true
 
 [node name="eye3" type="AnimatedSprite2D" parent="model/face" unique_id=863249097]
+unique_name_in_owner = true
 visible = false
 position = Vector2(0, -16)
 sprite_frames = ExtResource("7_yq0wr")
@@ -1920,6 +1927,7 @@ speed_scale = 0.0
 flip_h = true
 
 [node name="eye4" type="AnimatedSprite2D" parent="model/face" unique_id=300879714]
+unique_name_in_owner = true
 visible = false
 position = Vector2(0, -2)
 scale = Vector2(0.5, 0.5)
@@ -1959,6 +1967,7 @@ position = Vector2(0, 4.5)
 texture = ExtResource("179_j4s8i")
 
 [node name="mouth" type="AnimatedSprite2D" parent="model/face" unique_id=64345380]
+unique_name_in_owner = true
 self_modulate = Color(0, 0, 0, 1)
 position = Vector2(0, 12)
 sprite_frames = SubResource("SpriteFrames_lioc7")
@@ -1972,6 +1981,7 @@ position = Vector2(0, -4)
 texture = ExtResource("186_u4rcw")
 
 [node name="anim" type="AnimationPlayer" parent="model/face" unique_id=1791552021]
+unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_jcj6t")
 autoplay = &"blink"
 
@@ -1999,11 +2009,11 @@ visible = false
 texture = ExtResource("197_eus2c")
 
 [node name="fire" type="CPUParticles2D" parent="model" unique_id=1398779654]
+visible = false
 modulate = Color(1, 1, 1, 0.25098)
 texture_filter = 2
 material = ExtResource("3_3jt46")
 position = Vector2(0, 54)
-emitting = false
 amount = 100
 texture = SubResource("GradientTexture2D_dcyeb")
 speed_scale = 0.75
@@ -2045,6 +2055,7 @@ autoplay = &"idle"
 playback_default_blend_time = 0.25
 
 [node name="hair" type="AnimatedSprite2D" parent="model" unique_id=1489458162]
+unique_name_in_owner = true
 visible = false
 sprite_frames = SubResource("SpriteFrames_ywayt")
 animation = &"isotopes"
@@ -2348,6 +2359,7 @@ shape = SubResource("CapsuleShape2D_l0cgr")
 debug_color = Color(1, 0, 0, 0)
 
 [node name="flash" type="Sprite2D" parent="." unique_id=688877872]
+unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0)
 texture_filter = 2
 material = ExtResource("3_3jt46")
@@ -2355,6 +2367,7 @@ scale = Vector2(4, 4)
 texture = SubResource("GradientTexture2D_1n242")
 
 [node name="range" type="Area2D" parent="." unique_id=6949106]
+unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="range" unique_id=432746452]
 shape = SubResource("CircleShape2D_xjfhd")
@@ -2369,6 +2382,7 @@ shape = SubResource("CircleShape2D_xjfhd")
 debug_color = Color(1, 1, 0, 0)
 
 [node name="verbose" parent="." unique_id=1948246441 instance=ExtResource("231_ivor2")]
+unique_name_in_owner = true
 
 [node name="credit" type="Label" parent="." unique_id=1584325250]
 process_mode = 3
