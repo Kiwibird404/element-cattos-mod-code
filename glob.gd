@@ -25,7 +25,7 @@ var inv_selected = null
 @warning_ignore("shadowed_global_identifier")
 var tool = 0
 
-var cattos = 0
+var cattos: int = 0
 var particles = 0
 
 var pause = false
