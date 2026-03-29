@@ -1,6 +1,13 @@
 class_name RefCatto extends Catto
 ## Duplicate of ElementCatto to safely work on rewrite without adversely affecting everything
 
+# TODO: Working on this is getting confusing so I'll start to write a checklist of tasks
+# up here to keep track of what needs to be done left -TehAwesomestKitteh
+#
+# - Unify AnimatedSprite2D "Play" frames to a function for isotopes; eliminate the "eye1 eye2" play isotopes redundancy
+# - Unify both-eyes modification; eliminate the overall "eye1 eye2 eye3" frame-setting redundancy
+# - move "cool things they do when they absorb a photon" to dedicated proton-change calling function
+
 # THE SCARY FUCKING SKELETON
 #            __________________
 #         /                      \
