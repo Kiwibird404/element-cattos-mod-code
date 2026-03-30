@@ -1729,6 +1729,7 @@ animation = &"placeholder"
 speed_scale = 0.0
 
 [node name="scars" type="AnimatedSprite2D" parent="model/body" unique_id=133561395]
+unique_name_in_owner = true
 sprite_frames = ExtResource("156_6fapr")
 speed_scale = 0.0
 

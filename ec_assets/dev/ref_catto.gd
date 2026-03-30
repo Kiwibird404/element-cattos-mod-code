@@ -7,6 +7,7 @@ class_name RefCatto extends Catto
 # - Unify AnimatedSprite2D "Play" frames to a function for isotopes; eliminate the "eye1 eye2" play isotopes redundancy
 # - Unify both-eyes modification; eliminate the overall "eye1 eye2 eye3" frame-setting redundancy
 # - move "cool things they do when they absorb a photon" to dedicated proton-change calling function
+# - move model_scars under the above bullet point
 
 # THE SCARY FUCKING SKELETON
 #            __________________
@@ -245,6 +246,7 @@ const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 @onready var model_body: AnimatedSprite2D = %body
 @onready var model_tail: AnimatedSprite2D = %tail
 @onready var model_hair: AnimatedSprite2D = %hair
+@onready var model_scars: AnimatedSprite2D = %scars
 
 @onready var flash_sprite: Sprite2D = %flash
 
@@ -817,12 +819,12 @@ func _physics_process(delta: float) -> void:
 	else: gender = 0
 	if protons < 120 and mass != main_isotopes[protons] and model_body.animation == "default":
 		if gender == 0 and !(protons in [43,49,52,61,75] or protons > 82) and halflife != INF: 
-			$model/body/scars.visible = true
+			model_scars.visible = true
 			if !(protons in [8,10,22,36,38,47,48,59,65,67,71,73,77,78]):
 				model_eye_1.frame = 0
 				model_eye_2.frame = 0
-		else: $model/body/scars.visible = false
-	else: $model/body/scars.visible = false
+		else: model_scars.visible = false
+	else: model_scars.visible = false
 	
 	# movement
 	if group != ElementGroup.NOBLE_GAS and glob.catto_ai == true and knocked_out <= 0:
