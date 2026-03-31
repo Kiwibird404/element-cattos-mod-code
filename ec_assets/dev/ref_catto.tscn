@@ -1937,18 +1937,22 @@ speed_scale = 0.0
 flip_h = true
 
 [node name="pupils" type="Node2D" parent="model/face" unique_id=260610558]
+unique_name_in_owner = true
 visible = false
 position = Vector2(0, -4)
 
 [node name="pupil1" type="AnimatedSprite2D" parent="model/face/pupils" unique_id=1783433320]
+unique_name_in_owner = true
 position = Vector2(-14, 0)
 sprite_frames = SubResource("SpriteFrames_rs16y")
 
 [node name="pupil2" type="AnimatedSprite2D" parent="model/face/pupils" unique_id=2051919102]
+unique_name_in_owner = true
 position = Vector2(14, 0)
 sprite_frames = SubResource("SpriteFrames_rs16y")
 
 [node name="pupil3" type="AnimatedSprite2D" parent="model/face/pupils" unique_id=129269533]
+unique_name_in_owner = true
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_rs16y")
 
@@ -1987,6 +1991,7 @@ libraries/ = SubResource("AnimationLibrary_jcj6t")
 autoplay = &"blink"
 
 [node name="glasses" type="AnimatedSprite2D" parent="model/face" unique_id=1407142788]
+unique_name_in_owner = true
 position = Vector2(0, -20)
 sprite_frames = SubResource("SpriteFrames_e437r")
 

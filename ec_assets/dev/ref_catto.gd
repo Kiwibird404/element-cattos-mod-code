@@ -242,6 +242,11 @@ const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 @onready var model_eye_2: AnimatedSprite2D = %eye2
 @onready var model_eye_3: AnimatedSprite2D = %eye3
 @onready var model_eye_4: AnimatedSprite2D = %eye4
+@onready var model_pupils: Node2D = %pupils
+@onready var model_pupil_1: AnimatedSprite2D = %pupil1
+@onready var model_pupil_2: AnimatedSprite2D = %pupil2
+@onready var model_pupil_3: AnimatedSprite2D = %pupil3
+@onready var model_glasses: AnimatedSprite2D = %glasses
 @onready var model_mouth: AnimatedSprite2D = %mouth
 @onready var model_body: AnimatedSprite2D = %body
 @onready var model_tail: AnimatedSprite2D = %tail
@@ -439,7 +444,7 @@ func _process(delta: float) -> void:
 		$verbose/sprite/eyes.text = str(model_eye_1.animation) + ":" + str(model_eye_1.frame) + "-" + str(model_eye_2.frame) + "-" + str(model_eye_3.frame) + "-" + str(model_eye_4.frame)
 		$verbose/sprite/mouth.text = str(model_mouth.animation) + ":" + str(mouth)
 		$verbose/sprite/hair.text = str(model_hair.visible) + "," + str(model_hair.animation) + ":" + str(model_hair.frame)
-		$verbose/sprite/glasses.text = str($model/face/glasses.visible) + "," + str($model/face/glasses.animation) + ":" + str($model/face/glasses.frame)
+		$verbose/sprite/glasses.text = str(model_glasses.visible) + "," + str(model_glasses.animation) + ":" + str(model_glasses.frame)
 		$verbose/sprite/mt_glasses.text = str($model/face/mt_glasses.visible) + "," + str($model/face/mt_glasses.animation) + ":" + str($model/face/mt_glasses.frame)
 		$verbose/sprite/tail.text = str(model_tail.visible) + "," + str(model_tail.animation) + ":" + str(model_tail.frame)
 		$verbose/sprite/spot.text = str(model_face_spot.visible) + "," + str(model_face_spot.animation) + ":" + str(model_face_spot.frame)
@@ -476,7 +481,7 @@ func _physics_process(delta: float) -> void:
 		emit("electron")
 	if state == MatterState.LIQUID and protons != 114: model_eye_1.position.y /= 1+delta*2
 	else: model_eye_1.position.y += (-4-model_eye_1.position.y)*delta*2
-	$model/face/pupils/pupil1.position.y = model_eye_1.position.y+4
+	model_pupil_1.position.y = model_eye_1.position.y+4
 	
 	# element properties
 	if protons < 121:
@@ -698,8 +703,8 @@ func _physics_process(delta: float) -> void:
 		model_face_spot.position.y = -$model/face.position.y/2.0+8
 		$nucleus/face.position.x = $model/face.position.x/2.0
 		$nucleus/face.position.y = ($model/face.position.y-24)/2.0
-		$model/face/pupils.position.x = look_target.x/3.0
-		$model/face/pupils.position.y = look_target.y/6.0-4
+		model_pupils.position.x = look_target.x/3.0
+		model_pupils.position.y = look_target.y/6.0-4
 	else:
 		model_face_anim.play("RESET")
 	
@@ -776,9 +781,9 @@ func _physics_process(delta: float) -> void:
 	elif protons == 98: model_eye_3.frame = 56
 	elif protons == 114: model_eye_3.frame = 39
 	else: model_eye_3.frame = eye1
-	$model/face/pupils/pupil1.frame = pupil1
-	$model/face/pupils/pupil2.frame = pupil2
-	$model/face/pupils/pupil3.frame = pupil1
+	model_pupil_1.frame = pupil1
+	model_pupil_2.frame = pupil2
+	model_pupil_3.frame = pupil1
 	
 	if interest == null and disinterest == null:
 		if !petted:
@@ -922,7 +927,7 @@ func _physics_process(delta: float) -> void:
 	# cool things they do when they absorb a photon (this part of the code removes those things if the element changes)
 	if protons != 21 and $model/sc_glow.visible == true: $model/sc_glow.hide()
 	if protons != 58 and $model/ce_flame.emitting == true: $model/ce_flame.emitting = false
-	if protons != 63 and $model/face/glasses.position.y != 0: $model/face/glasses.position.y = 0
+	if protons != 63 and model_glasses.position.y != 0: model_glasses.position.y = 0
 	if protons != 66 and $model/tail/dy_laser.visible == true: $model/tail/dy_laser.hide()
 	if protons != 88 and mass == 223 and $model/ra223_glow.visible == true: 
 		$model/ra223_glow.hide()
@@ -1025,7 +1030,7 @@ func _physics_process(delta: float) -> void:
 							mouth = 0
 						match protons:
 							protons when protons in [25,85,94,101,109,114]:
-								$model/face/pupils.visible = false
+								model_pupils.visible = false
 						if model_eye_3.visible:
 							model_eye_3.play("happy")
 						match protons:
@@ -1179,7 +1184,7 @@ func generate_features() -> void:
 	elif protons == 120: eye1 = 55
 	else: eye1 = 0
 	if protons in [25,85,101,109,114]: 
-		$model/face/pupils.visible = knocked_out <= 1.0
+		model_pupils.visible = knocked_out <= 1.0
 		if protons == 25: pupil1 = 0
 		if protons in [85,114]: pupil1 = 1
 		if protons == 109: pupil1 = 4
@@ -1187,9 +1192,9 @@ func generate_features() -> void:
 			pupil1 = 2
 			pupil2 = 3
 		else: pupil2 = pupil1
-	else: $model/face/pupils.visible = false
+	else: model_pupils.visible = false
 	model_eye_3.visible = protons in [77,98,114] or [protons,mass] == [2,3]
-	$model/face/pupils/pupil3.visible = protons == 114
+	model_pupil_3.visible = protons == 114
 	model_eye_1.visible = (protons == 109 and knocked_out > 1.0) or !protons in [0,71,109,110]
 	model_eye_2.visible = (protons == 109 and knocked_out > 1.0) or (model_eye_1.visible and !protons in [40,109])
 	$model/face/mt_glasses.visible = protons == 109
@@ -1284,22 +1289,22 @@ func generate_features() -> void:
 	
 	# glasses
 	if protons in [2,14,63,69,71,101,103,110,114] and mass == main_isotopes[protons]:
-		$model/face/glasses.visible = true
+		model_glasses.visible = true
 		if protons == 2: glasses = 0
 		if protons == 14: glasses = 1
 		if protons == 63: 
 			glasses = 2
-			if eu_glassesdown == false: $model/face/glasses.position.y = -18
+			if eu_glassesdown == false: model_glasses.position.y = -18
 		if protons == 69: glasses = 3
 		if protons in [71,110]: glasses = 4
 		if protons == 101: glasses = 5
 		if protons == 103: glasses = 6
 		if protons == 114: glasses = 7
 	elif protons in [71,110]: 
-		$model/face/glasses.visible = true
+		model_glasses.visible = true
 		glasses = 4
-	else: $model/face/glasses.visible = false
-	$model/face/glasses.frame = glasses
+	else: model_glasses.visible = false
+	model_glasses.frame = glasses
 	
 	# other accessories
 	$model/db_rings.visible = protons == 105 and mass == main_isotopes[protons]
@@ -1838,10 +1843,10 @@ func update() -> void:
 			model_eye_1.play("isotopes")
 			model_eye_2.play("isotopes")
 			model_tail.play("isotopes")
-			$model/face/glasses.frame = 9
-			$model/face/glasses.visible = true
-			$model/face/glasses.offset.y = -6
-			$model/face/glasses.offset.x = 1
+			model_glasses.frame = 9
+			model_glasses.visible = true
+			model_glasses.offset.y = -6
+			model_glasses.offset.x = 1
 			model_tail.frame = 9
 			#print($model/tail.frame)
 			mouth = 1
@@ -1994,10 +1999,10 @@ func update() -> void:
 			model_eye_3.visible = true
 			model_face_spot.visible = false
 			model_mouth.visible = false
-			$model/face/pupils.visible = true
-			$model/face/pupils/pupil3.visible = true
-			$model/face/pupils/pupil3.offset.y = 5
-			$model/face/pupils.modulate = Color(1.0, 1.0, 1.0, 0.5)
+			model_pupils.visible = true
+			model_pupil_3.visible = true
+			model_pupil_3.offset.y = 5
+			model_pupils.modulate = Color(1.0, 1.0, 1.0, 0.5)
 		elif [protons,mass] == [95,228]:
 			model_body.frame = 86
 		elif [protons,mass] == [95,243]:
@@ -2023,7 +2028,7 @@ func update() -> void:
 			model_body.frame = 58
 			model_eye_1.play("isotopes")
 			model_eye_2.play("isotopes")
-			$model/face/glasses.visible = true
+			model_glasses.visible = true
 			model_eye_1.visible = false
 			model_eye_2.visible = false
 			glasses = 8
@@ -2597,7 +2602,7 @@ func _on_area_entered(area) -> void:
 			if protons == 21: $model/sc_glow.show()
 			if protons == 58: $model/ce_flame.emitting = true
 			if protons == 63: 
-				$model/face/glasses.position.y = 0
+				model_glasses.position.y = 0
 				eu_glassesdown = true
 			if protons == 66: $model/tail/dy_laser.show()
 			if protons == 88 and mass == 223:
