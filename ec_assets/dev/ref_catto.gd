@@ -8,6 +8,7 @@ class_name RefCatto extends Catto
 # - Unify both-eyes modification; eliminate the overall "eye1 eye2 eye3" frame-setting redundancy
 # - move "cool things they do when they absorb a photon" to dedicated proton-change calling function
 # - move model_scars under the above bullet point
+# - "heat" essentially uses a color ramp. convert animation player to that to free up that node
 
 # THE SCARY FUCKING SKELETON
 #            __________________
@@ -255,6 +256,8 @@ const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
 
 @onready var flash_sprite: Sprite2D = %flash
 
+@onready var heat: AnimationPlayer = %heat
+
 @onready var verbose: Node2D = %verbose
 
 @onready var area_range: Area2D = %range
@@ -475,7 +478,7 @@ func _physics_process(delta: float) -> void:
 		state = MatterState.SOLID
 	bg_effect_gas.emitting = state == MatterState.GAS
 	bg_effect_drip.emitting = state == MatterState.LIQUID
-	$heat.advance((glob.temperature-293.15)/1000.0-$heat.current_animation_position)
+	heat.advance((glob.temperature-293.15)/1000.0-heat.current_animation_position)
 	if glob.temperature > 2000+boiltemp and protons-electrons < glob.temperature/boiltemp and electrons > 0:
 		electrons -= 1
 		emit("electron")

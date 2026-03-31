@@ -2077,6 +2077,7 @@ scale = Vector2(5, 5)
 texture = SubResource("GradientTexture2D_yrwi3")
 
 [node name="heat" type="AnimationPlayer" parent="." unique_id=365368090]
+unique_name_in_owner = true
 root_node = NodePath("../model")
 callback_mode_process = 2
 libraries/ = SubResource("AnimationLibrary_ab68v")
