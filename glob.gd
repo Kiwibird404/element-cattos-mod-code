@@ -78,7 +78,7 @@ func _ready():
 	if err != OK:
 		pass
 	
-	#TranslationServer.set_locale("ru")
+	#TranslationServer.set_locale("fr")
 	
 		
 func save():

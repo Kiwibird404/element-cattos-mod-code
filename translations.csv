@@ -1,33 +1,33 @@
-key,en,ru
-MENU_PLAY,Play,Играть
-MENU_ABOUT,About,Об игре
-MENU_SETTINGS,Settings,Настройки
-MENU_CREDITS,Credits,Титры
-MENU_QUIT,Quit,Выход
-MENU_BACK,< Back,< Назад
-TITLE_ABOUT,What Is This Game?,О Чем Эта Игра?
-TITLE_CREDITS,Credits,Титры
-SETTINGS_HINT,Hover on something for more info,"Наведите на что-нибудь курсор, чтобы узнать больше"
-SETTINGS_TAB_GAME,Gameplay,TBT
-SETTINGS_TAB_VIDEO,Video,TBT
-SETTINGS_TAB_AUDIO,Audio,TBT
-SETTINGS_G_EXPLOSIONS,Explosions,TBT
-SETTINGS_G_OPAQUE,Opaque Walls,TBT
-SETTINGS_G_POOF,Poofing Gases,TBT
-SETTINGS_G_WKF,Weak Nuclear Force,TBT
-SETTINGS_G_CT_AI,Catto AI,TBT
-SETTINGS_G_CT_ROTATION,Catto Rotation,TBT
-SETTINGS_G_ENDWORLD,Endable World,TBT
-SETTINGS_G_INSTANTWEAKRAY,Weak Ray Instantly Decays,TBT
-SETTINGS_G_CAMERA_LC,Left Click Drags Camera,TBT
-SETTINGS_G_FUSETHRES,Fusion Threshold: ,TBT
-SETTINGS_G_TEMPSLIDER,Temperature Slider Speed: ,TBT
-SETTINGS_V_SCALEHUD,Scale HUD,TBT
-SETTINGS_V_HUDTRANS,HUD Transparency: ,TBT
-SETTINGS_V_LOWPERF,Low Performance Mode,TBT
-SETTINGS_V_FRAMESKIP,Frame Skip,TBT
-SETTINGS_A_SOUNDV,Sound Volume: ,TBT
-SETTINGS_A_MUSICV,Music Volume: ,TBT
+key,en,ru,zh_TW,fr
+MENU_PLAY,Play,Играть,遊玩,Jouer
+MENU_ABOUT,About,Об игре,關於,À Propos
+MENU_SETTINGS,Settings,Настройки,設定,Paramètres
+MENU_CREDITS,Credits,Титры,開發人員名單,Crédits
+MENU_QUIT,Quit,Выход,離開,Quitter
+MENU_BACK,< Back,< Назад,< 返回,< Retour
+TITLE_ABOUT,What Is This Game?,О Чем Эта Игра?,遊戲的玩法是？,C'est Quoi Ce Jeu?
+TITLE_CREDITS,Credits,Титры,開發人員名單,Crédits
+SETTINGS_HINT,Hover on something for more info,"Наведите на что-нибудь курсор, чтобы узнать больше",滑鼠移至上方查看更多,Survole avec la souris pour plus d'info
+SETTINGS_TAB_GAME,Gameplay,TBT,玩法,Jeu
+SETTINGS_TAB_VIDEO,Video,TBT,畫面,Vidéo
+SETTINGS_TAB_AUDIO,Audio,TBT,音效,Audio
+SETTINGS_G_EXPLOSIONS,Explosions,TBT,爆炸,Explosions
+SETTINGS_G_OPAQUE,Opaque Walls,TBT,隱形牆,Murs Opaques
+SETTINGS_G_POOF,Poofing Gases,TBT,,Poufage des Gaz
+SETTINGS_G_WKF,Weak Nuclear Force,TBT,弱核力,Force Nucléaire Faible
+SETTINGS_G_CT_AI,Catto AI,TBT,小貓AI,IA des Cattos
+SETTINGS_G_CT_ROTATION,Catto Rotation,TBT,旋轉小貓,Rotation des Cattos
+SETTINGS_G_ENDWORLD,Endable World,TBT,啟用世界選項,Monde Finissable
+SETTINGS_G_INSTANTWEAKRAY,Weak Ray Instantly Decays,TBT,,Désintégration par Rayon Faible
+SETTINGS_G_CAMERA_LC,Left Click Drags Camera,TBT,左鍵拖曳鏡頭,Clic Gauche Déplace la Caméra
+SETTINGS_G_FUSETHRES,Fusion Threshold: ,TBT,融合閾值：,Seuil de Fusion :
+SETTINGS_G_TEMPSLIDER,Temperature Slider Speed: ,TBT,溫度滑桿尺度：,Vitesse du Curseur Température :
+SETTINGS_V_SCALEHUD,Scale HUD,TBT,介面縮放,Redimensionner l'Interface
+SETTINGS_V_HUDTRANS,HUD Transparency: ,TBT,介面透明度：,Transparence de l'Interface :
+SETTINGS_V_LOWPERF,Low Performance Mode,TBT,低性能模式,Mode Faible Performance
+SETTINGS_V_FRAMESKIP,Frame Skip,TBT,跳幀,Saut de Frame
+SETTINGS_A_SOUNDV,Sound Volume: ,TBT,總音量：,Volume Son :
+SETTINGS_A_MUSICV,Music Volume: ,TBT,音樂音量：,Volume Musique :
 ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
@@ -37,241 +37,295 @@ This project was made by [color=Turquoise]Lily P. Irie[/color], made largely mad
 Find the source code here:
 [rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
 [url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Github Mirror)",TBT
-FACTS_TITLE,[wave amp=25.0 freq=1.0 connected=1][color=yellow]Random Science Fact:\n,TBT
-FACT_1,"Muonium is an exotic element, one of several that you won't find on a real periodic table.",TBT
-FACT_2,"The most common form of Hydrogen is Protium, an atom with one proton, one electron and no neutrons.",TBT
-FACT_3,"Helium's freezing temperature is normally below absolute zero, which means solid Helium is normally impossible.",TBT
-FACT_4,"Lithium and other alkali metals are very reactive, catching fire or even exploding on contact with water.",TBT
-FACT_5,"Pure beryllium is grey. The catto's color is based on emerald, which contains beryllium.",TBT
-FACT_6,Boron cannot be naturally created through nuclear fusion in stars; he is only produced by cosmic rays and supernovae.,TBT
-FACT_7,Carbon is the fourth most common element in the universe.,TBT
-FACT_8,"Nitrogen is called Azote in some languages, which means ''no life'' in Ancient Greek.",TBT
-FACT_9,Oxygen is the third most common element in the universe.,TBT
-FACT_10,"Fluorine is one of the few gases that actually have a colour, in this case a very pale yellow.",TBT
-FACT_11,Noble gases like Neon never burn.,TBT
-FACT_12,Magnesium is good for your body! You can find her in most fruits and vegetables.,TBT
-FACT_13,"Aluminium won't protect you from aliens, sorry.",TBT
-FACT_14,Silicon is in your walls.,TBT
-FACT_15,"Phosphorus is one of the six most common elements in living things, the others being Hydrogen, Carbon, Nitrogen, Oxygen and Sulfur.",TBT
-FACT_16,Sulfur tends to form eight-atom rings; she's called Octasulfur when she does that.,TBT
-FACT_17,"Chlorine is a halogen, meaning she's extremely reactive and pretty dangerous. That's why she is used to kill bacteria in pools.",TBT
-FACT_18,"Argon is the third most common element in Earth's atmosphere, after Nitrogen and Oxygen.",TBT
-FACT_19,"Bananas contain a tiny bit of antimatter thanks to Potassium-40, who lives in them and spits out positrons.",TBT
-FACT_20,"Calcium is found not only in milk and bones, but also deep inside the Earth's core.",TBT
-FACT_21,Science is awesome!,TBT
-FACT_22,"Sodium is monoisotopic - he only has one stable form, Sodium-23.",TBT
-PAUSE_TITLE,Pause,TBT
-PAUSE_QUIT,Quit to Menu,TBT
-PAUSE_RESET,Reset all options,TBT
-PAUSE_BACK,Back to Game,TBT
+[color=white] (Github Mirror)",TBT,,"C'est un bac à sable où tu peux jouer avec des chats basés sur des éléments chimiques. Chaque catto a une personalité et une apparance basées sur les propriétés, les usages, ou des fois juste le nom, de leur élément respectif.
+
+Ce jeu est encore inachevé. Certaines choses comme les réactions chimiques sont toujours en préparation, et vont être implémentées dans peu.
+
+Ce projet est de [color=Turquoise]Lily P. Irie[/color], et est rendu largement possible par l'incroyable communauté des Element Cattos! Pense à aller voir le blog sur[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
+
+Le code source se trouve sur
+[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
+[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
+[color=white] (Github Mirror)"""
+FACTS_TITLE,[wave amp=25.0 freq=1.0 connected=1][color=yellow]Random Science Fact:\n,TBT,[wave amp=25.0 freq=1.0 connected=1][color=yellow]你知道嗎？\n,[wave amp=25.0 freq=1.0 connected=1][color=yellow]Anectode Scientifique au Hasard:\n
+FACT_1,"Muonium is an exotic element, one of several that you won't find on a real periodic table.",TBT,,"Muonium est un élément exotique, l'un de ceux que tu ne trouveras pas sur un vrai tableau périodique."
+FACT_2,"The most common form of Hydrogen is Protium, an atom with one proton, one electron and no neutrons.",TBT,氫最常見的同位素是氕（Protium），它由一個質子、一個電子組成，且沒有中子。,"La forme la plus commune d'Hydrogène est Protium, un atome avec un proton, un éléctron et aucun neutron."
+FACT_3,"Helium's freezing temperature is normally below absolute zero, which means solid Helium is normally impossible.",TBT,,"Le point de fusion d'Hélium est normalement en dessous du zéro absolu, ce qui veut dire qu'il est normalement impossible de le trouver à l'état solide."
+FACT_4,"Lithium and other alkali metals are very reactive, catching fire or even exploding on contact with water.",TBT,,"Lithium et les autres métaux alcalins sont très réactifs, ils prennent feu ou même explosent au contact de l'eau."
+FACT_5,"Pure beryllium is grey. The catto's color is based on emerald, which contains beryllium.",TBT,,"Le béryllium pure est gris. La couleur du catto est basée sur les émeraudes, qui contiennent du béryllium."
+FACT_6,Boron cannot be naturally created through nuclear fusion in stars; he is only produced by cosmic rays and supernovae.,TBT,,Bore ne peut pas être naturellement créé par la fusion nucléaire des étoiles; Il est seulement produit par des rayons cosmiques et des supernovas.
+FACT_7,Carbon is the fourth most common element in the universe.,TBT,,Carbone est le quatrième élément le plus commun dans l'univers.
+FACT_8,"Nitrogen is called Azote in some languages, which means ''no life'' in Ancient Greek.",TBT,,"Azote est encore appelée Nitrogène dans d'autres langues, qui signifie « formateur de salpêtre » en grec ancien."
+FACT_9,Oxygen is the third most common element in the universe.,TBT,,Oxygène est le troisième élément le plus commun dans l'univers.
+FACT_10,"Fluorine is one of the few gases that actually have a colour, in this case a very pale yellow.",TBT,,"Fluor est l'une des seuls gaz qui a une couleur, dans son cas un jaune très pale."
+FACT_11,Noble gases like Neon never burn.,TBT,,Les gaz nobles tel que Néon ne brûlent jamais.
+FACT_12,Magnesium is good for your body! You can find her in most fruits and vegetables.,TBT,,Magnésium est bonne pour ton corps! Tu peux la trouver dans la plupart des fruits et légumes.
+FACT_13,"Aluminium won't protect you from aliens, sorry.",TBT,,"Aluminium ne te protégera pas des aliens, désolé."
+FACT_14,Silicon is in your walls.,TBT,,Silicium est dans tes murs.
+FACT_15,"Phosphorus is one of the six most common elements in living things, the others being Hydrogen, Carbon, Nitrogen, Oxygen and Sulfur.",TBT,,"Phosphore est l'un des six éléments les plus communs dans les êtres vivants, les autres étant Hydrogène, Carbone, Azote, Oxygène et Soufre."
+FACT_16,Sulfur tends to form eight-atom rings; she's called Octasulfur when she does that.,TBT,,Soufre a tendance à former des anneaux de huit atomes; Elle est appelée Octasoufre quand elle fait ça.
+FACT_17,"Chlorine is a halogen, meaning she's extremely reactive and pretty dangerous. That's why she is used to kill bacteria in pools.",TBT,,"Chlore est un halogène, donc elle est extrêmement réactive et assez dangereuse. C'est pourquoi on l'utilise pour tuer les bactéries dans les piscines."
+FACT_18,"Argon is the third most common element in Earth's atmosphere, after Nitrogen and Oxygen.",TBT,,"Argon est le troisième élément le plus commun dans l'atmosphère terrestre, après Azote et Oxygène."
+FACT_19,"Bananas contain a tiny bit of antimatter thanks to Potassium-40, who lives in them and spits out positrons.",TBT,,"Les bananes contiennent un tout petit peu d'antimatière grâce à Potassium 40, qui vit dedans et recrache des positons."
+FACT_20,"Calcium is found not only in milk and bones, but also deep inside the Earth's core.",TBT,,"Calcium se trouve non seulement dans le lait et les os, mais aussi au fin fond du noyau terrestre."
+FACT_21,Science is awesome!,TBT,,"La science, c'est génial!"
+FACT_22,"Sodium is monoisotopic - he only has one stable form, Sodium-23.",TBT,,"Sodium est monoisotopique - il n'a qu'une seule forme stable, Sodium 23."
+PAUSE_TITLE,Pause,TBT,暫停,Pause
+PAUSE_QUIT,Quit to Menu,TBT,返回主選單,Quitter vers le Menu
+PAUSE_RESET,Reset all options,TBT,重置選項,Réinitialiser options
+PAUSE_BACK,Back to Game,TBT,返回遊戲,Retour au Jeu
 MAIN_HINT,"Middle/right mouse button to drag screen
 Scroll to zoom
 Space to open/close the periodic table
 Esc to open/close settings
-R to clear and reset Catto and Particle count",TBT
-MAIN_CHRISTMAS,Christmas Art,TBT
-OK,OK,TBT
-STATE_SOLID,solid,TBT
-STATE_LIQUID,liquid,TBT
-STATE_GAS,gas,TBT
-ETYPE_NONMETAL,nonmetal,TBT
-ETYPE_METALLOID,metalloid,TBT
-ETYPE_METAL,metal,TBT
+R to clear and reset Catto and Particle count",TBT,"按下滑鼠中鍵/右鍵  拖曳鏡頭
+滾動滑鼠中鍵  縮放鏡頭
+按下空格鍵  開啟/關閉元素週期表
+退出鍵  開啟/關閉設定
+R鍵 重置場景",Déplace la caméra avec le clic milieu ou droit de la souris
+MAIN_CHRISTMAS,Christmas Art,TBT,聖誕賀圖,Art de Noël
+OK,OK,TBT,OK,OK
+STATE_SOLID,solid,TBT,固體,solide
+STATE_LIQUID,liquid,TBT,液體,liquide
+STATE_GAS,gas,TBT,氣體,gaz
+ETYPE_NONMETAL,nonmetal,TBT,非金屬,non-métal
+ETYPE_METALLOID,metalloid,TBT,類金屬,métalloïde
+ETYPE_METAL,metal,TBT,金屬,métal
 ELEMENT_DESC_0,"Hydrogen's little sibling. Extremely unstable.
-Half-Life: ~1 microsecond",TBT
-ELEMENT_DESC_1,"Grandmother of all elements. Readily bonds with many others, but tends to leave the party when a metal comes in. Usually peaceful, but has an explosive side.",TBT
+Half-Life: ~1 microsecond",TBT,,"Petite frœur d'Hydrogène. Extrêmement instable.
+Demi-Vie: ~1 microseconde"
+ELEMENT_DESC_1,"Grandmother of all elements. Readily bonds with many others, but tends to leave the party when a metal comes in. Usually peaceful, but has an explosive side.",TBT,,"Grand-mère de tous les éléments. Prête à se lier avec beaucoup d'autres, mais a tendance à quitter la fête quand un métal arrive. Généralement tranquille, mais a un côté explosif."
 ELEMENT_DESC_2,"The first and lightest noble gas. Sleepy and sunny little guy. Shortest of all element cattos.
-Has an electronless alter ego known as Alpha Decay.",TBT
-ELEMENT_DESC_3,Lightest alkali metal. Pretty jumpy and prone to mood swings. Good therapist.,TBT
-ELEMENT_DESC_4,Lightest alkaline earth metal. Gemstone collector.,TBT
-ELEMENT_DESC_5,"Relatively strong metal, often eager to help others.",TBT
-ELEMENT_DESC_6,"Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!",TBT
-ELEMENT_DESC_7,"Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well.",TBT
-ELEMENT_DESC_8,"Notorious pyromaniac, but also cherished by living things.",TBT
-ELEMENT_DESC_9,"The lightest halogen, a yellowish gas. Competent dentist despite her gremlin-like nature.",TBT
-ELEMENT_DESC_10,"Second-lightest noble gas, the only one lighter than air other than Helium. Shiny girl.",TBT
-ELEMENT_DESC_11,"Second-lightest alkali. Besties with Chlorine, though their relationship is pretty salty. One of the animal-loving elements.",TBT
-ELEMENT_DESC_12,Second-lightest alkaline earth. Firmly believes apples are better than oranges.,TBT
-ELEMENT_DESC_13,Metalloid who hardly lets go of his comedically large spoon. Secretly a conspiracy theorist.,TBT
-ELEMENT_DESC_14,"Programmer and generally loves electronics. Good friends with Carbon and Oxygen; like the former, he is quite silly and friendly.",TBT
-ELEMENT_DESC_15,"One of the lesser-known members of Team SPONCH along with Sulfur. Wears a hat to protect himself from sunlight, which turns him red (with no other negative effects, really - he just doesn't like being red).",TBT
-ELEMENT_DESC_16,"Friendly like her upstairs neighbour, but slightly more chaotic. Subject to rumours about her bad smell, but doesn't really mind it - all she wants is to be long.",TBT
-ELEMENT_DESC_17,𝒮𝑜𝒹𝒾𝓊𝓂'𝓈 𝑔𝒶𝓈𝑒𝑜𝓊𝓈 𝒶𝒸𝓆𝓊𝒶𝒾𝓃𝓉𝒶𝓃𝒸𝑒.,TBT
-ELEMENT_DESC_18,Most Greek of the nobles.,TBT
-ELEMENT_DESC_19,"An alkali who loves bananas, potatoes, pomegranates and other funny foods.",TBT
-ELEMENT_DESC_20,Spooky scary skeleton who loves milk.,TBT
-ELEMENT_DESC_21,Lightbulb boi. A bit of an airhead.,TBT
-ELEMENT_DESC_22,𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙼𝙴𝚃𝙰𝙻 𝙺𝙽𝙾𝚆𝙽 𝙵𝙾𝚁 𝙸𝚃𝚂 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙰𝙻 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝚈.,TBT
-ELEMENT_DESC_23,Metallic hype-man.,TBT
-ELEMENT_DESC_24,Shiny girl (metal!). Friends with Oxygen and Gadolinium.,TBT
-ELEMENT_DESC_25,Catto of few words.,TBT
-ELEMENT_DESC_26,Deathly afraid of water. Manages the Purriodic Table hotel.,TBT
-ELEMENT_DESC_27,"Usually very shy, but quite a silly goblin once out of his shell. Likes pottery, DnD, Samarium, and assembling batteries with Lithium.",TBT
-ELEMENT_DESC_28,Thinks about money most of the time.,TBT
-ELEMENT_DESC_29,"Nicknamed Lady Liberty for reasons unclear to her. Friends with Silver, Nickel, Gold and other ""coin"" metals.",TBT
-ELEMENT_DESC_30,"Iron's bestie, stands up for him whenever he can.",TBT
-ELEMENT_DESC_31,Asterix's droopiest fan.,TBT
-ELEMENT_DESC_32,"""Ich war im ersten Spitzentransistor!""",TBT
-ELEMENT_DESC_33,"Toxic metalloid, lives up to the first four letters of his name. Nobody likes him, except maybe his sisters... as a prank target.",TBT
-ELEMENT_DESC_34,"Colourful nonmetal, enamored with the Moon.",TBT
-ELEMENT_DESC_35,"Mercury's bestie, a very mischievous liquid. Most notorious for his Horrid Miasma.",TBT
-ELEMENT_DESC_36,"Noble gas. Never explodes, despite the name.",TBT
-ELEMENT_DESC_37,"Heavy alkali metal, dangerously obsessed with pyrotechnics.",TBT
-ELEMENT_DESC_38,Pretty abrasive alkaline earth metal.,TBT
-ELEMENT_DESC_39,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT
-ELEMENT_DESC_40,Heavily crystallized catto; became such after getting sand in xeir eye once.,TBT
-ELEMENT_DESC_41,Tantalum's upstairs neighbour.,TBT
-ELEMENT_DESC_42,"""Gifted boy"". He likes cauliflowers!",TBT
+Has an electronless alter ego known as Alpha Decay.",TBT,,"Le premier gaz noble et le plus léger. Petit gars radieux et endormi. Le plus petit de tous les element cattos.
+Son alter ego privé d'éléctrons est connu sous le nom de Particule Alpha."
+ELEMENT_DESC_3,Lightest alkali metal. Pretty jumpy and prone to mood swings. Good therapist.,TBT,,Le plus léger des métaux alcalins. Assez agité et susceptible à des sautes d'humeur. Bon thérapeute.
+ELEMENT_DESC_4,Lightest alkaline earth metal. Gemstone collector.,TBT,,La plus légère des métaux alcalino-terreux. Collectioneuse de gemmes.
+ELEMENT_DESC_5,"Relatively strong metal, often eager to help others.",TBT,,"Métal relativement fort, souvent prêt à aider son prochain."
+ELEMENT_DESC_6,"Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!",TBT,,"Métalloïde loufoque, sociable et plein de vie. Meilleurs ami d'Hydrogène, d'Azote et d'Oxygène. Ainsi que Fer et Silicium. Et puis... En fait, il adore tout le monde!"
+ELEMENT_DESC_7,"Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well.",TBT,,"L'amie d'Oxygène qui adore jardiner et les crèmes glacées. Essaye souvent d'empêcher les frasques d'Oxygène, mais ça ne finit pas toujours bien."
+ELEMENT_DESC_8,"Notorious pyromaniac, but also cherished by living things.",TBT,,"Pyromane notoire, mais aussi chérie des êtres vivants."
+ELEMENT_DESC_9,"The lightest halogen, a yellowish gas. Competent dentist despite her gremlin-like nature.",TBT,,"La plus légère des halogènes, un gaz jaunâtre. Dentiste compétente malgré sa nature gremlinesque."
+ELEMENT_DESC_10,"Second-lightest noble gas, the only one lighter than air other than Helium. Shiny girl.",TBT,,"La deuxième plus légère des gaz nobles, la seule qui est plus légère que l'air autre qu'Hélium. Une fille lumineuse."
+ELEMENT_DESC_11,"Second-lightest alkali. Besties with Chlorine, though their relationship is pretty salty. One of the animal-loving elements.",TBT,,"Le deuxième plus léger des alcalins. Meilleur ami de Chlore, bien que leur relation soit assez salée. L'un des éléments qui adorent les animaux."
+ELEMENT_DESC_12,Second-lightest alkaline earth. Firmly believes apples are better than oranges.,TBT,,La deuxième plus légère des alcalino-terreux. Pense catégoriquement que les pommes sont meilleures que les oranges.
+ELEMENT_DESC_13,Metalloid who hardly lets go of his comedically large spoon. Secretly a conspiracy theorist.,TBT,,Métalloïde qui a du mal à se séparer de sa cuillère surdimensionnée. Secrètement un complotiste.
+ELEMENT_DESC_14,"Programmer and generally loves electronics. Good friends with Carbon and Oxygen; like the former, he is quite silly and friendly.",TBT,,"Programmeur qui adore l'éléctronique en général. Bon ami d'Oxygène et de Carbone; comme ce dernier, il est plutôt loufoque et amical."
+ELEMENT_DESC_15,"One of the lesser-known members of Team SPONCH along with Sulfur. Wears a hat to protect himself from sunlight, which turns him red (with no other negative effects, really - he just doesn't like being red).",TBT,,"L'un des membres de la Team SPONCH les moins connus avec Soufre. Porte un chapeau pour le protéger de la lumière du soleil, qui le fait rougir (sans aucun autre effet négatif en fait - il n'aime juste pas être rouge)."
+ELEMENT_DESC_16,"Friendly like her upstairs neighbour, but slightly more chaotic. Subject to rumours about her bad smell, but doesn't really mind it - all she wants is to be long.",TBT,,"Amicale comme sa voisine d'en-haut, mais légerement plus chaotique. Est sujet à rumeurs à propos de sa puenteur, mais elle ne s'en soucie pas - tout ce qu'elle veut c'est s'allonger."
+ELEMENT_DESC_17,𝒮𝑜𝒹𝒾𝓊𝓂'𝓈 𝑔𝒶𝓈𝑒𝑜𝓊𝓈 𝒶𝒸𝓆𝓊𝒶𝒾𝓃𝓉𝒶𝓃𝒸𝑒.,TBT,,𝐿𝒶 𝒸𝑜𝓃𝓃𝒶𝒾𝓈𝓈𝒶𝓃𝒸𝑒 𝑔𝒶𝓏𝑒𝓊𝓈𝑒 𝒹𝑒 𝒮𝑜𝒹𝒾𝓊𝓂.
+ELEMENT_DESC_18,Most Greek of the nobles.,TBT,,Lae plus grecx des nobles.
+ELEMENT_DESC_19,"An alkali who loves bananas, potatoes, pomegranates and other funny foods.",TBT,,"Une alcaline qui adore les bananes, les patates, les grenades et autres nourritures marrantes."
+ELEMENT_DESC_20,Spooky scary skeleton who loves milk.,TBT,,Un sac d'os sans squelette dans le placard et qui adore le lait.
+ELEMENT_DESC_21,Lightbulb boi. A bit of an airhead.,TBT,,Tête d'ampoule. Un peu étourdi.
+ELEMENT_DESC_22,𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙼𝙴𝚃𝙰𝙻 𝙺𝙽𝙾𝚆𝙽 𝙵𝙾𝚁 𝙸𝚃𝚂 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙰𝙻 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝚈.,TBT,,𝙼𝙴́𝚃𝙰𝙻 𝙳𝙴 𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙲𝙾𝙽𝙽𝚄 𝙿𝙾𝚄𝚁 𝚂𝙰 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝙴́ 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙴𝙻𝙻𝙴.
+ELEMENT_DESC_23,Metallic hype-man.,TBT,,Hype-man métallique.
+ELEMENT_DESC_24,Shiny girl (metal!). Friends with Oxygen and Gadolinium.,TBT,,Fille éclatante (et métallique!). Amie avec Oxygène et Gadolinium.
+ELEMENT_DESC_25,Catto of few words.,TBT,,Catto de peu de mots.
+ELEMENT_DESC_26,Deathly afraid of water. Manages the Purriodic Table hotel.,TBT,,A une peur mortelle de l'eau. Gère l'hotel du Tableau Purriodique.
+ELEMENT_DESC_27,"Usually very shy, but quite a silly goblin once out of his shell. Likes pottery, DnD, Samarium, and assembling batteries with Lithium.",TBT,,"Généralement très timide, mais devient assez foufou quand il sort de sa coquille. Aime la poterie, D&D, Samarium, et assembler des piles avec Lithium."
+ELEMENT_DESC_28,Thinks about money most of the time.,TBT,,Pense à l'argent la plupart du temps.
+ELEMENT_DESC_29,"Nicknamed Lady Liberty for reasons unclear to her. Friends with Silver, Nickel, Gold and other ""coin"" metals.",TBT,,"Surnomée ""Lady Liberty"" pour des raisons qui lui sont peu claires. Amie avec Argent, Nickel, Or et tous les autres ""métaux de monnaie""."
+ELEMENT_DESC_30,"Iron's bestie, stands up for him whenever he can.",TBT,,"Le meilleur ami de Fer, il le défend à chaque fois qu'il le peut."
+ELEMENT_DESC_31,Asterix's droopiest fan.,TBT,,Le fan d'Asterix le plus dégoulinant.
+ELEMENT_DESC_32,"""Ich war im ersten Spitzentransistor!""",TBT,「老子當初是參加老第一個點接觸電晶體滴誕生的！」,"""Ich war im ersten Spitzentransistor!"""
+ELEMENT_DESC_33,"Toxic metalloid, lives up to the first four letters of his name. Nobody likes him, except maybe his sisters... as a prank target.",TBT,,"Métalloïde toxique, dans tous les sens du terme. Personne ne l'aime, sauf peut-être ses sœurs... comme cible pour des farces."
+ELEMENT_DESC_34,"Colourful nonmetal, enamored with the Moon.",TBT,,"Non-métal haut en couleur, épris de la lune."
+ELEMENT_DESC_35,"Mercury's bestie, a very mischievous liquid. Most notorious for his Horrid Miasma.",TBT,,"Le meilleur pote de Mercure, un liquide très malicieux. Surtout connu pour son Épouvantable Miasme."
+ELEMENT_DESC_36,"Noble gas. Never explodes, despite the name.",TBT,,"Gaz noble. N'explose jamais, malgré son nom."
+ELEMENT_DESC_37,"Heavy alkali metal, dangerously obsessed with pyrotechnics.",TBT,,"Métal alcalin lourd, dangereusement obsédaé par la pyrotechnique."
+ELEMENT_DESC_38,Pretty abrasive alkaline earth metal.,TBT,,Métal alcalino-terreux assez agressive.
+ELEMENT_DESC_39,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT,,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby."
+ELEMENT_DESC_40,Heavily crystallized catto; became such after getting sand in xeir eye once.,TBT,,Catto largement cristallisxé; devenux comme ça après avoir reçu du sable dans son œil une fois.
+ELEMENT_DESC_41,Tantalum's upstairs neighbour.,TBT,,Lae voisaine de plafond de Tantalum.
+ELEMENT_DESC_42,"""Gifted boy"". He likes cauliflowers!",TBT,,"""Garçon prodige"". Il aime les choux-fleurs!"
 ELEMENT_DESC_43,"AKA Tech. Unique transition metal with no stable isotopes. Besties with Rhenium, considers him her brother. Not a hat.
-Half-life: 211,000 years",TBT
-ELEMENT_DESC_44,"AKA Ruth, named after Russia, kind of. If you shake her too much her hat will fall off.",TBT
-ELEMENT_DESC_45,Palladium's spouse. Big fan of catalytic converters.,TBT
-ELEMENT_DESC_46,"Rhodium's wife, named after the asteroid Pallas.",TBT
-ELEMENT_DESC_47,Shiny fan of jewelry and tableware. Best friends with Gold.,TBT
-ELEMENT_DESC_48,Avid painter. Her eyes are little screens!,TBT
+Half-life: 211,000 years",TBT,,"Alias Tech. Métal de transition unique avec aucun isotope stable. Meilleure amie de Rhénium, lequel elle considère comme son frère. Pas un chapeau.
+Demi-Vie: 211 000 ans"
+ELEMENT_DESC_44,"AKA Ruth, named after Russia, kind of. If you shake her too much her hat will fall off.",TBT,,"Alias Ruth, nommée à peu près d'après la Russie. Si tu la secoues trop, son chapeau va tomber."
+ELEMENT_DESC_45,Palladium's spouse. Big fan of catalytic converters.,TBT,,Épouxe de Palladium. Grandx fan de catalyseurs.
+ELEMENT_DESC_46,"Rhodium's wife, named after the asteroid Pallas.",TBT,,"Femme de Rhodium, nommée d'après l'astéroïde Pallas."
+ELEMENT_DESC_47,Shiny fan of jewelry and tableware. Best friends with Gold.,TBT,,Brillante fan de bijoux et d'argenterie. Meilleure amie d'Or.
+ELEMENT_DESC_48,Avid painter. Her eyes are little screens!,TBT,,Peintre passionnée. Ses yeux sont des petits écrans!
 ELEMENT_DESC_49,"Soft, clay-like metal.
-Half-life: 441 trillion years",TBT
-ELEMENT_DESC_50,"Although he's pretty soft, it usually takes a lot to break him; however he shows a more fragile side in cold environments.",TBT
-ELEMENT_DESC_51,,TBT
-ELEMENT_DESC_52,Half-life: 791 quintillion years,TBT
-ELEMENT_DESC_53,"The medical halogen. If you're hurt, they got you!",TBT
-ELEMENT_DESC_54,Watches movies in xer rare waking hours.,TBT
-ELEMENT_DESC_55,"The tallest element catto. Nicknamed ""Grandpa Clock"" (and hates it). Loses his temper if you as much as call him ""Cesium"".",TBT
-ELEMENT_DESC_56,,TBT
-ELEMENT_DESC_57,The first lanthanoid. Soft and shy. Has a crush on Cerium.,TBT
-ELEMENT_DESC_58,Named after the dwarf planet Ceres.,TBT
-ELEMENT_DESC_59,Huge fan of Hatsune Miku.,TBT
-ELEMENT_DESC_60,"Finds Iron, Cobalt and Nickel very attractive.",TBT
-ELEMENT_DESC_61,Half life: 2.6 years,TBT
-ELEMENT_DESC_62,Lanthanide who likes music and Cobalt.,TBT
-ELEMENT_DESC_63,,TBT
-ELEMENT_DESC_64,MRI monitor catto. Eagerly assists doctors in their work.,TBT
-ELEMENT_DESC_65,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT
-ELEMENT_DESC_66,This lanthanide loves to play hide-and-seek.,TBT
-ELEMENT_DESC_67,Quantum computer enthusiast (she even attached one to her eye!),TBT
-ELEMENT_DESC_68,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT
-ELEMENT_DESC_69,,TBT
-ELEMENT_DESC_70,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT
-ELEMENT_DESC_71,Dedicates herself to telling the time as precisely as possible.,TBT
-ELEMENT_DESC_72,"Zirconium's downstairs neighbour. The two used to look much more similar. Went to the Moon, but doesn't bring it up a lot.",TBT
-ELEMENT_DESC_73,Skilled mechanic.,TBT
-ELEMENT_DESC_74,AKA Wolfram. Very dense and heavy.,TBT
+Half-life: 441 trillion years",TBT,,"Métal mou, comme de l'argile.
+Demi-Vie: 441 billions d'années"
+ELEMENT_DESC_50,"Although he's pretty soft, it usually takes a lot to break him; however he shows a more fragile side in cold environments.",TBT,,"Bien qu'il soit plutôt tendre, il en faut beaucoup en général pour le briser; néanmoins il montre un côté plus fragile dans les environnements froids."
+ELEMENT_DESC_51,,TBT,,-
+ELEMENT_DESC_52,Half-life: 791 quintillion years,TBT,,Demi-Vie: 791 trillions d'années
+ELEMENT_DESC_53,"The medical halogen. If you're hurt, they got you!",TBT,,"L'halogène médecinal. Si t'es blessé(e), iel est là pour toi!"
+ELEMENT_DESC_54,Watches movies in xer rare waking hours.,TBT,,Regarde des films pendant ses rares heures d'éveil.
+ELEMENT_DESC_55,"The tallest element catto. Nicknamed ""Grandpa Clock"" (and hates it). Loses his temper if you as much as call him ""Cesium"".",TBT,,"Le plus grand des element cattos. Surnommé ""Grande pendule"" (et il déteste ça). Perd son sang froid si on épelle son nom autrement que ""Cæsium""."
+ELEMENT_DESC_56,,TBT,,-
+ELEMENT_DESC_57,The first lanthanoid. Soft and shy. Has a crush on Cerium.,TBT,,Le premier lanthanide. Doux et timide. A le béguin pour Cérium.
+ELEMENT_DESC_58,Named after the dwarf planet Ceres.,TBT,,Nommée d'après la planète naine Cérès.
+ELEMENT_DESC_59,Huge fan of Hatsune Miku.,TBT,,Énorme fan d'Hatsune Miku.
+ELEMENT_DESC_60,"Finds Iron, Cobalt and Nickel very attractive.",TBT,,"Trouve Fer, Cobalt et Nickel très attirants."
+ELEMENT_DESC_61,Half life: 2.6 years,TBT,,"Demi-Vie: 2,6 ans"
+ELEMENT_DESC_62,Lanthanide who likes music and Cobalt.,TBT,,Lanthanide qui aime la musique et Cobalt.
+ELEMENT_DESC_63,,TBT,,-
+ELEMENT_DESC_64,MRI monitor catto. Eagerly assists doctors in their work.,TBT,,Catto écran d'IRM. Aide avec ardeur les docteurs avec leur travail.
+ELEMENT_DESC_65,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT,,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby."
+ELEMENT_DESC_66,This lanthanide loves to play hide-and-seek.,TBT,,Cette lanthanide adore jouer à cache-cache.
+ELEMENT_DESC_67,Quantum computer enthusiast (she even attached one to her eye!),TBT,,Amateur d'ordinateur quantique (elle en a même attaché un à son œil!)
+ELEMENT_DESC_68,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT,,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby."
+ELEMENT_DESC_69,,TBT,,-
+ELEMENT_DESC_70,"Part of Team Ytterby, four elements found in and named after said Swedish village.",TBT,,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby."
+ELEMENT_DESC_71,Dedicates herself to telling the time as precisely as possible.,TBT,,Se consacre à donner l'heure le plus aussi précisement que possible.
+ELEMENT_DESC_72,"Zirconium's downstairs neighbour. The two used to look much more similar. Went to the Moon, but doesn't bring it up a lot.",TBT,,"Lae voisaine du dessous de Zirconium. Dans le passé, les deux se ressemblaient bien plus. A été sur la lune, mais ne le mentionne pas beaucoup."
+ELEMENT_DESC_73,Skilled mechanic.,TBT,,Méchano talentueuse.
+ELEMENT_DESC_74,AKA Wolfram. Very dense and heavy.,TBT,,Alias Wolfram. Très dense et lourd.
 ELEMENT_DESC_75,"Tech's bestie, considers her his sister.
-Half-life: 41.6 billion years",TBT
-ELEMENT_DESC_76,Densest element known (but still tries his best). Writer.,TBT
-ELEMENT_DESC_77,Very extraterrestrial metal. Hobbies include riding meteors and being extremely verbose.,TBT
-ELEMENT_DESC_78,Osmium's wife. Quite bright and knowledgeable about lots of things.,TBT
-ELEMENT_DESC_79,Posh and royal transition metal. Remarkably yellow due to the size of her atoms (she thinks that's an insult).,TBT
-ELEMENT_DESC_80,"Toxic, aggressive liquid metal.",TBT
-ELEMENT_DESC_81,"Mercury and Lead's neighbour, inbetween them in terms of danger. Shares Lead's distaste for humans.",TBT
-ELEMENT_DESC_82,"Metal who wishes she had more character like the other metals. Doesn't like humans, tends to bite.",TBT
+Half-life: 41.6 billion years",TBT,,"Meilleur ami de Tech, laquelle il considère comme une sœur.
+Demi-Vie: 41,6 milliards d'années"
+ELEMENT_DESC_76,Densest element known (but still tries his best). Writer.,TBT,,L'élement le plus dense connu (mais il continue de faire de son mieux). Écrivain.
+ELEMENT_DESC_77,Very extraterrestrial metal. Hobbies include riding meteors and being extremely verbose.,TBT,,Métal très extra-terrestre. Ses loisirs incluent monter à dos de météores et avoir un vocabulaire surdéveloppé.
+ELEMENT_DESC_78,Osmium's wife. Quite bright and knowledgeable about lots of things.,TBT,,Femme d'Osmium. Assez brillante et compétente dans beaucoup de choses.
+ELEMENT_DESC_79,Posh and royal transition metal. Remarkably yellow due to the size of her atoms (she thinks that's an insult).,TBT,,Métal de transition distinguée et royale. D'un jaune remarquable de par la taille de ses atomes (elle croit que c'est une insulte).
+ELEMENT_DESC_80,"Toxic, aggressive liquid metal.",TBT,,Métal liquide toxique et aggrésive.
+ELEMENT_DESC_81,"Mercury and Lead's neighbour, inbetween them in terms of danger. Shares Lead's distaste for humans.",TBT,,"Voisin de Mercure et de Plomb, entre elles deux en termes de danger. Partage son dégoût des humains avec Plomb."
+ELEMENT_DESC_82,"Metal who wishes she had more character like the other metals. Doesn't like humans, tends to bite.",TBT,,"Métal qui souhaiterait avoir plus de personalité comme les autres métaux. N'aime pas les humains, aurait tendance à les mordre."
 ELEMENT_DESC_83,"Colourful, veeeeeeeeeeeeeeeeeeeeeeeeeeery slightly radioactive metal. Besties with Oxygen since she owes his colours to her.
-Half-life: 20.1 quintillion years",TBT
+Half-life: 20.1 quintillion years",TBT,,"Haut en couleur, métal trèèèèèèèèèèèèèèèèèèèèèèèèèèès légèrement radioactif. Meilleure amie d'Oxygène puisque qu'il lui doit ses couleurs.
+Demi-Vie: 20,1 trillions d'années"
 ELEMENT_DESC_84,"Named after Poland. Radium's old friend, since they were both discovered by Marie Curie.
-Half-life: 138 days",TBT
+Half-life: 138 days",TBT,,"Nommée d'après la Pologne. Vieille amie de Radium, depuis qu'ils ont tous les deux été découverts par Marie Curie.
+Demi-Vie: 138 jours"
 ELEMENT_DESC_85,"Extremely elusive, mysterious element. Keep your eye on them.
-Half-life: 56 seconds",TBT
+Half-life: 56 seconds",TBT,,"Élement mystérieux, extrêmement fugace. Garde un œil sur lui.
+Demi-Vie: 56 secondes"
 ELEMENT_DESC_86,"A rather chaotic noble gas, likes breaking and entering and has a history of questionable medical practices.
-Half-life: 3.8 days",TBT
+Half-life: 3.8 days",TBT,,"Un gaz noble plutôt chaotique, qui aime entrer par effraction et a un passé de pratiques médicales douteuses.
+Demi-Vie: 3,8 jours"
 ELEMENT_DESC_87,"Named after France. Pretty irritable alkali metal.
-Half-life: 4.8 minutes",TBT
+Half-life: 4.8 minutes",TBT,,"Nommée d'après la France. Métal alcalin plutôt irritable.
+Demi-Vie: 4,8 minutes"
 ELEMENT_DESC_88,"Helped Marie Curie win the Nobel Prize. Got their hairstyle from her too!
-Half-life: 1599 years",TBT
+Half-life: 1599 years",TBT,,"A aidé Marie Curie à gagner le Prix Nobel. Lui a aussi piqué sa coiffure!
+Demi-Vie: 1599 ans"
 ELEMENT_DESC_89,"The first actinoid. Scared of nails.
-Half-life: 21.8 years",TBT
-ELEMENT_DESC_90,Half-life: 14 billion years,TBT
+Half-life: 21.8 years",TBT,,"Le premier actinide. A peur des clous.
+Demi-Vie: 21,8 ans"
+ELEMENT_DESC_90,Half-life: 14 billion years,TBT,,Demi-Vie: 14 milliards d'années
 ELEMENT_DESC_91,"A work-in-progress of Actinium (their eventual decay product).
-Half-life: 36250 years",TBT
+Half-life: 36250 years",TBT,,"Une esquisse d'Actinium (son produit de désintégration).
+Demi-Vie: 36250 ans"
 ELEMENT_DESC_92,"Named after the planet Uranus. Likes baking yellow cakes, offers them at every other dinner.
-Half-life: 4.5 billion years",TBT
+Half-life: 4.5 billion years",TBT,,"Nommé d'après la planète Uranus. Aime faire des gâteaux jaune, et les offrir à la plupart des dîners.
+Demi-Vie: 4,5 milliards d'années"
 ELEMENT_DESC_93,"Named after the planet Neptune.
-Half-life: 2.1 million years",TBT
+Half-life: 2.1 million years",TBT,,"Nommé d'après la planète Neptune.
+Demi-Vie: 2,1 millions d'années"
 ELEMENT_DESC_94,"Named after the dwarf planet Pluto.
-Half-life: 81.3 million years",TBT
+Half-life: 81.3 million years",TBT,,"Nommé d'après la planète naine Pluton.
+Demi-Vie: 81,3 millions d'années"
 ELEMENT_DESC_95,"Lightest man-made element, named after the United States of America, or both North and South America depending on who you ask.
-Half-life: 7350 years",TBT
+Half-life: 7350 years",TBT,,"L'élément le plus léger créé par l'homme, nommaé d'après les États-Unis d'Amérique, ou alors le continent d'Amérique selon qui on demande.
+Demi-Vie: 7350 ans"
 ELEMENT_DESC_96,"Named after Marie Curie. No real relation to Radium.
-Half-life: 15.6 million years",TBT
+Half-life: 15.6 million years",TBT,,"Nommée d'après Marie Curie. Aucune vraie relation à Radium.
+Demi-Vie: 15,6 millions d'années"
 ELEMENT_DESC_97,"Named after the city and university of Berkeley. Programmer and Tennessine's dad (his atoms were used to create her).
-Half-life: 1380 years",TBT
+Half-life: 1380 years",TBT,,"Nommé d'après la ville et l'université de Berkeley. Programmeur et père de Tennesse (ses atomes ont été utilisés pour la créer).
+Demi-Vie: 1380 ans"
 ELEMENT_DESC_98,"Named after the US state of California.
-Half life: 898 years",TBT
+Half life: 898 years",TBT,,"Nommée d'après l'état américain de Californie.
+Demi-Vie: 898 ans"
 ELEMENT_DESC_99,"Named after Albert Einstein.
-Half-life: 472 days",TBT
+Half-life: 472 days",TBT,,"Nommé d'après Albert Einstein.
+Demi-Vie: 472 jours"
 ELEMENT_DESC_100,"Named after Enrico Fermi, known for the paradox.
-Half-life: 100.5 days",TBT
+Half-life: 100.5 days",TBT,,"Nommaé d'après Enrico Fermi, connu pour son paradoxe.
+Demi-Vie: 100,5 jours"
 ELEMENT_DESC_101,"Named after Dmitri Mendeleev, known for arranging the elements the way they are. Nicknamed Ethan.
-Half-life: 51.6 days",TBT
+Half-life: 51.6 days",TBT,,"Nommé d'après Dmitri Mendeleev, connu pour avoir arranger les éléments comme ils le sont. Surnommé Éthan.
+Demi-Vie: 51,6 jours"
 ELEMENT_DESC_102,"Named after Alfred Nobel, known for the prize and for inventing dynamite.
-Half-life: 58 minutes",TBT
+Half-life: 58 minutes",TBT,,"Nommaé d'après Alfred Nobel, connu pour le Prix Nobel et pour avoir inventé la dynamite.
+Demi-Vie: 58 minutes"
 ELEMENT_DESC_103,"Named after Ernest Lawrence, the inventor of the cyclotron.
-Half-life: 11 hours",TBT
+Half-life: 11 hours",TBT,,"Nommé d'après Ernest Lawrence, l'inventeur du cyclotron.
+Demi-Vie: 11 heures"
 ELEMENT_DESC_104,"Named after Ernest Rutherford. Avid golfer.
-Half-life: 48 minutes",TBT
+Half-life: 48 minutes",TBT,,"Nommaé d'après Ernest Rutherford. Golfeuxe passionnaé.
+Demi-Vie: 48 minutes"
 ELEMENT_DESC_105,"Named after the Russian city of Dubna.
-Half-life: 16 hours",TBT
+Half-life: 16 hours",TBT,,"Nommaé d'après la ville de Dubna en Russie.
+Demi-Vie: 16 heures"
 ELEMENT_DESC_106,"Named after Glenn Seaborg.
-Half-life: 9.8 minutes",TBT
+Half-life: 9.8 minutes",TBT,,"Nommée d'après Glenn Seaborg.
+Demi-Vie: 9,8 minutes"
 ELEMENT_DESC_107,"Named after Niels Bohr, known for his model of the atom.
-Half-life: 2.4 minutes",TBT
+Half-life: 2.4 minutes",TBT,,"Nommaé d'après Niels Bohr, connu pour son modèle de l'atome.
+Demi-Vie: 2,4 minutes"
 ELEMENT_DESC_108,"Named after the German state of Hesse, where Darmstadt is.
-Half-life: 130 seconds",TBT
+Half-life: 130 seconds",TBT,,"Nommaé d'après l'état allemand d'Hesse, où est situé Darmstadt.
+Demi-Vie: 130 secondes"
 ELEMENT_DESC_109,"Named after Lise Meitner. In a relationship with Curium.
-Half-life: 4 seconds",TBT
+Half-life: 4 seconds",TBT,,"Nommée d'après Lise Meitner. Est en couple avec Curium.
+Demi-Vie: 4 secondes"
 ELEMENT_DESC_110,"Named after the German city of Darmstadt.
-Half-life: 14 seconds",TBT
+Half-life: 14 seconds",TBT,,"Nommé d'après la ville de Darmstadt en Allemagne.
+Demi-Vie: 14 secondes"
 ELEMENT_DESC_111,"Named after Wilhelm Röntgen (Roentgen).
-Half-life: 130 seconds",TBT
+Half-life: 130 seconds",TBT,,"Nommaé d'après Wilhelm Röntgen.
+Demi-Vie: 130 secondes"
 ELEMENT_DESC_112,"Named after Nicolaus Copernicus.
-Half-life: 30 seconds",TBT
+Half-life: 30 seconds",TBT,,"Nommé d'après Nicolaus Copernicus.
+Demi-Vie: 30 secondes"
 ELEMENT_DESC_113,"Named after Japan.
-Half-life: 9.5 seconds",TBT
+Half-life: 9.5 seconds",TBT,以日本為命名的元素,"Nommée d'après le Japon.
+Demi-Vie: 9,5 secondes"
 ELEMENT_DESC_114,"Named after Georgy Flyorov.
-Half-life: 2.1 seconds",TBT
+Half-life: 2.1 seconds",TBT,,"Nommée d'après Georgy Flyorov.
+Demi-Vie: 2,1 secondes"
 ELEMENT_DESC_115,"Named after Moscow, Russia's capital city.
-Half-life: 650 milliseconds",TBT
+Half-life: 650 milliseconds",TBT,,"Nommé d'après Moscou, la capitale de la Russie.
+Demi-Vie: 650 millisecondes"
 ELEMENT_DESC_116,"Named after the Lawrence Livermore National Lab (LLNL).
-Half-life: 80 milliseconds",TBT
+Half-life: 80 milliseconds",TBT,,"Nommée d'après le laboratoire national Lawrence Livermore.
+Demi-Vie: 80 millisecondes"
 ELEMENT_DESC_117,"Named after the US state of Tennessee. Currently the youngest element, created by humans in 2009-2010.
-Half-life: 51 milliseconds",TBT
+Half-life: 51 milliseconds",TBT,鿫,"Nommée d'après l'état américain de Tennessee. Actuellement l'élément la plus jeune, créée par les humains en 2009/2010.
+Demi-Vie: 51 millisecondes"
 ELEMENT_DESC_118,"The heaviest known ""noble gas"" and element overall. Incredibly unstable.
-Half-life: 700 microseconds",TBT
-INV_PROTON,Proton,TBT
-INV_PROTON_DESC,"The Hydrogen nucleus, but also the building block of other atomic nuclei.",TBT
-INV_NEUTRON,Neutron,TBT
+Half-life: 700 microseconds",TBT,已知最重的「惰性氣體」，極不穩定。半衰期：700 微秒,"Le ""gaz noble"" et l'élément en général le plus lourd connu. Incroyablement instable.
+Demi-Vie: 700 microsecondes"
+INV_PROTON,Proton,TBT,質子,Proton
+INV_PROTON_DESC,"The Hydrogen nucleus, but also the building block of other atomic nuclei.",TBT,質子是氫-1原子的原子核，也是其他原子核的基本組成單位。,"Le noyau d'Hydrogène, mais aussi la composante de base des autres noyaux atomiques."
+INV_NEUTRON,Neutron,TBT,中子,Neutron
 INV_NEUTRON_DESC,"Like a proton, but with no electric charge. Adds mass to atoms, creating isotopes.
-Half-life: 15 minutes",TBT
-INV_ELECTRON,Electron,TBT
-INV_ELECTRON_DESC,"Zippy-zappy little thing. If a catto has unequal numbers of protons and electrons, they are ionized (charged) and are pulled towards ions with the opposite charge.",TBT
-INV_PURRCENT,Purrcent,TBT
-INV_PURRCENT_DESC,Our lab cat. Make sure to keep him safe.,TBT
-INV_BUNGY,Bungy,TBT
-INV_BUNGY_DESC,???some kind of alien fellow???,TBT
-COMPOUND_H2O,Water,TBT
-COMPOUND_H2O_DESC,She solos.,TBT
-ELEM_UPQUARK,Up Quark,TBT
-ELEM_UPQUARK_DESC,Up quarks are elementary particles found inside protons and neutrons. These have a positive charge. Due to an effect called color confinement quarks cannot exist on their own for more than a miniscule fraction of a second.,TBT
-ELEM_DOWNQUARK,Down Quark,TBT
-ELEM_DOWNQUARK_DESC,Down quarks are elementary particles found inside protons and neutrons. These have a negative charge. Due to an effect called color confinement quarks cannot exist on their own for more than a miniscule fraction of a second.,TBT
-ELEM_NEUTRINO,Neutrino,TBT
-ELEM_NEUTRINO_DESC,"Neutrinos are very light leptons with no electric charge. They are usually created together with electrons or positrons in decaying atoms. Due to their extremely low mass, neutrinos almost never interact with other matter and are therefore hard to detect.",TBT
-ELEM_ANTINEUTRINO,Anti-Neutrino,TBT
-ELEM_ANTINEUTRINO_DESC,"Anti-Neutrinos are the antimatter counterpart to neutrinos. Like neutrinos, they have no charge. If an antineutrino meets a neutrino, they will both become photons.",TBT
-ELEM_POSITRON,Positron,TBT
-ELEM_POSITRON_DESC,"Positrons are the antimatter counterpart to electrons. Like all antimatter, they are mostly created by decaying atoms. Free positrons will scatter photons (change their direction). If a positron meets an electron, they will both become photons.",TBT
-INV_BOX,Box,TBT
-INV_BOX_DESC,A black square. Janky physics. Build whatever you want with it!,TBT
-PURR_CLOSE,Close Table,TBT
-PURR_SUMMON,Click a catto to summon it!,TBT
-PURR_NUCLEUS_TOGGLE,Nucleus,TBT
-HUD_TIMERATE,Time Rate: ,TBT
-HUD_AIRPRESSURE,Air Pressure: ,TBT
-HUD_GRAVITY,Gravity: ,TBT
-HUD_RESETCOND,Reset Conditions,TBT
-PRESET_NONE,None,TBT
-PRESET_EARTH,Earth,TBT
-PRESET_MOON,Moon,TBT
-PRESET_SPACE,Deep Space,TBT
-PRESET_SUNCORE,Sun Core,TBT
-PRESET_FRANK,Frank,
+Half-life: 15 minutes",TBT,"像質子一樣，但沒有電荷。中子會增加原子的質量，並形成同位素。
+半衰期：約15分鐘。","Comme un proton, mais sans charge éléctrique. Donne de la masse aux atomes, ce qui fait des isotopes."
+INV_ELECTRON,Electron,TBT,電子,Éléctron
+INV_ELECTRON_DESC,"Zippy-zappy little thing. If a catto has unequal numbers of protons and electrons, they are ionized (charged) and are pulled towards ions with the opposite charge.",TBT,,"Petit machin vif comme un éclair. Si un catto a un nombre inégal de protons et d'éléctrons, il est ionisé (chargé) et est attiré par des ions de charge opposée."
+INV_PURRCENT,Purrcent,TBT,阿嚕,Purrcent
+INV_PURRCENT_DESC,Our lab cat. Make sure to keep him safe.,TBT,這是我們實驗室的貓，要記得保護好牠。,Notre chat de labo. Veille bien sur lui.
+INV_BUNGY,Bungy,TBT,邦吉,Bungy
+INV_BUNGY_DESC,???some kind of alien fellow???,TBT,???某種外星夥伴???,???une sorte d'alien???
+COMPOUND_H2O,Water,TBT,水,Eau
+COMPOUND_H2O_DESC,She solos.,TBT,,C'est la meilleure.
+ELEM_UPQUARK,Up Quark,TBT,上夸克,Quark Up
+ELEM_UPQUARK_DESC,Up quarks are elementary particles found inside protons and neutrons. These have a positive charge. Due to an effect called color confinement quarks cannot exist on their own for more than a miniscule fraction of a second.,TBT,上夸克是存在於質子和中子裡的一種基本粒子，帶有正電荷。由於「夸克禁閉」（color confinement）的現象，夸克不能單獨存在，只能被束縛在質子或中子這類粒子裡。,"Les quarks up sont des particules élémentaires qu'on trouve dans les protons et les neutrons. Ils ont une charge positive. À cause d'un effet qu'on appelle le confinement de couleur, les quarks ne peuvent éxister tout seuls plus d'une minuscule fraction de seconde."
+ELEM_DOWNQUARK,Down Quark,TBT,下夸克,Quark Down
+ELEM_DOWNQUARK_DESC,Down quarks are elementary particles found inside protons and neutrons. These have a negative charge. Due to an effect called color confinement quarks cannot exist on their own for more than a miniscule fraction of a second.,TBT,下夸克是存在於質子和中子裡的一種基本粒子，帶有負電荷。由於「夸克禁閉」（color confinement）這種現象，夸克不能單獨存在，只能被束縛在質子或中子這類粒子裡。,"Les quarks down sont des particules élémentaires qu'on trouve dans les protons et les neutrons. Ils ont une charge négative. À cause d'un effet qu'on appelle le confinement de couleur, les quarks ne peuvent éxister tout seuls plus d'une minuscule fraction de seconde."
+ELEM_NEUTRINO,Neutrino,TBT,電微中子,Neutrino
+ELEM_NEUTRINO_DESC,"Neutrinos are very light leptons with no electric charge. They are usually created together with electrons or positrons in decaying atoms. Due to their extremely low mass, neutrinos almost never interact with other matter and are therefore hard to detect.",TBT,電中微子是一種非常輕、沒有電荷的粒子。它們通常在原子衰變時，和電子或正電子一起產生。因為質量極小，中微子幾乎不會和其他物質互相作用，所以很難被偵測到。,"Les neutrinos sont des leptons très légers sans aucune charge éléctrique. Ils sont généralement créés avec des éléctrons et des positons dans les atomes en désintégration. De par leur masse extrêmement basse, les neutrinos n'intéragissent presque jamais avec d'autres matières et sont donc difficilement détectables."
+ELEM_ANTINEUTRINO,Anti-Neutrino,TBT,反電微中子,Antineutrino
+ELEM_ANTINEUTRINO_DESC,"Anti-Neutrinos are the antimatter counterpart to neutrinos. Like neutrinos, they have no charge. If an antineutrino meets a neutrino, they will both become photons.",TBT,反電微中子就是電微中子的「反物質版本」。它們同樣沒有電荷。如果反電微中子和電微中子碰在一起，會互相消失，變成光子或其他粒子。,"Les antineutrinos sont les équivalents des neutrinos en antimatière. Comme les neutrinos, ils n'ont pas de charge. Si un antineutrino rencontre un neutrino, tous deux deviendront des photons."
+ELEM_POSITRON,Positron,TBT,正子,Positon
+ELEM_POSITRON_DESC,"Positrons are the antimatter counterpart to electrons. Like all antimatter, they are mostly created by decaying atoms. Free positrons will scatter photons (change their direction). If a positron meets an electron, they will both become photons.",TBT,正電子是電子的反粒子，通常在原子衰變時產生。當正電子單獨存在時，會改變光子的方向；但如果它遇到電子，兩者會一起消失，變成光子並釋放能量。,"Les positons sont les équivalents des éléctrons en antimatière. Comme toute antimatière, ils sont principalement créés par des atomes en désintégration. Les positons libres diffusent les photons (ils changent leur directions). Si un positon rencontre un éléctron, tous deux deviendront des photons."
+INV_BOX,Box,TBT,箱子,Boîte
+INV_BOX_DESC,A black square. Janky physics. Build whatever you want with it!,TBT,黑色方塊一個，物理隨便來。想拿來幹嘛都行！,Un carré noir un peu bancal. Construis ce que tu veux avec!
+PURR_CLOSE,Close Table,TBT,關閉週期表,Fermer
+PURR_SUMMON,Click a catto to summon it!,TBT,點擊週期表生成對應的小貓,Clique sur un catto pour l'ajouter!
+PURR_NUCLEUS_TOGGLE,Nucleus,TBT,核鍾模式,Noyau
+HUD_TIMERATE,Time Rate: ,TBT,時間進行速度：,Vitesse du Temps :
+HUD_AIRPRESSURE,Air Pressure: ,TBT,氣壓：,Pression de l'Air :
+HUD_GRAVITY,Gravity: ,TBT,重力：,Gravité :
+HUD_RESETCOND,Reset Conditions,TBT,重置環境狀態,Réinit. Conditions
+PRESET_NONE,None,TBT,無,Aucun
+PRESET_EARTH,Earth,TBT,地球,Terre
+PRESET_MOON,Moon,TBT,月球,Lune
+PRESET_SPACE,Deep Space,TBT,外太空,Espace Profond
+PRESET_SUNCORE,Sun Core,TBT,太陽核心,Noyau Solaire
+PRESET_FRANK,Frank,TBT,法蘭克,Frank
