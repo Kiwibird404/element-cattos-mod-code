@@ -37,6 +37,10 @@ general/2d_panning_strength=1.0
 glob="*res://glob.gd"
 debug="*uid://c87700utuotmf"
 
+[debug]
+
+settings/stdout/verbose_stdout=true
+
 [display]
 
 window/size/viewport_width=1024
@@ -139,6 +143,10 @@ locale/translations=PackedStringArray("res://translations.en.translation", "res:
 [navigation]
 
 pathfinding/max_threads=-1
+
+[network]
+
+limits/debugger/max_chars_per_second=10000000
 
 [physics]
 

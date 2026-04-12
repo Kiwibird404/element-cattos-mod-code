@@ -712,2253 +712,6 @@ scale_amount_curve = SubResource("Curve_0c68l")
 color = Color(1, 1, 1, 0.25098)
 color_initial_ramp = SubResource("Gradient_2rn4b")
 
-[node name="cattos4" type="Node2D" parent="." unique_id=1492601966]
-visible = false
-scale = Vector2(2.35, 2.35)
-
-[node name="hf" type="AnimatedSprite2D" parent="cattos4" unique_id=621720338]
-rotation = -0.261799
-sprite_frames = ExtResource("5")
-frame = 72
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/hf" unique_id=1633770832]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/hf" unique_id=474879549]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/hf" unique_id=1121813624]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ta" type="AnimatedSprite2D" parent="cattos4" unique_id=188040364]
-sprite_frames = ExtResource("5")
-frame = 73
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/ta" unique_id=747145792]
-position = Vector2(-12, -382)
-texture = ExtResource("8")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/ta" unique_id=210457978]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/ta" unique_id=335716243]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="w" type="AnimatedSprite2D" parent="cattos4" unique_id=1416961237]
-rotation = 0.261799
-sprite_frames = ExtResource("5")
-frame = 74
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/w" unique_id=1479136257]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/w" unique_id=32960016]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/w" unique_id=852424268]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="re" type="AnimatedSprite2D" parent="cattos4" unique_id=1740493790]
-rotation = 0.523599
-sprite_frames = ExtResource("5")
-frame = 75
-offset = Vector2(0, -400)
-
-[node name="windshield" type="Sprite2D" parent="cattos4/re" unique_id=96914321]
-position = Vector2(0, -380)
-texture = ExtResource("10")
-
-[node name="eye1" type="Sprite2D" parent="cattos4/re" unique_id=613772384]
-position = Vector2(-12, -381)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-region_enabled = true
-region_rect = Rect2(0, 0, 15, 10)
-
-[node name="eye2" type="Sprite2D" parent="cattos4/re" unique_id=225275215]
-position = Vector2(12, -381)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-region_enabled = true
-region_rect = Rect2(0, 0, 15, 10)
-
-[node name="mouth" type="Sprite2D" parent="cattos4/re" unique_id=183643443]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="os" type="AnimatedSprite2D" parent="cattos4" unique_id=973593385]
-rotation = 0.785398
-sprite_frames = ExtResource("5")
-frame = 76
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/os" unique_id=1992683529]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/os" unique_id=1213565284]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/os" unique_id=121083208]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="hair" type="Sprite2D" parent="cattos4/os" unique_id=841569947]
-position = Vector2(0, -400)
-texture = ExtResource("11")
-
-[node name="ir" type="AnimatedSprite2D" parent="cattos4" unique_id=1409359803]
-rotation = 1.0472
-sprite_frames = ExtResource("5")
-frame = 77
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/ir" unique_id=1664030456]
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/ir" unique_id=802021333]
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye3" type="Sprite2D" parent="cattos4/ir" unique_id=1487095961]
-position = Vector2(0, -388)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/ir" unique_id=1485329953]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="pt" type="AnimatedSprite2D" parent="cattos4" unique_id=161161904]
-rotation = 1.309
-sprite_frames = ExtResource("5")
-frame = 78
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/pt" unique_id=828378044]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/pt" unique_id=1313715342]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/pt" unique_id=1767943465]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="au" type="AnimatedSprite2D" parent="cattos4" unique_id=1549482907]
-rotation = 1.5708
-sprite_frames = ExtResource("5")
-frame = 79
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/au" unique_id=1248281215]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/au" unique_id=1590176871]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/au" unique_id=530539572]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="hg" type="AnimatedSprite2D" parent="cattos4" unique_id=2031101702]
-rotation = 1.8326
-sprite_frames = ExtResource("5")
-frame = 80
-offset = Vector2(0, -400)
-
-[node name="drip" type="CPUParticles2D" parent="cattos4/hg" unique_id=1412739727]
-position = Vector2(2.86102e-06, -380)
-texture = SubResource("GradientTexture2D_i3m5k")
-lifetime = 2.0
-emission_shape = 3
-emission_rect_extents = Vector2(20, 10)
-spread = 180.0
-gravity = Vector2(0, 100)
-scale_amount_min = 0.0
-scale_amount_max = 4.0
-scale_amount_curve = SubResource("Curve_vrnew")
-color = Color(0.5, 0.5, 0.5, 1)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/hg" unique_id=1597406633]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/hg" unique_id=271025359]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/hg" unique_id=1902473822]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="tl" type="AnimatedSprite2D" parent="cattos4" unique_id=71628066]
-rotation = 2.0944
-sprite_frames = ExtResource("5")
-frame = 81
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/tl" unique_id=1994752301]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/tl" unique_id=993522718]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/tl" unique_id=1510503702]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="pb" type="AnimatedSprite2D" parent="cattos4" unique_id=2018179441]
-rotation = 2.35619
-sprite_frames = ExtResource("5")
-frame = 82
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/pb" unique_id=1667676236]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/pb" unique_id=1248808825]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/pb" unique_id=1516571946]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="bi" type="AnimatedSprite2D" parent="cattos4" unique_id=567649104]
-rotation = 2.61799
-sprite_frames = ExtResource("5")
-frame = 83
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/bi" unique_id=702062319]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/bi" unique_id=1220085913]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/bi" unique_id=58867272]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="hair" type="Sprite2D" parent="cattos4/bi" unique_id=282823536]
-position = Vector2(0, -400)
-texture = ExtResource("12")
-
-[node name="po" type="AnimatedSprite2D" parent="cattos4" unique_id=1097309473]
-rotation = 2.87979
-sprite_frames = ExtResource("5")
-frame = 84
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/po" unique_id=2065421023]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/po" unique_id=549458550]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/po" unique_id=1815061524]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="at" type="AnimatedSprite2D" parent="cattos4" unique_id=1887288342]
-rotation = 3.14159
-sprite_frames = ExtResource("5")
-frame = 85
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/at" unique_id=946251357]
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/at" unique_id=1446154579]
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/at" unique_id=64140864]
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="CPUParticles2D" type="CPUParticles2D" parent="cattos4/at" unique_id=1399493636]
-position = Vector2(0, -380)
-amount = 100
-lifetime = 2.0
-local_coords = true
-emission_shape = 3
-emission_rect_extents = Vector2(32, 16)
-gravity = Vector2(0, 0)
-scale_amount_max = 30.0
-color_ramp = SubResource("Gradient_6163k")
-color_initial_ramp = SubResource("Gradient_ca2p6")
-
-[node name="rn" type="AnimatedSprite2D" parent="cattos4" unique_id=574192839]
-rotation = 3.40339
-sprite_frames = ExtResource("5")
-frame = 86
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/rn" unique_id=161420309]
-position = Vector2(-14, -382)
-texture = ExtResource("13")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/rn" unique_id=543364580]
-position = Vector2(14, -382)
-texture = ExtResource("14")
-flip_h = true
-
-[node name="fr" type="AnimatedSprite2D" parent="cattos4" unique_id=521141931]
-rotation = 3.66519
-sprite_frames = ExtResource("5")
-frame = 87
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/fr" unique_id=693749098]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="brow" type="Sprite2D" parent="cattos4/fr/eye1" unique_id=1361866483]
-position = Vector2(0, -5)
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/fr" unique_id=1142274544]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="brow" type="Sprite2D" parent="cattos4/fr/eye2" unique_id=836148446]
-position = Vector2(0, -5)
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/fr" unique_id=1150364073]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("15")
-
-[node name="ra" type="AnimatedSprite2D" parent="cattos4" unique_id=491115474]
-rotation = 3.92699
-sprite_frames = ExtResource("5")
-frame = 88
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/ra" unique_id=1489250778]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/ra" unique_id=1772113956]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/ra" unique_id=541748803]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="ac" type="AnimatedSprite2D" parent="cattos4" unique_id=1872052262]
-rotation = 4.18879
-sprite_frames = ExtResource("5")
-frame = 89
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/ac" unique_id=1658176385]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/ac" unique_id=168828540]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/ac" unique_id=1636282217]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="th" type="AnimatedSprite2D" parent="cattos4" unique_id=242759346]
-rotation = 4.45059
-sprite_frames = ExtResource("5")
-frame = 90
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/th" unique_id=2057733950]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/th" unique_id=967101343]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/th" unique_id=2102062397]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="pa" type="AnimatedSprite2D" parent="cattos4" unique_id=184826957]
-rotation = 4.71239
-sprite_frames = ExtResource("5")
-frame = 91
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/pa" unique_id=2012743167]
-modulate = Color(0, 0, 1, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/pa" unique_id=1655694480]
-modulate = Color(0, 0, 1, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/pa" unique_id=1718743238]
-modulate = Color(0, 0, 1, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="u" type="AnimatedSprite2D" parent="cattos4" unique_id=145470292]
-rotation = -1.309
-sprite_frames = ExtResource("5")
-frame = 92
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/u" unique_id=29339712]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/u" unique_id=1170378203]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/u" unique_id=203064171]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="np" type="AnimatedSprite2D" parent="cattos4" unique_id=909778366]
-rotation = -1.0472
-sprite_frames = ExtResource("5")
-frame = 93
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/np" unique_id=343630526]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/np" unique_id=1018763194]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/np" unique_id=2013485498]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="pu" type="AnimatedSprite2D" parent="cattos4" unique_id=1108386536]
-rotation = -0.785398
-sprite_frames = ExtResource("5")
-frame = 94
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/pu" unique_id=637944449]
-modulate = Color(0, 0.501961, 1, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/pu" unique_id=1813439580]
-modulate = Color(0, 0.501961, 1, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/pu" unique_id=1347698785]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="am" type="AnimatedSprite2D" parent="cattos4" unique_id=144971396]
-rotation = -0.523599
-sprite_frames = ExtResource("5")
-frame = 95
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos4/am" unique_id=1509515516]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos4/am" unique_id=624215570]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos4/am" unique_id=911410412]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="cattos3" type="Node2D" parent="." unique_id=721901779]
-visible = false
-position = Vector2(0, -1.9073486e-06)
-scale = Vector2(1.75, 1.75)
-
-[node name="cd" type="AnimatedSprite2D" parent="cattos3" unique_id=334499045]
-rotation = -0.261799
-sprite_frames = ExtResource("5")
-frame = 48
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/cd" unique_id=1950216655]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/cd" unique_id=1320791123]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/cd" unique_id=1812817860]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="in" type="AnimatedSprite2D" parent="cattos3" unique_id=589418166]
-sprite_frames = ExtResource("5")
-frame = 49
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/in" unique_id=1975619946]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/in" unique_id=1381104328]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/in" unique_id=202501747]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="sn" type="AnimatedSprite2D" parent="cattos3" unique_id=1281428871]
-rotation = 0.261799
-sprite_frames = ExtResource("5")
-frame = 50
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/sn" unique_id=1936469456]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/sn" unique_id=411002958]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/sn" unique_id=166847144]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="sb" type="AnimatedSprite2D" parent="cattos3" unique_id=316769874]
-rotation = 0.523599
-sprite_frames = ExtResource("5")
-frame = 51
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/sb" unique_id=1724281451]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/sb" unique_id=1645036456]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/sb" unique_id=57289000]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="te" type="AnimatedSprite2D" parent="cattos3" unique_id=154309002]
-rotation = 0.785398
-sprite_frames = ExtResource("5")
-frame = 52
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/te" unique_id=1698652271]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/te" unique_id=2084681644]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/te" unique_id=872322186]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="i" type="AnimatedSprite2D" parent="cattos3" unique_id=155435180]
-rotation = 1.0472
-sprite_frames = ExtResource("5")
-frame = 53
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/i" unique_id=1629208607]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/i" unique_id=1989159100]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/i" unique_id=1126543495]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="xe" type="AnimatedSprite2D" parent="cattos3" unique_id=983583485]
-rotation = 1.309
-sprite_frames = ExtResource("5")
-frame = 54
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/xe" unique_id=111069926]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-14, -382)
-texture = ExtResource("17")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/xe" unique_id=1587392455]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(14, -382)
-texture = ExtResource("17")
-
-[node name="cs" type="AnimatedSprite2D" parent="cattos3" unique_id=296158107]
-rotation = 1.5708
-sprite_frames = ExtResource("5")
-frame = 55
-offset = Vector2(0, -428)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/cs" unique_id=283228867]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12.0148, -407.823)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos3/cs/eye1" unique_id=963570313]
-position = Vector2(0, -6)
-rotation = 0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/cs" unique_id=1973178880]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(11.9852, -407.823)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos3/cs/eye2" unique_id=178619466]
-position = Vector2(0, -6)
-rotation = -0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/cs" unique_id=1205528242]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(8, -388.823)
-rotation = -0.523599
-texture = ExtResource("15")
-
-[node name="ba" type="AnimatedSprite2D" parent="cattos3" unique_id=1259444138]
-rotation = 1.8326
-sprite_frames = ExtResource("5")
-frame = 56
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/ba" unique_id=492366949]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos3/ba/eye1" unique_id=900239182]
-position = Vector2(0, -6)
-rotation = 0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/ba" unique_id=194401538]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos3/ba/eye2" unique_id=78650745]
-position = Vector2(0, -6)
-rotation = -0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/ba" unique_id=40534882]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="la" type="AnimatedSprite2D" parent="cattos3" unique_id=2101431364]
-rotation = 2.0944
-sprite_frames = ExtResource("5")
-frame = 57
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/la" unique_id=1592629791]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/la" unique_id=1928575847]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/la" unique_id=24759045]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ce" type="AnimatedSprite2D" parent="cattos3" unique_id=780354419]
-rotation = 2.35619
-sprite_frames = ExtResource("5")
-frame = 58
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/ce" unique_id=829253343]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/ce" unique_id=411966127]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/ce" unique_id=341431164]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="pr" type="AnimatedSprite2D" parent="cattos3" unique_id=1163758965]
-rotation = 2.61799
-sprite_frames = ExtResource("5")
-frame = 59
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/pr" unique_id=932351909]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-texture = ExtResource("18")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/pr" unique_id=648120027]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-texture = ExtResource("18")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/pr" unique_id=518207692]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="nd" type="AnimatedSprite2D" parent="cattos3" unique_id=1451419137]
-rotation = 2.87979
-sprite_frames = ExtResource("5")
-frame = 60
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/nd" unique_id=176212896]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-texture = ExtResource("18")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/nd" unique_id=1224730565]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-texture = ExtResource("18")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/nd" unique_id=1613292000]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="pm" type="AnimatedSprite2D" parent="cattos3" unique_id=1616322602]
-rotation = 3.14159
-sprite_frames = ExtResource("5")
-frame = 61
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/pm" unique_id=1923973448]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/pm" unique_id=1134354027]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/pm" unique_id=109275774]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="sm" type="AnimatedSprite2D" parent="cattos3" unique_id=81085209]
-rotation = 3.40339
-sprite_frames = ExtResource("5")
-frame = 62
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/sm" unique_id=1082247597]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/sm" unique_id=563547624]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/sm" unique_id=1240735269]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="eu" type="AnimatedSprite2D" parent="cattos3" unique_id=2125016656]
-rotation = 3.66519
-sprite_frames = ExtResource("5")
-frame = 63
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/eu" unique_id=2049803028]
-modulate = Color(1, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/eu" unique_id=2114287811]
-modulate = Color(1, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/eu" unique_id=1568523425]
-modulate = Color(1, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("19")
-
-[node name="gd" type="AnimatedSprite2D" parent="cattos3" unique_id=491150244]
-rotation = 3.92699
-sprite_frames = ExtResource("5")
-frame = 64
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/gd" unique_id=486006050]
-modulate = Color(0.501961, 0.501961, 0.501961, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/gd" unique_id=1224712068]
-modulate = Color(0.501961, 0.501961, 0.501961, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/gd" unique_id=915092065]
-modulate = Color(0.501961, 0.501961, 0.501961, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="tb" type="AnimatedSprite2D" parent="cattos3" unique_id=1025116110]
-rotation = -2.0944
-sprite_frames = ExtResource("5")
-frame = 65
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/tb" unique_id=537689540]
-position = Vector2(-12, -382)
-texture = ExtResource("20")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/tb" unique_id=1966467742]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/tb" unique_id=507899735]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="dy" type="AnimatedSprite2D" parent="cattos3" unique_id=1684014460]
-rotation = -1.8326
-sprite_frames = ExtResource("5")
-frame = 66
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/dy" unique_id=1117663247]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/dy" unique_id=88430841]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/dy" unique_id=1494736334]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ho" type="AnimatedSprite2D" parent="cattos3" unique_id=1885574232]
-rotation = -1.5708
-sprite_frames = ExtResource("5")
-frame = 67
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/ho" unique_id=787016051]
-position = Vector2(-12, -382)
-texture = ExtResource("21")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/ho" unique_id=990893610]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/ho" unique_id=887635392]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="er" type="AnimatedSprite2D" parent="cattos3" unique_id=98235168]
-rotation = -1.309
-sprite_frames = ExtResource("5")
-frame = 68
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/er" unique_id=162406120]
-position = Vector2(-12, -382)
-texture = ExtResource("22")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/er" unique_id=598539826]
-position = Vector2(12, -382)
-texture = ExtResource("22")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/er" unique_id=1617639336]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="tm" type="AnimatedSprite2D" parent="cattos3" unique_id=1867642228]
-rotation = -1.0472
-sprite_frames = ExtResource("5")
-frame = 69
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/tm" unique_id=470334804]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/tm" unique_id=636834234]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/tm" unique_id=1814662209]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="glasses" type="Sprite2D" parent="cattos3/tm" unique_id=1798147559]
-position = Vector2(0, -376)
-texture = ExtResource("23")
-
-[node name="yb" type="AnimatedSprite2D" parent="cattos3" unique_id=404466818]
-rotation = -0.785398
-sprite_frames = ExtResource("5")
-frame = 70
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos3/yb" unique_id=1743096038]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos3/yb" unique_id=327539136]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos3/yb" unique_id=982591337]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="lu" type="AnimatedSprite2D" parent="cattos3" unique_id=1669074211]
-rotation = -0.523599
-sprite_frames = ExtResource("5")
-frame = 71
-offset = Vector2(0, -400)
-
-[node name="clock" type="Sprite2D" parent="cattos3/lu" unique_id=2109951228]
-position = Vector2(0, -375)
-texture = ExtResource("24")
-
-[node name="text" type="Label" parent="cattos3/lu/clock" unique_id=1605954135]
-modulate = Color(0, 1, 0, 1)
-offset_left = -20.0
-offset_top = -12.5
-offset_right = 80.0
-offset_bottom = 22.5
-scale = Vector2(0.4, 0.4)
-theme_override_fonts/font = ExtResource("25")
-theme_override_font_sizes/font_size = 32
-text = "14:51"
-horizontal_alignment = 1
-vertical_alignment = 1
-clip_text = true
-uppercase = true
-
-[node name="mouth" type="Sprite2D" parent="cattos3/lu" unique_id=1648268531]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="cattos2" type="Node2D" parent="." unique_id=1500702555]
-visible = false
-position = Vector2(0, -1.9073486e-06)
-scale = Vector2(1.32, 1.32)
-
-[node name="cr" type="AnimatedSprite2D" parent="cattos2" unique_id=1659905406]
-rotation = -0.261799
-sprite_frames = ExtResource("5")
-frame = 24
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/cr" unique_id=858371699]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/cr" unique_id=601813259]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/cr" unique_id=1387031249]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="mn" type="AnimatedSprite2D" parent="cattos2" unique_id=1493917427]
-sprite_frames = ExtResource("5")
-frame = 25
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/mn" unique_id=1742319858]
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/mn" unique_id=90762780]
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/mn" unique_id=822757595]
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="fe" type="AnimatedSprite2D" parent="cattos2" unique_id=878493144]
-rotation = 0.261799
-sprite_frames = ExtResource("5")
-frame = 26
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/fe" unique_id=1456195231]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/fe" unique_id=1305011213]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/fe" unique_id=918058536]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="co" type="AnimatedSprite2D" parent="cattos2" unique_id=38112760]
-rotation = 0.523599
-sprite_frames = ExtResource("5")
-frame = 27
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/co" unique_id=733241953]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/co" unique_id=1757818173]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/co" unique_id=1215856162]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ni" type="AnimatedSprite2D" parent="cattos2" unique_id=1870527351]
-rotation = 0.785398
-sprite_frames = ExtResource("5")
-frame = 28
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/ni" unique_id=931677856]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/ni" unique_id=1201756128]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/ni" unique_id=385481350]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="cu" type="AnimatedSprite2D" parent="cattos2" unique_id=951009143]
-rotation = 1.0472
-sprite_frames = ExtResource("5")
-frame = 29
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/cu" unique_id=2113792529]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/cu" unique_id=1573616272]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/cu" unique_id=101888661]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="zn" type="AnimatedSprite2D" parent="cattos2" unique_id=302429125]
-rotation = 1.309
-sprite_frames = ExtResource("5")
-frame = 30
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/zn" unique_id=120294051]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/zn" unique_id=323231582]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/zn" unique_id=1574435411]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ga" type="AnimatedSprite2D" parent="cattos2" unique_id=107301705]
-rotation = 1.5708
-sprite_frames = ExtResource("5")
-frame = 31
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/ga" unique_id=1286904178]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/ga" unique_id=8651046]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/ga" unique_id=1616686997]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ge" type="AnimatedSprite2D" parent="cattos2" unique_id=1823620387]
-rotation = 1.8326
-sprite_frames = ExtResource("5")
-frame = 32
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/ge" unique_id=1811383001]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/ge" unique_id=2048593687]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/ge" unique_id=1239219510]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="as" type="AnimatedSprite2D" parent="cattos2" unique_id=81151034]
-rotation = 2.0944
-sprite_frames = ExtResource("5")
-frame = 33
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/as" unique_id=947527274]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos2/as/eye1" unique_id=110996600]
-position = Vector2(0, -6)
-rotation = 0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/as" unique_id=1746338000]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos2/as/eye2" unique_id=147788795]
-position = Vector2(0, -6)
-rotation = -0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/as" unique_id=201500157]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("15")
-
-[node name="se" type="AnimatedSprite2D" parent="cattos2" unique_id=621440323]
-rotation = 2.35619
-sprite_frames = ExtResource("5")
-frame = 34
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/se" unique_id=388048301]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/se" unique_id=1830606616]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/se" unique_id=151741517]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="br" type="AnimatedSprite2D" parent="cattos2" unique_id=1778734316]
-rotation = 2.61799
-sprite_frames = ExtResource("5")
-frame = 35
-offset = Vector2(0, -400)
-
-[node name="drip" type="CPUParticles2D" parent="cattos2/br" unique_id=1629441713]
-position = Vector2(0, -380)
-texture = SubResource("GradientTexture2D_i3m5k")
-lifetime = 2.0
-emission_shape = 3
-emission_rect_extents = Vector2(20, 10)
-spread = 180.0
-gravity = Vector2(0, 100)
-scale_amount_min = 0.0
-scale_amount_max = 2.0
-scale_amount_curve = SubResource("Curve_vrnew")
-color = Color(0.183594, 0.113281, 0.109375, 1)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/br" unique_id=805589669]
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/br" unique_id=1847930446]
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/br" unique_id=1325088273]
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="kr" type="AnimatedSprite2D" parent="cattos2" unique_id=947915000]
-rotation = 2.87979
-sprite_frames = ExtResource("5")
-frame = 36
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/kr" unique_id=2094750605]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-14, -382)
-texture = ExtResource("17")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/kr" unique_id=1188251223]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(14, -382)
-texture = ExtResource("17")
-
-[node name="rb" type="AnimatedSprite2D" parent="cattos2" unique_id=342450709]
-rotation = 3.14159
-sprite_frames = ExtResource("5")
-frame = 37
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/rb" unique_id=1004921990]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos2/rb/eye1" unique_id=975492170]
-position = Vector2(0, -6)
-rotation = 0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/rb" unique_id=682791019]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos2/rb/eye2" unique_id=45594907]
-position = Vector2(0, -6)
-rotation = -0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/rb" unique_id=1726705875]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="sr" type="AnimatedSprite2D" parent="cattos2" unique_id=874059921]
-rotation = 3.40339
-sprite_frames = ExtResource("5")
-frame = 38
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/sr" unique_id=778763575]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="brow" type="Sprite2D" parent="cattos2/sr/eye1" unique_id=1377812205]
-position = Vector2(0, -6)
-rotation = 0.523599
-texture = SubResource("GradientTexture1D_gudpv")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/sr" unique_id=1235750158]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-texture = ExtResource("26")
-flip_h = true
-
-[node name="mouth" type="Sprite2D" parent="cattos2/sr" unique_id=145353503]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="y" type="AnimatedSprite2D" parent="cattos2" unique_id=1757454198]
-rotation = 3.66519
-sprite_frames = ExtResource("5")
-frame = 39
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/y" unique_id=1443714206]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/y" unique_id=35825419]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/y" unique_id=845314462]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="zr" type="AnimatedSprite2D" parent="cattos2" unique_id=1446635522]
-rotation = 3.92699
-sprite_frames = ExtResource("5")
-frame = 40
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/zr" unique_id=357500528]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/zr" unique_id=701114692]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="nb" type="AnimatedSprite2D" parent="cattos2" unique_id=621296330]
-rotation = 4.18879
-sprite_frames = ExtResource("5")
-frame = 41
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/nb" unique_id=547688457]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/nb" unique_id=200894495]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/nb" unique_id=1457298550]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="mo" type="AnimatedSprite2D" parent="cattos2" unique_id=81609726]
-rotation = 4.45059
-sprite_frames = ExtResource("5")
-frame = 42
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/mo" unique_id=1925954134]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/mo" unique_id=2032092564]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/mo" unique_id=1843644100]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("15")
-
-[node name="tc" type="AnimatedSprite2D" parent="cattos2" unique_id=100482941]
-rotation = 4.71239
-sprite_frames = ExtResource("5")
-frame = 43
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/tc" unique_id=724325312]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/tc" unique_id=489176719]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/tc" unique_id=470260242]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ru" type="AnimatedSprite2D" parent="cattos2" unique_id=1882175681]
-rotation = 4.97419
-sprite_frames = ExtResource("5")
-frame = 44
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/ru" unique_id=636080366]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/ru" unique_id=623759134]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/ru" unique_id=2081027701]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="rh" type="AnimatedSprite2D" parent="cattos2" unique_id=1435321842]
-rotation = 5.23599
-sprite_frames = ExtResource("5")
-frame = 45
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/rh" unique_id=1653254540]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/rh" unique_id=275550397]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/rh" unique_id=127801901]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="pd" type="AnimatedSprite2D" parent="cattos2" unique_id=1412913733]
-rotation = 5.49779
-sprite_frames = ExtResource("5")
-frame = 46
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/pd" unique_id=830407498]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/pd" unique_id=569407822]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/pd" unique_id=232427078]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="ag" type="AnimatedSprite2D" parent="cattos2" unique_id=519652847]
-rotation = 5.75959
-sprite_frames = ExtResource("5")
-frame = 47
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos2/ag" unique_id=1797623166]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos2/ag" unique_id=708637942]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos2/ag" unique_id=1071917405]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="cattos1" type="Node2D" parent="." unique_id=1895272942]
-visible = false
-
-[node name="mu" type="AnimatedSprite2D" parent="cattos1" unique_id=938995804]
-sprite_frames = ExtResource("5")
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/mu" unique_id=721417271]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -382)
-scale = Vector2(1.5, 1.5)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/mu" unique_id=1731742617]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="h" type="AnimatedSprite2D" parent="cattos1" unique_id=798548823]
-rotation = 0.261799
-sprite_frames = ExtResource("5")
-frame = 1
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/h" unique_id=1315870101]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/h" unique_id=2063922543]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/h" unique_id=815739808]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="he" type="AnimatedSprite2D" parent="cattos1" unique_id=874080220]
-rotation = 0.523599
-sprite_frames = ExtResource("5")
-frame = 2
-offset = Vector2(0, -400)
-
-[node name="glasses" type="Sprite2D" parent="cattos1/he" unique_id=1184656273]
-position = Vector2(0, -376)
-texture = ExtResource("27")
-
-[node name="li" type="AnimatedSprite2D" parent="cattos1" unique_id=1467528871]
-rotation = 0.785398
-sprite_frames = ExtResource("5")
-frame = 3
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/li" unique_id=1771658087]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/li" unique_id=715924910]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/li" unique_id=1779432150]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="be" type="AnimatedSprite2D" parent="cattos1" unique_id=1023872464]
-rotation = 1.0472
-sprite_frames = ExtResource("5")
-frame = 4
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/be" unique_id=1945824096]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/be" unique_id=741934037]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/be" unique_id=551927429]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="b" type="AnimatedSprite2D" parent="cattos1" unique_id=2092850707]
-rotation = 1.309
-sprite_frames = ExtResource("5")
-frame = 5
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/b" unique_id=1925671240]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/b" unique_id=262541738]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/b" unique_id=242949047]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="c" type="AnimatedSprite2D" parent="cattos1" unique_id=663111123]
-rotation = 1.5708
-sprite_frames = ExtResource("5")
-frame = 6
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/c" unique_id=405045551]
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/c" unique_id=410072484]
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("9")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/c" unique_id=565201024]
-position = Vector2(0, -363)
-texture = ExtResource("7")
-
-[node name="n" type="AnimatedSprite2D" parent="cattos1" unique_id=1363954337]
-rotation = 1.8326
-sprite_frames = ExtResource("5")
-frame = 7
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/n" unique_id=607259631]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/n" unique_id=1717050342]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/n" unique_id=2091904478]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="o" type="AnimatedSprite2D" parent="cattos1" unique_id=68068494]
-rotation = 2.0944
-sprite_frames = ExtResource("5")
-frame = 8
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/o" unique_id=913814931]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/o" unique_id=922265361]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/o" unique_id=937579434]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="f" type="AnimatedSprite2D" parent="cattos1" unique_id=2105515641]
-rotation = 2.35619
-sprite_frames = ExtResource("5")
-frame = 9
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/f" unique_id=1019699692]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/f" unique_id=1737448850]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/f" unique_id=244281174]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="ne" type="AnimatedSprite2D" parent="cattos1" unique_id=731259795]
-rotation = 2.61799
-sprite_frames = ExtResource("5")
-frame = 10
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/ne" unique_id=1087995953]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-14, -382)
-texture = ExtResource("17")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/ne" unique_id=753570860]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(14, -382)
-texture = ExtResource("17")
-
-[node name="na" type="AnimatedSprite2D" parent="cattos1" unique_id=1221521165]
-rotation = 2.87979
-sprite_frames = ExtResource("5")
-frame = 11
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/na" unique_id=1320511933]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/na" unique_id=1423775445]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/na" unique_id=1111987073]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="mg" type="AnimatedSprite2D" parent="cattos1" unique_id=1880121954]
-rotation = 3.14159
-sprite_frames = ExtResource("5")
-frame = 12
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/mg" unique_id=1892780238]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/mg" unique_id=926789666]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/mg" unique_id=888187431]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="al" type="AnimatedSprite2D" parent="cattos1" unique_id=1795480895]
-rotation = 3.40339
-sprite_frames = ExtResource("5")
-frame = 13
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/al" unique_id=2043581123]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/al" unique_id=83909054]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/al" unique_id=163668468]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="si" type="AnimatedSprite2D" parent="cattos1" unique_id=1022894294]
-rotation = 3.66519
-sprite_frames = ExtResource("5")
-frame = 14
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/si" unique_id=306742211]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/si" unique_id=976014058]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/si" unique_id=548387226]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="glasses" type="Sprite2D" parent="cattos1/si" unique_id=486127821]
-position = Vector2(0, -376)
-texture = ExtResource("28")
-
-[node name="p" type="AnimatedSprite2D" parent="cattos1" unique_id=1748995347]
-rotation = 3.92699
-sprite_frames = ExtResource("5")
-frame = 15
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/p" unique_id=1527306792]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/p" unique_id=423022368]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/p" unique_id=521179212]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="s" type="AnimatedSprite2D" parent="cattos1" unique_id=1799007869]
-rotation = 4.18879
-sprite_frames = ExtResource("5")
-frame = 16
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/s" unique_id=1048898614]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/s" unique_id=1130650113]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/s" unique_id=2131857332]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="cl" type="AnimatedSprite2D" parent="cattos1" unique_id=1094715429]
-rotation = 4.45059
-sprite_frames = ExtResource("5")
-frame = 17
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/cl" unique_id=50844008]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/cl" unique_id=80487526]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/cl" unique_id=534437776]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="ar" type="AnimatedSprite2D" parent="cattos1" unique_id=781050146]
-rotation = 4.71239
-sprite_frames = ExtResource("5")
-frame = 18
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/ar" unique_id=136358111]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-14, -382)
-texture = ExtResource("17")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/ar" unique_id=920672735]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(14, -382)
-texture = ExtResource("17")
-
-[node name="k" type="AnimatedSprite2D" parent="cattos1" unique_id=980068330]
-rotation = -1.309
-sprite_frames = ExtResource("5")
-frame = 19
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/k" unique_id=161459526]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/k" unique_id=658496373]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/k" unique_id=1326931234]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="ca" type="AnimatedSprite2D" parent="cattos1" unique_id=864602070]
-rotation = -1.0472
-sprite_frames = ExtResource("5")
-frame = 20
-offset = Vector2(0, -400)
-
-[node name="fangs" type="Sprite2D" parent="cattos1/ca" unique_id=1858372060]
-texture = ExtResource("29")
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/ca" unique_id=580917591]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/ca" unique_id=77827741]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="sc" type="AnimatedSprite2D" parent="cattos1" unique_id=1761509276]
-rotation = -0.785398
-sprite_frames = ExtResource("5")
-frame = 21
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/sc" unique_id=73245899]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/sc" unique_id=1120365410]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/sc" unique_id=820159023]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
-[node name="ti" type="AnimatedSprite2D" parent="cattos1" unique_id=1489720337]
-rotation = -0.523599
-sprite_frames = ExtResource("5")
-frame = 22
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/ti" unique_id=1902277695]
-position = Vector2(-14, -378)
-texture = ExtResource("30")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/ti" unique_id=678840]
-position = Vector2(14, -378)
-texture = ExtResource("30")
-
-[node name="v" type="AnimatedSprite2D" parent="cattos1" unique_id=1992757895]
-rotation = -0.261799
-sprite_frames = ExtResource("5")
-frame = 23
-offset = Vector2(0, -400)
-
-[node name="eye1" type="Sprite2D" parent="cattos1/v" unique_id=316389366]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(-12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="eye2" type="Sprite2D" parent="cattos1/v" unique_id=1334919521]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(12, -382)
-scale = Vector2(1.3, 1.3)
-texture = ExtResource("6")
-
-[node name="mouth" type="Sprite2D" parent="cattos1/v" unique_id=1866733649]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(0, -363)
-texture = ExtResource("16")
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=106557183]
 
 [node name="logo" type="Sprite2D" parent="." unique_id=1244204900]
@@ -2984,6 +737,2265 @@ autowrap_mode = 2
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=884237597]
 
+[node name="cattos" type="Control" parent="HUD" unique_id=147323998]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="cattos4" type="Node2D" parent="HUD/cattos" unique_id=1492601966]
+position = Vector2(20, 20)
+scale = Vector2(2.35, 2.35)
+
+[node name="hf" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=621720338]
+rotation = -0.261799
+sprite_frames = ExtResource("5")
+frame = 72
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/hf" unique_id=1633770832]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/hf" unique_id=474879549]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/hf" unique_id=1121813624]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ta" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=188040364]
+sprite_frames = ExtResource("5")
+frame = 73
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ta" unique_id=747145792]
+position = Vector2(-12, -382)
+texture = ExtResource("8")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ta" unique_id=210457978]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ta" unique_id=335716243]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="w" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1416961237]
+rotation = 0.261799
+sprite_frames = ExtResource("5")
+frame = 74
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/w" unique_id=1479136257]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/w" unique_id=32960016]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/w" unique_id=852424268]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="re" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1740493790]
+rotation = 0.523599
+sprite_frames = ExtResource("5")
+frame = 75
+offset = Vector2(0, -400)
+
+[node name="windshield" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=96914321]
+position = Vector2(0, -380)
+texture = ExtResource("10")
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=613772384]
+position = Vector2(-12, -381)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+region_enabled = true
+region_rect = Rect2(0, 0, 15, 10)
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=225275215]
+position = Vector2(12, -381)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+region_enabled = true
+region_rect = Rect2(0, 0, 15, 10)
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=183643443]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="os" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=973593385]
+rotation = 0.785398
+sprite_frames = ExtResource("5")
+frame = 76
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=1992683529]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=1213565284]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=121083208]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="hair" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=841569947]
+position = Vector2(0, -400)
+texture = ExtResource("11")
+
+[node name="ir" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1409359803]
+rotation = 1.0472
+sprite_frames = ExtResource("5")
+frame = 77
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=1664030456]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=802021333]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye3" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=1487095961]
+position = Vector2(0, -388)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=1485329953]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="pt" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=161161904]
+rotation = 1.309
+sprite_frames = ExtResource("5")
+frame = 78
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pt" unique_id=828378044]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pt" unique_id=1313715342]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pt" unique_id=1767943465]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="au" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1549482907]
+rotation = 1.5708
+sprite_frames = ExtResource("5")
+frame = 79
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/au" unique_id=1248281215]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/au" unique_id=1590176871]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/au" unique_id=530539572]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="hg" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=2031101702]
+rotation = 1.8326
+sprite_frames = ExtResource("5")
+frame = 80
+offset = Vector2(0, -400)
+
+[node name="drip" type="CPUParticles2D" parent="HUD/cattos/cattos4/hg" unique_id=1412739727]
+position = Vector2(2.86102e-06, -380)
+texture = SubResource("GradientTexture2D_i3m5k")
+lifetime = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(20, 10)
+spread = 180.0
+gravity = Vector2(0, 100)
+scale_amount_min = 0.0
+scale_amount_max = 4.0
+scale_amount_curve = SubResource("Curve_vrnew")
+color = Color(0.5, 0.5, 0.5, 1)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/hg" unique_id=1597406633]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/hg" unique_id=271025359]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/hg" unique_id=1902473822]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="tl" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=71628066]
+rotation = 2.0944
+sprite_frames = ExtResource("5")
+frame = 81
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/tl" unique_id=1994752301]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/tl" unique_id=993522718]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/tl" unique_id=1510503702]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="pb" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=2018179441]
+rotation = 2.35619
+sprite_frames = ExtResource("5")
+frame = 82
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pb" unique_id=1667676236]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pb" unique_id=1248808825]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pb" unique_id=1516571946]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="bi" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=567649104]
+rotation = 2.61799
+sprite_frames = ExtResource("5")
+frame = 83
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=702062319]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=1220085913]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=58867272]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="hair" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=282823536]
+position = Vector2(0, -400)
+texture = ExtResource("12")
+
+[node name="po" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1097309473]
+rotation = 2.87979
+sprite_frames = ExtResource("5")
+frame = 84
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/po" unique_id=2065421023]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/po" unique_id=549458550]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/po" unique_id=1815061524]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="at" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1887288342]
+rotation = 3.14159
+sprite_frames = ExtResource("5")
+frame = 85
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=946251357]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=1446154579]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=64140864]
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="HUD/cattos/cattos4/at" unique_id=1399493636]
+position = Vector2(0, -380)
+amount = 100
+lifetime = 2.0
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(32, 16)
+gravity = Vector2(0, 0)
+scale_amount_max = 30.0
+color_ramp = SubResource("Gradient_6163k")
+color_initial_ramp = SubResource("Gradient_ca2p6")
+
+[node name="rn" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=574192839]
+rotation = 3.40339
+sprite_frames = ExtResource("5")
+frame = 86
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/rn" unique_id=161420309]
+position = Vector2(-14, -382)
+texture = ExtResource("13")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/rn" unique_id=543364580]
+position = Vector2(14, -382)
+texture = ExtResource("14")
+flip_h = true
+
+[node name="fr" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=521141931]
+rotation = 3.66519
+sprite_frames = ExtResource("5")
+frame = 87
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/fr" unique_id=693749098]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos4/fr/eye1" unique_id=1361866483]
+position = Vector2(0, -5)
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/fr" unique_id=1142274544]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos4/fr/eye2" unique_id=836148446]
+position = Vector2(0, -5)
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/fr" unique_id=1150364073]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("15")
+
+[node name="ra" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=491115474]
+rotation = 3.92699
+sprite_frames = ExtResource("5")
+frame = 88
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ra" unique_id=1489250778]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ra" unique_id=1772113956]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ra" unique_id=541748803]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="ac" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1872052262]
+rotation = 4.18879
+sprite_frames = ExtResource("5")
+frame = 89
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ac" unique_id=1658176385]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ac" unique_id=168828540]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ac" unique_id=1636282217]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="th" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=242759346]
+rotation = 4.45059
+sprite_frames = ExtResource("5")
+frame = 90
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/th" unique_id=2057733950]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/th" unique_id=967101343]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/th" unique_id=2102062397]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="pa" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=184826957]
+rotation = 4.71239
+sprite_frames = ExtResource("5")
+frame = 91
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pa" unique_id=2012743167]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pa" unique_id=1655694480]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pa" unique_id=1718743238]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="u" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=145470292]
+rotation = -1.309
+sprite_frames = ExtResource("5")
+frame = 92
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/u" unique_id=29339712]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/u" unique_id=1170378203]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/u" unique_id=203064171]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="np" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=909778366]
+rotation = -1.0472
+sprite_frames = ExtResource("5")
+frame = 93
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/np" unique_id=343630526]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/np" unique_id=1018763194]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/np" unique_id=2013485498]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="pu" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1108386536]
+rotation = -0.785398
+sprite_frames = ExtResource("5")
+frame = 94
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pu" unique_id=637944449]
+modulate = Color(0, 0.501961, 1, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pu" unique_id=1813439580]
+modulate = Color(0, 0.501961, 1, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pu" unique_id=1347698785]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="am" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=144971396]
+rotation = -0.523599
+sprite_frames = ExtResource("5")
+frame = 95
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/am" unique_id=1509515516]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/am" unique_id=624215570]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/am" unique_id=911410412]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="cattos3" type="Node2D" parent="HUD/cattos" unique_id=721901779]
+position = Vector2(20.000053, 20.000006)
+scale = Vector2(1.75, 1.75)
+
+[node name="cd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=334499045]
+rotation = -0.261799
+sprite_frames = ExtResource("5")
+frame = 48
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/cd" unique_id=1950216655]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/cd" unique_id=1320791123]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/cd" unique_id=1812817860]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="in" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=589418166]
+sprite_frames = ExtResource("5")
+frame = 49
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/in" unique_id=1975619946]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/in" unique_id=1381104328]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/in" unique_id=202501747]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="sn" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1281428871]
+rotation = 0.261799
+sprite_frames = ExtResource("5")
+frame = 50
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/sn" unique_id=1936469456]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/sn" unique_id=411002958]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/sn" unique_id=166847144]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="sb" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=316769874]
+rotation = 0.523599
+sprite_frames = ExtResource("5")
+frame = 51
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/sb" unique_id=1724281451]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/sb" unique_id=1645036456]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/sb" unique_id=57289000]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="te" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=154309002]
+rotation = 0.785398
+sprite_frames = ExtResource("5")
+frame = 52
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/te" unique_id=1698652271]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/te" unique_id=2084681644]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/te" unique_id=872322186]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="i" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=155435180]
+rotation = 1.0472
+sprite_frames = ExtResource("5")
+frame = 53
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/i" unique_id=1629208607]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/i" unique_id=1989159100]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/i" unique_id=1126543495]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="xe" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=983583485]
+rotation = 1.309
+sprite_frames = ExtResource("5")
+frame = 54
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/xe" unique_id=111069926]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("17")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/xe" unique_id=1587392455]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("17")
+
+[node name="cs" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=296158107]
+rotation = 1.5708
+sprite_frames = ExtResource("5")
+frame = 55
+offset = Vector2(0, -428)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/cs" unique_id=283228867]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12.0148, -407.823)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/cs/eye1" unique_id=963570313]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/cs" unique_id=1973178880]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(11.9852, -407.823)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/cs/eye2" unique_id=178619466]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/cs" unique_id=1205528242]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(8, -388.823)
+rotation = -0.523599
+texture = ExtResource("15")
+
+[node name="ba" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1259444138]
+rotation = 1.8326
+sprite_frames = ExtResource("5")
+frame = 56
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/ba" unique_id=492366949]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/ba/eye1" unique_id=900239182]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/ba" unique_id=194401538]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/ba/eye2" unique_id=78650745]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/ba" unique_id=40534882]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="la" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=2101431364]
+rotation = 2.0944
+sprite_frames = ExtResource("5")
+frame = 57
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/la" unique_id=1592629791]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/la" unique_id=1928575847]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/la" unique_id=24759045]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ce" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=780354419]
+rotation = 2.35619
+sprite_frames = ExtResource("5")
+frame = 58
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/ce" unique_id=829253343]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/ce" unique_id=411966127]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/ce" unique_id=341431164]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="pr" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1163758965]
+rotation = 2.61799
+sprite_frames = ExtResource("5")
+frame = 59
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/pr" unique_id=932351909]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+texture = ExtResource("18")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/pr" unique_id=648120027]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+texture = ExtResource("18")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/pr" unique_id=518207692]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="nd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1451419137]
+rotation = 2.87979
+sprite_frames = ExtResource("5")
+frame = 60
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/nd" unique_id=176212896]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+texture = ExtResource("18")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/nd" unique_id=1224730565]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+texture = ExtResource("18")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/nd" unique_id=1613292000]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="pm" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1616322602]
+rotation = 3.14159
+sprite_frames = ExtResource("5")
+frame = 61
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/pm" unique_id=1923973448]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/pm" unique_id=1134354027]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/pm" unique_id=109275774]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="sm" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=81085209]
+rotation = 3.40339
+sprite_frames = ExtResource("5")
+frame = 62
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/sm" unique_id=1082247597]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/sm" unique_id=563547624]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/sm" unique_id=1240735269]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="eu" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=2125016656]
+rotation = 3.66519
+sprite_frames = ExtResource("5")
+frame = 63
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/eu" unique_id=2049803028]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/eu" unique_id=2114287811]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/eu" unique_id=1568523425]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("19")
+
+[node name="gd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=491150244]
+rotation = 3.92699
+sprite_frames = ExtResource("5")
+frame = 64
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/gd" unique_id=486006050]
+modulate = Color(0.501961, 0.501961, 0.501961, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/gd" unique_id=1224712068]
+modulate = Color(0.501961, 0.501961, 0.501961, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/gd" unique_id=915092065]
+modulate = Color(0.501961, 0.501961, 0.501961, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="tb" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1025116110]
+rotation = -2.0944
+sprite_frames = ExtResource("5")
+frame = 65
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/tb" unique_id=537689540]
+position = Vector2(-12, -382)
+texture = ExtResource("20")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/tb" unique_id=1966467742]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/tb" unique_id=507899735]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="dy" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1684014460]
+rotation = -1.8326
+sprite_frames = ExtResource("5")
+frame = 66
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/dy" unique_id=1117663247]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/dy" unique_id=88430841]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/dy" unique_id=1494736334]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ho" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1885574232]
+rotation = -1.5708
+sprite_frames = ExtResource("5")
+frame = 67
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/ho" unique_id=787016051]
+position = Vector2(-12, -382)
+texture = ExtResource("21")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/ho" unique_id=990893610]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/ho" unique_id=887635392]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="er" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=98235168]
+rotation = -1.309
+sprite_frames = ExtResource("5")
+frame = 68
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/er" unique_id=162406120]
+position = Vector2(-12, -382)
+texture = ExtResource("22")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/er" unique_id=598539826]
+position = Vector2(12, -382)
+texture = ExtResource("22")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/er" unique_id=1617639336]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="tm" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1867642228]
+rotation = -1.0472
+sprite_frames = ExtResource("5")
+frame = 69
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=470334804]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=636834234]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=1814662209]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="glasses" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=1798147559]
+position = Vector2(0, -376)
+texture = ExtResource("23")
+
+[node name="yb" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=404466818]
+rotation = -0.785398
+sprite_frames = ExtResource("5")
+frame = 70
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/yb" unique_id=1743096038]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/yb" unique_id=327539136]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/yb" unique_id=982591337]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="lu" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1669074211]
+rotation = -0.523599
+sprite_frames = ExtResource("5")
+frame = 71
+offset = Vector2(0, -400)
+
+[node name="clock" type="Sprite2D" parent="HUD/cattos/cattos3/lu" unique_id=2109951228]
+position = Vector2(0, -375)
+texture = ExtResource("24")
+
+[node name="text" type="Label" parent="HUD/cattos/cattos3/lu/clock" unique_id=1605954135]
+modulate = Color(0, 1, 0, 1)
+offset_left = -20.0
+offset_top = -12.5
+offset_right = 80.0
+offset_bottom = 22.5
+scale = Vector2(0.4, 0.4)
+theme_override_fonts/font = ExtResource("25")
+theme_override_font_sizes/font_size = 32
+text = "14:51"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/lu" unique_id=1648268531]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="cattos2" type="Node2D" parent="HUD/cattos" unique_id=1500702555]
+position = Vector2(20.000053, 20.000006)
+scale = Vector2(1.32, 1.32)
+
+[node name="cr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1659905406]
+rotation = -0.261799
+sprite_frames = ExtResource("5")
+frame = 24
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/cr" unique_id=858371699]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/cr" unique_id=601813259]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/cr" unique_id=1387031249]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="mn" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1493917427]
+sprite_frames = ExtResource("5")
+frame = 25
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/mn" unique_id=1742319858]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/mn" unique_id=90762780]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/mn" unique_id=822757595]
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="fe" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=878493144]
+rotation = 0.261799
+sprite_frames = ExtResource("5")
+frame = 26
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/fe" unique_id=1456195231]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/fe" unique_id=1305011213]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/fe" unique_id=918058536]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="co" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=38112760]
+rotation = 0.523599
+sprite_frames = ExtResource("5")
+frame = 27
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/co" unique_id=733241953]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/co" unique_id=1757818173]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/co" unique_id=1215856162]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ni" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1870527351]
+rotation = 0.785398
+sprite_frames = ExtResource("5")
+frame = 28
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ni" unique_id=931677856]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ni" unique_id=1201756128]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ni" unique_id=385481350]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="cu" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=951009143]
+rotation = 1.0472
+sprite_frames = ExtResource("5")
+frame = 29
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/cu" unique_id=2113792529]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/cu" unique_id=1573616272]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/cu" unique_id=101888661]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="zn" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=302429125]
+rotation = 1.309
+sprite_frames = ExtResource("5")
+frame = 30
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/zn" unique_id=120294051]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/zn" unique_id=323231582]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/zn" unique_id=1574435411]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ga" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=107301705]
+rotation = 1.5708
+sprite_frames = ExtResource("5")
+frame = 31
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ga" unique_id=1286904178]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ga" unique_id=8651046]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ga" unique_id=1616686997]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ge" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1823620387]
+rotation = 1.8326
+sprite_frames = ExtResource("5")
+frame = 32
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ge" unique_id=1811383001]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ge" unique_id=2048593687]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ge" unique_id=1239219510]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="as" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=81151034]
+rotation = 2.0944
+sprite_frames = ExtResource("5")
+frame = 33
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/as" unique_id=947527274]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/as/eye1" unique_id=110996600]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/as" unique_id=1746338000]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/as/eye2" unique_id=147788795]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/as" unique_id=201500157]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("15")
+
+[node name="se" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=621440323]
+rotation = 2.35619
+sprite_frames = ExtResource("5")
+frame = 34
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/se" unique_id=388048301]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/se" unique_id=1830606616]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/se" unique_id=151741517]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="br" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1778734316]
+rotation = 2.61799
+sprite_frames = ExtResource("5")
+frame = 35
+offset = Vector2(0, -400)
+
+[node name="drip" type="CPUParticles2D" parent="HUD/cattos/cattos2/br" unique_id=1629441713]
+position = Vector2(0, -380)
+texture = SubResource("GradientTexture2D_i3m5k")
+lifetime = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(20, 10)
+spread = 180.0
+gravity = Vector2(0, 100)
+scale_amount_min = 0.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_vrnew")
+color = Color(0.183594, 0.113281, 0.109375, 1)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/br" unique_id=805589669]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/br" unique_id=1847930446]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/br" unique_id=1325088273]
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="kr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=947915000]
+rotation = 2.87979
+sprite_frames = ExtResource("5")
+frame = 36
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/kr" unique_id=2094750605]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("17")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/kr" unique_id=1188251223]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("17")
+
+[node name="rb" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=342450709]
+rotation = 3.14159
+sprite_frames = ExtResource("5")
+frame = 37
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/rb" unique_id=1004921990]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/rb/eye1" unique_id=975492170]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/rb" unique_id=682791019]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/rb/eye2" unique_id=45594907]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/rb" unique_id=1726705875]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="sr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=874059921]
+rotation = 3.40339
+sprite_frames = ExtResource("5")
+frame = 38
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/sr" unique_id=778763575]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/sr/eye1" unique_id=1377812205]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/sr" unique_id=1235750158]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+texture = ExtResource("26")
+flip_h = true
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/sr" unique_id=145353503]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="y" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1757454198]
+rotation = 3.66519
+sprite_frames = ExtResource("5")
+frame = 39
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/y" unique_id=1443714206]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/y" unique_id=35825419]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/y" unique_id=845314462]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="zr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1446635522]
+rotation = 3.92699
+sprite_frames = ExtResource("5")
+frame = 40
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/zr" unique_id=357500528]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/zr" unique_id=701114692]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="nb" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=621296330]
+rotation = 4.18879
+sprite_frames = ExtResource("5")
+frame = 41
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/nb" unique_id=547688457]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/nb" unique_id=200894495]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/nb" unique_id=1457298550]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="mo" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=81609726]
+rotation = 4.45059
+sprite_frames = ExtResource("5")
+frame = 42
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/mo" unique_id=1925954134]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/mo" unique_id=2032092564]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/mo" unique_id=1843644100]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("15")
+
+[node name="tc" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=100482941]
+rotation = 4.71239
+sprite_frames = ExtResource("5")
+frame = 43
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/tc" unique_id=724325312]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/tc" unique_id=489176719]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/tc" unique_id=470260242]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ru" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1882175681]
+rotation = 4.97419
+sprite_frames = ExtResource("5")
+frame = 44
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ru" unique_id=636080366]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ru" unique_id=623759134]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ru" unique_id=2081027701]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="rh" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1435321842]
+rotation = 5.23599
+sprite_frames = ExtResource("5")
+frame = 45
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/rh" unique_id=1653254540]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/rh" unique_id=275550397]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/rh" unique_id=127801901]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="pd" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1412913733]
+rotation = 5.49779
+sprite_frames = ExtResource("5")
+frame = 46
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/pd" unique_id=830407498]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/pd" unique_id=569407822]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/pd" unique_id=232427078]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="ag" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=519652847]
+rotation = 5.75959
+sprite_frames = ExtResource("5")
+frame = 47
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ag" unique_id=1797623166]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ag" unique_id=708637942]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ag" unique_id=1071917405]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="cattos1" type="Node2D" parent="HUD/cattos" unique_id=1895272942]
+position = Vector2(20, 20)
+
+[node name="mu" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=938995804]
+sprite_frames = ExtResource("5")
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/mu" unique_id=721417271]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -382)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/mu" unique_id=1731742617]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="h" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=798548823]
+rotation = 0.261799
+sprite_frames = ExtResource("5")
+frame = 1
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/h" unique_id=1315870101]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/h" unique_id=2063922543]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/h" unique_id=815739808]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="he" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=874080220]
+rotation = 0.523599
+sprite_frames = ExtResource("5")
+frame = 2
+offset = Vector2(0, -400)
+
+[node name="glasses" type="Sprite2D" parent="HUD/cattos/cattos1/he" unique_id=1184656273]
+position = Vector2(0, -376)
+texture = ExtResource("27")
+
+[node name="li" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1467528871]
+rotation = 0.785398
+sprite_frames = ExtResource("5")
+frame = 3
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/li" unique_id=1771658087]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/li" unique_id=715924910]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/li" unique_id=1779432150]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="be" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1023872464]
+rotation = 1.0472
+sprite_frames = ExtResource("5")
+frame = 4
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/be" unique_id=1945824096]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/be" unique_id=741934037]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/be" unique_id=551927429]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="b" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=2092850707]
+rotation = 1.309
+sprite_frames = ExtResource("5")
+frame = 5
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/b" unique_id=1925671240]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/b" unique_id=262541738]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/b" unique_id=242949047]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="c" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=663111123]
+rotation = 1.5708
+sprite_frames = ExtResource("5")
+frame = 6
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/c" unique_id=405045551]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/c" unique_id=410072484]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/c" unique_id=565201024]
+position = Vector2(0, -363)
+texture = ExtResource("7")
+
+[node name="n" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1363954337]
+rotation = 1.8326
+sprite_frames = ExtResource("5")
+frame = 7
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/n" unique_id=607259631]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/n" unique_id=1717050342]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/n" unique_id=2091904478]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="o" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=68068494]
+rotation = 2.0944
+sprite_frames = ExtResource("5")
+frame = 8
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/o" unique_id=913814931]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/o" unique_id=922265361]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/o" unique_id=937579434]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="f" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=2105515641]
+rotation = 2.35619
+sprite_frames = ExtResource("5")
+frame = 9
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/f" unique_id=1019699692]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/f" unique_id=1737448850]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/f" unique_id=244281174]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="ne" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=731259795]
+rotation = 2.61799
+sprite_frames = ExtResource("5")
+frame = 10
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ne" unique_id=1087995953]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("17")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ne" unique_id=753570860]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("17")
+
+[node name="na" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1221521165]
+rotation = 2.87979
+sprite_frames = ExtResource("5")
+frame = 11
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/na" unique_id=1320511933]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/na" unique_id=1423775445]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/na" unique_id=1111987073]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="mg" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1880121954]
+rotation = 3.14159
+sprite_frames = ExtResource("5")
+frame = 12
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/mg" unique_id=1892780238]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/mg" unique_id=926789666]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/mg" unique_id=888187431]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="al" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1795480895]
+rotation = 3.40339
+sprite_frames = ExtResource("5")
+frame = 13
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/al" unique_id=2043581123]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/al" unique_id=83909054]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/al" unique_id=163668468]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="si" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1022894294]
+rotation = 3.66519
+sprite_frames = ExtResource("5")
+frame = 14
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=306742211]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=976014058]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=548387226]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="glasses" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=486127821]
+position = Vector2(0, -376)
+texture = ExtResource("28")
+
+[node name="p" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1748995347]
+rotation = 3.92699
+sprite_frames = ExtResource("5")
+frame = 15
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/p" unique_id=1527306792]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/p" unique_id=423022368]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/p" unique_id=521179212]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="s" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1799007869]
+rotation = 4.18879
+sprite_frames = ExtResource("5")
+frame = 16
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/s" unique_id=1048898614]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/s" unique_id=1130650113]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/s" unique_id=2131857332]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="cl" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1094715429]
+rotation = 4.45059
+sprite_frames = ExtResource("5")
+frame = 17
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/cl" unique_id=50844008]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/cl" unique_id=80487526]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/cl" unique_id=534437776]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="ar" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=781050146]
+rotation = 4.71239
+sprite_frames = ExtResource("5")
+frame = 18
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ar" unique_id=136358111]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("17")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ar" unique_id=920672735]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("17")
+
+[node name="k" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=980068330]
+rotation = -1.309
+sprite_frames = ExtResource("5")
+frame = 19
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/k" unique_id=161459526]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/k" unique_id=658496373]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/k" unique_id=1326931234]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="ca" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=864602070]
+rotation = -1.0472
+sprite_frames = ExtResource("5")
+frame = 20
+offset = Vector2(0, -400)
+
+[node name="fangs" type="Sprite2D" parent="HUD/cattos/cattos1/ca" unique_id=1858372060]
+texture = ExtResource("29")
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ca" unique_id=580917591]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ca" unique_id=77827741]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="sc" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1761509276]
+rotation = -0.785398
+sprite_frames = ExtResource("5")
+frame = 21
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/sc" unique_id=73245899]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/sc" unique_id=1120365410]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/sc" unique_id=820159023]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
+[node name="ti" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1489720337]
+rotation = -0.523599
+sprite_frames = ExtResource("5")
+frame = 22
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ti" unique_id=1902277695]
+position = Vector2(-14, -378)
+texture = ExtResource("30")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ti" unique_id=678840]
+position = Vector2(14, -378)
+texture = ExtResource("30")
+
+[node name="v" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1992757895]
+rotation = -0.261799
+sprite_frames = ExtResource("5")
+frame = 23
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/v" unique_id=316389366]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/v" unique_id=1334919521]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("6")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/v" unique_id=1866733649]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16")
+
 [node name="main" type="Control" parent="HUD" unique_id=1133213937]
 layout_mode = 3
 anchors_preset = 15
@@ -2999,10 +3011,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -143.0
-offset_top = 45.0
-offset_right = 143.0
-offset_bottom = 315.0
+offset_left = -131.0
+offset_top = 25.0
+offset_right = 131.0
+offset_bottom = 295.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = -10
@@ -3112,22 +3124,20 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 70.0
+offset_top = 41.0
+offset_right = -70.0
+offset_bottom = -41.0
 grow_horizontal = 2
 grow_vertical = 2
+tab_alignment = 1
 current_tab = 0
-tab_0/title = "SETTINGS_TAB_GAME"
-tab_1/title = "SETTINGS_TAB_VIDEO"
-tab_2/title = "SETTINGS_TAB_AUDIO"
 
-[node name="Gameplay" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1583655424]
+[node name="Gameplay" type="VFlowContainer" parent="HUD/settings/tab" unique_id=735267534]
 layout_mode = 2
 metadata/_tab_index = 0
-metadata/_tab_name = "SETTINGS_TAB_GAME"
 
-[node name="Vert" type="VBoxContainer" parent="HUD/settings/tab/Gameplay" unique_id=536293381]
-layout_mode = 2
-
-[node name="explode" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=729151219]
+[node name="explode" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=729151219]
 layout_mode = 2
 tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
 theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
@@ -3137,7 +3147,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_EXPLOSIONS"
 icon_alignment = 2
 
-[node name="opaque" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1302543623]
+[node name="opaque" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=1302543623]
 layout_mode = 2
 tooltip_text = "Particles like photons will be unable to escape the room."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3145,7 +3155,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_OPAQUE"
 icon_alignment = 2
 
-[node name="poof" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=929576769]
+[node name="poof" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=929576769]
 layout_mode = 2
 tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3153,7 +3163,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_POOF"
 icon_alignment = 2
 
-[node name="weak" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1266504152]
+[node name="weak" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=1266504152]
 layout_mode = 2
 tooltip_text = "Toggles radioactive decay."
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
@@ -3163,7 +3173,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_WKF"
 icon_alignment = 2
 
-[node name="ai" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1809003717]
+[node name="ai" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=1809003717]
 layout_mode = 2
 tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3171,7 +3181,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CT_AI"
 icon_alignment = 2
 
-[node name="rotate" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1973364138]
+[node name="rotate" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=1973364138]
 layout_mode = 2
 tooltip_text = "Toggles whether or not the cattos will automatically rotate.
 If toggled off, Q will rotate left and E will rotate right"
@@ -3180,7 +3190,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CT_ROTATION"
 icon_alignment = 2
 
-[node name="endworld" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=626480063]
+[node name="endworld" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=626480063]
 layout_mode = 2
 tooltip_text = "Toggles world destruction scenes."
 theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
@@ -3192,7 +3202,7 @@ button_pressed = true
 text = "SETTINGS_G_ENDWORLD"
 icon_alignment = 2
 
-[node name="ray" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1605630322]
+[node name="ray" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=1605630322]
 layout_mode = 2
 tooltip_text = "Toggles radioactive decay."
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
@@ -3200,9 +3210,10 @@ theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
 theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_INSTANTWEAKRAY"
+autowrap_mode = 2
 icon_alignment = 2
 
-[node name="drag" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1408412953]
+[node name="drag" type="CheckButton" parent="HUD/settings/tab/Gameplay" unique_id=1408412953]
 layout_mode = 2
 tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3210,23 +3221,31 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CAMERA_LC"
 icon_alignment = 2
 
-[node name="fusethres" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1962412163]
+[node name="fusethresval" type="Label" parent="HUD/settings/tab/Gameplay" unique_id=1288510425]
+custom_minimum_size = Vector2(215, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "Fusion Threshold: value"
+autowrap_mode = 2
+
+[node name="fusethres" type="HSlider" parent="HUD/settings/tab/Gameplay" unique_id=1962412163]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Adjusts how easily the cattos fuse upon contact."
 max_value = 3.0
 step = 0.01
 value = 1.0
 
-[node name="value" type="Label" parent="HUD/settings/tab/Gameplay/Vert/fusethres" unique_id=1288510425]
-layout_mode = 0
-offset_top = 22.0
-offset_right = 147.0
-offset_bottom = 49.0
+[node name="tempval" type="Label" parent="HUD/settings/tab/Gameplay" unique_id=442089603]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
 theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 21
-text = "Fusion Threshold: value"
+text = "Temperature Slider Speed: value"
 
-[node name="temp" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1293659773]
+[node name="temp" type="HSlider" parent="HUD/settings/tab/Gameplay" unique_id=1293659773]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Adjusts how fast you can change the temperature."
 min_value = 0.1
@@ -3234,17 +3253,16 @@ max_value = 10.0
 step = 0.1
 value = 1.0
 
-[node name="value" type="Label" parent="HUD/settings/tab/Gameplay/Vert/temp" unique_id=442089603]
-layout_mode = 0
-offset_top = 22.0
-offset_right = 237.0
-offset_bottom = 79.0
+[node name="box_val" type="Label" parent="HUD/settings/tab/Gameplay" unique_id=176765241]
+custom_minimum_size = Vector2(215, 0)
+layout_mode = 2
 theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 21
-text = "Temperature Slider Speed: value"
+text = "X:value Y:value"
 autowrap_mode = 2
 
-[node name="box_x" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=8749103]
+[node name="box_x" type="HSlider" parent="HUD/settings/tab/Gameplay" unique_id=8749103]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Changes how wide the play area is.
 Default: 2500"
@@ -3253,17 +3271,8 @@ max_value = 10000.1
 step = 0.1
 value = 2500.0
 
-[node name="value" type="Label" parent="HUD/settings/tab/Gameplay/Vert/box_x" unique_id=176765241]
-layout_mode = 0
-offset_top = 50.0
-offset_right = 237.0
-offset_bottom = 107.0
-theme_override_fonts/font = ExtResource("48_u6mje")
-theme_override_font_sizes/font_size = 21
-text = "X:value Y:value"
-autowrap_mode = 2
-
-[node name="box_y" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1621348313]
+[node name="box_y" type="HSlider" parent="HUD/settings/tab/Gameplay" unique_id=1621348313]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Changes how tall the play area is.
 Default: 0"
@@ -3271,38 +3280,32 @@ min_value = -1980.0
 max_value = 10000.1
 step = 0.1
 
-[node name="Video" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1484387675]
+[node name="Video" type="VFlowContainer" parent="HUD/settings/tab" unique_id=1572685274]
 visible = false
 layout_mode = 2
 metadata/_tab_index = 1
-metadata/_tab_name = "SETTINGS_TAB_VIDEO"
 
-[node name="Vert" type="VBoxContainer" parent="HUD/settings/tab/Video" unique_id=505085383]
-layout_mode = 2
-
-[node name="scale" type="CheckButton" parent="HUD/settings/tab/Video/Vert" unique_id=557734119]
+[node name="scale" type="CheckButton" parent="HUD/settings/tab/Video" unique_id=557734119]
 layout_mode = 2
 tooltip_text = "Scales the HUD relative to your resolution."
 theme = ExtResource("45_tjthn")
 text = "SETTINGS_V_SCALEHUD"
 icon_alignment = 2
 
-[node name="hudtrans" type="HSlider" parent="HUD/settings/tab/Video/Vert" unique_id=994670765]
+[node name="hudtransval" type="Label" parent="HUD/settings/tab/Video" unique_id=1195287816]
+layout_mode = 2
+theme = ExtResource("45_tjthn")
+text = "HUD Transparency: "
+
+[node name="hudtrans" type="HSlider" parent="HUD/settings/tab/Video" unique_id=994670765]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Change how transparent the UI is."
 theme = ExtResource("45_tjthn")
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="HUD/settings/tab/Video/Vert/hudtrans" unique_id=1195287816]
-layout_mode = 0
-offset_top = 28.0
-offset_right = 111.0
-offset_bottom = 55.0
-theme = ExtResource("45_tjthn")
-text = "HUD Transparency: "
-
-[node name="lowperf" type="CheckButton" parent="HUD/settings/tab/Video/Vert" unique_id=1820299812]
+[node name="lowperf" type="CheckButton" parent="HUD/settings/tab/Video" unique_id=1820299812]
 layout_mode = 2
 tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
 theme = ExtResource("45_tjthn")
@@ -3310,51 +3313,45 @@ text = "SETTINGS_V_LOWPERF"
 autowrap_mode = 2
 icon_alignment = 2
 
-[node name="frameskip" type="CheckButton" parent="HUD/settings/tab/Video/Vert" unique_id=450494913]
+[node name="frameskip" type="CheckButton" parent="HUD/settings/tab/Video" unique_id=450494913]
 layout_mode = 2
 tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
+theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 21
 text = "SETTINGS_V_FRAMESKIP"
 icon_alignment = 2
 
-[node name="Audio" type="ScrollContainer" parent="HUD/settings/tab" unique_id=42954137]
+[node name="Audio" type="VFlowContainer" parent="HUD/settings/tab" unique_id=2048778078]
 visible = false
 layout_mode = 2
 metadata/_tab_index = 2
-metadata/_tab_name = "SETTINGS_TAB_AUDIO"
 
-[node name="Vert" type="VBoxContainer" parent="HUD/settings/tab/Audio" unique_id=236832706]
+[node name="svolval" type="Label" parent="HUD/settings/tab/Audio" unique_id=1499133766]
 layout_mode = 2
+theme = ExtResource("45_tjthn")
+text = "Sound Volume:"
 
-[node name="svol" type="HSlider" parent="HUD/settings/tab/Audio/Vert" unique_id=1853771445]
+[node name="svol" type="HSlider" parent="HUD/settings/tab/Audio" unique_id=1853771445]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Control how loud the in-game sounds are."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="HUD/settings/tab/Audio/Vert/svol" unique_id=1499133766]
-layout_mode = 0
-offset_top = 28.0
-offset_right = 111.0
-offset_bottom = 55.0
+[node name="mvolval" type="Label" parent="HUD/settings/tab/Audio" unique_id=1213683038]
+layout_mode = 2
 theme = ExtResource("45_tjthn")
-text = "Sound Volume:"
+text = "Music Volume:"
 
-[node name="mvol" type="HSlider" parent="HUD/settings/tab/Audio/Vert" unique_id=256382980]
+[node name="mvol" type="HSlider" parent="HUD/settings/tab/Audio" unique_id=256382980]
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Control how loud the in-game music is."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="HUD/settings/tab/Audio/Vert/mvol" unique_id=1213683038]
-layout_mode = 0
-offset_top = 28.0
-offset_right = 107.0
-offset_bottom = 55.0
-theme = ExtResource("45_tjthn")
-text = "Music Volume:"
-
 [node name="hint" type="Label" parent="HUD/settings" unique_id=878132383]
+visible = false
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -3375,23 +3372,15 @@ vertical_alignment = 1
 [node name="back" type="Button" parent="HUD/settings" unique_id=999510099]
 texture_filter = 1
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -442.0
-offset_top = 264.0
-offset_right = -389.0
-offset_bottom = 328.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_left = 8.0
+offset_right = 61.0
+offset_bottom = 64.0
 mouse_default_cursor_shape = 2
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 42
 shortcut = SubResource("Shortcut_li7cv")
-text = "<"
+text = "<<<"
 flat = true
 
 [node name="credits" type="Control" parent="HUD" unique_id=458579527]
@@ -3917,25 +3906,25 @@ texture = ExtResource("37")
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/quit" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_on_quit_pressed"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/explode" to="." method="_on_explode_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/opaque" to="." method="_on_opaque_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/poof" to="." method="_on_poof_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/weak" to="." method="_on_weak_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/ai" to="." method="_on_ai_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/rotate" to="." method="_on_rotate_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/endworld" to="." method="_on_endworld_toggled"]
-[connection signal="pressed" from="HUD/settings/tab/Gameplay/Vert/ray" to="." method="_on_weakray_instant_pressed"]
-[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/drag" to="." method="_on_drag_toggled"]
-[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/fusethres" to="." method="_on_fusethres_value_changed"]
-[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/temp" to="." method="_on_temp_value_changed"]
-[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/box_x" to="." method="_on_box_x_value_changed"]
-[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/box_y" to="." method="_on_box_y_value_changed"]
-[connection signal="toggled" from="HUD/settings/tab/Video/Vert/scale" to="." method="_on_scale_toggled"]
-[connection signal="value_changed" from="HUD/settings/tab/Video/Vert/hudtrans" to="." method="_on_hudtrans_value_changed"]
-[connection signal="toggled" from="HUD/settings/tab/Video/Vert/lowperf" to="." method="_on_lowperf_toggled"]
-[connection signal="toggled" from="HUD/settings/tab/Video/Vert/frameskip" to="." method="_on_frameskip_toggled"]
-[connection signal="value_changed" from="HUD/settings/tab/Audio/Vert/svol" to="." method="_on_svol_value_changed"]
-[connection signal="value_changed" from="HUD/settings/tab/Audio/Vert/mvol" to="." method="_on_mvol_value_changed"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/explode" to="." method="_on_explode_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/opaque" to="." method="_on_opaque_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/poof" to="." method="_on_poof_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/weak" to="." method="_on_weak_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/ai" to="." method="_on_ai_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/rotate" to="." method="_on_rotate_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/endworld" to="." method="_on_endworld_toggled"]
+[connection signal="pressed" from="HUD/settings/tab/Gameplay/ray" to="." method="_on_weakray_instant_pressed"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/drag" to="." method="_on_drag_toggled"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/fusethres" to="." method="_on_fusethres_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/temp" to="." method="_on_temp_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/box_x" to="." method="_on_box_x_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/box_y" to="." method="_on_box_y_value_changed"]
+[connection signal="toggled" from="HUD/settings/tab/Video/scale" to="." method="_on_scale_toggled"]
+[connection signal="value_changed" from="HUD/settings/tab/Video/hudtrans" to="." method="_on_hudtrans_value_changed"]
+[connection signal="toggled" from="HUD/settings/tab/Video/lowperf" to="." method="_on_lowperf_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Video/frameskip" to="." method="_on_frameskip_toggled"]
+[connection signal="value_changed" from="HUD/settings/tab/Audio/svol" to="." method="_on_svol_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Audio/mvol" to="." method="_on_mvol_value_changed"]
 [connection signal="mouse_entered" from="HUD/settings/back" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/settings/back" to="." method="_on_back_pressed"]
