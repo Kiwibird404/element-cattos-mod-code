@@ -20,11 +20,11 @@ func _ready():
 		$particles.hide()
 	if bob2 == 2:
 		$logo/version.set("theme_override_colors/font_color", Color())
-		$main/play.set("theme_override_colors/font_color", Color())
-		$main/decompcredits.set("theme_override_colors/font_color", Color())
-		$main/settings.set("theme_override_colors/font_color", Color())
-		$main/credits.set("theme_override_colors/font_color", Color())
-		$main/quit.set("theme_override_colors/font_color", Color())
+		$HUD/main/play.set("theme_override_colors/font_color", Color())
+		$HUD/main/decompcredits.set("theme_override_colors/font_color", Color())
+		$HUD/main/settings.set("theme_override_colors/font_color", Color())
+		$HUD/main/credits.set("theme_override_colors/font_color", Color())
+		$HUD/main/quit.set("theme_override_colors/font_color", Color())
 		$earth_fk.show()
 		$moon.hide()
 		$space.hide()
@@ -41,14 +41,14 @@ func _ready():
 		$logo/version.text += "\n(DEBUG Build)"
 	sync_options()
 	
-	$main/fact.text = tr("FACTS_TITLE") + tr("FACT_"+str(randi_range(1,22)))
+	$HUD/main/fact.text = tr("FACTS_TITLE") + tr("FACT_"+str(randi_range(1,22)))
 	
 	if Time.get_datetime_dict_from_system().month == 12:
 		$snow.show()
-		$main/happy.show()
+		$HUD/main/happy.show()
 	else:
 		$snow.hide()
-		$main/happy.hide()
+		$HUD/main/happy.hide()
 	
 	# BG :3
 	for c in range(25):
@@ -121,22 +121,22 @@ func _process(delta):
 	
 	# Update Settings Slider Values
 	if glob.fusion_threshold < 3:
-		$settings/tab/Gameplay/Vert/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
+		$HUD/settings/tab/Gameplay/Vert/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
 	else:
-		$settings/tab/Gameplay/Vert/fusethres/value.text = "No Fusion"
-	$settings/tab/Audio/Vert/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$settings/tab/Audio/Vert/svol/value.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$settings/tab/Gameplay/Vert/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
-	$settings/tab/Gameplay/Vert/endworld.disabled = !glob.earth_exploded
-	$settings/tab/Video/Vert/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
+		$HUD/settings/tab/Gameplay/Vert/fusethres/value.text = "No Fusion"
+	$HUD/settings/tab/Audio/Vert/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	$HUD/settings/tab/Audio/Vert/svol/value.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
+	$HUD/settings/tab/Gameplay/Vert/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
+	$HUD/settings/tab/Gameplay/Vert/endworld.disabled = !glob.earth_exploded
+	$HUD/settings/tab/Video/Vert/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$HUD/settings/tab/Gameplay/Vert/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
 	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
+		$HUD/settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
 	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$HUD/settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
-		$settings/tab/Gameplay/Vert/box_x/value.text = "Only Floor Collision"
+		$HUD/settings/tab/Gameplay/Vert/box_x/value.text = "Only Floor Collision"
 	
 	if Input.is_action_just_pressed("esc") and not $main.visible:
 		$click.play()
@@ -150,16 +150,16 @@ func _on_quit_pressed():
 	get_tree().quit()
 
 func _on_settings_pressed():
-	$main.hide()
-	$settings.show()
+	$HUD/main.hide()
+	$HUD/settings.show()
 	sync_options()
 	#$logo.hide()
 
 func _on_back_pressed():
-	$settings.hide()
-	$credits.hide()
-	$decompcredits.hide()
-	$main.show()
+	$HUD/settings.hide()
+	$HUD/credits.hide()
+	$HUD/about.hide()
+	$HUD/main.show()
 	$logo.show()
 	sync_options()
 	glob.save()
@@ -170,14 +170,14 @@ func _button_press():
 	$click.play()
 
 func _on_credits_pressed():
-	$main.hide()
-	$credits.show()
+	$HUD/main.hide()
+	$HUD/credits.show()
 	#$logo.hide()
 
 func _on_decompcredits_pressed():
-	$main.hide()
+	$HUD/main.hide()
 	#$logo.hide()
-	$decompcredits.show()
+	$HUD/about.show()
 
 
 func _on_text_meta_clicked(meta: Variant) -> void:
@@ -250,23 +250,23 @@ func _on_frameskip_toggled(button_pressed):
 		Engine.max_physics_steps_per_frame = 1
 	
 func sync_options():
-	$settings/tab/Gameplay/Vert/explode.button_pressed = glob.explosions
-	$settings/tab/Gameplay/Vert/opaque.button_pressed = glob.opaquewalls
-	$settings/tab/Gameplay/Vert/poof.button_pressed = glob.poof
-	$settings/tab/Gameplay/Vert/weak.button_pressed = glob.weakforce
-	$settings/tab/Gameplay/Vert/ai.button_pressed =  glob.catto_ai
-	$settings/tab/Gameplay/Vert/rotate.button_pressed = glob.catto_rotat
-	$settings/tab/Gameplay/Vert/drag.button_pressed = glob.lcdrag
-	$settings/tab/Video/Vert/scale.button_pressed = glob.hudscaling
-	$settings/tab/Gameplay/Vert/fusethres.value = glob.fusion_threshold
-	$settings/tab/Gameplay/Vert/temp.value = glob.t_speed
-	$settings/tab/Audio/Vert/svol.value = glob.sfx_volume
-	$settings/tab/Audio/Vert/mvol.value = glob.music_volume
-	$settings/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
-	$settings/tab/Gameplay/Vert/ray.button_pressed = glob.weak_ray_instant
-	$settings/tab/Video/Vert/hudtrans.value = glob.hudparency
-	$settings/tab/Gameplay/Vert/box_x.value = glob.box_x
-	$settings/tab/Gameplay/Vert/box_y.value = glob.box_y
-	$settings/tab/Video/Vert/lowperf.button_pressed = glob.lowperf
-	$settings/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
+	$HUD/settings/tab/Gameplay/Vert/explode.button_pressed = glob.explosions
+	$HUD/settings/tab/Gameplay/Vert/opaque.button_pressed = glob.opaquewalls
+	$HUD/settings/tab/Gameplay/Vert/poof.button_pressed = glob.poof
+	$HUD/settings/tab/Gameplay/Vert/weak.button_pressed = glob.weakforce
+	$HUD/settings/tab/Gameplay/Vert/ai.button_pressed =  glob.catto_ai
+	$HUD/settings/tab/Gameplay/Vert/rotate.button_pressed = glob.catto_rotat
+	$HUD/settings/tab/Gameplay/Vert/drag.button_pressed = glob.lcdrag
+	$HUD/settings/tab/Video/Vert/scale.button_pressed = glob.hudscaling
+	$HUD/settings/tab/Gameplay/Vert/fusethres.value = glob.fusion_threshold
+	$HUD/settings/tab/Gameplay/Vert/temp.value = glob.t_speed
+	$HUD/settings/tab/Audio/Vert/svol.value = glob.sfx_volume
+	$HUD/settings/tab/Audio/Vert/mvol.value = glob.music_volume
+	$HUD/settings/tab/Gameplay/Vert/endworld.button_pressed = glob.endable_world
+	$HUD/settings/tab/Gameplay/Vert/ray.button_pressed = glob.weak_ray_instant
+	$HUD/settings/tab/Video/Vert/hudtrans.value = glob.hudparency
+	$HUD/settings/tab/Gameplay/Vert/box_x.value = glob.box_x
+	$HUD/settings/tab/Gameplay/Vert/box_y.value = glob.box_y
+	$HUD/settings/tab/Video/Vert/lowperf.button_pressed = glob.lowperf
+	$HUD/settings/tab/Video/Vert/frameskip.button_pressed = glob.frameskip
 	

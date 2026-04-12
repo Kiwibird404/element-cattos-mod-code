@@ -679,6 +679,7 @@ scale = Vector2(1.5, 1.5)
 texture = ExtResource("2")
 
 [node name="bg2" type="Sprite2D" parent="." unique_id=47949510]
+visible = false
 modulate = Color(1, 1, 1, 0.19607843)
 texture_filter = 4
 scale = Vector2(50, 50)
@@ -707,6 +708,7 @@ color = Color(1, 1, 1, 0.25098)
 color_initial_ramp = SubResource("Gradient_2rn4b")
 
 [node name="cattos4" type="Node2D" parent="." unique_id=1492601966]
+visible = false
 scale = Vector2(2.35, 2.35)
 
 [node name="hf" type="AnimatedSprite2D" parent="cattos4" unique_id=621720338]
@@ -1298,6 +1300,7 @@ position = Vector2(0, -363)
 texture = ExtResource("16")
 
 [node name="cattos3" type="Node2D" parent="." unique_id=721901779]
+visible = false
 position = Vector2(0, -1.9073486e-06)
 scale = Vector2(1.75, 1.75)
 
@@ -1866,6 +1869,7 @@ position = Vector2(0, -363)
 texture = ExtResource("7")
 
 [node name="cattos2" type="Node2D" parent="." unique_id=1500702555]
+visible = false
 position = Vector2(0, -1.9073486e-06)
 scale = Vector2(1.32, 1.32)
 
@@ -2440,6 +2444,7 @@ position = Vector2(0, -363)
 texture = ExtResource("7")
 
 [node name="cattos1" type="Node2D" parent="." unique_id=1895272942]
+visible = false
 
 [node name="mu" type="AnimatedSprite2D" parent="cattos1" unique_id=938995804]
 sprite_frames = ExtResource("5")
@@ -2972,18 +2977,27 @@ horizontal_alignment = 2
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="main" type="CanvasLayer" parent="." unique_id=1994917301]
+[node name="HUD" type="CanvasLayer" parent="." unique_id=884237597]
 
-[node name="play" type="Button" parent="main" unique_id=2121722272]
+[node name="main" type="Control" parent="HUD" unique_id=1133213937]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="play" type="Button" parent="HUD/main" unique_id=2121722272]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -64.0
+offset_left = -94.0
 offset_top = 41.0
-offset_right = 64.0
+offset_right = 94.0
 offset_bottom = 103.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -2994,16 +3008,17 @@ theme_override_font_sizes/font_size = 42
 text = "MENU_PLAY"
 flat = true
 
-[node name="decompcredits" type="Button" parent="main" unique_id=882773724]
+[node name="decompcredits" type="Button" parent="HUD/main" unique_id=882773724]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -80.0
+offset_left = -103.25
 offset_top = 98.0
-offset_right = 79.5
+offset_right = 102.75
 offset_bottom = 160.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -3017,16 +3032,17 @@ flat = true
 icon_alignment = 2
 expand_icon = true
 
-[node name="settings" type="Button" parent="main" unique_id=1308190376]
+[node name="settings" type="Button" parent="HUD/main" unique_id=1308190376]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -71.0
+offset_left = -131.0
 offset_top = 151.0
-offset_right = 71.0
+offset_right = 131.0
 offset_bottom = 213.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -3037,16 +3053,17 @@ theme_override_font_sizes/font_size = 42
 text = "MENU_SETTINGS"
 flat = true
 
-[node name="credits" type="Button" parent="main" unique_id=1844929267]
+[node name="credits" type="Button" parent="HUD/main" unique_id=1844929267]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -90.0
+offset_left = -145.5
 offset_top = 206.0
-offset_right = 85.0
+offset_right = 140.5
 offset_bottom = 268.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -3058,16 +3075,17 @@ text = "MENU_CREDITS"
 icon = ExtResource("44_nwvbu")
 flat = true
 
-[node name="quit" type="Button" parent="main" unique_id=2021964447]
+[node name="quit" type="Button" parent="HUD/main" unique_id=2021964447]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -64.0
+offset_left = -92.0
 offset_top = 261.0
-offset_right = 64.0
+offset_right = 92.0
 offset_bottom = 323.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -3078,8 +3096,9 @@ theme_override_font_sizes/font_size = 42
 text = "MENU_QUIT"
 flat = true
 
-[node name="fact" type="RichTextLabel" parent="main" unique_id=1439186521]
+[node name="fact" type="RichTextLabel" parent="HUD/main" unique_id=1439186521]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -3099,9 +3118,9 @@ autowrap_mode = 2
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="happy" type="Control" parent="main" unique_id=1205004340]
+[node name="happy" type="Control" parent="HUD/main" unique_id=1205004340]
 visible = false
-layout_mode = 3
+layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -3112,17 +3131,25 @@ offset_top = -132.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="holidays" type="Sprite2D" parent="main/happy" unique_id=121086354]
+[node name="holidays" type="Sprite2D" parent="HUD/main/happy" unique_id=121086354]
 texture = ExtResource("33")
 
-[node name="CenterContainer" type="CenterContainer" parent="main" unique_id=622817032]
+[node name="CenterContainer" type="CenterContainer" parent="HUD/main" unique_id=622817032]
+layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="settings" type="CanvasLayer" parent="." unique_id=1518252111]
+[node name="settings" type="Control" parent="HUD" unique_id=199688769]
 visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="tab" type="TabContainer" parent="settings" unique_id=219305690]
+[node name="tab" type="TabContainer" parent="HUD/settings" unique_id=219305690]
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3133,15 +3160,15 @@ tab_0/title = "SETTINGS_TAB_GAME"
 tab_1/title = "SETTINGS_TAB_VIDEO"
 tab_2/title = "SETTINGS_TAB_AUDIO"
 
-[node name="Gameplay" type="ScrollContainer" parent="settings/tab" unique_id=1583655424]
+[node name="Gameplay" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1583655424]
 layout_mode = 2
 metadata/_tab_index = 0
 metadata/_tab_name = "SETTINGS_TAB_GAME"
 
-[node name="Vert" type="VBoxContainer" parent="settings/tab/Gameplay" unique_id=536293381]
+[node name="Vert" type="VBoxContainer" parent="HUD/settings/tab/Gameplay" unique_id=536293381]
 layout_mode = 2
 
-[node name="explode" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=729151219]
+[node name="explode" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=729151219]
 layout_mode = 2
 tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
 theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
@@ -3151,7 +3178,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_EXPLOSIONS"
 icon_alignment = 2
 
-[node name="opaque" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1302543623]
+[node name="opaque" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1302543623]
 layout_mode = 2
 tooltip_text = "Particles like photons will be unable to escape the room."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3159,7 +3186,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_OPAQUE"
 icon_alignment = 2
 
-[node name="poof" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=929576769]
+[node name="poof" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=929576769]
 layout_mode = 2
 tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3167,7 +3194,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_POOF"
 icon_alignment = 2
 
-[node name="weak" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1266504152]
+[node name="weak" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1266504152]
 layout_mode = 2
 tooltip_text = "Toggles radioactive decay."
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
@@ -3177,7 +3204,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_WKF"
 icon_alignment = 2
 
-[node name="ai" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1809003717]
+[node name="ai" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1809003717]
 layout_mode = 2
 tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3185,7 +3212,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CT_AI"
 icon_alignment = 2
 
-[node name="rotate" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1973364138]
+[node name="rotate" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1973364138]
 layout_mode = 2
 tooltip_text = "Toggles whether or not the cattos will automatically rotate.
 If toggled off, Q will rotate left and E will rotate right"
@@ -3194,7 +3221,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CT_ROTATION"
 icon_alignment = 2
 
-[node name="endworld" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=626480063]
+[node name="endworld" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=626480063]
 layout_mode = 2
 tooltip_text = "Toggles world destruction scenes."
 theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
@@ -3206,7 +3233,7 @@ button_pressed = true
 text = "SETTINGS_G_ENDWORLD"
 icon_alignment = 2
 
-[node name="ray" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1605630322]
+[node name="ray" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1605630322]
 layout_mode = 2
 tooltip_text = "Toggles radioactive decay."
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
@@ -3216,7 +3243,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_INSTANTWEAKRAY"
 icon_alignment = 2
 
-[node name="drag" type="CheckButton" parent="settings/tab/Gameplay/Vert" unique_id=1408412953]
+[node name="drag" type="CheckButton" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1408412953]
 layout_mode = 2
 tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
 theme_override_fonts/font = ExtResource("48_u6mje")
@@ -3224,14 +3251,14 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_G_CAMERA_LC"
 icon_alignment = 2
 
-[node name="fusethres" type="HSlider" parent="settings/tab/Gameplay/Vert" unique_id=1962412163]
+[node name="fusethres" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1962412163]
 layout_mode = 2
 tooltip_text = "Adjusts how easily the cattos fuse upon contact."
 max_value = 3.0
 step = 0.01
 value = 1.0
 
-[node name="value" type="Label" parent="settings/tab/Gameplay/Vert/fusethres" unique_id=1288510425]
+[node name="value" type="Label" parent="HUD/settings/tab/Gameplay/Vert/fusethres" unique_id=1288510425]
 layout_mode = 0
 offset_top = 22.0
 offset_right = 147.0
@@ -3240,7 +3267,7 @@ theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 21
 text = "Fusion Threshold: value"
 
-[node name="temp" type="HSlider" parent="settings/tab/Gameplay/Vert" unique_id=1293659773]
+[node name="temp" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1293659773]
 layout_mode = 2
 tooltip_text = "Adjusts how fast you can change the temperature."
 min_value = 0.1
@@ -3248,7 +3275,7 @@ max_value = 10.0
 step = 0.1
 value = 1.0
 
-[node name="value" type="Label" parent="settings/tab/Gameplay/Vert/temp" unique_id=442089603]
+[node name="value" type="Label" parent="HUD/settings/tab/Gameplay/Vert/temp" unique_id=442089603]
 layout_mode = 0
 offset_top = 22.0
 offset_right = 237.0
@@ -3258,7 +3285,7 @@ theme_override_font_sizes/font_size = 21
 text = "Temperature Slider Speed: value"
 autowrap_mode = 2
 
-[node name="box_x" type="HSlider" parent="settings/tab/Gameplay/Vert" unique_id=8749103]
+[node name="box_x" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=8749103]
 layout_mode = 2
 tooltip_text = "Changes how wide the play area is.
 Default: 2500"
@@ -3267,7 +3294,7 @@ max_value = 10000.1
 step = 0.1
 value = 2500.0
 
-[node name="value" type="Label" parent="settings/tab/Gameplay/Vert/box_x" unique_id=176765241]
+[node name="value" type="Label" parent="HUD/settings/tab/Gameplay/Vert/box_x" unique_id=176765241]
 layout_mode = 0
 offset_top = 50.0
 offset_right = 237.0
@@ -3277,7 +3304,7 @@ theme_override_font_sizes/font_size = 21
 text = "X:value Y:value"
 autowrap_mode = 2
 
-[node name="box_y" type="HSlider" parent="settings/tab/Gameplay/Vert" unique_id=1621348313]
+[node name="box_y" type="HSlider" parent="HUD/settings/tab/Gameplay/Vert" unique_id=1621348313]
 layout_mode = 2
 tooltip_text = "Changes how tall the play area is.
 Default: 0"
@@ -3285,30 +3312,30 @@ min_value = -1980.0
 max_value = 10000.1
 step = 0.1
 
-[node name="Video" type="ScrollContainer" parent="settings/tab" unique_id=1484387675]
+[node name="Video" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1484387675]
 visible = false
 layout_mode = 2
 metadata/_tab_index = 1
 metadata/_tab_name = "SETTINGS_TAB_VIDEO"
 
-[node name="Vert" type="VBoxContainer" parent="settings/tab/Video" unique_id=505085383]
+[node name="Vert" type="VBoxContainer" parent="HUD/settings/tab/Video" unique_id=505085383]
 layout_mode = 2
 
-[node name="scale" type="CheckButton" parent="settings/tab/Video/Vert" unique_id=557734119]
+[node name="scale" type="CheckButton" parent="HUD/settings/tab/Video/Vert" unique_id=557734119]
 layout_mode = 2
 tooltip_text = "Scales the HUD relative to your resolution."
 theme = ExtResource("45_tjthn")
 text = "SETTINGS_V_SCALEHUD"
 icon_alignment = 2
 
-[node name="hudtrans" type="HSlider" parent="settings/tab/Video/Vert" unique_id=994670765]
+[node name="hudtrans" type="HSlider" parent="HUD/settings/tab/Video/Vert" unique_id=994670765]
 layout_mode = 2
 tooltip_text = "Change how transparent the UI is."
 theme = ExtResource("45_tjthn")
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="settings/tab/Video/Vert/hudtrans" unique_id=1195287816]
+[node name="value" type="Label" parent="HUD/settings/tab/Video/Vert/hudtrans" unique_id=1195287816]
 layout_mode = 0
 offset_top = 28.0
 offset_right = 111.0
@@ -3316,7 +3343,7 @@ offset_bottom = 55.0
 theme = ExtResource("45_tjthn")
 text = "HUD Transparency: "
 
-[node name="lowperf" type="CheckButton" parent="settings/tab/Video/Vert" unique_id=1820299812]
+[node name="lowperf" type="CheckButton" parent="HUD/settings/tab/Video/Vert" unique_id=1820299812]
 layout_mode = 2
 tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
 theme = ExtResource("45_tjthn")
@@ -3324,29 +3351,29 @@ text = "SETTINGS_V_LOWPERF"
 autowrap_mode = 2
 icon_alignment = 2
 
-[node name="frameskip" type="CheckButton" parent="settings/tab/Video/Vert" unique_id=450494913]
+[node name="frameskip" type="CheckButton" parent="HUD/settings/tab/Video/Vert" unique_id=450494913]
 layout_mode = 2
 tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
 theme_override_font_sizes/font_size = 21
 text = "SETTINGS_V_FRAMESKIP"
 icon_alignment = 2
 
-[node name="Audio" type="ScrollContainer" parent="settings/tab" unique_id=42954137]
+[node name="Audio" type="ScrollContainer" parent="HUD/settings/tab" unique_id=42954137]
 visible = false
 layout_mode = 2
 metadata/_tab_index = 2
 metadata/_tab_name = "SETTINGS_TAB_AUDIO"
 
-[node name="Vert" type="VBoxContainer" parent="settings/tab/Audio" unique_id=236832706]
+[node name="Vert" type="VBoxContainer" parent="HUD/settings/tab/Audio" unique_id=236832706]
 layout_mode = 2
 
-[node name="svol" type="HSlider" parent="settings/tab/Audio/Vert" unique_id=1853771445]
+[node name="svol" type="HSlider" parent="HUD/settings/tab/Audio/Vert" unique_id=1853771445]
 layout_mode = 2
 tooltip_text = "Control how loud the in-game sounds are."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="settings/tab/Audio/Vert/svol" unique_id=1499133766]
+[node name="value" type="Label" parent="HUD/settings/tab/Audio/Vert/svol" unique_id=1499133766]
 layout_mode = 0
 offset_top = 28.0
 offset_right = 111.0
@@ -3354,13 +3381,13 @@ offset_bottom = 55.0
 theme = ExtResource("45_tjthn")
 text = "Sound Volume:"
 
-[node name="mvol" type="HSlider" parent="settings/tab/Audio/Vert" unique_id=256382980]
+[node name="mvol" type="HSlider" parent="HUD/settings/tab/Audio/Vert" unique_id=256382980]
 layout_mode = 2
 tooltip_text = "Control how loud the in-game music is."
 max_value = 1.0
 step = 0.01
 
-[node name="value" type="Label" parent="settings/tab/Audio/Vert/mvol" unique_id=1213683038]
+[node name="value" type="Label" parent="HUD/settings/tab/Audio/Vert/mvol" unique_id=1213683038]
 layout_mode = 0
 offset_top = 28.0
 offset_right = 107.0
@@ -3368,7 +3395,8 @@ offset_bottom = 55.0
 theme = ExtResource("45_tjthn")
 text = "Music Volume:"
 
-[node name="hint" type="Label" parent="settings" unique_id=878132383]
+[node name="hint" type="Label" parent="HUD/settings" unique_id=878132383]
+layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -3385,8 +3413,9 @@ text = "SETTINGS_HINT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="back" type="Button" parent="settings" unique_id=999510099]
+[node name="back" type="Button" parent="HUD/settings" unique_id=999510099]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -3405,10 +3434,17 @@ theme_override_font_sizes/font_size = 42
 text = "<"
 flat = true
 
-[node name="credits" type="CanvasLayer" parent="." unique_id=642598301]
+[node name="credits" type="Control" parent="HUD" unique_id=458579527]
 visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="background" type="ColorRect" parent="credits" unique_id=2129389074]
+[node name="background" type="ColorRect" parent="HUD/credits" unique_id=2129389074]
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3416,21 +3452,23 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.3764706)
 
-[node name="about" type="Label" parent="credits" unique_id=719330424]
+[node name="about" type="Label" parent="HUD/credits" unique_id=719330424]
+layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -70.5
+offset_left = -187.5
 offset_top = 32.0
-offset_right = 70.5
+offset_right = 187.5
 offset_bottom = 113.0
 grow_horizontal = 2
 theme = ExtResource("45_tjthn")
 theme_override_font_sizes/font_size = 63
 text = "TITLE_CREDITS"
 
-[node name="text" type="RichTextLabel" parent="credits" unique_id=1045177171]
+[node name="text" type="RichTextLabel" parent="HUD/credits" unique_id=1045177171]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3721,11 +3759,12 @@ meta_underlined = false
 threaded = true
 selection_enabled = true
 
-[node name="back" type="Button" parent="credits" unique_id=7324477]
+[node name="back" type="Button" parent="HUD/credits" unique_id=7324477]
 texture_filter = 1
+layout_mode = 0
 offset_left = 25.0
 offset_top = 20.0
-offset_right = 153.0
+offset_right = 213.0
 offset_bottom = 84.0
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
@@ -3734,10 +3773,17 @@ theme_override_font_sizes/font_size = 42
 text = "MENU_BACK"
 flat = true
 
-[node name="decompcredits" type="CanvasLayer" parent="." unique_id=1813541368]
+[node name="about" type="Control" parent="HUD" unique_id=180561951]
 visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="background" type="ColorRect" parent="decompcredits" unique_id=240408684]
+[node name="background" type="ColorRect" parent="HUD/about" unique_id=240408684]
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3745,21 +3791,23 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.3764706)
 
-[node name="about" type="Label" parent="decompcredits" unique_id=199351933]
+[node name="about" type="Label" parent="HUD/about" unique_id=199351933]
+layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -70.5
+offset_left = -159.0
 offset_top = 32.0
-offset_right = 70.5
+offset_right = 159.0
 offset_bottom = 113.0
 grow_horizontal = 2
 theme = ExtResource("45_tjthn")
 theme_override_font_sizes/font_size = 63
 text = "TITLE_ABOUT"
 
-[node name="text" type="RichTextLabel" parent="decompcredits" unique_id=476544576]
+[node name="text" type="RichTextLabel" parent="HUD/about" unique_id=476544576]
 texture_filter = 1
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -3781,11 +3829,12 @@ vertical_alignment = 1
 meta_underlined = false
 selection_enabled = true
 
-[node name="back" type="Button" parent="decompcredits" unique_id=70607431]
+[node name="back" type="Button" parent="HUD/about" unique_id=70607431]
 texture_filter = 1
+layout_mode = 0
 offset_left = 25.0
 offset_top = 20.0
-offset_right = 153.0
+offset_right = 213.0
 offset_bottom = 84.0
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
@@ -3891,50 +3940,50 @@ texture = ExtResource("37")
 scale = Vector2(2000, 2000)
 texture = ExtResource("37")
 
-[connection signal="mouse_entered" from="main/play" to="." method="_button_hover"]
-[connection signal="pressed" from="main/play" to="." method="_button_press"]
-[connection signal="pressed" from="main/play" to="." method="_on_play_pressed"]
-[connection signal="mouse_entered" from="main/decompcredits" to="." method="_button_hover"]
-[connection signal="pressed" from="main/decompcredits" to="." method="_on_decompcredits_pressed"]
-[connection signal="pressed" from="main/decompcredits" to="." method="_button_press"]
-[connection signal="mouse_entered" from="main/settings" to="." method="_button_hover"]
-[connection signal="pressed" from="main/settings" to="." method="_button_press"]
-[connection signal="pressed" from="main/settings" to="." method="_on_settings_pressed"]
-[connection signal="mouse_entered" from="main/credits" to="." method="_button_hover"]
-[connection signal="pressed" from="main/credits" to="." method="_on_credits_pressed"]
-[connection signal="pressed" from="main/credits" to="." method="_button_press"]
-[connection signal="mouse_entered" from="main/quit" to="." method="_button_hover"]
-[connection signal="pressed" from="main/quit" to="." method="_button_press"]
-[connection signal="pressed" from="main/quit" to="." method="_on_quit_pressed"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/explode" to="." method="_on_explode_toggled"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/opaque" to="." method="_on_opaque_toggled"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/poof" to="." method="_on_poof_toggled"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/weak" to="." method="_on_weak_toggled"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/ai" to="." method="_on_ai_toggled"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/rotate" to="." method="_on_rotate_toggled"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/endworld" to="." method="_on_endworld_toggled"]
-[connection signal="pressed" from="settings/tab/Gameplay/Vert/ray" to="." method="_on_weakray_instant_pressed"]
-[connection signal="toggled" from="settings/tab/Gameplay/Vert/drag" to="." method="_on_drag_toggled"]
-[connection signal="value_changed" from="settings/tab/Gameplay/Vert/fusethres" to="." method="_on_fusethres_value_changed"]
-[connection signal="value_changed" from="settings/tab/Gameplay/Vert/temp" to="." method="_on_temp_value_changed"]
-[connection signal="value_changed" from="settings/tab/Gameplay/Vert/box_x" to="." method="_on_box_x_value_changed"]
-[connection signal="value_changed" from="settings/tab/Gameplay/Vert/box_y" to="." method="_on_box_y_value_changed"]
-[connection signal="toggled" from="settings/tab/Video/Vert/scale" to="." method="_on_scale_toggled"]
-[connection signal="value_changed" from="settings/tab/Video/Vert/hudtrans" to="." method="_on_hudtrans_value_changed"]
-[connection signal="toggled" from="settings/tab/Video/Vert/lowperf" to="." method="_on_lowperf_toggled"]
-[connection signal="toggled" from="settings/tab/Video/Vert/frameskip" to="." method="_on_frameskip_toggled"]
-[connection signal="value_changed" from="settings/tab/Audio/Vert/svol" to="." method="_on_svol_value_changed"]
-[connection signal="value_changed" from="settings/tab/Audio/Vert/mvol" to="." method="_on_mvol_value_changed"]
-[connection signal="mouse_entered" from="settings/back" to="." method="_button_hover"]
-[connection signal="pressed" from="settings/back" to="." method="_button_press"]
-[connection signal="pressed" from="settings/back" to="." method="_on_back_pressed"]
-[connection signal="meta_clicked" from="credits/text" to="." method="_on_text_meta_clicked"]
-[connection signal="mouse_entered" from="credits/back" to="." method="_button_hover"]
-[connection signal="pressed" from="credits/back" to="." method="_button_press"]
-[connection signal="pressed" from="credits/back" to="." method="_on_back_pressed"]
-[connection signal="meta_clicked" from="decompcredits/text" to="." method="_on_text_meta_clicked"]
-[connection signal="mouse_entered" from="decompcredits/back" to="." method="_button_hover"]
-[connection signal="pressed" from="decompcredits/back" to="." method="_button_press"]
-[connection signal="pressed" from="decompcredits/back" to="." method="_on_back_pressed"]
+[connection signal="mouse_entered" from="HUD/main/play" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/play" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/play" to="." method="_on_play_pressed"]
+[connection signal="mouse_entered" from="HUD/main/decompcredits" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/decompcredits" to="." method="_on_decompcredits_pressed"]
+[connection signal="pressed" from="HUD/main/decompcredits" to="." method="_button_press"]
+[connection signal="mouse_entered" from="HUD/main/settings" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/settings" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/settings" to="." method="_on_settings_pressed"]
+[connection signal="mouse_entered" from="HUD/main/credits" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="HUD/main/credits" to="." method="_button_press"]
+[connection signal="mouse_entered" from="HUD/main/quit" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/quit" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/quit" to="." method="_on_quit_pressed"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/explode" to="." method="_on_explode_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/opaque" to="." method="_on_opaque_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/poof" to="." method="_on_poof_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/weak" to="." method="_on_weak_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/ai" to="." method="_on_ai_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/rotate" to="." method="_on_rotate_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/endworld" to="." method="_on_endworld_toggled"]
+[connection signal="pressed" from="HUD/settings/tab/Gameplay/Vert/ray" to="." method="_on_weakray_instant_pressed"]
+[connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/drag" to="." method="_on_drag_toggled"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/fusethres" to="." method="_on_fusethres_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/temp" to="." method="_on_temp_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/box_x" to="." method="_on_box_x_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Gameplay/Vert/box_y" to="." method="_on_box_y_value_changed"]
+[connection signal="toggled" from="HUD/settings/tab/Video/Vert/scale" to="." method="_on_scale_toggled"]
+[connection signal="value_changed" from="HUD/settings/tab/Video/Vert/hudtrans" to="." method="_on_hudtrans_value_changed"]
+[connection signal="toggled" from="HUD/settings/tab/Video/Vert/lowperf" to="." method="_on_lowperf_toggled"]
+[connection signal="toggled" from="HUD/settings/tab/Video/Vert/frameskip" to="." method="_on_frameskip_toggled"]
+[connection signal="value_changed" from="HUD/settings/tab/Audio/Vert/svol" to="." method="_on_svol_value_changed"]
+[connection signal="value_changed" from="HUD/settings/tab/Audio/Vert/mvol" to="." method="_on_mvol_value_changed"]
+[connection signal="mouse_entered" from="HUD/settings/back" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/settings/back" to="." method="_on_back_pressed"]
+[connection signal="meta_clicked" from="HUD/credits/text" to="." method="_on_text_meta_clicked"]
+[connection signal="mouse_entered" from="HUD/credits/back" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/credits/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/credits/back" to="." method="_on_back_pressed"]
+[connection signal="meta_clicked" from="HUD/about/text" to="." method="_on_text_meta_clicked"]
+[connection signal="mouse_entered" from="HUD/about/back" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/about/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/about/back" to="." method="_on_back_pressed"]
 [connection signal="mouse_entered" from="version/tumblr" to="." method="_button_hover"]
 [connection signal="pressed" from="version/tumblr" to="." method="_button_press"]
