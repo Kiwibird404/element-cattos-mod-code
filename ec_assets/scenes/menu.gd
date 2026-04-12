@@ -20,11 +20,11 @@ func _ready():
 		$particles.hide()
 	if bob2 == 2:
 		$logo/version.set("theme_override_colors/font_color", Color())
-		$HUD/main/play.set("theme_override_colors/font_color", Color())
-		$HUD/main/decompcredits.set("theme_override_colors/font_color", Color())
-		$HUD/main/settings.set("theme_override_colors/font_color", Color())
-		$HUD/main/credits.set("theme_override_colors/font_color", Color())
-		$HUD/main/quit.set("theme_override_colors/font_color", Color())
+		$HUD/main/vertcontainer/play.set("theme_override_colors/font_color", Color())
+		$HUD/main/vertcontainer/decompcredits.set("theme_override_colors/font_color", Color())
+		$HUD/main/vertcontainer/settings.set("theme_override_colors/font_color", Color())
+		$HUD/main/vertcontainer/credits.set("theme_override_colors/font_color", Color())
+		$HUD/main/vertcontainer/quit.set("theme_override_colors/font_color", Color())
 		$earth_fk.show()
 		$moon.hide()
 		$space.hide()
@@ -45,7 +45,7 @@ func _ready():
 	
 	if Time.get_datetime_dict_from_system().month == 12:
 		$snow.show()
-		$HUD/main/happy.show()
+		$HUD/main/vertcontainer/happy.show()
 	else:
 		$snow.hide()
 		$HUD/main/happy.hide()
@@ -137,10 +137,6 @@ func _process(delta):
 		$HUD/settings/tab/Gameplay/Vert/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
 		$HUD/settings/tab/Gameplay/Vert/box_x/value.text = "Only Floor Collision"
-	
-	if Input.is_action_just_pressed("esc") and not $main.visible:
-		$click.play()
-		_on_back_pressed()
 
 func _on_play_pressed():
 	$version/iris.show()

@@ -48,8 +48,6 @@
 [ext_resource type="Texture2D" uid="uid://cm5mktdycjakp" path="res://ec_assets/textures/ui/iris.png" id="37"]
 [ext_resource type="Texture2D" uid="uid://cvcdsormakf2a" path="res://ec_assets/textures/ui/ec_logo.png" id="40_tjthn"]
 [ext_resource type="FontFile" uid="uid://ddmceft4g4nxd" path="res://ec_assets/fonts/CENTURY.TTF" id="41_e4r45"]
-[ext_resource type="Texture2D" uid="uid://6fxi4a18iukf" path="res://ec_assets/textures/ui/ecgame_icon.png" id="43_s7vfl"]
-[ext_resource type="Texture2D" uid="uid://c34oinudy1iae" path="res://ec_assets/textures/particles/neutron.png" id="44_nwvbu"]
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="45_tjthn"]
 [ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="48_u6mje"]
 [ext_resource type="Texture2D" uid="uid://d1jd5tqxuen53" path="res://ec_assets/textures/ui/tumblrico.png" id="50_6lt7n"]
@@ -225,6 +223,13 @@ colors = PackedColorArray(0, 0, 0, 1)
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_gudpv"]
 gradient = SubResource("Gradient_ik4wh")
 width = 10
+
+[sub_resource type="InputEventKey" id="InputEventKey_6lt7n"]
+device = -1
+keycode = 4194305
+
+[sub_resource type="Shortcut" id="Shortcut_li7cv"]
+events = [SubResource("InputEventKey_6lt7n")]
 
 [sub_resource type="Animation" id="Animation_j5lrl"]
 length = 0.001
@@ -2987,20 +2992,25 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="play" type="Button" parent="HUD/main" unique_id=2121722272]
-texture_filter = 1
+[node name="vertcontainer" type="VBoxContainer" parent="HUD/main" unique_id=60896341]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -94.0
-offset_top = 41.0
-offset_right = 94.0
-offset_bottom = 103.0
+offset_left = -143.0
+offset_top = 45.0
+offset_right = 143.0
+offset_bottom = 315.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = -10
+alignment = 1
+
+[node name="play" type="Button" parent="HUD/main/vertcontainer" unique_id=2121722272]
+texture_filter = 1
+layout_mode = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
@@ -3008,44 +3018,21 @@ theme_override_font_sizes/font_size = 42
 text = "MENU_PLAY"
 flat = true
 
-[node name="decompcredits" type="Button" parent="HUD/main" unique_id=882773724]
+[node name="decompcredits" type="Button" parent="HUD/main/vertcontainer" unique_id=882773724]
 texture_filter = 1
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -103.25
-offset_top = 98.0
-offset_right = 102.75
-offset_bottom = 160.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0, 0.6725274, 0.4879107, 1)
 theme_override_font_sizes/font_size = 42
 text = "MENU_ABOUT"
-icon = ExtResource("43_s7vfl")
 flat = true
 icon_alignment = 2
 expand_icon = true
 
-[node name="settings" type="Button" parent="HUD/main" unique_id=1308190376]
+[node name="settings" type="Button" parent="HUD/main/vertcontainer" unique_id=1308190376]
 texture_filter = 1
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -131.0
-offset_top = 151.0
-offset_right = 131.0
-offset_bottom = 213.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.996094, 0.414063, 0, 1)
@@ -3053,42 +3040,19 @@ theme_override_font_sizes/font_size = 42
 text = "MENU_SETTINGS"
 flat = true
 
-[node name="credits" type="Button" parent="HUD/main" unique_id=1844929267]
+[node name="credits" type="Button" parent="HUD/main/vertcontainer" unique_id=1844929267]
 texture_filter = 1
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -145.5
-offset_top = 206.0
-offset_right = 140.5
-offset_bottom = 268.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.496094, 0.496094, 0.996094, 1)
 theme_override_font_sizes/font_size = 42
 text = "MENU_CREDITS"
-icon = ExtResource("44_nwvbu")
 flat = true
 
-[node name="quit" type="Button" parent="HUD/main" unique_id=2021964447]
+[node name="quit" type="Button" parent="HUD/main/vertcontainer" unique_id=2021964447]
 texture_filter = 1
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -92.0
-offset_top = 261.0
-offset_right = 92.0
-offset_bottom = 323.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 2
 mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.988281, 0, 0.0078125, 1)
@@ -3133,11 +3097,6 @@ grow_vertical = 0
 
 [node name="holidays" type="Sprite2D" parent="HUD/main/happy" unique_id=121086354]
 texture = ExtResource("33")
-
-[node name="CenterContainer" type="CenterContainer" parent="HUD/main" unique_id=622817032]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
 
 [node name="settings" type="Control" parent="HUD" unique_id=199688769]
 visible = false
@@ -3431,6 +3390,7 @@ mouse_default_cursor_shape = 2
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_fonts/font = ExtResource("48_u6mje")
 theme_override_font_sizes/font_size = 42
+shortcut = SubResource("Shortcut_li7cv")
 text = "<"
 flat = true
 
@@ -3770,6 +3730,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_font_sizes/font_size = 42
+shortcut = SubResource("Shortcut_li7cv")
 text = "MENU_BACK"
 flat = true
 
@@ -3840,6 +3801,7 @@ mouse_default_cursor_shape = 2
 theme = ExtResource("45_tjthn")
 theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
 theme_override_font_sizes/font_size = 42
+shortcut = SubResource("Shortcut_li7cv")
 text = "MENU_BACK"
 flat = true
 
@@ -3940,21 +3902,21 @@ texture = ExtResource("37")
 scale = Vector2(2000, 2000)
 texture = ExtResource("37")
 
-[connection signal="mouse_entered" from="HUD/main/play" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/play" to="." method="_button_press"]
-[connection signal="pressed" from="HUD/main/play" to="." method="_on_play_pressed"]
-[connection signal="mouse_entered" from="HUD/main/decompcredits" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/decompcredits" to="." method="_on_decompcredits_pressed"]
-[connection signal="pressed" from="HUD/main/decompcredits" to="." method="_button_press"]
-[connection signal="mouse_entered" from="HUD/main/settings" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/settings" to="." method="_button_press"]
-[connection signal="pressed" from="HUD/main/settings" to="." method="_on_settings_pressed"]
-[connection signal="mouse_entered" from="HUD/main/credits" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/credits" to="." method="_on_credits_pressed"]
-[connection signal="pressed" from="HUD/main/credits" to="." method="_button_press"]
-[connection signal="mouse_entered" from="HUD/main/quit" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/quit" to="." method="_button_press"]
-[connection signal="pressed" from="HUD/main/quit" to="." method="_on_quit_pressed"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/play" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_on_play_pressed"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_on_decompcredits_pressed"]
+[connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_press"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/settings" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_on_settings_pressed"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/credits" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_button_press"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/quit" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_on_quit_pressed"]
 [connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/explode" to="." method="_on_explode_toggled"]
 [connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/opaque" to="." method="_on_opaque_toggled"]
 [connection signal="toggled" from="HUD/settings/tab/Gameplay/Vert/poof" to="." method="_on_poof_toggled"]
