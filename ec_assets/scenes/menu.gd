@@ -98,7 +98,7 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	scale = Vector2.ONE * (get_window().size.y/648.0)**0.5
+	scale = Vector2.ONE * (get_window().size.y/768.0)**0.5
 	
 	$snow.position.y = -get_window().size.y*0.5/scale.y
 	$snow.scale.x = get_window().size.x/1000.0
@@ -141,23 +141,14 @@ func _process(delta):
 
 func _on_play_pressed():
 	$version/iris.show()
+	$HUD/animations.play("zoomout")
 
 func _on_quit_pressed():
 	glob.save()
 	get_tree().quit()
 
 func _on_settings_pressed():
-	$HUD/main.hide()
-	$HUD/settings.show()
-	sync_options()
-	#$logo.hide()
-
-func _on_back_pressed():
-	$HUD/settings.hide()
-	$HUD/credits.hide()
-	$HUD/about.hide()
-	$HUD/main.show()
-	$logo.show()
+	$HUD/animations.play("settings_fadein")
 	sync_options()
 	glob.save()
 
@@ -167,15 +158,22 @@ func _button_press():
 	$click.play()
 
 func _on_credits_pressed():
-	$HUD/main.hide()
-	$HUD/credits.show()
-	#$logo.hide()
+	$HUD/animations.play("credits_fadein")
 
-func _on_decompcredits_pressed():
-	$HUD/main.hide()
-	#$logo.hide()
-	$HUD/about.show()
+func _on_about_pressed():
+	$HUD/animations.play("about_fadein")
 
+func _on_aboutback_pressed() -> void:
+	$HUD/animations.play("about_fadeout")
+
+
+func _on_creditsback_pressed() -> void:
+	$HUD/animations.play("credits_fadeout")
+
+
+func _on_settingsback_pressed() -> void:
+	$HUD/animations.play("settings_fadeout")
+	glob.save()
 
 func _on_text_meta_clicked(meta: Variant) -> void:
 	OS.shell_open(str(meta))

@@ -14,8 +14,8 @@ top_level = true
 z_index = 99
 anchors_preset = 10
 anchor_right = 1.0
-offset_left = 32.0
-offset_right = -49.0
+offset_left = 11.0
+offset_right = -11.0
 offset_bottom = 16.0
 grow_horizontal = 2
 mouse_filter = 2
@@ -27,16 +27,13 @@ text = "Hi"
 
 [node name="static" type="Label" parent="gui/fps" unique_id=1901466803]
 layout_mode = 1
-anchors_preset = 6
-anchor_left = 1.0
+anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -927.0
 offset_top = -8.0
-offset_right = 16.0
 offset_bottom = 8.0
-grow_horizontal = 0
+grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 text = "Hi"
@@ -49,14 +46,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -24.0
-offset_top = -19.0
+offset_top = -16.0
 offset_right = 24.0
-offset_bottom = -1.0
 grow_horizontal = 2
 grow_vertical = 0
 size_flags_vertical = 8
 mouse_filter = 2
-metadata/_edit_use_anchors_ = true
 
 [node name="main" type="Label" parent="gui_main" unique_id=742496162]
 layout_mode = 2

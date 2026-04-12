@@ -46,8 +46,6 @@ func _input(event):
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	glob.camera = self
-	#$ui/botright/sliders.scale = Vector2.ONE*0.75
-	#$ui/center/inventory/inventory_main/nucleus.button_pressed = glob.spawn_nucleus
 	$ui/botright/sliders/presslider.value = glob.pressure
 	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
 	sync_settings()
@@ -171,23 +169,23 @@ func _process(delta):
 		glob.save()
 	
 	$ui/pause.visible = glob.pause
-	$ui/pause/tab/Audio/mvol/value.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$ui/pause/tab/Audio/svol/value.text = "Sound volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$ui/pause/tab/Gameplay/temp/value.text = "Temperature Slider Speed: " + str(glob.t_speed)
+	$ui/pause/tab/Audio/mvol_val.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	$ui/pause/tab/Audio/svol_val.text = "Sound volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
+	$ui/pause/tab/Gameplay/tempval.text = "Temperature Slider Speed: " + str(glob.t_speed)
 	if glob.fusion_threshold < 3:
-		$ui/pause/tab/Gameplay/fusethres/value.text = "Fusion Threshold: " + str(glob.fusion_threshold)
+		$ui/pause/tab/Gameplay/fusethresval.text = "Fusion Threshold: " + str(glob.fusion_threshold)
 	else:
-		$ui/pause/tab/Gameplay/fusethres/value.text = "No Fusion"
+		$ui/pause/tab/Gameplay/fusethresval.text = "No Fusion"
 	$ui/pause/tab/Gameplay/endworld.disabled = !glob.earth_exploded
 	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$ui/pause/tab/Gameplay/box_val.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
 	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
+		$ui/pause/tab/Gameplay/box_val.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
 	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
+		$ui/pause/tab/Gameplay/box_val.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
-		$ui/pause/tab/Gameplay/box_x/value.text = "Only Floor Collision"
-	$ui/pause/tab/Video/hudtrans/value.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
+		$ui/pause/tab/Gameplay/box_val.text = "Only Floor Collision"
+	$ui/pause/tab/Video/hudtrans_val.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 
 func _on_rateslider_value_changed(value):
 	glob.rate = pow(10,value)
@@ -276,6 +274,16 @@ func _on_pause_pressed(): # pause button
 	glob.pause = !glob.pause
 	get_tree().paused = glob.pause
 func _on_reset_button_pressed(): # reset button
+	$ui/anim/fadein.play("fadein")
+	#get_tree().reload_current_scene()
+	#preset = 1
+	#glob.t_power = 0
+	#glob.pressure = 1
+	#glob.gravity = 9.81
+	#$ui/botright/sliders/presslider.value = glob.pressure
+	#$ui/botright/sliders/gravslider.value = glob.gravity/9.81
+
+func _on_fadein_finished(_anim_name: StringName):
 	get_tree().reload_current_scene()
 	preset = 1
 	glob.t_power = 0
@@ -283,7 +291,6 @@ func _on_reset_button_pressed(): # reset button
 	glob.gravity = 9.81
 	$ui/botright/sliders/presslider.value = glob.pressure
 	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
-
 func _on_anim_animation_finished(_anim_name):
 	$tool/anim.play("idle")
 
@@ -372,6 +379,9 @@ func _on_electrontoy_mouse_entered():
 	$ui/tooldesc.text = "Fake Electron Ball\nSpawns a fake electron toy the cattos can play with."
 
 func _on_quit_pressed():
+	$ui/anim/fadequit.play("fadein")
+	
+func _on_fadequit_finished(_anim_name: StringName):
 	get_tree().paused = false
 	glob.pause = false
 	glob.inv_open = false
