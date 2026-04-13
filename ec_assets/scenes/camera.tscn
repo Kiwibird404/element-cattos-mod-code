@@ -1026,6 +1026,7 @@ scale = Vector2(2, 2)
 
 [node name="pause" type="TextureButton" parent="ui/botleft" unique_id=1384682796]
 layout_mode = 2
+mouse_default_cursor_shape = 2
 shortcut = SubResource("Shortcut_ujqsv")
 shortcut_in_tooltip = false
 texture_normal = ExtResource("34_2158e")
@@ -1034,6 +1035,7 @@ texture_hover = ExtResource("35_arbcm")
 
 [node name="reset_button" type="TextureButton" parent="ui/botleft" unique_id=1346864321]
 layout_mode = 2
+mouse_default_cursor_shape = 5
 texture_normal = ExtResource("32_knf1o")
 texture_pressed = ExtResource("33_ybjw0")
 texture_hover = ExtResource("33_ybjw0")
@@ -1049,7 +1051,7 @@ texture_hover = ExtResource("35")
 
 [node name="elementpicker" type="TextureButton" parent="ui/botleft" unique_id=221781030]
 layout_mode = 2
-mouse_default_cursor_shape = 2
+mouse_default_cursor_shape = 3
 texture_normal = ExtResource("27_xysan")
 texture_pressed = ExtResource("27_ybjw0")
 texture_hover = ExtResource("27_ybjw0")

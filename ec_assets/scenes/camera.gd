@@ -48,7 +48,6 @@ func _ready():
 	glob.camera = self
 	$ui/botright/sliders/presslider.value = glob.pressure
 	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
-	#sync_settings()
 	# transparent test
 	#get_tree().get_root().set_transparent_background(true)
 	#DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_TRANSPARENT, true, 0)
@@ -338,7 +337,7 @@ func _on_help_pressed():
 
 func reset_conditions():
 	reset_settings()
-	#sync_settings()
+	get_node("ui/pause/settings").sync_options()
 	preset = 1
 	glob.t_power = 0
 	glob.pressure = 1
@@ -365,7 +364,7 @@ func reset_settings():
 
 func _on_settings_reset_pressed():
 	reset_settings()
-	#sync_settings()
+	get_node("ui/pause/settings").sync_options()
 
 func _on_opaquewalls_toggled(button_pressed):
 	glob.opaquewalls = button_pressed
