@@ -19,13 +19,13 @@ config/description="Monatomic kitty sandbox!"
 config/version="Alpha 0.15"
 run/main_scene="res://ec_assets/scenes/menu.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
-run/low_processor_mode=true
-run/delta_smoothing=false
 boot_splash/bg_color=Color(0, 0, 0, 0)
 boot_splash/stretch_mode=0
 boot_splash/use_filter=false
 boot_splash/image="uid://c433qu46ldooj"
 config/icon="uid://6fxi4a18iukf"
+config/macos_native_icon="res://ec_assets/textures/ui/ecgame_icon.icns"
+config/windows_native_icon="res://ec_assets/textures/ui/ecgame_icon.ico"
 
 [audio]
 
@@ -44,7 +44,7 @@ window/size/viewport_height=768
 
 [dotnet]
 
-project/assembly_name="Element Cattos Decomp"
+project/assembly_name="Element Cattos"
 
 [editor]
 
