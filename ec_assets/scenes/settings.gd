@@ -1,5 +1,6 @@
 extends Control
 
+# Labels
 @onready var val_fusethres = $ScrollContainer/categories/Gameplay/fusethresval
 @onready var val_temp = $ScrollContainer/categories/Gameplay/tempval
 @onready var val_box = $ScrollContainer/categories/Gameplay/box_val
@@ -7,9 +8,32 @@ extends Control
 @onready var val_mus = $ScrollContainer/categories/Audio/mvolval
 @onready var val_sfx = $ScrollContainer/categories/Audio/svolval
 
+# Control Nodes
+@onready var explode = $ScrollContainer/categories/Gameplay/explode
+@onready var opaque = $ScrollContainer/categories/Gameplay/opaque
+@onready var poof = $ScrollContainer/categories/Gameplay/poof
+@onready var weak = $ScrollContainer/categories/Gameplay/weak
+@onready var ai = $ScrollContainer/categories/Gameplay/ai
+@onready var rotate = $ScrollContainer/categories/Gameplay/rotate
+@onready var endworld = $ScrollContainer/categories/Gameplay/endworld
+@onready var ray = $ScrollContainer/categories/Gameplay/ray
+@onready var drag = $ScrollContainer/categories/Gameplay/drag
+@onready var fusethres = $ScrollContainer/categories/Gameplay/fusethres
+@onready var temp = $ScrollContainer/categories/Gameplay/temp
+@onready var box_x = $ScrollContainer/categories/Gameplay/box_x
+@onready var box_y = $ScrollContainer/categories/Gameplay/box_y
+
+@onready var hud_scale = $ScrollContainer/categories/Video/scale
+@onready var hud_trans = $ScrollContainer/categories/Video/hudtrans
+@onready var lowperf = $ScrollContainer/categories/Video/lowperf
+@onready var frameskip = $ScrollContainer/categories/Video/frameskip
+
+@onready var sfx = $ScrollContainer/categories/Audio/svol
+@onready var mus = $ScrollContainer/categories/Audio/mvol
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	$ScrollContainer/categories/Gameplay/endworld.disabled = !glob.earth_exploded
+	endworld.disabled = !glob.earth_exploded
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void: 
@@ -35,7 +59,31 @@ func _process(_delta: float) -> void:
 
 # Function to sync options
 func sync_options():
-	pass
+	explode.button_pressed = glob.explosions
+	opaque.button_pressed = glob.opaquewalls
+	poof.button_pressed = glob.poof
+	weak.button_pressed = glob.weakforce
+	ai.button_pressed =  glob.catto_ai
+	rotate.button_pressed = glob.catto_rotat
+	endworld.button_pressed = glob.endable_world
+	ray.button_pressed = glob.weak_ray_instant
+	drag.button_pressed = glob.lcdrag
+	fusethres.value = glob.fusion_threshold
+	temp.value = glob.t_speed
+	box_x.value = glob.box_x
+	box_y.value = glob.box_y
+	
+	lowperf.button_pressed = glob.lowperf
+	frameskip.button_pressed = glob.frameskip
+	hud_scale.button_pressed = glob.hudscaling
+	hud_trans.value = glob.hudparency
+	
+	sfx.value = glob.sfx_volume
+	mus.value = glob.music_volume
+
+func _on_hudanims_animation_started(_anim_name: StringName) -> void:
+	sync_options()
+	glob.save()
 
 ##### Gameplay #####
 func _on_explode_toggled(toggled_on: bool) -> void:

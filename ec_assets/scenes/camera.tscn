@@ -44,10 +44,10 @@
 [ext_resource type="Texture2D" uid="uid://dxddwqko63bom" path="res://ec_assets/textures/ui/none_icon.png" id="36_1eqwi"]
 [ext_resource type="Texture2D" uid="uid://cn44ismhem2l" path="res://ec_assets/textures/items/cn_earth.png" id="36_eup1h"]
 [ext_resource type="Texture2D" uid="uid://cppk0nwytv4kt" path="res://ec_assets/textures/ui/moon_ico.png" id="37_ujqsv"]
-[ext_resource type="FontFile" uid="uid://db87dk2ekcjcw" path="res://ec_assets/fonts/ofont.ru_Fixedsys.ttf" id="38_pe5jw"]
 [ext_resource type="Texture2D" uid="uid://b006e3rm1xh52" path="res://ec_assets/textures/ui/catseye-neb_icon.png" id="38_ujqsv"]
 [ext_resource type="Texture2D" uid="uid://bigwujh5m0pt5" path="res://ec_assets/textures/ui/sun_icon.png" id="39_yh276"]
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="40_25m3f"]
+[ext_resource type="PackedScene" uid="uid://8q2rnjkb07if" path="res://ec_assets/scenes/settings.tscn" id="41_eup1h"]
 [ext_resource type="Texture2D" uid="uid://c1yupisbwy82e" path="res://ec_assets/textures/ui/frank_icon.png" id="41_ojmd4"]
 [ext_resource type="PackedScene" uid="uid://c3dm3a5wbxrb7" path="res://ec_assets/scenes/inventory_new.tscn" id="42_ujqsv"]
 
@@ -343,6 +343,20 @@ height = 32
 fill = 2
 fill_from = Vector2(0.5, 0.5)
 metadata/_snap_enabled = true
+
+[sub_resource type="InputEventKey" id="InputEventKey_1eqwi"]
+device = -1
+keycode = 4194305
+
+[sub_resource type="Shortcut" id="Shortcut_ojmd4"]
+events = [SubResource("InputEventKey_1eqwi")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_eup1h"]
+device = -1
+keycode = 4194305
+
+[sub_resource type="Shortcut" id="Shortcut_ujqsv"]
+events = [SubResource("InputEventKey_eup1h")]
 
 [sub_resource type="Animation" id="Animation_eup1h"]
 resource_name = "RESET"
@@ -872,7 +886,6 @@ visible = false
 
 [node name="pause" type="Control" parent="ui" unique_id=723045570]
 process_mode = 3
-visible = false
 z_index = 20
 texture_filter = 1
 layout_mode = 3
@@ -889,229 +902,10 @@ texture_filter = 4
 scale = Vector2(50, 50)
 texture = SubResource("GradientTexture2D_r7ohn")
 
-[node name="tab" type="TabContainer" parent="ui/pause" unique_id=280048647]
+[node name="settings" parent="ui/pause" unique_id=762194237 instance=ExtResource("41_eup1h")]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = 52.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("38_pe5jw")
-theme_override_font_sizes/font_size = 16
-current_tab = 2
-tab_0/title = "SETTINGS_TAB_GAME"
-tab_1/title = "SETTINGS_TAB_VIDEO"
-tab_2/title = "SETTINGS_TAB_AUDIO"
-
-[node name="Gameplay" type="VFlowContainer" parent="ui/pause/tab" unique_id=1837130795]
-visible = false
-layout_mode = 2
-theme = ExtResource("40_25m3f")
-metadata/_tab_index = 0
-metadata/_tab_name = "SETTINGS_TAB_GAME"
-
-[node name="explode" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=509633782]
-layout_mode = 2
-tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
-theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
-theme_override_colors/font_hover_pressed_color = Color(1, 0.5372549, 0, 1)
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_EXPLOSIONS"
-icon_alignment = 2
-
-[node name="opaque" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=1733207982]
-layout_mode = 2
-tooltip_text = "Particles like photons will be unable to escape the room."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_OPAQUE"
-icon_alignment = 2
-
-[node name="poof" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=705726147]
-layout_mode = 2
-tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_POOF"
-icon_alignment = 2
-
-[node name="weak" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=1612130859]
-layout_mode = 2
-tooltip_text = "Toggles radioactive decay."
-theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_WKF"
-icon_alignment = 2
-
-[node name="ai" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=336786232]
-layout_mode = 2
-tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_CT_AI"
-icon_alignment = 2
-
-[node name="rotate" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=134355336]
-layout_mode = 2
-tooltip_text = "Toggles whether or not the cattos will automatically rotate.
-If toggled off, Q will rotate left and E will rotate right"
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_CT_ROTATION"
-icon_alignment = 2
-
-[node name="endworld" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=276907633]
-layout_mode = 2
-tooltip_text = "Toggles world destruction scenes."
-theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
-theme_override_colors/font_hover_pressed_color = Color(1, 0.08627451, 0, 1)
-theme_override_colors/font_disabled_color = Color(0.8745098, 0, 0, 0.5019608)
-theme_override_font_sizes/font_size = 21
-button_pressed = true
-text = "SETTINGS_G_ENDWORLD"
-icon_alignment = 2
-
-[node name="weakray" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=529049575]
-layout_mode = 2
-tooltip_text = "Toggles world destruction scenes."
-theme_override_colors/font_pressed_color = Color(0.39607844, 0, 1, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.39607844, 0, 1, 1)
-theme_override_colors/font_disabled_color = Color(0.39607844, 0, 1, 0.5019608)
-theme_override_font_sizes/font_size = 21
-button_pressed = true
-text = "SETTINGS_G_INSTANTWEAKRAY"
-icon_alignment = 2
-
-[node name="drag" type="CheckButton" parent="ui/pause/tab/Gameplay" unique_id=450677087]
-layout_mode = 2
-tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_G_CAMERA_LC"
-icon_alignment = 2
-
-[node name="fusethresval" type="Label" parent="ui/pause/tab/Gameplay" unique_id=1648636653]
-custom_minimum_size = Vector2(200, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 21
-text = "Fusion Threshold: value"
-
-[node name="fusethres" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=1014667644]
-layout_mode = 2
-tooltip_text = "Adjusts how easily the cattos fuse upon contact."
-max_value = 3.0
-step = 0.01
-value = 1.0
-
-[node name="tempval" type="Label" parent="ui/pause/tab/Gameplay" unique_id=1935247087]
-custom_minimum_size = Vector2(200, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 21
-text = "Temperature Slider Speed: value"
-autowrap_mode = 2
-
-[node name="temp" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=931727286]
-layout_mode = 2
-tooltip_text = "Adjusts how fast you can change the temperature."
-min_value = 0.1
-max_value = 10.0
-step = 0.1
-value = 1.0
-
-[node name="box_val" type="Label" parent="ui/pause/tab/Gameplay" unique_id=143147530]
-custom_minimum_size = Vector2(200, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 21
-text = "X:value Y:value"
-autowrap_mode = 2
-
-[node name="box_x" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=89395981]
-layout_mode = 2
-tooltip_text = "Changes how wide the play area is.
-Default: 2500"
-min_value = 75.0
-max_value = 10000.1
-step = 0.1
-value = 2500.0
-
-[node name="box_y" type="HSlider" parent="ui/pause/tab/Gameplay" unique_id=1526770513]
-layout_mode = 2
-tooltip_text = "Changes how tall the play area is.
-Default: 0"
-min_value = -1980.0
-max_value = 10000.1
-step = 0.1
-
-[node name="Video" type="VFlowContainer" parent="ui/pause/tab" unique_id=1636654787]
-visible = false
-layout_mode = 2
-theme = ExtResource("40_25m3f")
-metadata/_tab_index = 1
-metadata/_tab_name = "SETTINGS_TAB_VIDEO"
-
-[node name="scale" type="CheckButton" parent="ui/pause/tab/Video" unique_id=1907008698]
-layout_mode = 2
-tooltip_text = "Scales the HUD relative to your resolution."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_V_SCALEHUD"
-icon_alignment = 2
-
-[node name="lowperf" type="CheckButton" parent="ui/pause/tab/Video" unique_id=2057264259]
-layout_mode = 2
-tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_V_LOWPERF"
-autowrap_mode = 2
-icon_alignment = 2
-
-[node name="frameskip" type="CheckButton" parent="ui/pause/tab/Video" unique_id=349401909]
-layout_mode = 2
-tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
-theme_override_font_sizes/font_size = 21
-text = "SETTINGS_V_FRAMESKIP"
-icon_alignment = 2
-
-[node name="hudtrans_val" type="Label" parent="ui/pause/tab/Video" unique_id=535453599]
-custom_minimum_size = Vector2(215, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 21
-text = "HUD Transparency: "
-
-[node name="hudtrans" type="HSlider" parent="ui/pause/tab/Video" unique_id=1434055153]
-layout_mode = 2
-tooltip_text = "Change how transparent the UI is."
-max_value = 1.0
-step = 0.01
-
-[node name="Audio" type="VFlowContainer" parent="ui/pause/tab" unique_id=1138543618]
-layout_mode = 2
-theme = ExtResource("40_25m3f")
-metadata/_tab_index = 2
-metadata/_tab_name = "SETTINGS_TAB_AUDIO"
-
-[node name="svol_val" type="Label" parent="ui/pause/tab/Audio" unique_id=1309087338]
-custom_minimum_size = Vector2(215, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 21
-text = "Sound Volume:"
-
-[node name="svol" type="HSlider" parent="ui/pause/tab/Audio" unique_id=1091207519]
-layout_mode = 2
-tooltip_text = "Control how loud the in-game sounds are."
-max_value = 1.0
-step = 0.01
-
-[node name="mvol_val" type="Label" parent="ui/pause/tab/Audio" unique_id=39470735]
-custom_minimum_size = Vector2(215, 0)
-layout_mode = 2
-theme_override_font_sizes/font_size = 21
-text = "Music Volume:"
-
-[node name="mvol" type="HSlider" parent="ui/pause/tab/Audio" unique_id=378690464]
-layout_mode = 2
-tooltip_text = "Control how loud the in-game music is."
-max_value = 1.0
-step = 0.01
 
 [node name="Label" type="Label" parent="ui/pause" unique_id=1965337358]
-modulate = Color(0, 0, 0, 0.752941)
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -1149,9 +943,9 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -248.0
-offset_top = -88.0
+offset_top = -56.0
 offset_right = -88.0
-offset_bottom = -56.0
+offset_bottom = -24.0
 grow_horizontal = 2
 grow_vertical = 0
 texture_normal = SubResource("GradientTexture2D_hpdug")
@@ -1174,11 +968,13 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = 88.0
-offset_top = -88.0
+offset_top = -56.0
 offset_right = 248.0
-offset_bottom = -56.0
+offset_bottom = -24.0
 grow_horizontal = 2
 grow_vertical = 0
+shortcut = SubResource("Shortcut_ojmd4")
+shortcut_in_tooltip = false
 texture_normal = SubResource("GradientTexture2D_hpdug")
 texture_hover = SubResource("GradientTexture2D_8ke6j")
 
@@ -1199,9 +995,9 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -80.0
-offset_top = -88.0
+offset_top = -56.0
 offset_right = 80.0
-offset_bottom = -56.0
+offset_bottom = -24.0
 grow_horizontal = 2
 grow_vertical = 0
 texture_normal = SubResource("GradientTexture2D_hpdug")
@@ -1230,6 +1026,8 @@ scale = Vector2(2, 2)
 
 [node name="pause" type="TextureButton" parent="ui/botleft" unique_id=1384682796]
 layout_mode = 2
+shortcut = SubResource("Shortcut_ujqsv")
+shortcut_in_tooltip = false
 texture_normal = ExtResource("34_2158e")
 texture_pressed = ExtResource("35_arbcm")
 texture_hover = ExtResource("35_arbcm")
@@ -1484,62 +1282,43 @@ libraries/ = SubResource("AnimationLibrary_1eqwi")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ui" unique_id=1675070509]
 
 [connection signal="animation_finished" from="tool/anim" to="." method="_on_anim_animation_finished"]
-[connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_hammer_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/hammer" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/hammer" to="." method="_on_hammer_pressed"]
-[connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/tweezers" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/tweezers" to="." method="_on_tweezers_pressed"]
-[connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/emagnet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/emagnet" to="." method="_on_emagnet_pressed"]
-[connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/flashlight" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/flashlight" to="." method="_on_flashlight_pressed"]
-[connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_weakray_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/weakray" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/weakray" to="." method="_on_weakray_pressed"]
-[connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_clone_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/clone" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/clone" to="." method="_on_clone_pressed"]
-[connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/blackhole" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/blackhole" to="." method="_on_blackhole_pressed"]
-[connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_pet_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/pet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/pet" to="." method="_on_pet_pressed"]
-[connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
+[connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/electrontoy" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
 [connection signal="item_selected" from="ui/preset" to="." method="_on_preset_item_selected"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/explode" to="." method="_on_explosions_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/opaque" to="." method="_on_opaquewalls_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/poof" to="." method="_on_gaspoof_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/weak" to="." method="_on_weakforce_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/ai" to="." method="_on_catto_ai_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/rotate" to="." method="_on_rotat_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/endworld" to="." method="_on_end_world_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/weakray" to="." method="_on_weakray_instant_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Gameplay/drag" to="." method="_on_lcdrag_toggled"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/fusethres" to="." method="_on_fus_thres_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/temp" to="." method="_on_t_speed_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/box_x" to="." method="_on_box_x_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Gameplay/box_y" to="." method="_on_box_y_value_changed"]
-[connection signal="toggled" from="ui/pause/tab/Video/scale" to="." method="_on_hud_scale_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Video/lowperf" to="." method="_on_lowperf_toggled"]
-[connection signal="toggled" from="ui/pause/tab/Video/frameskip" to="." method="_on_frameskip_toggled"]
-[connection signal="value_changed" from="ui/pause/tab/Video/hudtrans" to="." method="_on_hudtrans_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Audio/svol" to="." method="_on_sfx_volume_value_changed"]
-[connection signal="value_changed" from="ui/pause/tab/Audio/mvol" to="." method="_on_mus_volume_value_changed"]
 [connection signal="pressed" from="ui/pause/mainmenu" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="ui/pause/back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="ui/pause/settings_reset" to="." method="_on_settings_reset_pressed"]

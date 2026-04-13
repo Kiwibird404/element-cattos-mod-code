@@ -48,30 +48,10 @@ func _ready():
 	glob.camera = self
 	$ui/botright/sliders/presslider.value = glob.pressure
 	$ui/botright/sliders/gravslider.value = glob.gravity/9.81
-	sync_settings()
+	#sync_settings()
 	# transparent test
 	#get_tree().get_root().set_transparent_background(true)
 	#DisplayServer.window_set_flag(DisplayServer.WINDOW_FLAG_TRANSPARENT, true, 0)
-
-func sync_settings():
-	$ui/pause/tab/Gameplay/explode.button_pressed = glob.explosions
-	$ui/pause/tab/Gameplay/opaque.button_pressed = glob.opaquewalls
-	$ui/pause/tab/Audio/mvol.value = glob.music_volume
-	$ui/pause/tab/Audio/svol.value = glob.sfx_volume
-	$ui/pause/tab/Gameplay/temp.value = glob.t_speed
-	$ui/pause/tab/Gameplay/fusethres.value = glob.fusion_threshold
-	$ui/pause/tab/Gameplay/poof.button_pressed = glob.poof
-	$ui/pause/tab/Gameplay/weak.button_pressed = glob.weakforce
-	$ui/pause/tab/Gameplay/endworld.button_pressed = glob.endable_world
-	$ui/pause/tab/Gameplay/weakray.button_pressed = glob.weak_ray_instant
-	$ui/pause/tab/Video/scale.button_pressed = glob.hudscaling
-	$ui/pause/tab/Gameplay/drag.button_pressed = glob.lcdrag
-	$ui/pause/tab/Gameplay/ai.button_pressed = glob.catto_ai
-	$ui/pause/tab/Gameplay/rotate.button_pressed = glob.catto_rotat
-	$ui/pause/tab/Video/hudtrans.value = glob.hudparency
-	$ui/pause/tab/Gameplay/box_x.value = glob.box_x
-	$ui/pause/tab/Gameplay/box_y.value = glob.box_y
-	$ui/pause/tab/Video/frameskip.button_pressed = glob.frameskip
 
 func spawn_electron_toy():
 	var electron_toy = load("res://ec_assets/objects/particle_ball.tscn")
@@ -88,6 +68,7 @@ func _process(delta):
 	# Debug Information
 	debug.caminfo = str(position) + " " + str(zoom) + " " + str(glob.tool)
 	
+	get_tree().paused = glob.pause
 	
 	#if get_window().size.x <= 1010 && glob.hudscaling == false :
 	#	$ui/botright/sliders.position.y = 64
@@ -163,82 +144,18 @@ func _process(delta):
 		if glob.tool == 9: spawn_electron_toy()
 	if Input.is_action_just_pressed("rmb"): glob.tool = 0
 	
-	if Input.is_action_just_pressed("esc"): 
-		glob.pause = !glob.pause
-		get_tree().paused = glob.pause
-		glob.save()
+	#if Input.is_action_just_pressed("esc"): 
+	#	glob.pause = !glob.pause
+	#	glob.save()
 	
 	$ui/pause.visible = glob.pause
-	$ui/pause/tab/Audio/mvol_val.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$ui/pause/tab/Audio/svol_val.text = "Sound volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$ui/pause/tab/Gameplay/tempval.text = "Temperature Slider Speed: " + str(glob.t_speed)
-	if glob.fusion_threshold < 3:
-		$ui/pause/tab/Gameplay/fusethresval.text = "Fusion Threshold: " + str(glob.fusion_threshold)
-	else:
-		$ui/pause/tab/Gameplay/fusethresval.text = "No Fusion"
-	$ui/pause/tab/Gameplay/endworld.disabled = !glob.earth_exploded
-	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$ui/pause/tab/Gameplay/box_val.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
-	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$ui/pause/tab/Gameplay/box_val.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
-	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$ui/pause/tab/Gameplay/box_val.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
-	else:
-		$ui/pause/tab/Gameplay/box_val.text = "Only Floor Collision"
-	$ui/pause/tab/Video/hudtrans_val.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
-
+	
 func _on_rateslider_value_changed(value):
 	glob.rate = pow(10,value)
 func _on_presslider_value_changed(value):
 	glob.pressure = value
 func _on_gravslider_value_changed(value):
 	glob.gravity = value*9.81
-
-#settings
-func _on_explosions_toggled(button_pressed):
-	glob.explosions = button_pressed
-func _on_mus_volume_value_changed(value):
-	glob.music_volume = value
-func _on_sfx_volume_value_changed(value):
-	glob.sfx_volume = value
-func _on_t_speed_value_changed(value):
-	glob.t_speed = value
-func _on_fus_thres_value_changed(value):
-	glob.fusion_threshold = value
-func _on_gaspoof_toggled(button_pressed):
-	glob.poof = button_pressed
-func _on_weakforce_toggled(button_pressed):
-	glob.weakforce = button_pressed
-func _on_weakray_instant_toggled(button_pressed):
-	glob.weak_ray_instant = button_pressed
-func _on_end_world_toggled(button_pressed):
-	glob.endable_world = button_pressed
-func _on_hud_scale_toggled(button_pressed):
-	glob.hudscaling = button_pressed
-func _on_lcdrag_toggled(button_pressed):
-	glob.lcdrag = button_pressed
-func _on_catto_ai_toggled(button_pressed):
-	glob.catto_ai = button_pressed
-func _on_rotat_toggled(button_pressed):
-	glob.catto_rotat = button_pressed
-func _on_hudtrans_value_changed(value):
-	glob.hudparency = value
-func _on_box_x_value_changed(value):
-	glob.box_x = value
-func _on_box_y_value_changed(value):
-	glob.box_y = value
-func _on_lowperf_toggled(button_pressed):
-	glob.lowperf = button_pressed
-	if glob.lowperf == true:
-		Engine.physics_ticks_per_second = 15
-	else:
-		Engine.physics_ticks_per_second = 60
-func _on_frameskip_toggled(button_pressed):
-	glob.frameskip = button_pressed
-	if glob.frameskip == true:
-		Engine.max_physics_steps_per_frame = 8
-	else:
-		Engine.max_physics_steps_per_frame = 1
 
 func _on_hammer_pressed():
 	if glob.tool == 1: glob.tool = 0
@@ -273,6 +190,7 @@ func _on_elementpicker_pressed():
 func _on_pause_pressed(): # pause button
 	glob.pause = !glob.pause
 	get_tree().paused = glob.pause
+	$ui/pause/settings/hudanims.play("instantopen")
 func _on_reset_button_pressed(): # reset button
 	$ui/anim/fadein.play("fadein")
 	#get_tree().reload_current_scene()
@@ -420,7 +338,7 @@ func _on_help_pressed():
 
 func reset_conditions():
 	reset_settings()
-	sync_settings()
+	#sync_settings()
 	preset = 1
 	glob.t_power = 0
 	glob.pressure = 1
@@ -447,7 +365,7 @@ func reset_settings():
 
 func _on_settings_reset_pressed():
 	reset_settings()
-	sync_settings()
+	#sync_settings()
 
 func _on_opaquewalls_toggled(button_pressed):
 	glob.opaquewalls = button_pressed

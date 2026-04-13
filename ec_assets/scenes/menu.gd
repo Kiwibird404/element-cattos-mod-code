@@ -39,7 +39,6 @@ func _ready():
 	$logo/version.text = str(ProjectSettings.get_setting("application/config/version"))
 	if OS.is_debug_build():
 		$logo/version.text += "\n(DEBUG Build)"
-	sync_options()
 	
 	$HUD/main/fact.text = tr("FACTS_TITLE") + tr("FACT_"+str(randi_range(1,22)))
 	
@@ -129,9 +128,8 @@ func _on_quit_pressed():
 	get_tree().quit()
 
 func _on_settings_pressed():
-	$HUD/animations.play("settings_fadein")
-	sync_options()
-	glob.save()
+	$HUD/animations.play("fadeout")
+	$HUD/settings/hudanims.play("fadein")
 
 func _button_hover():
 	$hover.play()
@@ -153,96 +151,8 @@ func _on_creditsback_pressed() -> void:
 
 
 func _on_settingsback_pressed() -> void:
-	$HUD/animations.play("settings_fadeout")
-	glob.save()
-
+	$HUD/settings/hudanims.play("fadeout")
+	$HUD/animations.play("fadein")
+	
 func _on_text_meta_clicked(meta: Variant) -> void:
 	OS.shell_open(str(meta))
-
-#settings
-func _on_explode_toggled(button_pressed):
-	glob.explosions = button_pressed
-
-func _on_opaque_toggled(button_pressed):
-	glob.opaquewalls = button_pressed
-
-func _on_poof_toggled(button_pressed):
-	glob.poof = button_pressed
-
-func _on_weak_toggled(button_pressed):
-	glob.weakforce = button_pressed
-
-func _on_ai_toggled(button_pressed):
-	glob.catto_ai = button_pressed
-
-func _on_rotate_toggled(button_pressed):
-	glob.catto_rotat = button_pressed
-
-func _on_drag_toggled(button_pressed):
-	glob.lcdrag = button_pressed
-
-func _on_endworld_toggled(button_pressed):
-	glob.endable_world = button_pressed
-	
-func _on_weakray_instant_pressed(button_pressed):
-	glob.weak_ray_instant = button_pressed
-	
-func _on_fusethres_value_changed(value):
-	glob.fusion_threshold = value
-
-func _on_temp_value_changed(value):
-	glob.t_speed = value
-
-func _on_scale_toggled(button_pressed):
-	glob.hudscaling = button_pressed
-
-func _on_svol_value_changed(value):
-	glob.sfx_volume = value
-
-func _on_mvol_value_changed(value):
-	glob.music_volume = value
-	
-func _on_hudtrans_value_changed(value):
-	glob.hudparency = value
-	
-func _on_box_x_value_changed(value):
-	glob.box_x = value
-
-func _on_box_y_value_changed(value):
-	glob.box_y = value
-
-func _on_lowperf_toggled(button_pressed):
-	glob.lowperf = button_pressed
-	if glob.lowperf == true:
-		Engine.physics_ticks_per_second = 15
-	else:
-		Engine.physics_ticks_per_second = 60
-		
-func _on_frameskip_toggled(button_pressed):
-	glob.frameskip = button_pressed
-	if glob.frameskip == true:
-		Engine.max_physics_steps_per_frame = 8
-	else:
-		Engine.max_physics_steps_per_frame = 1
-	
-func sync_options():
-	$HUD/settings/tab/Gameplay/explode.button_pressed = glob.explosions
-	$HUD/settings/tab/Gameplay/opaque.button_pressed = glob.opaquewalls
-	$HUD/settings/tab/Gameplay/poof.button_pressed = glob.poof
-	$HUD/settings/tab/Gameplay/weak.button_pressed = glob.weakforce
-	$HUD/settings/tab/Gameplay/ai.button_pressed =  glob.catto_ai
-	$HUD/settings/tab/Gameplay/rotate.button_pressed = glob.catto_rotat
-	$HUD/settings/tab/Gameplay/drag.button_pressed = glob.lcdrag
-	$HUD/settings/tab/Video/scale.button_pressed = glob.hudscaling
-	$HUD/settings/tab/Gameplay/fusethres.value = glob.fusion_threshold
-	$HUD/settings/tab/Gameplay/temp.value = glob.t_speed
-	$HUD/settings/tab/Audio/svol.value = glob.sfx_volume
-	$HUD/settings/tab/Audio/mvol.value = glob.music_volume
-	$HUD/settings/tab/Gameplay/endworld.button_pressed = glob.endable_world
-	$HUD/settings/tab/Gameplay/ray.button_pressed = glob.weak_ray_instant
-	$HUD/settings/tab/Video/hudtrans.value = glob.hudparency
-	$HUD/settings/tab/Gameplay/box_x.value = glob.box_x
-	$HUD/settings/tab/Gameplay/box_y.value = glob.box_y
-	$HUD/settings/tab/Video/lowperf.button_pressed = glob.lowperf
-	$HUD/settings/tab/Video/frameskip.button_pressed = glob.frameskip
-	
