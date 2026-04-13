@@ -6,10 +6,10 @@ uid="uid://ddkrcn1mplhwv"
 
 [deps]
 
-files=["res://translations.en.translation", "res://translations.ru.translation", "res://translations.zh_TW.translation", "res://translations.fr.translation"]
+files=["res://translations.en.translation", "res://translations.ru.translation", "res://translations.zh_TW.translation", "res://translations.fr.translation", "res://translations.id.translation"]
 
 source_file="res://translations.csv"
-dest_files=["res://translations.en.translation", "res://translations.ru.translation", "res://translations.zh_TW.translation", "res://translations.fr.translation"]
+dest_files=["res://translations.en.translation", "res://translations.ru.translation", "res://translations.zh_TW.translation", "res://translations.fr.translation", "res://translations.id.translation"]
 
 [params]
 

@@ -134,7 +134,7 @@ Fullscreen={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://translations.en.translation", "res://translations.ru.translation", "res://translations.fr.translation", "res://translations.zh_TW.translation")
+locale/translations=PackedStringArray("res://translations.en.translation", "res://translations.ru.translation", "res://translations.fr.translation", "res://translations.zh_TW.translation", "res://translations.id.translation")
 
 [navigation]
 

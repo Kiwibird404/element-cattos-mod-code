@@ -119,25 +119,6 @@ func _process(delta):
 	$hover.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	$click.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	if $version/iris.scale.x < 0.02: get_tree().change_scene_to_file("res://ec_assets/scenes/loading.tscn")
-	
-	# Update Settings Slider Values
-	if glob.fusion_threshold < 3:
-		$HUD/settings/tab/Gameplay/fusethresval.text = "Fusion Threshold: " + str(glob.fusion_threshold)
-	else:
-		$HUD/settings/tab/Gameplay/fusethresval.text = "No Fusion"
-	$HUD/settings/tab/Audio/mvolval.text = "Music Volume: " + str(glob.music_volume * 100).pad_decimals(0) + "%"
-	$HUD/settings/tab/Audio/svolval.text = "Sound Volume: " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	$HUD/settings/tab/Gameplay/tempval.text = "Temperature Slider Speed: " + str(glob.t_speed)
-	$HUD/settings/tab/Gameplay/endworld.disabled = !glob.earth_exploded
-	$HUD/settings/tab/Video/hudtransval.text = "HUD Transparency: " + str(glob.hudparency * 100).pad_decimals(0) + "%"
-	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		$HUD/settings/tab/Gameplay/box_val.text = "Box Size: (W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
-	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		$HUD/settings/tab/Gameplay/box_val.text = "Box Size:(W:" + str(glob.box_x) + ",None)"
-	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		$HUD/settings/tab/Gameplay/box_val.text = "Box Size:(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
-	else:
-		$HUD/settings/tab/Gameplay/box_val.text = "Only Floor Collision"
 
 func _on_play_pressed():
 	$version/iris.show()

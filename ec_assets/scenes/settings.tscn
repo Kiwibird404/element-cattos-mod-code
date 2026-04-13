@@ -1,0 +1,368 @@
+[gd_scene format=3 uid="uid://8q2rnjkb07if"]
+
+[ext_resource type="Script" uid="uid://dlvwclg7isvkt" path="res://ec_assets/scenes/settings.gd" id="1_juvld"]
+[ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="1_wuvur"]
+[ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="2_juvld"]
+
+[sub_resource type="Animation" id="Animation_mttnm"]
+resource_name = "RESET"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_juvld"]
+resource_name = "fadein"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(2),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_etddn"]
+resource_name = "fadeout"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(2),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_etddn"]
+_data = {
+&"RESET": SubResource("Animation_mttnm"),
+&"fadein": SubResource("Animation_juvld"),
+&"fadeout": SubResource("Animation_etddn")
+}
+
+[node name="settings" type="Control" unique_id=762194237]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_juvld")
+
+[node name="background" type="ColorRect" parent="." unique_id=1587272237]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.3764706)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=466365030]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="categories" type="HBoxContainer" parent="ScrollContainer" unique_id=1993674474]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+alignment = 1
+
+[node name="Gameplay" type="VBoxContainer" parent="ScrollContainer/categories" unique_id=1881792734]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="explode" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=1447769784]
+layout_mode = 2
+tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
+theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.5372549, 0, 1)
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_EXPLOSIONS"
+icon_alignment = 2
+
+[node name="opaque" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=595312095]
+layout_mode = 2
+tooltip_text = "Particles like photons will be unable to escape the room."
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_OPAQUE"
+icon_alignment = 2
+
+[node name="poof" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=214484281]
+layout_mode = 2
+tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_POOF"
+icon_alignment = 2
+
+[node name="weak" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=2050303490]
+layout_mode = 2
+tooltip_text = "Toggles radioactive decay."
+theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_WKF"
+icon_alignment = 2
+
+[node name="ai" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=1054291381]
+layout_mode = 2
+tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_CT_AI"
+icon_alignment = 2
+
+[node name="rotate" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=306057156]
+layout_mode = 2
+tooltip_text = "Toggles whether or not the cattos will automatically rotate.
+If toggled off, Q will rotate left and E will rotate right"
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_CT_ROTATION"
+icon_alignment = 2
+
+[node name="endworld" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=389640929]
+layout_mode = 2
+tooltip_text = "Toggles world destruction scenes."
+theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.08627451, 0, 1)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0, 0, 0.5019608)
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+button_pressed = true
+text = "SETTINGS_G_ENDWORLD"
+icon_alignment = 2
+
+[node name="ray" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=1612336813]
+layout_mode = 2
+tooltip_text = "Toggles radioactive decay."
+theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_INSTANTWEAKRAY"
+autowrap_mode = 2
+icon_alignment = 2
+
+[node name="drag" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=519098398]
+layout_mode = 2
+tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_CAMERA_LC"
+icon_alignment = 2
+
+[node name="fusethresval" type="Label" parent="ScrollContainer/categories/Gameplay" unique_id=353017957]
+custom_minimum_size = Vector2(215, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "Fusion Threshold: value"
+autowrap_mode = 2
+
+[node name="fusethres" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=1642380141]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Adjusts how easily the cattos fuse upon contact."
+max_value = 3.0
+step = 0.01
+value = 1.0
+
+[node name="tempval" type="Label" parent="ScrollContainer/categories/Gameplay" unique_id=17354867]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "Temperature Slider Speed: value"
+
+[node name="temp" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=831142154]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Adjusts how fast you can change the temperature."
+min_value = 0.1
+max_value = 10.0
+step = 0.1
+value = 1.0
+
+[node name="box_val" type="Label" parent="ScrollContainer/categories/Gameplay" unique_id=1842774871]
+custom_minimum_size = Vector2(215, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "X:value Y:value"
+autowrap_mode = 2
+
+[node name="box_x" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=1515092258]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Changes how wide the play area is.
+Default: 2500"
+min_value = 75.0
+max_value = 10000.1
+step = 0.1
+value = 2500.0
+
+[node name="box_y" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=1691578641]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Changes how tall the play area is.
+Default: 0"
+min_value = -1980.0
+max_value = 10000.1
+step = 0.1
+
+[node name="Video" type="VBoxContainer" parent="ScrollContainer/categories" unique_id=41864564]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="scale" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=1505388597]
+layout_mode = 2
+tooltip_text = "Scales the HUD relative to your resolution."
+theme = ExtResource("1_wuvur")
+text = "SETTINGS_V_SCALEHUD"
+icon_alignment = 2
+
+[node name="hudtransval" type="Label" parent="ScrollContainer/categories/Video" unique_id=543092841]
+layout_mode = 2
+theme = ExtResource("1_wuvur")
+text = "HUD Transparency: "
+
+[node name="hudtrans" type="HSlider" parent="ScrollContainer/categories/Video" unique_id=1631962407]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Change how transparent the UI is."
+theme = ExtResource("1_wuvur")
+max_value = 1.0
+step = 0.01
+
+[node name="lowperf" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=2019051570]
+layout_mode = 2
+tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
+theme = ExtResource("1_wuvur")
+text = "SETTINGS_V_LOWPERF"
+autowrap_mode = 2
+icon_alignment = 2
+
+[node name="frameskip" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=969357197]
+layout_mode = 2
+tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
+theme_override_fonts/font = ExtResource("2_juvld")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_V_FRAMESKIP"
+icon_alignment = 2
+
+[node name="Audio" type="VBoxContainer" parent="ScrollContainer/categories" unique_id=1930956937]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="svolval" type="Label" parent="ScrollContainer/categories/Audio" unique_id=1873697685]
+layout_mode = 2
+theme = ExtResource("1_wuvur")
+text = "Sound Volume:"
+
+[node name="svol" type="HSlider" parent="ScrollContainer/categories/Audio" unique_id=135325197]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Control how loud the in-game sounds are."
+max_value = 1.0
+step = 0.01
+
+[node name="mvolval" type="Label" parent="ScrollContainer/categories/Audio" unique_id=269097257]
+layout_mode = 2
+theme = ExtResource("1_wuvur")
+text = "Music Volume:"
+
+[node name="mvol" type="HSlider" parent="ScrollContainer/categories/Audio" unique_id=163703629]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Control how loud the in-game music is."
+max_value = 1.0
+step = 0.01
+
+[node name="hudanims" type="AnimationPlayer" parent="." unique_id=1566993068]
+libraries/ = SubResource("AnimationLibrary_etddn")
+
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/explode" to="." method="_on_explode_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/opaque" to="." method="_on_opaque_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/poof" to="." method="_on_poof_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/weak" to="." method="_on_weak_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/ai" to="." method="_on_ai_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/rotate" to="." method="_on_rotate_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/endworld" to="." method="_on_endworld_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/ray" to="." method="_on_ray_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Gameplay/drag" to="." method="_on_drag_toggled"]
+[connection signal="value_changed" from="ScrollContainer/categories/Gameplay/fusethres" to="." method="_on_fusethres_value_changed"]
+[connection signal="value_changed" from="ScrollContainer/categories/Gameplay/temp" to="." method="_on_temp_value_changed"]
+[connection signal="value_changed" from="ScrollContainer/categories/Gameplay/box_x" to="." method="_on_box_x_value_changed"]
+[connection signal="value_changed" from="ScrollContainer/categories/Gameplay/box_y" to="." method="_on_box_y_value_changed"]
+[connection signal="toggled" from="ScrollContainer/categories/Video/scale" to="." method="_on_scale_toggled"]
+[connection signal="value_changed" from="ScrollContainer/categories/Video/hudtrans" to="." method="_on_hudtrans_value_changed"]
+[connection signal="toggled" from="ScrollContainer/categories/Video/lowperf" to="." method="_on_lowperf_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Video/frameskip" to="." method="_on_frameskip_toggled"]
+[connection signal="value_changed" from="ScrollContainer/categories/Audio/svol" to="." method="_on_svol_value_changed"]
+[connection signal="value_changed" from="ScrollContainer/categories/Audio/mvol" to="." method="_on_mvol_value_changed"]

@@ -3957,7 +3957,17 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="background" type="ColorRect" parent="HUD/settings" unique_id=205562028]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.3764706)
+
 [node name="tab" type="TabContainer" parent="HUD/settings" unique_id=219305690]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -3971,7 +3981,7 @@ grow_vertical = 2
 tab_alignment = 1
 current_tab = 0
 
-[node name="Gameplay" type="VFlowContainer" parent="HUD/settings/tab" unique_id=735267534]
+[node name="Gameplay" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1797522998]
 layout_mode = 2
 metadata/_tab_index = 0
 
@@ -4118,7 +4128,7 @@ min_value = -1980.0
 max_value = 10000.1
 step = 0.1
 
-[node name="Video" type="VFlowContainer" parent="HUD/settings/tab" unique_id=1572685274]
+[node name="Video" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1823100218]
 visible = false
 layout_mode = 2
 metadata/_tab_index = 1
@@ -4159,7 +4169,7 @@ theme_override_font_sizes/font_size = 21
 text = "SETTINGS_V_FRAMESKIP"
 icon_alignment = 2
 
-[node name="Audio" type="VFlowContainer" parent="HUD/settings/tab" unique_id=2048778078]
+[node name="Audio" type="ScrollContainer" parent="HUD/settings/tab" unique_id=1332547079]
 visible = false
 layout_mode = 2
 metadata/_tab_index = 2
@@ -4182,6 +4192,239 @@ theme = ExtResource("45_tjthn")
 text = "Music Volume:"
 
 [node name="mvol" type="HSlider" parent="HUD/settings/tab/Audio" unique_id=256382980]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Control how loud the in-game music is."
+max_value = 1.0
+step = 0.01
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HUD/settings" unique_id=751366406]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -512.0
+offset_bottom = -384.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+theme = ExtResource("45_tjthn")
+
+[node name="tab2" type="HFlowContainer" parent="HUD/settings/ScrollContainer" unique_id=2015237317]
+layout_mode = 2
+size_flags_horizontal = 6
+alignment = 1
+
+[node name="Gameplay" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=1914282708]
+layout_mode = 2
+text = "Gameplay"
+
+[node name="explode" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=112055611]
+layout_mode = 2
+tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
+theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.5372549, 0, 1)
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_EXPLOSIONS"
+icon_alignment = 2
+
+[node name="opaque" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=2144586658]
+layout_mode = 2
+tooltip_text = "Particles like photons will be unable to escape the room."
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_OPAQUE"
+icon_alignment = 2
+
+[node name="poof" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=345504164]
+layout_mode = 2
+tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_POOF"
+icon_alignment = 2
+
+[node name="weak" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=1753978518]
+layout_mode = 2
+tooltip_text = "Toggles radioactive decay."
+theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_WKF"
+icon_alignment = 2
+
+[node name="ai" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=1967131052]
+layout_mode = 2
+tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_CT_AI"
+icon_alignment = 2
+
+[node name="rotate" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=982474113]
+layout_mode = 2
+tooltip_text = "Toggles whether or not the cattos will automatically rotate.
+If toggled off, Q will rotate left and E will rotate right"
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_CT_ROTATION"
+icon_alignment = 2
+
+[node name="endworld" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=544455059]
+layout_mode = 2
+tooltip_text = "Toggles world destruction scenes."
+theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.08627451, 0, 1)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0, 0, 0.5019608)
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+button_pressed = true
+text = "SETTINGS_G_ENDWORLD"
+icon_alignment = 2
+
+[node name="ray" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=1489158751]
+layout_mode = 2
+tooltip_text = "Toggles radioactive decay."
+theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_INSTANTWEAKRAY"
+icon_alignment = 2
+
+[node name="drag" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=1841706856]
+layout_mode = 2
+tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_G_CAMERA_LC"
+icon_alignment = 2
+
+[node name="fusethresval" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=1731332824]
+custom_minimum_size = Vector2(215, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "Fusion Threshold: value"
+autowrap_mode = 2
+
+[node name="fusethres" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=1268790693]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Adjusts how easily the cattos fuse upon contact."
+max_value = 3.0
+step = 0.01
+value = 1.0
+
+[node name="tempval" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=295887222]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "Temperature Slider Speed: value"
+
+[node name="temp" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=1737376476]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Adjusts how fast you can change the temperature."
+min_value = 0.1
+max_value = 10.0
+step = 0.1
+value = 1.0
+
+[node name="box_val" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=499175897]
+custom_minimum_size = Vector2(215, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "X:value Y:value"
+autowrap_mode = 2
+
+[node name="box_x" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=76406473]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Changes how wide the play area is.
+Default: 2500"
+min_value = 75.0
+max_value = 10000.1
+step = 0.1
+value = 2500.0
+
+[node name="box_y" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=41208527]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Changes how tall the play area is.
+Default: 0"
+min_value = -1980.0
+max_value = 10000.1
+step = 0.1
+
+[node name="Video" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=1904589368]
+visible = false
+layout_mode = 2
+
+[node name="scale" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=644224151]
+layout_mode = 2
+tooltip_text = "Scales the HUD relative to your resolution."
+theme = ExtResource("45_tjthn")
+text = "SETTINGS_V_SCALEHUD"
+icon_alignment = 2
+
+[node name="hudtransval" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=580736296]
+layout_mode = 2
+size_flags_vertical = 1
+theme = ExtResource("45_tjthn")
+text = "HUD Transparency: "
+
+[node name="hudtrans" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=813472755]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+tooltip_text = "Change how transparent the UI is."
+theme = ExtResource("45_tjthn")
+max_value = 1.0
+step = 0.01
+
+[node name="lowperf" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=1653016194]
+layout_mode = 2
+tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
+theme = ExtResource("45_tjthn")
+text = "SETTINGS_V_LOWPERF"
+autowrap_mode = 2
+icon_alignment = 2
+
+[node name="frameskip" type="CheckButton" parent="HUD/settings/ScrollContainer/tab2" unique_id=1576246155]
+layout_mode = 2
+tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
+theme_override_fonts/font = ExtResource("48_u6mje")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_V_FRAMESKIP"
+icon_alignment = 2
+
+[node name="Audio" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=586618849]
+visible = false
+layout_mode = 2
+
+[node name="svolval" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=1252121099]
+layout_mode = 2
+theme = ExtResource("45_tjthn")
+text = "Sound Volume:"
+
+[node name="svol" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=303634573]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+tooltip_text = "Control how loud the in-game sounds are."
+max_value = 1.0
+step = 0.01
+
+[node name="mvolval" type="Label" parent="HUD/settings/ScrollContainer/tab2" unique_id=1487665268]
+layout_mode = 2
+theme = ExtResource("45_tjthn")
+text = "Music Volume:"
+
+[node name="mvol" type="HSlider" parent="HUD/settings/ScrollContainer/tab2" unique_id=825880010]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 tooltip_text = "Control how loud the in-game music is."
@@ -4810,6 +5053,25 @@ texture = ExtResource("37")
 [connection signal="toggled" from="HUD/settings/tab/Video/frameskip" to="." method="_on_frameskip_toggled"]
 [connection signal="value_changed" from="HUD/settings/tab/Audio/svol" to="." method="_on_svol_value_changed"]
 [connection signal="value_changed" from="HUD/settings/tab/Audio/mvol" to="." method="_on_mvol_value_changed"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/explode" to="." method="_on_explode_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/opaque" to="." method="_on_opaque_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/poof" to="." method="_on_poof_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/weak" to="." method="_on_weak_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/ai" to="." method="_on_ai_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/rotate" to="." method="_on_rotate_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/endworld" to="." method="_on_endworld_toggled"]
+[connection signal="pressed" from="HUD/settings/ScrollContainer/tab2/ray" to="." method="_on_weakray_instant_pressed"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/drag" to="." method="_on_drag_toggled"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/fusethres" to="." method="_on_fusethres_value_changed"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/temp" to="." method="_on_temp_value_changed"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/box_x" to="." method="_on_box_x_value_changed"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/box_y" to="." method="_on_box_y_value_changed"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/scale" to="." method="_on_scale_toggled"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/hudtrans" to="." method="_on_hudtrans_value_changed"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/lowperf" to="." method="_on_lowperf_toggled"]
+[connection signal="toggled" from="HUD/settings/ScrollContainer/tab2/frameskip" to="." method="_on_frameskip_toggled"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/svol" to="." method="_on_svol_value_changed"]
+[connection signal="value_changed" from="HUD/settings/ScrollContainer/tab2/mvol" to="." method="_on_mvol_value_changed"]
 [connection signal="mouse_entered" from="HUD/settings/back" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/settings/back" to="." method="_on_settingsback_pressed"]
 [connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
