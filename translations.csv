@@ -22,7 +22,7 @@ SETTINGS_G_INSTANTWEAKRAY,Weak Ray Instantly Decays,,,Désintégration par Rayon
 SETTINGS_G_CAMERA_LC,Left Click Drags Camera,,左鍵拖曳鏡頭,Clic Gauche Déplace la Caméra,
 SETTINGS_G_FUSETHRES,Fusion Threshold: ,,融合閾值：,Seuil de Fusion :,
 SETTINGS_G_NOFUSION,No Fusion,,,,
-SETTINGS_G_TEMPSLIDER,Temperature Slider Speed:,,溫度滑桿尺度：,Vitesse du Curseur Température :,
+SETTINGS_G_TEMPSLIDER,Temperature Slider Speed: ,,溫度滑桿尺度：,Vitesse du Curseur Température :,
 SETTINGS_G_BOXSIZE,Box Size: ,,,,
 SETTINGS_G_FLOORONLY,Only Floor Collision,,,,
 SETTINGS_V_SCALEHUD,Scale HUD,,介面縮放,Redimensionner l'Interface,
