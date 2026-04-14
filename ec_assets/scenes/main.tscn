@@ -34,21 +34,20 @@
 [ext_resource type="Texture2D" uid="uid://bojyq5r6yq0xj" path="res://ec_assets/textures/ui/tutorial_catto.png" id="26"]
 [ext_resource type="Texture2D" uid="uid://decqxaxh5d2yg" path="res://ec_assets/textures/ui/tutorial_table.png" id="27"]
 [ext_resource type="PackedScene" uid="uid://cc5lnxjqdlpj" path="res://ec_assets/scenes/camera.tscn" id="28"]
-[ext_resource type="Script" uid="uid://bbf0pu4c023l1" path="res://ec_assets/scenes/music.gd" id="29"]
 [ext_resource type="AudioStream" uid="uid://c64fkf848odql" path="res://ec_assets/music/Vibe Ace.mp3" id="30"]
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="30_3s43j"]
-[ext_resource type="Script" uid="uid://bweu07l2apik0" path="res://ec_assets/scenes/music_track.gd" id="31"]
 [ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="31_3s43j"]
-[ext_resource type="AudioStream" uid="uid://dcfwwjpydtpk2" path="res://ec_assets/music/Bathed in the Light.mp3" id="32"]
-[ext_resource type="AudioStream" uid="uid://c67ghsbsht0da" path="res://ec_assets/music/Pamgaea.mp3" id="33"]
 [ext_resource type="AudioStream" uid="uid://evhv00j2obcg" path="res://ec_assets/music/Frozen Star.mp3" id="34"]
 [ext_resource type="AudioStream" uid="uid://7kqve45r4qqv" path="res://ec_assets/music/How it Begins.mp3" id="35"]
 [ext_resource type="AudioStream" uid="uid://dlhevi3kivf86" path="res://ec_assets/music/MeowersOfTen.mp3" id="36"]
 [ext_resource type="AudioStream" uid="uid://pvp1bg7txdwv" path="res://ec_assets/sounds/burning1.wav" id="37"]
 [ext_resource type="AudioStream" uid="uid://bs6d8hw7863c4" path="res://ec_assets/music/BigBang.mp3" id="37_x1wsj"]
-[ext_resource type="AudioStream" uid="uid://bbe0wlga2ro8f" path="res://ec_assets/music/Blippy Trance.mp3" id="38_cql6i"]
 [ext_resource type="AudioStream" uid="uid://c1tmthl438md1" path="res://ec_assets/music/Deliberate Thought.mp3" id="39_kxnor"]
 [ext_resource type="AudioStream" uid="uid://by5t6ikhmk7fc" path="res://ec_assets/music/FreshlyAcquainted.ogg" id="41_cql6i"]
+[ext_resource type="Script" uid="uid://cosga4073loqk" path="res://ec_assets/scenes/BGM.gd" id="49_mgiuc"]
+[ext_resource type="AudioStream" uid="uid://ccljfrbga7ceb" path="res://ec_assets/music/Bathed in the Light_normalized.mp3" id="50_8i6qy"]
+[ext_resource type="AudioStream" uid="uid://bp2g8q1bb17vi" path="res://ec_assets/music/Pamgaea_normalized.mp3" id="51_i1m53"]
+[ext_resource type="AudioStream" uid="uid://dhibk1q0g1deg" path="res://ec_assets/music/Blippy Trance_normalized.mp3" id="52_sowr3"]
 
 [sub_resource type="Gradient" id="Gradient_l7c46"]
 offsets = PackedFloat32Array(0)
@@ -1359,72 +1358,11 @@ texture = ExtResource("27")
 [node name="camera" parent="." unique_id=1422070259 instance=ExtResource("28")]
 position = Vector2(0, -218)
 
-[node name="music" type="Node" parent="." unique_id=1380693314]
-process_mode = 3
-script = ExtResource("29")
-
-[node name="a" type="AudioStreamPlayer" parent="music" unique_id=28375118]
-stream = ExtResource("30")
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=1648538287]
 bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="b" type="AudioStreamPlayer" parent="music" unique_id=2018599739]
-stream = ExtResource("32")
-volume_db = -5.0
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="c" type="AudioStreamPlayer" parent="music" unique_id=2033852417]
-stream = ExtResource("33")
-volume_db = -5.0
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="d" type="AudioStreamPlayer" parent="music" unique_id=625245654]
-stream = ExtResource("34")
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="e" type="AudioStreamPlayer" parent="music" unique_id=1073363521]
-stream = ExtResource("35")
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="f" type="AudioStreamPlayer" parent="music" unique_id=2057633123]
-stream = ExtResource("36")
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="g" type="AudioStreamPlayer" parent="music" unique_id=1682034115]
-stream = ExtResource("37_x1wsj")
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="h" type="AudioStreamPlayer" parent="music" unique_id=1673057562]
-stream = ExtResource("38_cql6i")
-volume_db = -5.0
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="i" type="AudioStreamPlayer" parent="music" unique_id=75588440]
-stream = ExtResource("39_kxnor")
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
-
-[node name="j" type="AudioStreamPlayer" parent="music" unique_id=1306465903]
-stream = ExtResource("41_cql6i")
-bus = &"Music"
-script = ExtResource("31")
-metadata/_custom_type_script = "uid://bweu07l2apik0"
+script = ExtResource("49_mgiuc")
+background_musics = Array[AudioStream]([ExtResource("30"), ExtResource("50_8i6qy"), ExtResource("51_i1m53"), ExtResource("34"), ExtResource("35"), ExtResource("36"), ExtResource("37_x1wsj"), ExtResource("52_sowr3"), ExtResource("39_kxnor"), ExtResource("41_cql6i")])
+metadata/_custom_type_script = "uid://cosga4073loqk"
 
 [node name="rumble" type="AudioStreamPlayer" parent="." unique_id=1901329290]
 stream = ExtResource("37")
@@ -1435,13 +1373,3 @@ bus = &"SFX"
 [connection signal="pressed" from="walls/opaque/xmasart" to="." method="_on_xmasart_pressed"]
 [connection signal="pressed" from="walls/Parallax2D/opaque/xmasart" to="." method="_on_xmasart_pressed"]
 [connection signal="pressed" from="hint/ok" to="." method="_on_ok_pressed"]
-[connection signal="finished" from="music/a" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/b" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/c" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/d" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/e" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/f" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/g" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/h" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/i" to="music" method="_on_track_finished"]
-[connection signal="finished" from="music/j" to="music" method="_on_track_finished"]
