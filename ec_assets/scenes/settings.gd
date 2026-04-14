@@ -11,6 +11,7 @@ extends Control
 @onready var val_sfx = $ScrollContainer/categories/Audio/svolval
 
 # Control Nodes
+@onready var base = $ScrollContainer
 @onready var explode = $ScrollContainer/categories/Gameplay/explode
 @onready var opaque = $ScrollContainer/categories/Gameplay/opaque
 @onready var poof = $ScrollContainer/categories/Gameplay/poof
@@ -62,6 +63,7 @@ func _process(_delta: float) -> void:
 	
 	val_sfx.text = tr("SETTINGS_A_SOUNDVOLUME") + ": " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
 	val_mus.text = tr("SETTINGS_A_MUSICVOLUME") + ": " + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	
 
 # Function to sync options
 func sync_options():

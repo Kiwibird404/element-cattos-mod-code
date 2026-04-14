@@ -182,15 +182,6 @@ offsets = PackedFloat32Array(0, 0.6875)
 gradient = SubResource("Gradient_pfj1e")
 fill_from = Vector2(1, 1)
 
-[sub_resource type="Curve" id="Curve_0c68l"]
-_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
-point_count = 3
-metadata/_snap_enabled = true
-
-[sub_resource type="Gradient" id="Gradient_2rn4b"]
-offsets = PackedFloat32Array(0, 0.5, 1)
-colors = PackedColorArray(1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
-
 [sub_resource type="Gradient" id="Gradient_b8rgs"]
 interpolation_mode = 1
 offsets = PackedFloat32Array(0, 0.85)
@@ -224,6 +215,32 @@ colors = PackedColorArray(0, 0, 0, 1)
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_gudpv"]
 gradient = SubResource("Gradient_ik4wh")
 width = 10
+
+[sub_resource type="Curve" id="Curve_0c68l"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_2rn4b"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+
+[sub_resource type="Gradient" id="Gradient_nmcj2"]
+offsets = PackedFloat32Array(0.5, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_um050"]
+gradient = SubResource("Gradient_nmcj2")
+width = 5
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_c88ps"]
+offsets = PackedFloat32Array(0.5, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [sub_resource type="InputEventKey" id="InputEventKey_6lt7n"]
 device = -1
@@ -906,7 +923,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("logo:rotation")
+tracks/0/path = NodePath("HUD/main/logo:rotation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -918,27 +935,28 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("logo:position")
+tracks/1/path = NodePath("HUD/main/logo:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, -48)]
+"values": [Vector2(312, 244)]
 }
 
 [sub_resource type="Animation" id="Animation_ychdb"]
 resource_name = "bob"
+length = 2.0000033
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("logo:rotation")
+tracks/0/path = NodePath("HUD/main/logo:rotation")
 tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.5),
+"times": PackedFloat32Array(0, 1),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0.0872665, -0.0872665]
@@ -950,7 +968,7 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("logo:rotation")
+tracks/0/path = NodePath("HUD/main/logo:rotation")
 tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -962,7 +980,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("logo:position")
+tracks/1/path = NodePath("HUD/main/logo:position")
 tracks/1/interp = 2
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -978,23 +996,6 @@ _data = {
 &"bob": SubResource("Animation_ychdb"),
 &"bob2": SubResource("Animation_82ydr")
 }
-
-[sub_resource type="Gradient" id="Gradient_nmcj2"]
-offsets = PackedFloat32Array(0.5, 1)
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_um050"]
-gradient = SubResource("Gradient_nmcj2")
-width = 5
-height = 5
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
-metadata/_snap_enabled = true
-
-[sub_resource type="Gradient" id="Gradient_c88ps"]
-offsets = PackedFloat32Array(0.5, 1)
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [node name="menu" type="Node2D" unique_id=1543624144]
 texture_filter = 1
@@ -1345,12 +1346,6 @@ texture_filter = 2
 scale = Vector2(50, 50)
 texture = SubResource("GradientTexture2D_7r2yo")
 
-[node name="bg2" type="Sprite2D" parent="." unique_id=47949510]
-modulate = Color(1, 1, 1, 0.19607843)
-texture_filter = 4
-scale = Vector2(50, 50)
-texture = SubResource("GradientTexture2D_xjnr1")
-
 [node name="earth" type="Sprite2D" parent="." unique_id=213311638]
 visible = false
 self_modulate = Color(1, 1, 1, 0.12549)
@@ -1359,52 +1354,20 @@ position = Vector2(0, -32)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("2")
 
-[node name="particles" type="CPUParticles2D" parent="." unique_id=940049593]
-visible = false
-material = ExtResource("3")
-scale = Vector2(3, 3)
-amount = 50
-texture = ExtResource("4")
-lifetime = 10.0
-speed_scale = 2.0
-emission_shape = 2
-emission_sphere_radius = 128.0
-spread = 180.0
-gravity = Vector2(0, 0)
-initial_velocity_max = 50.0
-angular_velocity_min = -90.0
-angular_velocity_max = 90.0
-radial_accel_min = -100.0
-radial_accel_max = -100.0
-scale_amount_max = 2.0
-scale_amount_curve = SubResource("Curve_0c68l")
-color = Color(1, 1, 1, 0.25098)
-color_initial_ramp = SubResource("Gradient_2rn4b")
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=106557183]
 
-[node name="logo" type="Sprite2D" parent="." unique_id=1244204900]
-texture_filter = 1
-position = Vector2(0, -48)
-scale = Vector2(1.5, 1.5)
-texture = ExtResource("40_tjthn")
-
-[node name="version" type="Label" parent="logo" unique_id=1283657918]
-self_modulate = Color(1, 1, 1, 0.501961)
-texture_filter = 1
-offset_left = -184.66666
-offset_top = -13.333328
-offset_right = -23.999985
-offset_bottom = 7.9999847
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("41_e4r45")
-theme_override_font_sizes/font_size = 16
-text = "version"
-horizontal_alignment = 2
-vertical_alignment = 1
-autowrap_mode = 2
-
 [node name="HUD" type="CanvasLayer" parent="." unique_id=884237597]
+
+[node name="bg2" type="TextureRect" parent="HUD" unique_id=1017882137]
+modulate = Color(1, 1, 1, 0.19607843)
+z_index = -1
+texture_filter = 4
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_xjnr1")
 
 [node name="cattos" type="Control" parent="HUD" unique_id=147323998]
 layout_mode = 3
@@ -1419,6 +1382,7 @@ offset_right = 20.0
 offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
+pivot_offset = Vector2(20, 20)
 
 [node name="cattos4" type="Node2D" parent="HUD/cattos" unique_id=1492601966]
 position = Vector2(20, 20)
@@ -1756,6 +1720,19 @@ sprite_frames = ExtResource("5")
 frame = 85
 offset = Vector2(0, -400)
 
+[node name="CPUParticles2D" type="CPUParticles2D" parent="HUD/cattos/cattos4/at" unique_id=1399493636]
+position = Vector2(0, -380.00003)
+amount = 100
+lifetime = 2.0
+speed_scale = 0.5
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+gravity = Vector2(0, 0)
+scale_amount_max = 30.0
+color_ramp = SubResource("Gradient_6163k")
+color_initial_ramp = SubResource("Gradient_ca2p6")
+
 [node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=946251357]
 position = Vector2(-12, -382)
 scale = Vector2(1.3, 1.3)
@@ -1769,18 +1746,6 @@ texture = ExtResource("9")
 [node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=64140864]
 position = Vector2(0, -363)
 texture = ExtResource("7")
-
-[node name="CPUParticles2D" type="CPUParticles2D" parent="HUD/cattos/cattos4/at" unique_id=1399493636]
-position = Vector2(0, -380)
-amount = 100
-lifetime = 2.0
-local_coords = true
-emission_shape = 3
-emission_rect_extents = Vector2(32, 16)
-gravity = Vector2(0, 0)
-scale_amount_max = 30.0
-color_ramp = SubResource("Gradient_6163k")
-color_initial_ramp = SubResource("Gradient_ca2p6")
 
 [node name="rn" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=574192839]
 rotation = 3.40339
@@ -2013,7 +1978,7 @@ position = Vector2(0, -363)
 texture = ExtResource("16")
 
 [node name="cattos3" type="Node2D" parent="HUD/cattos" unique_id=721901779]
-position = Vector2(20.000053, 20.000006)
+position = Vector2(20.000061, 20)
 scale = Vector2(1.75, 1.75)
 
 [node name="cd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=334499045]
@@ -2581,7 +2546,7 @@ position = Vector2(0, -363)
 texture = ExtResource("7")
 
 [node name="cattos2" type="Node2D" parent="HUD/cattos" unique_id=1500702555]
-position = Vector2(20.000053, 20.000006)
+position = Vector2(20.000061, 20)
 scale = Vector2(1.32, 1.32)
 
 [node name="cr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1659905406]
@@ -3665,6 +3630,48 @@ modulate = Color(0, 0, 0, 1)
 position = Vector2(0, -363)
 texture = ExtResource("16")
 
+[node name="particles" type="CPUParticles2D" parent="HUD/cattos" unique_id=940049593]
+material = ExtResource("3")
+position = Vector2(20, 20)
+scale = Vector2(3, 3)
+amount = 50
+texture = ExtResource("4")
+lifetime = 10.0
+speed_scale = 2.0
+emission_shape = 2
+emission_sphere_radius = 128.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 50.0
+angular_velocity_min = -90.0
+angular_velocity_max = 90.0
+radial_accel_min = -100.0
+radial_accel_max = -100.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_0c68l")
+color = Color(1, 1, 1, 0.25098)
+color_initial_ramp = SubResource("Gradient_2rn4b")
+
+[node name="snow" type="CPUParticles2D" parent="HUD/cattos" unique_id=1871340321]
+visible = false
+modulate = Color(1, 1, 1, 0.41568628)
+texture_filter = 2
+position = Vector2(20, -1260)
+amount = 200
+texture = SubResource("GradientTexture2D_um050")
+lifetime = 3.0
+speed_scale = 0.25
+emission_shape = 3
+emission_rect_extents = Vector2(1000, 1)
+spread = 180.0
+initial_velocity_max = 200.0
+radial_accel_min = -10.0
+radial_accel_max = 10.0
+tangential_accel_min = -1.0
+tangential_accel_max = 1.0
+scale_amount_max = 10.0
+color_ramp = SubResource("Gradient_c88ps")
+
 [node name="main" type="Control" parent="HUD" unique_id=1133213937]
 layout_mode = 3
 anchors_preset = 15
@@ -3672,6 +3679,45 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="logo" type="TextureRect" parent="HUD/main" unique_id=1683017820]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -140.0
+offset_right = 205.0
+offset_bottom = 47.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+pivot_offset = Vector2(200, 140)
+texture = ExtResource("40_tjthn")
+
+[node name="version" type="Label" parent="HUD/main/logo" unique_id=1283657918]
+visible = false
+self_modulate = Color(1, 1, 1, 0.501961)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -384.6667
+offset_top = 80.0
+offset_right = -224.0
+offset_bottom = 101.33331
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("41_e4r45")
+theme_override_font_sizes/font_size = 16
+text = "version"
+horizontal_alignment = 2
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="vertcontainer" type="VBoxContainer" parent="HUD/main" unique_id=60896341]
 layout_mode = 1
@@ -3776,9 +3822,26 @@ offset_left = -227.0
 offset_top = -132.0
 grow_horizontal = 0
 grow_vertical = 0
+pivot_offset = Vector2(227, 132)
 
 [node name="holidays" type="Sprite2D" parent="HUD/main/happy" unique_id=121086354]
 texture = ExtResource("33")
+
+[node name="version" type="Label" parent="HUD/main" unique_id=1770091905]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -43.0
+offset_right = 72.0
+offset_bottom = -16.0
+grow_vertical = 0
+pivot_offset = Vector2(0, 27)
+theme = ExtResource("45_tjthn")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+text = "hihi"
 
 [node name="settings" parent="HUD" unique_id=762194237 instance=ExtResource("45_li7cv")]
 
@@ -4305,26 +4368,6 @@ libraries/ = SubResource("AnimationLibrary_6aryv")
 autoplay = &"bob"
 speed_scale = 0.7
 
-[node name="snow" type="CPUParticles2D" parent="." unique_id=1871340321]
-visible = false
-modulate = Color(1, 1, 1, 0.41568628)
-texture_filter = 2
-position = Vector2(0, -344)
-amount = 200
-texture = SubResource("GradientTexture2D_um050")
-lifetime = 3.0
-speed_scale = 0.25
-emission_shape = 3
-emission_rect_extents = Vector2(1000, 1)
-spread = 180.0
-initial_velocity_max = 200.0
-radial_accel_min = -10.0
-radial_accel_max = 10.0
-tangential_accel_min = -1.0
-tangential_accel_max = 1.0
-scale_amount_max = 10.0
-color_ramp = SubResource("Gradient_c88ps")
-
 [node name="version" type="CanvasLayer" parent="." unique_id=1701963459]
 
 [node name="tumblr" type="LinkButton" parent="version" unique_id=510328795]
@@ -4379,31 +4422,31 @@ scale = Vector2(2000, 2000)
 texture = ExtResource("37")
 
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/play" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_on_play_pressed"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_on_about_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_on_about_pressed"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/settings" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_on_settings_pressed"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/credits" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_button_press"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/quit" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_on_quit_pressed"]
 [connection signal="mouse_entered" from="HUD/settings/back" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/settings/back" to="." method="_on_settingsback_pressed"]
 [connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/settings/back" to="." method="_on_settingsback_pressed"]
 [connection signal="meta_clicked" from="HUD/credits/text" to="." method="_on_text_meta_clicked"]
 [connection signal="meta_clicked" from="HUD/credits/text2" to="." method="_on_text_meta_clicked"]
 [connection signal="mouse_entered" from="HUD/credits/back" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/credits/back" to="." method="_on_creditsback_pressed"]
 [connection signal="pressed" from="HUD/credits/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/credits/back" to="." method="_on_creditsback_pressed"]
 [connection signal="meta_clicked" from="HUD/about/text" to="." method="_on_text_meta_clicked"]
 [connection signal="mouse_entered" from="HUD/about/back" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/about/back" to="." method="_on_aboutback_pressed"]
 [connection signal="pressed" from="HUD/about/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/about/back" to="." method="_on_aboutback_pressed"]
 [connection signal="mouse_entered" from="version/tumblr" to="." method="_button_hover"]
 [connection signal="pressed" from="version/tumblr" to="." method="_button_press"]

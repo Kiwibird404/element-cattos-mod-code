@@ -16,7 +16,7 @@ warnings/check_invalid_track_paths=false
 
 config/name="Element Cattos"
 config/description="Monatomic kitty sandbox!"
-config/version="Alpha 0.15"
+config/version="0.15 - Alpha"
 run/main_scene="res://ec_assets/scenes/menu.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 boot_splash/bg_color=Color(0, 0, 0, 0)

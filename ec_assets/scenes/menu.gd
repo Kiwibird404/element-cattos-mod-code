@@ -16,43 +16,44 @@ func _ready():
 	debug.caminfo = ""
 	base_vol = volume_db
 	$music.volume_db = base_vol - (1-glob.music_volume)**4 * 80
-	var bob = randi_range(0,1)
+	#var bob = randi_range(0,1)
 	var bob2 = randi_range(1,3)
-	if bob == 1:
-		$anim.play("bob2")
+	#if bob == 1:
+		#$anim.play("bob2")
 		#$bg2.modulate = Color(255.014, 255.014, 255.014, 0.647)
-	if bob2 == 1:
-		$earth_fk.hide()
-		$space.hide()
-		$moon.show()
-		$particles.hide()
-	if bob2 == 2:
-		$logo/version.set("theme_override_colors/font_color", Color())
-		$HUD/main/vertcontainer/play.set("theme_override_colors/font_color", Color())
-		$HUD/main/vertcontainer/decompcredits.set("theme_override_colors/font_color", Color())
-		$HUD/main/vertcontainer/settings.set("theme_override_colors/font_color", Color())
-		$HUD/main/vertcontainer/credits.set("theme_override_colors/font_color", Color())
-		$HUD/main/vertcontainer/quit.set("theme_override_colors/font_color", Color())
-		$earth_fk.show()
-		$moon.hide()
-		$space.hide()
-		$particles.show()
-		$bg2.modulate = Color(1.0, 1.0, 1.0, 0.529)
-	if bob2 == 3:
-		$earth_fk.hide()
-		$moon.hide()
-		$space.show()
-		$particles.hide()
+	match bob2:
+		1:
+			$earth_fk.hide()
+			$space.hide()
+			$moon.show()
+			$HUD/cattos/particles.hide()
+		2:
+			$HUD/main/logo/version.set("theme_override_colors/font_color", Color())
+			$HUD/main/vertcontainer/play.set("theme_override_colors/font_color", Color())
+			$HUD/main/vertcontainer/decompcredits.set("theme_override_colors/font_color", Color())
+			$HUD/main/vertcontainer/settings.set("theme_override_colors/font_color", Color())
+			$HUD/main/vertcontainer/credits.set("theme_override_colors/font_color", Color())
+			$HUD/main/vertcontainer/quit.set("theme_override_colors/font_color", Color())
+			$earth_fk.show()
+			$moon.hide()
+			$space.hide()
+			$HUD/cattos/particles.show()
+			$HUD/bg2.modulate = Color(1.0, 1.0, 1.0, 0.529)
+		3:
+			$earth_fk.hide()
+			$moon.hide()
+			$space.show()
+			$HUD/cattos/particles.hide()
 		
-	$logo/version.text = str(ProjectSettings.get_setting("application/config/version"))
+	$HUD/main/version.text = str(ProjectSettings.get_setting("application/config/version"))
 	if OS.is_debug_build():
-		$logo/version.text += "\n(DEBUG Build)"
+		$HUD/main/version.text += " with DEBUG"
 	
 	if Time.get_datetime_dict_from_system().month == 12:
-		$snow.show()
-		$HUD/main/vertcontainer/happy.show()
+		$HUD/cattos/snow.show()
+		$HUD/main/happy.show()
 	else:
-		$snow.hide()
+		$HUD/cattos/snow.hide()
 		$HUD/main/happy.hide()
 		
 	
@@ -103,14 +104,15 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	$logo.scale = (Vector2.ONE/2) * (glob.hudscale+2) #(get_window().size.y/768.0)**0.5
+	$HUD/main/logo.scale = Vector2(1.5,1.5) * glob.hudscale #(get_window().size.y/768.0)**0.5
 	$HUD/cattos.scale = Vector2.ONE * glob.hudscale
 	$HUD/main/vertcontainer.scale = Vector2.ONE * glob.hudscale
 	$HUD/main/fact.scale = Vector2.ONE * glob.hudscale
 	$HUD/main/happy.scale = Vector2.ONE * glob.hudscale
+	$HUD/main/version.scale = Vector2.ONE * glob.hudscale
 	
-	$snow.position.y = -get_window().size.y*0.5/scale.y
-	$snow.scale.x = get_window().size.x/1000.0
+	#$snow.position.y = -get_window().size.y*0.5/scale.y
+	#$snow.scale.x = get_window().size.x/1000.0
 	
 	$HUD/main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]" + tr("FACTS_TITLE") + ":\n" + tr("FACT_"+str(factnum))
 	
