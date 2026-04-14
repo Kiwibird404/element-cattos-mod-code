@@ -146,25 +146,15 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.6862745)
 
-[node name="bgsprite" type="Control" parent="." unique_id=324720708]
-visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Parallax2D" type="Parallax2D" parent="background" unique_id=2078459212]
+modulate = Color(1, 1, 1, 0.1254902)
+scroll_offset = Vector2(1024, 768)
+repeat_size = Vector2(100, 100)
+autoscroll = Vector2(16, -8)
+repeat_times = 100
 
-[node name="Sprite2D" type="Sprite2D" parent="bgsprite" unique_id=734880240]
-modulate = Color(1, 1, 1, 0.1764706)
-position = Vector2(19.99997, 20)
-scale = Vector2(7, 7)
+[node name="Sprite2D" type="Sprite2D" parent="background/Parallax2D" unique_id=89669685]
+position = Vector2(1920, 1080)
 texture = ExtResource("3_mttnm")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=466365030]
