@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dlvwclg7isvkt" path="res://ec_assets/scenes/settings.gd" id="1_juvld"]
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="1_wuvur"]
 [ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="2_juvld"]
+[ext_resource type="Texture2D" uid="uid://bggfr5bdptj7w" path="res://ec_assets/textures/backgrounds/settings_bg_test.png" id="3_mttnm"]
 
 [sub_resource type="Animation" id="Animation_mttnm"]
 resource_name = "RESET"
@@ -144,6 +145,27 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.6862745)
+
+[node name="bgsprite" type="Control" parent="." unique_id=324720708]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="bgsprite" unique_id=734880240]
+modulate = Color(1, 1, 1, 0.1764706)
+position = Vector2(19.99997, 20)
+scale = Vector2(7, 7)
+texture = ExtResource("3_mttnm")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=466365030]
 layout_mode = 1
