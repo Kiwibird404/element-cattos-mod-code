@@ -37,6 +37,10 @@ general/2d_panning_strength=1.0
 glob="*res://glob.gd"
 debug="*uid://c87700utuotmf"
 
+[debug]
+
+settings/stdout/verbose_stdout=true
+
 [display]
 
 window/size/viewport_width=1024
@@ -147,7 +151,11 @@ Fullscreen={
 
 [internationalization]
 
+locale/translation_remaps={
+"res://ec_assets/textures/ui/ec_logo.png": PackedStringArray("res://ec_assets/textures/ui/ec_logo_ru.png:ru")
+}
 locale/translations=PackedStringArray("res://locales/translations.en.translation", "res://locales/translations.es.translation", "res://locales/translations.fil.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.pl.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation")
+locale/locale_filter_mode=0
 
 [navigation]
 

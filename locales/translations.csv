@@ -41,12 +41,13 @@ SETTINGS_V_LANG_FIL,Filipino,Филиппинский,,,,Filipino,,
 SETTINGS_V_FRAMESKIP,Frame Skip,Пропуск Кадров,跳幀,Saut de Frame,,Omisión de Fotogramas,Przeskakiwanie Klatek,
 SETTINGS_A_SOUNDVOLUME,Sound Volume,Громкость Звука,總音量,Volume Son,,Volumen del Sonido,Głośność Dżwięku,
 SETTINGS_A_MUSICVOLUME,Music Volume,Громкость Музыки,音樂音量,Volume Musique,,Volumen de la Música,Głośność Muzyki,
-CREDITS_MUSIC,Music,,,,,,,
-CREDITS_PROGRAMMING,Programming,,,,,,,
-CREDITS_PROGCONTRIBS,Programming Contributors,,,,,,,
-CREDITS_SPRITEWORK,Spritework,,,,,,,
-CREDITS_TRANSLATORS,Translators,,,,,,,
-CREDITS_FONT,Fonts,,,,,,,
+CREDITS_MUSIC,Music,Музыка,,,,,,
+CREDITS_PROGRAMMING,Programming,Программирование,,,,,,
+CREDITS_PROGCONTRIBS,Programming Contributors,"Участники Программирования
+",,,,,,
+CREDITS_SPRITEWORK,Spritework,Работа над Спрайтами,,,,,,
+CREDITS_TRANSLATORS,Translators,Переводчики,,,,,,
+CREDITS_FONT,Fonts,Шрифты,,,,,,
 ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
@@ -107,7 +108,7 @@ FACT_19,"Bananas contain a tiny bit of antimatter thanks to Potassium-40, who li
 FACT_20,"Calcium is found not only in milk and bones, but also deep inside the Earth's core.","Кальций находется не только в молоке и в косьтах, но ещё и глубоко в ядре земли.",,"Calcium se trouve non seulement dans le lait et les os, mais aussi au fin fond du noyau terrestre.",,"El Calcio no solo se encuentra en la leche y los huesos, sino que tambien dentro del Núcleo terrestre.","Wapń jest znaleziony nie tylko w mleku i w kościach, ale także głęboko w jądrze Ziemii.",
 FACT_21,Science is awesome!,Наука - удевительная!,,"La science, c'est génial!",,La ciencia es asombosa!,Nauka jest niesamowita!,
 FACT_22,"Sodium is monoisotopic - he only has one stable form, Sodium-23.","Натрий он единоизотопный - у него есть только одна стабильная форма, Натрий-23.",,"Sodium est monoisotopique - il n'a qu'une seule forme stable, Sodium 23.",,"El Sodio es monoisotopico - solo tiene una forma estable, el Sodio-23.","Sód jest monoizotopowy - on tylko ma jedną stabilną formę, Sód-23.",
-PAUSE_TITLE,Paused,На паузе,暫停,Pause,,Pausa,Pauza,
+PAUSE_TITLE,Paused,На паузе,暫停,Pause,,Juego Pausado,Pauza,
 PAUSE_QUIT,Quit to Menu,Выйти к Меню,返回主選單,Quitter vers le Menu,,Salir al Menú,Powrót do Menu Głównego,
 PAUSE_RESET,Reset all options,Сбросить все настройки,重置選項,Réinitialiser options,,Reestablecer todas las opciones,Resetuj wszystkie ustawienia,
 PAUSE_BACK,Back to Game,Обратно в Игру,返回遊戲,Retour au Jeu,,Regresar al Juego,Powrót do Gry,
@@ -225,7 +226,7 @@ ELEMENT_DESC_80,"Toxic, aggressive liquid metal.","Токсичный, агре�
 ELEMENT_DESC_81,"Mercury and Lead's neighbour, inbetween them in terms of danger. Shares Lead's distaste for humans.","Сосед Ртути и Свинца, между ними по опасности. Ненавидет людей так же, как и Свинец.",是汞和鉛的鄰居，危險程度剛好卡在兩者之間。跟鉛一樣討厭人類。,"Voisin de Mercure et de Plomb, entre elles deux en termes de danger. Partage son dégoût des humains avec Plomb.",,"Vecino del Mercurio y el Plomo, esta en el medio en terminos de peligrosidad. Repudia a los humanos tanto como el Plomo.",,
 ELEMENT_DESC_82,"Metal who wishes she had more character like the other metals. Doesn't like humans, tends to bite.","Металл которая хочет больше характера, как у других металлов. Ненавидет людей, может кусатся.",覺得自己不如其他金屬有戲的金屬。不喜歡人類，會咬，而且咬了會出事。,"Métal qui souhaiterait avoir plus de personalité comme les autres métaux. N'aime pas les humains, aurait tendance à les mordre.",,"Metal que desea tener mas caracter como los otros metales. No le gustan los humanos, tiende a morder.",,
 ELEMENT_DESC_83,"Colourful, veeeeeeeeeeeeeeeeeeeeeeeeeeery slightly radioactive metal. Besties with Oxygen since she owes his colours to her.
-Half-life: 20.1 quintillion years","""Цветной, соооооовсем немного радиоактивный металл. Лучший друг Кислорода потому, что его цвета - из-за неё.
+Half-life: 20.1 quintillion years","""Цветной, сооооооооооооооооооооооооооовсем немного радиоактивный металл. Лучший друг Кислорода потому, что его цвета - из-за неё.
 Период полураспада: 20.1 квинтиллион лет""","一種色彩繽紛、超～～～～～～～～～～～～～～～～～～～～～～～～級微弱放射性的金屬。
 因為顏色是靠氧才有的，所以跟氧是好麻吉。半衰期：2010京年","Haut en couleur, métal trèèèèèèèèèèèèèèèèèèèèèèèèèèès légèrement radioactif. Meilleure amie d'Oxygène puisque qu'il lui doit ses couleurs.
 Demi-Vie: 20,1 trillions d'années",,Metal colorida y muuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuy poco radiactiva. Mejor amiga del Oxígeno ya que le debe sus colores a ella.,,
@@ -363,7 +364,7 @@ Half-life: 51 milliseconds","""Названа в честь американск
 Период полураспада: 51 миллисекунда""",,"Nommée d'après l'état américain de Tennessee. Actuellement l'élément la plus jeune, créée par les humains en 2009/2010.
 Demi-Vie: 51 millisecondes",,"Nombrada en honor al Estado (Estadounidense) de Tennessee. Actualmente es el elemento mas joven, creado por los humanos entre 2009 y 2010.",,
 ELEMENT_DESC_118,"The heaviest known ""noble gas"" and element overall. Incredibly unstable.
-Half-life: 700 microseconds","""Самый тяжёлый известный ""благородный газ"" и вообще элемент. Невероятно нестабильный.
+Half-life: 700 microseconds","""Самый тяжёлый известный ""благородный газ"" и вообще элемент. Невероятно нестабильный. Назван в честь Ю. Ц. Оганесяна.
 Период полураспада: 700 микросекунд""",已知最重的「惰性氣體」，極不穩定。半衰期：700 微秒,"Le ""gaz noble"" et l'élément en général le plus lourd connu. Incroyablement instable.
 Demi-Vie: 700 microsecondes",,"El elemento y ""gas noble"" mas pesado. Increiblemente inestable. Nombrado en honor a Yuri Oganesián, quien sigue vivo hoy en día.",,
 INV_PROTON,Proton,Протон,質子,Proton,,Protón,,
