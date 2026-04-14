@@ -836,6 +836,7 @@ offset_top = 26.0
 offset_right = -32.0
 offset_bottom = 61.0
 grow_horizontal = 0
+pivot_offset = Vector2(171, 0)
 tooltip_text = "Background Presets
 (Also changes conditions)"
 mouse_default_cursor_shape = 2
@@ -886,6 +887,7 @@ visible = false
 
 [node name="pause" type="Control" parent="ui" unique_id=723045570]
 process_mode = 3
+visible = false
 z_index = 20
 texture_filter = 1
 layout_mode = 3
@@ -1018,11 +1020,12 @@ anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 32.0
-offset_top = -80.0
+offset_top = -48.0
 offset_right = 172.0
-offset_bottom = -48.0
+offset_bottom = -16.0
 grow_vertical = 0
 scale = Vector2(2, 2)
+pivot_offset = Vector2(0, 32)
 
 [node name="pause" type="TextureButton" parent="ui/botleft" unique_id=1384682796]
 layout_mode = 2
@@ -1114,6 +1117,7 @@ offset_right = -16.0
 offset_bottom = -16.0
 grow_horizontal = 0
 grow_vertical = 0
+pivot_offset = Vector2(379, 247)
 
 [node name="sliders" type="VBoxContainer" parent="ui/botright" unique_id=1116292881]
 z_index = 10

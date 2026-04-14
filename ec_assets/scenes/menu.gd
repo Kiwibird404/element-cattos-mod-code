@@ -103,7 +103,11 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	scale = Vector2.ONE * (get_window().size.y/768.0)**0.5
+	$logo.scale = (Vector2.ONE/2) * (glob.hudscale+2) #(get_window().size.y/768.0)**0.5
+	$HUD/cattos.scale = Vector2.ONE * glob.hudscale
+	$HUD/main/vertcontainer.scale = Vector2.ONE * glob.hudscale
+	$HUD/main/fact.scale = Vector2.ONE * glob.hudscale
+	$HUD/main/happy.scale = Vector2.ONE * glob.hudscale
 	
 	$snow.position.y = -get_window().size.y*0.5/scale.y
 	$snow.scale.x = get_window().size.x/1000.0

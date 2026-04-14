@@ -41,7 +41,7 @@ var t_speed = 1.0
 var fusion_threshold = 1.0
 var weakforce = true
 var endable_world = true
-var hudscaling = true
+var hudscale = 1.0
 var poof = true
 var catto_ai = true
 var catto_rotat = true
@@ -99,7 +99,7 @@ func save():
 	config.set_value("Gameplay", "box_x", box_x)
 	config.set_value("Gameplay", "box_y", box_y)
 	config.set_value("Video", "left_click_drag", lcdrag)
-	config.set_value("Video", "hudscaling", hudscaling)
+	config.set_value("Video", "hudscale", hudscale)
 	config.set_value("Video", "hud_transparency", hudparency)
 	config.set_value("Video", "lowperf", lowperf)
 	config.set_value("Video", "frameskip", frameskip)
@@ -125,7 +125,7 @@ func load_cfg():
 	box_x = config.get_value("Gameplay", "box_x", 2500.0)
 	box_y = config.get_value("Gameplay", "box_y", 0.0)
 	lcdrag = config.get_value("Video", "left_click_drag", false)
-	hudscaling = config.get_value("Video", "hudscaling", true)
+	hudscale = config.get_value("Video", "hudscale", 1.0)
 	hudparency = config.get_value("Video", "hud_transparency", 1.0)
 	lowperf = config.get_value("Video", "lowperf", false)
 	frameskip = config.get_value("Video", "frameskip", false)

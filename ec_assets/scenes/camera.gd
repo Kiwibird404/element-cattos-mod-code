@@ -69,25 +69,11 @@ func _process(delta):
 	
 	get_tree().paused = glob.pause
 	
-	#if get_window().size.x <= 1010 && glob.hudscaling == false :
-	#	$ui/botright/sliders.position.y = 64
-	#else:
-	#	$ui/botright/sliders.position.y = 0
-	# Change camera scale based on window size -- from ec+
-	#var smult = min(get_window().size.x / 1024.0, get_window().size.y / 768.0)
-	#$ui/pause.scale = (Vector2.ONE*2) * smult
-	#if glob.hudscaling == true:
-	#	$ui/tools.scale = (Vector2.ONE*2) * smult
-	#	$ui/botright/sliders.scale = (Vector2.ONE*2) * smult
-	#	$ui/center.scale = (Vector2.ONE*2) * smult
-	#	$ui/botleft.scale = (Vector2.ONE*2) * smult
-	#	$ui/botright.scale = (Vector2.ONE*2) * smult
-	#else:
-	#	$ui/tools.scale = (Vector2.ONE * 2)
-	#	$ui/botright/sliders.scale = (Vector2.ONE * 2)
-	#	$ui/center.scale = (Vector2.ONE * 2)
-	#	$ui/botleft.scale = (Vector2.ONE * 2)
-	#	$ui/botright.scale = (Vector2.ONE * 2)
+	$ui/tools.scale = (Vector2.ONE*2) * glob.hudscale
+	$ui/preset.scale = (Vector2.ONE) * glob.hudscale
+	$ui/center.scale = (Vector2.ONE*2) * glob.hudscale
+	$ui/botleft.scale = (Vector2.ONE*2) * glob.hudscale
+	$ui/botright.scale = (Vector2.ONE) * glob.hudscale
 		
 	$ui/tools.modulate = Color(1,1,1,glob.hudparency)
 	$ui/botright/sliders.modulate = Color(1,1,1,glob.hudparency)
@@ -352,7 +338,7 @@ func reset_settings():
 	glob.endable_world = true
 	glob.catto_ai = true
 	glob.catto_rotat = true
-	glob.hudscaling = true
+	glob.hudscale = 1
 	glob.hudparency = 1.0
 	glob.box_x = 2500.0
 	glob.box_y = 0.0

@@ -4,6 +4,7 @@ extends Control
 @onready var val_fusethres = $ScrollContainer/categories/Gameplay/fusethresval
 @onready var val_temp = $ScrollContainer/categories/Gameplay/tempval
 @onready var val_box = $ScrollContainer/categories/Gameplay/box_val
+@onready var val_hudscale = $ScrollContainer/categories/Video/scaleval
 @onready var val_hudtransparency = $ScrollContainer/categories/Video/hudtransval
 @onready var val_lang = $ScrollContainer/categories/Video/langinfo
 @onready var val_mus = $ScrollContainer/categories/Audio/mvolval
@@ -56,6 +57,7 @@ func _process(_delta: float) -> void:
 	else:
 		val_box.text = tr("SETTINGS_G_FLOORONLY")
 	
+	val_hudscale.text = tr("SETTINGS_V_SCALEHUD") + ": x" + str(glob.hudscale)
 	val_hudtransparency.text = tr("SETTINGS_V_HUDTRANS") + ": " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 	
 	val_sfx.text = tr("SETTINGS_A_SOUNDVOLUME") + ": " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
@@ -79,7 +81,7 @@ func sync_options():
 	
 	lowperf.button_pressed = glob.lowperf
 	frameskip.button_pressed = glob.frameskip
-	hud_scale.button_pressed = glob.hudscaling
+	hud_scale.value = glob.hudscale
 	hud_trans.value = glob.hudparency
 	lang.selected = glob.language
 	
@@ -132,8 +134,8 @@ func _on_box_y_value_changed(value: float) -> void:
 
 
 ##### Video #####
-func _on_scale_toggled(toggled_on: bool) -> void:
-	glob.hudscaling = toggled_on
+func _on_scale_value_changed(value: float) -> void:
+	glob.hudscale = value
 
 func _on_hudtrans_value_changed(value: float) -> void:
 	glob.hudparency = value
