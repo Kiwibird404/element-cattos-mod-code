@@ -39,23 +39,23 @@ func _ready() -> void:
 func _process(_delta: float) -> void: 
 	# Slider Value Sync
 	if glob.fusion_threshold < 3:
-		val_fusethres.text = tr("SETTINGS_G_FUSETHRES") + str(glob.fusion_threshold)
+		val_fusethres.text = tr("SETTINGS_G_FUSETHRES") + ": " + str(glob.fusion_threshold)
 	else:
 		val_fusethres.text = tr("SETTINGS_G_NOFUSION")
-	val_temp.text = tr("SETTINGS_G_TEMPSLIDER") + str(glob.t_speed)
+	val_temp.text = tr("SETTINGS_G_TEMPSLIDER") + ": " + str(glob.t_speed)
 	if glob.box_x != 10000.1 and glob.box_y != 10000.1:
-		val_box.text = tr("SETTINGS_G_BOXSIZE") + "(W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
+		val_box.text = tr("SETTINGS_G_BOXSIZE") + ": " + "(W:" + str(glob.box_x) + ",H:" + str(glob.box_y).pad_decimals(1) + ")"
 	elif glob.box_x != 10000.1 and glob.box_y == 10000.1:
-		val_box.text = tr("SETTINGS_G_BOXSIZE") + "(W:" + str(glob.box_x) + ",None)"
+		val_box.text = tr("SETTINGS_G_BOXSIZE") + ": " + "(W:" + str(glob.box_x) + ",None)"
 	elif glob.box_x == 10000.1 and glob.box_y != 10000.1:
-		val_box.text = tr("SETTINGS_G_BOXSIZE") + "(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
+		val_box.text = tr("SETTINGS_G_BOXSIZE") + ": " + "(None,H:" + str(glob.box_y).pad_decimals(1) + ")"
 	else:
 		val_box.text = tr("SETTINGS_G_FLOORONLY")
 	
-	val_hudtransparency.text = tr("SETTINGS_V_HUDTRANS") + str(glob.hudparency * 100).pad_decimals(0) + "%"
+	val_hudtransparency.text = tr("SETTINGS_V_HUDTRANS") + ": " + str(glob.hudparency * 100).pad_decimals(0) + "%"
 	
-	val_sfx.text = tr("SETTINGS_A_SOUNDVOLUME") + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
-	val_mus.text = tr("SETTINGS_A_MUSICVOLUME") + str(glob.music_volume * 100).pad_decimals(0) + "%"
+	val_sfx.text = tr("SETTINGS_A_SOUNDVOLUME") + ": " + str(glob.sfx_volume * 100).pad_decimals(0) + "%"
+	val_mus.text = tr("SETTINGS_A_MUSICVOLUME") + ": " + str(glob.music_volume * 100).pad_decimals(0) + "%"
 
 # Function to sync options
 func sync_options():

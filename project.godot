@@ -50,6 +50,12 @@ project/assembly_name="Element Cattos"
 
 movie_writer/movie_file="/home/mups/exports/sm.ogv"
 
+[file_customization]
+
+folder_colors={
+"res://locales/": "teal"
+}
+
 [gui]
 
 fonts/dynamic_fonts/use_oversampling=false
@@ -134,7 +140,7 @@ Fullscreen={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://translations.en.translation", "res://translations.ru.translation", "res://translations.fr.translation", "res://translations.zh_TW.translation", "res://translations.id.translation")
+locale/translations=PackedStringArray("res://locales/translations.en.translation", "res://locales/translations.es.translation", "res://locales/translations.fil.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.pl.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation")
 
 [navigation]
 

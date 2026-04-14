@@ -40,7 +40,7 @@ func _ready():
 	if OS.is_debug_build():
 		$logo/version.text += "\n(DEBUG Build)"
 	
-	$HUD/main/fact.text = tr("FACTS_TITLE") + tr("FACT_"+str(randi_range(1,22)))
+	$HUD/main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]" + tr("FACTS_TITLE") + ":\n" + tr("FACT_"+str(randi_range(1,22)))
 	
 	if Time.get_datetime_dict_from_system().month == 12:
 		$snow.show()
