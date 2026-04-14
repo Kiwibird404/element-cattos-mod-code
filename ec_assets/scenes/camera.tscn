@@ -916,7 +916,7 @@ offset_bottom = 66.0
 grow_horizontal = 2
 theme = ExtResource("40_25m3f")
 theme_override_font_sizes/font_size = 42
-text = "Paused"
+text = "PAUSE_TITLE"
 horizontal_alignment = 1
 vertical_alignment = 1
 

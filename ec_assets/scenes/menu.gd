@@ -4,6 +4,13 @@ var base_vol = 0
 var volume_db = 0
 var factnum = randi_range(1,22)
 
+# Credits
+const c_music = "Oberorka, Kevin Macleod"
+const c_prog = "Oberorka, Mups, TehAwesomestKitteh"
+const c_progcontrib = "Unexian, Flamebit"
+const c_spritework = "Oberorka, SciphonPylon, Velcrow101, Mobropro, CiaaiK, Shard, ir1sh, truserwav, wk, nostuyx, Inky, capitanerge"
+
+
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	debug.caminfo = ""
@@ -119,6 +126,25 @@ func _process(delta):
 	$hover.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	$click.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	if $version/iris.scale.x < 0.02: get_tree().change_scene_to_file("res://ec_assets/scenes/loading.tscn")
+	
+	# Made so that credits can update when the language is changed. Kinda jank but at least readable hopefully...
+	$HUD/credits/text2.text =\
+	"[color=green]" + tr("CREDITS_MUSIC") + "[/color]\n" + str(c_music) + "\n\n" +\
+	"[color=cyan]" + tr("CREDITS_PROGRAMMING") + "[/color]\n" + str(c_prog) + "\n\n" +\
+	"[color=blue]" + tr("CREDITS_PROGCONTRIBS") + "[/color]\n" + str(c_progcontrib) + "\n\n" +\
+	"[color=orange]" + tr("CREDITS_SPRITEWORK") + "[/color]\n" + str(c_spritework) + "\n\n" +\
+	
+	"[color=purple]" + tr("CREDITS_TRANSLATORS") + "[/color]\n" +\
+	"" + tr("SETTINGS_V_LANG_RU") + "\n" + "Alvy, Oberorka" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_ZH-TW") + "\n" + "hazy_forrest" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_FR") + "\n" + "Mawilite" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_ID") + "\n" + "Linerly" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_ES") + "\n" + "Rodinia" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_PL") + "\n" + "wk" +  "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_FIL") + "\n" + "ir1sh" + "\n\n" +\
+	
+	"" + tr("CREDITS_FONT") + "\n" + "Chemical Formula - Mr. Media2K" + "\n\n"
+
 
 func _on_play_pressed():
 	$version/iris.show()

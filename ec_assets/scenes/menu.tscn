@@ -3813,7 +3813,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 0.3764706)
+color = Color(0, 0, 0, 0.6862745)
 
 [node name="about" type="Label" parent="HUD/credits" unique_id=719330424]
 layout_mode = 1
@@ -3831,12 +3831,15 @@ text = "TITLE_CREDITS"
 horizontal_alignment = 1
 
 [node name="text" type="RichTextLabel" parent="HUD/credits" unique_id=1045177171]
+visible = false
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_top = 116.0
+offset_right = 1.0
+offset_bottom = 116.0
 grow_horizontal = 2
 grow_vertical = 2
 focus_mode = 2
@@ -3845,20 +3848,22 @@ theme_override_colors/selection_color = Color(0.1, 0.1, 1, 0.8)
 theme_override_fonts/normal_font = ExtResource("33_6xj2l")
 theme_override_font_sizes/normal_font_size = 28
 bbcode_enabled = true
-text = "[color=green]Music[/color]
+text = "[color=green]CREDITS_MUSIC[/color]
 Oberorka, Kevin MacLeod
 
-[color=cyan]Programming[/color]
-Oberorka, Mups
+[color=cyan]CREDITS_PROGRAMMING[/color]
+Oberorka, Mups, TehAwesomestKitteh
 
-[color=blue]Programming Contributors[/color]
-Unexian, Flamebit, TehAwesomestKitteh
+[color=blue]CREDITS_PROGCONTRIBS[/color]
+Unexian, Flamebit
 
-[color=Orange]Spritework[/color]
+[color=Orange]CREDITS_SPRITEWORK[/color]
 Oberorka, SciphonPylon, Velcrow101, Mobropro, CiaaiK, Shard, ir1sh, truserwav, wk, nostuyx, Inky, capitanerge
 
-Font (Chemical Formula)
-Mr. Media2K
+CREDITS_TRANSLATORS
+
+CREDITS_FONT (Chemical Formula)
+Chemical Formula - Mr. Media2K
 
 [color=yellow]The author(s) of each catto's design is/are credited when you hover over them[/color]
 
@@ -4123,6 +4128,27 @@ meta_underlined = false
 threaded = true
 selection_enabled = true
 
+[node name="text2" type="RichTextLabel" parent="HUD/credits" unique_id=573216246]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_colors/selection_color = Color(0.1, 0.1, 1, 0.8)
+theme_override_fonts/normal_font = ExtResource("33_6xj2l")
+theme_override_font_sizes/normal_font_size = 28
+bbcode_enabled = true
+horizontal_alignment = 1
+vertical_alignment = 1
+meta_underlined = false
+threaded = true
+selection_enabled = true
+
 [node name="back" type="Button" parent="HUD/credits" unique_id=7324477]
 texture_filter = 1
 layout_mode = 0
@@ -4352,30 +4378,31 @@ scale = Vector2(2000, 2000)
 texture = ExtResource("37")
 
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/play" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_button_press"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_on_about_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_press"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/settings" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_button_press"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/credits" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_button_press"]
 [connection signal="mouse_entered" from="HUD/main/vertcontainer/quit" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_button_press"]
 [connection signal="mouse_entered" from="HUD/settings/back" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/settings/back" to="." method="_on_settingsback_pressed"]
+[connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
 [connection signal="meta_clicked" from="HUD/credits/text" to="." method="_on_text_meta_clicked"]
+[connection signal="meta_clicked" from="HUD/credits/text2" to="." method="_on_text_meta_clicked"]
 [connection signal="mouse_entered" from="HUD/credits/back" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/credits/back" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/credits/back" to="." method="_on_creditsback_pressed"]
+[connection signal="pressed" from="HUD/credits/back" to="." method="_button_press"]
 [connection signal="meta_clicked" from="HUD/about/text" to="." method="_on_text_meta_clicked"]
 [connection signal="mouse_entered" from="HUD/about/back" to="." method="_button_hover"]
-[connection signal="pressed" from="HUD/about/back" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/about/back" to="." method="_on_aboutback_pressed"]
+[connection signal="pressed" from="HUD/about/back" to="." method="_button_press"]
 [connection signal="mouse_entered" from="version/tumblr" to="." method="_button_hover"]
 [connection signal="pressed" from="version/tumblr" to="." method="_button_press"]
