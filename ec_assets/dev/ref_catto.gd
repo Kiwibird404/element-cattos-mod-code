@@ -272,7 +272,7 @@ var protons: int = 1:
 	set(value):
 		if value != protons:
 			protons = value
-			set_max_electrons()
+			on_proton_change()
 			update_info()
 var electrons: int = 1:
 	set(value):
@@ -357,7 +357,7 @@ func _ready() -> void:
 		verbose.hide()
 	
 	movetimer = randf_range(0,10)
-	if protons < 119 and player_spawned == true: neutrons = main_isotopes[protons]-protons
+	if protons < UNUNENNIUM and player_spawned == true: neutrons = main_isotopes[protons]-protons
 	if protons == 0: antimuons = 1
 	flash()
 	
@@ -368,13 +368,6 @@ func _ready() -> void:
 		#add_child(https)
 		#https.request("https://wttr.in/Darmstadt?format=%t")
 		#$HTTPRequest.request("https://wttr.in/Darmstadt?format=%t") to implement Darmstadtiums temp
-
-	match protons:
-		3: pet_thresh = 15
-		11, 19: pet_thresh = 2
-		27: pet_thresh = 8
-		37, 55: pet_thresh = protons
-		87: pet_thresh = 5
 
 func _process(delta: float) -> void:
 	info_electrons.text = str(int(electrons)) + "e"
@@ -411,10 +404,6 @@ func _process(delta: float) -> void:
 		$model/effects/cn_earth.visible = protons == 112
 		$model/effects/orbit.modulate = Color(0.5, 0.5, 0.5, 1.0)
 	
-	if protons == 112: 
-		$model/effects/orbit.scale.y = 0.25
-	else:
-		$model/effects/orbit.scale.y = 1
 	if decay != INF:
 		$model/effects/cn_earth.position.x = -sin(decay*2)*32
 		$model/effects/cn_earth.position.y = 8 + cos(decay*2)*8
@@ -456,7 +445,7 @@ func _process(delta: float) -> void:
 func _physics_process(delta: float) -> void:
 	#print(delta)
 	# funny astatine thing
-	if protons == 85 and glob.camera.zoom.x < 4.0 and Time.get_time_dict_from_system().hour < 6:
+	if protons == ASTATINE and glob.camera.zoom.x < 4.0 and Time.get_time_dict_from_system().hour < 6:
 		if abs(global_position.x-glob.camera.global_position.x) > get_window().size.x/glob.camera.zoom.x:
 			destroy("poof")
 	
@@ -486,8 +475,14 @@ func _physics_process(delta: float) -> void:
 	else: model_eye_1.position.y += (-4-model_eye_1.position.y)*delta*2
 	model_pupil_1.position.y = model_eye_1.position.y+4
 	
-	# element properties
+	# Sets element properties
 	if protons < 121:
+		melttemp = mt[protons]
+		if glob.pressure == 0:
+			boiltemp = melttemp
+		else:
+			boiltemp = bt[protons]
+		
 		if state == MatterState.GAS: #gases follow the ideal gas law
 			if protons == 0:
 				density = pow(10,-6)+(glob.pressure*10000*0.114*atoms/1000.0)/(8.314*glob.temperature)*10
@@ -495,9 +490,6 @@ func _physics_process(delta: float) -> void:
 				density = pow(10,-6)+(glob.pressure*10000*mass*1.068*atoms/1000.0)/(8.314*glob.temperature)*10
 		else:
 			density = (densities[protons]*mass/main_isotopes[protons]) / pow(glob.temperature/293.15,0.1)
-		melttemp = mt[protons]
-		if glob.pressure == 0: boiltemp = melttemp
-		else: boiltemp = bt[protons]
 	else:
 		@warning_ignore("integer_division")
 		density = 1000 * mass / (protons * 2) / pow(glob.temperature / 293.15, 0.1)
@@ -512,8 +504,6 @@ func _physics_process(delta: float) -> void:
 	$model/face/charge.visible = charge != 0 and protons > 0
 	$model/face/charge/v.visible = charge > 0 and protons > 0
 	$model/face/charge.modulate.v = model_mouth.self_modulate.v
-	$nucleus/face.visible = protons > 0 and protons != 71
-	$nucleus/clock.visible = protons == 71
 	$nucleus/clock/h.rotation = Time.get_time_dict_from_system().hour*PI/6.0
 	$nucleus/clock/m.rotation = Time.get_time_dict_from_system().minute*PI/30.0
 	$nucleus/clock/s.rotation = Time.get_time_dict_from_system().second*PI/30.0
@@ -675,7 +665,7 @@ func _physics_process(delta: float) -> void:
 	
 	# looking around
 	if knocked_out <= 0:
-		if group == ElementGroup.NOBLE_GAS or protons == 22 or model_eye_1.animation == "shut" or model_eye_1.animation == "happy" or (protons == 87 and mass == 212): 
+		if group == ElementGroup.NOBLE_GAS or protons == TITANIUM or model_eye_1.animation == "shut" or model_eye_1.animation == "happy" or (protons == 87 and mass == 212): 
 			model_face_anim.play("RESET")
 		else:
 				model_face_anim.play("blink")
@@ -720,37 +710,37 @@ func _physics_process(delta: float) -> void:
 	else:
 		if interest != null:
 			if interest is ElementCatto:
-				if protons == 8 and interest.protons == 26: eye1 = 11
-				if protons == 11 and interest.protons == 17: eye1 = 20
+				if protons == OXYGEN and interest.protons == IRON: eye1 = 11
+				if protons == SODIUM and interest.protons == CHLORINE: eye1 = 20
 		if disinterest != null: 
 			if disinterest is ElementCatto:
-				if protons == 27 and disinterest.protons == 60: eye1 = 2
-				if protons == 33 and mass == 75:
+				if protons == COBALT and disinterest.protons == NEODYMIUM: eye1 = 2
+				if protons == ARSENIC and mass == 75:
 					if disinterest.protons == 33 and disinterest.mass != 75: eye1 = 11
 					if disinterest.protons == 30: eye1 = 2
-		if protons in [38,65,67,73,103,107,108]:
-			if protons == 38: 
+		if protons in [STRONTIUM, TERBIUM, HOLMIUM, TANTALUM, LAWRENCIUM, BOHRIUM, HASSIUM]:
+			if protons == STRONTIUM: 
 				if mass == 90: eye2 = 18
 				else: eye2 = 12
-			elif protons == 73: eye2 = 29
-			elif protons == 107: eye2 = 52
+			elif protons == TANTALUM: eye2 = 29
+			elif protons == BOHRIUM: eye2 = 52
 			else: eye2 = 0
 		elif !([protons,mass] in [[22,44],[26,57],[56,154],[81,201],[87,212]]): eye2 = eye1
-	if protons == 87 and mass == 212 and electrons != 0:
+	if protons == FRANCIUM and mass == 212 and electrons != 0:
 		model_eye_1.offset.y = -18
 		model_eye_2.offset.y = -18
 		model_eye_1.offset.x = 2
 		model_eye_2.offset.x = -2
 		model_mouth.offset.y = -14
 		#model_mouth.offset.x = -1
-	elif protons == 56 and mass == 154 and electrons != 0:
+	elif protons == BARIUM and mass == 154 and electrons != 0:
 		model_eye_1.offset.y = -16
 		model_eye_2.offset.y = -16
 		model_mouth.offset.y = -19
 		model_eye_1.offset.x = 3
 		model_eye_2.offset.x = -3
 		#model_mouth.offset.x = -1
-	elif protons == 63 and mass == 158 and electrons != 0:
+	elif protons == EUROPIUM and mass == 158 and electrons != 0:
 		model_eye_1.offset.y = -2
 		model_eye_2.offset.y = -2
 		model_eye_1.offset.x = 3
@@ -762,7 +752,7 @@ func _physics_process(delta: float) -> void:
 		model_eye_1.offset.x = 0
 		model_eye_2.offset.x = 0
 		#model_mouth.offset.x = 0
-	if !protons in [3,8,33,101]:
+	if !protons in [LITHIUM, OXYGEN, ARSENIC, MENDELEVIUM]:
 		$nucleus/face/eye1.frame = eye1
 		$nucleus/face/eye2.frame = eye2
 	model_eye_1.frame = eye1
@@ -804,8 +794,7 @@ func _physics_process(delta: float) -> void:
 	model_mouth.frame = mouth
 	
 	# fangs
-	$model/face/mouth/fangs.visible = (group == ElementGroup.HALOGEN or protons == 117) and model_mouth.frame == 0
-	$model/body/ca_fangs.visible = protons == 20
+	$model/face/mouth/fangs.visible = (group == ElementGroup.HALOGEN or protons == TENNESSINE) and model_mouth.frame == 0
 	if [protons,mass] == [20,47]: $model/body/ca_fangs.frame = 1
 	elif [protons,mass] == [20,48]: $model/body/ca_fangs.frame = 2
 	elif [protons,mass] == [20,52]: $model/body/ca_fangs.frame = 3
@@ -822,9 +811,6 @@ func _physics_process(delta: float) -> void:
 	$model/face/eye2/bolt.frame = $model/face/eye1/bolt.frame
 	
 	# adding radioactivity scars & removing eyelashes
-	if protons in [2,3,5,6,11,13,14,15,21,23,26,27,28,30,31,32,33,34,39,42,49,50,52,55,56,57,62,69,74,75,76,81]: gender = 1
-	elif protons in [18,20,25,35,37,40,41,45,53,54,60,63,64,68,70,72,80,83]: gender = 2
-	else: gender = 0
 	if protons < 120 and mass != main_isotopes[protons] and model_body.animation == "default":
 		if gender == 0 and !(protons in [43,49,52,61,75] or protons > 82) and halflife != INF: 
 			model_scars.visible = true
@@ -893,9 +879,6 @@ func _physics_process(delta: float) -> void:
 	$cloud/face/eye2.frame = model_eye_2.frame
 	$cloud/face/eye3.frame = model_eye_3.frame
 	$cloud/face.modulate = model_eye_1.self_modulate
-	$cloud/face/eye1.visible = protons > 0
-	$cloud/face/eye2.visible = protons > 0
-	$cloud/face/eye3.visible = protons in [77,98,114]
 	$cloud/face/eye_mu.visible = protons == 0 and antimuons > 0
 	
 	# being on fire
@@ -1037,13 +1020,13 @@ func _physics_process(delta: float) -> void:
 						if model_eye_3.visible:
 							model_eye_3.play("happy")
 						match protons:
-							33: # arsenic
+							ARSENIC:
 								$hiss.play()
 								model_eye_1.play("shut")
 								$nucleus/face/eye1.play("shut")
 								$nucleus/face/eye2.play("shut")
 								mouth = 2
-							27: # cobalt
+							COBALT:
 								$purr.play()
 								if pet_num < pet_thresh:
 									model_eye_1.play("shut")
@@ -1052,12 +1035,12 @@ func _physics_process(delta: float) -> void:
 									if mouth != 1 and not [protons,mass] == [63,158]: mouth = 1
 								else:
 									mouth = 0
-							38: # strontium, only one eye closes
+							STRONTIUM:
 								model_eye_1.play("happy")
 								$nucleus/face/eye1.play("happy")
 								$nucleus/face/eye2.play("default")
 								model_eye_2.play("default")
-							109: # meitnerium
+							MEITNERIUM:
 								model_eye_1.visible = true
 								model_eye_2.visible = true
 					else: # catto is noble gassy
@@ -2275,6 +2258,67 @@ func spawn_catto(p,n,e,mu) -> void:
 	if instance.protons == 0: instance.electrons = 1
 	add_sibling(instance)
 
+## Function ran whenever the catto's protons/element changes
+func on_proton_change() -> void:
+	
+	# Ions & Nuclei
+	$nucleus/face.visible = protons > 0 and protons != 71
+	$nucleus/clock.visible = protons == 71
+	
+	# Orbit scale differences
+	$model/effects/orbit.scale.y = 0.25 if protons == COPERNICIUM else 1.0
+	
+	# Sets pet threshold
+	match protons:
+		LITHIUM: pet_thresh = 15
+		SODIUM, POTASSIUM: pet_thresh = 2
+		COBALT: pet_thresh = 8
+		RUBIDIUM, CESIUM: pet_thresh = protons
+		FRANCIUM: pet_thresh = 5
+		_: pet_thresh = 0
+	
+	# Sets max electrons
+	if protons in range(0,3): 
+		max_electrons = 2
+	elif protons in range(3,11): 
+		max_electrons = 10
+	elif protons in range(11,19): 
+		max_electrons = 18
+	elif protons in range(19,37): 
+		max_electrons = 36
+	elif protons in range(37,55): 
+		max_electrons = 54
+	elif protons in range(55,87): 
+		max_electrons = 86
+	elif protons in range(87,119): 
+		max_electrons = 118
+	else: 
+		@warning_ignore("integer_division")
+		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
+	
+	# Fangs
+	$model/body/ca_fangs.visible = protons == CALCIUM
+	
+	# Gender
+	match protons:
+		2, 3, 5, 6, 11, 13, 14, 15, 21, 23, 26, 27, 28, 30, 31, 32, \
+		33, 34, 39, 42, 49, 50, 52, 55, 56, 57, 62, 69, 74, 75, 76, \
+		81:
+			# M
+			gender = 1
+		18, 20, 25, 35, 37, 40, 41, 45, 53, 54, 60, 63, 64, 68, 70, \
+		72, 80, 83:
+			# NB
+			gender = 2
+		_:
+			# F
+			gender = 0
+	
+	# Cloud features
+	$cloud/face/eye1.visible = protons > 0
+	$cloud/face/eye2.visible = protons > 0
+	$cloud/face/eye3.visible = protons in [IRIDIUM, CALIFORNIUM, FLEROVIUM]
+
 
 ## Updates the info labels
 func update_info() -> void:
@@ -2318,27 +2362,6 @@ func update_info() -> void:
 	if protons == 0 and neutrons == 0 and electrons == 0 and antimuons == 1: info_name.text = "Antimuon"
 	if protons == 1 and neutrons == 0 and electrons == 0: info_name.text = "Proton"
 	if protons == 2 and neutrons == 2 and electrons == 0: info_name.text = "Alpha particle"
-
-## Sets max electrons based on the current amount of [member protons]
-func set_max_electrons() -> void:
-	if protons in range(0,3): 
-		max_electrons = 2
-	elif protons in range(3,11): 
-		max_electrons = 10
-	elif protons in range(11,19): 
-		max_electrons = 18
-	elif protons in range(19,37): 
-		max_electrons = 36
-	elif protons in range(37,55): 
-		max_electrons = 54
-	elif protons in range(55,87): 
-		max_electrons = 86
-	elif protons in range(87,119): 
-		max_electrons = 118
-	else: 
-		@warning_ignore("integer_division")
-		max_electrons = 140 + (32*floor((protons-140)/32)) + 32
-	
 
 ## Takes protons as input, returns a translation-friendly string of the element's name. 
 ## Errors and defaults to Muonium's name if protons given are invalid
