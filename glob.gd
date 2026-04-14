@@ -79,6 +79,10 @@ func _ready():
 		Engine.max_physics_steps_per_frame = 1
 	if err != OK:
 		pass
+		
+	# Threaded loading
+	ResourceLoader.load_threaded_request("res://ec_assets/scenes/main.tscn")
+	
 
 func save():
 	config.load(path)
