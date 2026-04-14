@@ -139,7 +139,7 @@ func _process(delta):
 	"" + tr("SETTINGS_V_LANG_ZH-TW") + "\n" + "hazy_forrest" + "\n\n" +\
 	"" + tr("SETTINGS_V_LANG_FR") + "\n" + "Mawilite" + "\n\n" +\
 	"" + tr("SETTINGS_V_LANG_ID") + "\n" + "Linerly" + "\n\n" +\
-	"" + tr("SETTINGS_V_LANG_ES") + "\n" + "Rodinia" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_ES") + "\n" + "Rodinia, Nova" + "\n\n" +\
 	"" + tr("SETTINGS_V_LANG_PL") + "\n" + "wk" +  "\n\n" +\
 	"" + tr("SETTINGS_V_LANG_FIL") + "\n" + "ir1sh" + "\n\n" +\
 	

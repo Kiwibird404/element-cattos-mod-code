@@ -53,6 +53,13 @@ movie_writer/movie_file="/home/mups/exports/sm.ogv"
 [file_customization]
 
 folder_colors={
+"res://ec_assets/fonts/": "gray",
+"res://ec_assets/music/": "teal",
+"res://ec_assets/objects/": "blue",
+"res://ec_assets/scenes/": "blue",
+"res://ec_assets/sounds/": "pink",
+"res://ec_assets/textures/": "red",
+"res://ec_assets/xmas_art/": "red",
 "res://locales/": "teal"
 }
 
