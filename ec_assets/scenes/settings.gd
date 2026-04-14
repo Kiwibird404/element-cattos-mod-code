@@ -5,6 +5,7 @@ extends Control
 @onready var val_temp = $ScrollContainer/categories/Gameplay/tempval
 @onready var val_box = $ScrollContainer/categories/Gameplay/box_val
 @onready var val_hudtransparency = $ScrollContainer/categories/Video/hudtransval
+@onready var val_lang = $ScrollContainer/categories/Video/langinfo
 @onready var val_mus = $ScrollContainer/categories/Audio/mvolval
 @onready var val_sfx = $ScrollContainer/categories/Audio/svolval
 
@@ -27,6 +28,7 @@ extends Control
 @onready var hud_trans = $ScrollContainer/categories/Video/hudtrans
 @onready var lowperf = $ScrollContainer/categories/Video/lowperf
 @onready var frameskip = $ScrollContainer/categories/Video/frameskip
+@onready var lang = $ScrollContainer/categories/Video/lang
 
 @onready var sfx = $ScrollContainer/categories/Audio/svol
 @onready var mus = $ScrollContainer/categories/Audio/mvol
@@ -37,6 +39,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void: 
+	val_lang.text = tr("SETTINGS_V_LANGSELECT") + ":"
+	
 	# Slider Value Sync
 	if glob.fusion_threshold < 3:
 		val_fusethres.text = tr("SETTINGS_G_FUSETHRES") + ": " + str(glob.fusion_threshold)
@@ -77,6 +81,7 @@ func sync_options():
 	frameskip.button_pressed = glob.frameskip
 	hud_scale.button_pressed = glob.hudscaling
 	hud_trans.value = glob.hudparency
+	lang.selected = glob.language
 	
 	sfx.value = glob.sfx_volume
 	mus.value = glob.music_volume
@@ -147,6 +152,9 @@ func _on_frameskip_toggled(toggled_on: bool) -> void:
 	else:
 		Engine.max_physics_steps_per_frame = 1
 
+func _on_lang_item_selected(index: int) -> void:
+	glob.language = index
+	glob.update_lang()
 
 ##### Audio #####
 func _on_svol_value_changed(value: float) -> void:

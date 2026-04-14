@@ -62,11 +62,13 @@ var box_y = 0.0
 var lowperf = false
 var frameskip = false
 var explosion = 0
+var language = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	OS.request_permissions()
 	load_cfg()
+	update_lang()
 	if glob.lowperf == true:
 		Engine.physics_ticks_per_second = 15
 	else:
@@ -77,10 +79,7 @@ func _ready():
 		Engine.max_physics_steps_per_frame = 1
 	if err != OK:
 		pass
-	
-	#TranslationServer.set_locale("fr")
-	
-		
+
 func save():
 	config.load(path)
 	config.set_value("Audio", "music_volume", music_volume)
@@ -104,6 +103,7 @@ func save():
 	config.set_value("Video", "hud_transparency", hudparency)
 	config.set_value("Video", "lowperf", lowperf)
 	config.set_value("Video", "frameskip", frameskip)
+	config.set_value("Video", "language", language)
 	config.save(path)
 	
 func load_cfg():
@@ -129,7 +129,20 @@ func load_cfg():
 	hudparency = config.get_value("Video", "hud_transparency", 1.0)
 	lowperf = config.get_value("Video", "lowperf", false)
 	frameskip = config.get_value("Video", "frameskip", false)
-	
+	language = config.get_value("Video", "language", 0)
+
+func update_lang():
+	match language:
+		0: TranslationServer.set_locale(str(OS.get_locale()))
+		1: TranslationServer.set_locale("en")
+		2: TranslationServer.set_locale("ru")
+		3: TranslationServer.set_locale("zh_TW")
+		4: TranslationServer.set_locale("fr")
+		5: TranslationServer.set_locale("id")
+		6: TranslationServer.set_locale("es")
+		7: TranslationServer.set_locale("pl")
+		8: TranslationServer.set_locale("fil")
+
 func _notification(what):
 	if what == NOTIFICATION_WM_CLOSE_REQUEST:
 		save()

@@ -2,6 +2,7 @@ extends Node2D
 
 var base_vol = 0
 var volume_db = 0
+var factnum = randi_range(1,22)
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -39,8 +40,6 @@ func _ready():
 	$logo/version.text = str(ProjectSettings.get_setting("application/config/version"))
 	if OS.is_debug_build():
 		$logo/version.text += "\n(DEBUG Build)"
-	
-	$HUD/main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]" + tr("FACTS_TITLE") + ":\n" + tr("FACT_"+str(randi_range(1,22)))
 	
 	if Time.get_datetime_dict_from_system().month == 12:
 		$snow.show()
@@ -101,6 +100,8 @@ func _process(delta):
 	
 	$snow.position.y = -get_window().size.y*0.5/scale.y
 	$snow.scale.x = get_window().size.x/1000.0
+	
+	$HUD/main/fact.text = "[wave amp=25.0 freq=1.0 connected=1][color=yellow]" + tr("FACTS_TITLE") + ":\n" + tr("FACT_"+str(factnum))
 	
 	#$earth.rotate(delta*0.05)
 	$HUD/cattos/cattos1.rotate(-delta*0.2)
