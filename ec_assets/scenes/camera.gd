@@ -110,10 +110,10 @@ func _process(delta):
 	$spawning.global_position = get_global_mouse_position()
 	$spawning.visible = glob.spawning != null
 	
-	$ui/tools.visible = !glob.inv_open and !glob.pause
-	$ui/botright.visible = !glob.inv_open and !glob.pause
-	$ui/botleft.visible = !glob.inv_open and !glob.pause
-	$ui/preset.visible = !glob.inv_open and !glob.pause
+	#$ui/tools.visible = !glob.inv_open and !glob.pause
+	#$ui/botright.visible = !glob.inv_open and !glob.pause
+	#$ui/botleft.visible = !glob.inv_open and !glob.pause
+	#$ui/preset.visible = !glob.inv_open and !glob.pause
 	
 	$tool.global_position = get_global_mouse_position()
 	$tool.visible = glob.tool != 0
@@ -132,10 +132,6 @@ func _process(delta):
 		if glob.tool == 4: spawn_particle("photon")
 		if glob.tool == 9: spawn_electron_toy()
 	if Input.is_action_just_pressed("rmb"): glob.tool = 0
-	
-	#if Input.is_action_just_pressed("esc"): 
-	#	glob.pause = !glob.pause
-	#	glob.save()
 	
 	$ui/pause.visible = glob.pause
 	
@@ -316,7 +312,7 @@ func _on_elementpicker_mouse_exited():
 func _on_back_pressed():
 	get_tree().paused = false
 	glob.pause = false
-	glob.inv_open = false
+	#glob.inv_open = false
 	glob.save()
 
 func _on_help_pressed():
