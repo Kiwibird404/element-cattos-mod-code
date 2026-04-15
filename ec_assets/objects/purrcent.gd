@@ -23,9 +23,6 @@ var lookspeed = 1.0
 var movetimer = 10.0
 
 func _ready():
-	if !OS.is_debug_build():
-		$verbose.hide()
-	
 	$model/select.hide()
 	$info.hide()
 	flash()
@@ -34,6 +31,8 @@ func _ready():
 	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
 
 func _process(_delta: float) -> void:
+	# Show Verbose Information if the build is exported with DEBUG and the option to show verbose information is enabled
+	$verbose.visible = OS.is_debug_build() and glob.d_verbose_cattos
 	
 	# Print Verbose Information if verbose node is shown
 	if $verbose.visible:
@@ -45,7 +44,8 @@ func _process(_delta: float) -> void:
 
 func _physics_process(delta):
 	#delete when resetting
-	if Input.is_action_just_pressed("R"): queue_free()
+	if Input.is_action_just_pressed("R"): #queue_free()
+		destroy("poof")
 	
 	#gravity
 	if not is_on_floor():

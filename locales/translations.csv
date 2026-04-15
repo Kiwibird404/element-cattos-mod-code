@@ -21,33 +21,35 @@ SETTINGS_G_ENDWORLD,Endable World,Конечный Мир,啟用世界選項,Mon
 SETTINGS_G_INSTANTWEAKRAY,Weak Ray Instantly Decays,Слабый Ядерлуч Разлогает Немедлено,弱射線,Désintégration par Rayon Faible,,El Rayo Débil desintegra Instantaneamente,Słaby Promień Natychmiast Rozpada,
 SETTINGS_G_CAMERA_LC,Left Click Drags Camera,ЛКМ Tащит Камеру,左鍵拖曳鏡頭,Clic Gauche Déplace la Caméra,,Click Derecho Arrastra la Cámara ,Lewy Przycisk Przeciąga Kamerę,
 SETTINGS_G_FUSETHRES,Fusion Threshold,Порог Слияния,融合閾值,Seuil de Fusion ,,Umbral de Fusión,Próg Fuzji,
-SETTINGS_G_NOFUSION,No Fusion,Без Слияния,不融合,,,Sin Fusión ,Brak Fuzji,
-SETTINGS_G_TEMPSLIDER,Temperature Slider Speed,Скорость Ползунок Температуры,溫度滑桿尺度,Vitesse du Curseur Température,,Velocidad del Control de la Temperatura:,Szybkość Suwaka Temperatury,
-SETTINGS_G_BOXSIZE,Box Size,Размер Коробки,箱子的尺寸,,,Tamaño de la Caja ,Rozmiar Pudła,
+SETTINGS_G_NOFUSION,No Fusion,Без Слияния,不融合,Aucune Fusion,,Sin Fusión ,Brak Fuzji,
+SETTINGS_G_TEMPSLIDER,Temperature Slider Speed,Скорость Ползунок Температуры,溫度滑桿尺度,Vitesse du Curseur Température,,Velocidad del Control de la Temperatura,Szybkość Suwaka Temperatury,
+SETTINGS_G_BOXSIZE,Box Size,Размер Коробки,箱子的尺寸,Taille de la Boîte,,Tamaño de la Caja ,Rozmiar Pudła,
 SETTINGS_G_FLOORONLY,Only Floor Collision,Только Столкновение с Полом,只有地面碰撞,,,Solo Colisión con el Suelo,Tylko Kolizja Podłogi,
 SETTINGS_V_SCALEHUD,Scale HUD,Масштаб Проекционки,介面縮放,Redimensionner l'Interface,,Escalar la Interfaz,Rozmiar HUD,
 SETTINGS_V_HUDTRANS,HUD Transparency,Прозрачнасть Проекционки,介面透明度,Transparence de l'Interface,,Transparencia de la Interfaz,Przezroczystość HUD,
 SETTINGS_V_LOWPERF,Low Performance Mode,Режим Низкой Производительности,低性能模式,Mode Faible Performance,,Modo de Bajo Rendimiento,Tryb Niskiej Wydajności,
-SETTINGS_V_LANGSELECT,Game Language,Язык Игры,,,,Idioma del Juego,,
-SETTINGS_V_LANG_SYSTEM,System Language,Системный Язык,,,,Idioma del Sistema,,
-SETTINGS_V_LANG_EN,English,Английский,,,,Inglés ,,
-SETTINGS_V_LANG_RU,Russian,Русский,,,,Ruso,,
-SETTINGS_V_LANG_ZH-TW,Taiwanese Mandarin,Тайваньский Мандаринский,,,,Mandarín Taiwanés ,,
-SETTINGS_V_LANG_FR,French,Французский,,,,Francés ,,
-SETTINGS_V_LANG_ID,Indonesian,Индонезийский,,,,Indonesio,,
-SETTINGS_V_LANG_ES,Spanish,Испанский,,,,Español,,
-SETTINGS_V_LANG_PL,Polish,Польский,,,,Polaco,,
-SETTINGS_V_LANG_FIL,Filipino,Филиппинский,,,,Filipino,,
+SETTINGS_V_LANGSELECT,Game Language,Язык Игры,,Langue (Jeu),,Idioma del Juego,,
+SETTINGS_V_LANG_SYSTEM,System Language,Системный Язык,,Langue (Système),,Idioma del Sistema,,
+SETTINGS_V_LANG_EN,English,Английский,,Anglais,,Inglés ,,
+SETTINGS_V_LANG_RU,Russian,Русский,,Russe,,Ruso,,
+SETTINGS_V_LANG_ZH-TW,Taiwanese Mandarin,Тайваньский Мандаринский,,Mandarin (Taïwan),,Mandarín Taiwanés ,,
+SETTINGS_V_LANG_FR,French,Французский,,Français,,Francés ,,
+SETTINGS_V_LANG_ID,Indonesian,Индонезийский,,Indonésien,,Indonesio,,
+SETTINGS_V_LANG_ES,Spanish,Испанский,,Espagnol,,Español,,
+SETTINGS_V_LANG_PL,Polish,Польский,,Polonais,,Polaco,,
+SETTINGS_V_LANG_FIL,Filipino,Филиппинский,,Philippin,,Filipino,,
 SETTINGS_V_FRAMESKIP,Frame Skip,Пропуск Кадров,跳幀,Saut de Frame,,Omisión de Fotogramas,Przeskakiwanie Klatek,
 SETTINGS_A_SOUNDVOLUME,Sound Volume,Громкость Звука,總音量,Volume Son,,Volumen del Sonido,Głośność Dżwięku,
 SETTINGS_A_MUSICVOLUME,Music Volume,Громкость Музыки,音樂音量,Volume Musique,,Volumen de la Música,Głośność Muzyki,
-CREDITS_MUSIC,Music,Музыка,,,,,,
-CREDITS_PROGRAMMING,Programming,Программирование,,,,,,
+DEBUG_VERBOSECATTO,Verbose Cattos,,,,,,,
+DEBUG_VERBOSEPARTICLE,Verbose Particles,,,,,,,
+CREDITS_MUSIC,Music,Музыка,,,,Música ,,
+CREDITS_PROGRAMMING,Programming,Программирование,,,,Programación ,,
 CREDITS_PROGCONTRIBS,Programming Contributors,"Участники Программирования
-",,,,,,
-CREDITS_SPRITEWORK,Spritework,Работа над Спрайтами,,,,,,
-CREDITS_TRANSLATORS,Translators,Переводчики,,,,,,
-CREDITS_FONT,Fonts,Шрифты,,,,,,
+",,,,Contribuidores a la Programación ,,
+CREDITS_SPRITEWORK,Spritework,Работа над Спрайтами,,,,Sprites,,
+CREDITS_TRANSLATORS,Translators,Переводчики,,,,Traductores,,
+CREDITS_FONT,Fonts,Шрифты,,,,Fuentes,,
 ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
@@ -110,7 +112,7 @@ FACT_21,Science is awesome!,Наука - удевительная!,,"La science,
 FACT_22,"Sodium is monoisotopic - he only has one stable form, Sodium-23.","Натрий он единоизотопный - у него есть только одна стабильная форма, Натрий-23.",,"Sodium est monoisotopique - il n'a qu'une seule forme stable, Sodium 23.",,"El Sodio es monoisotopico - solo tiene una forma estable, el Sodio-23.","Sód jest monoizotopowy - on tylko ma jedną stabilną formę, Sód-23.",
 PAUSE_TITLE,Paused,На паузе,暫停,Pause,,Juego Pausado,Pauza,
 PAUSE_QUIT,Quit to Menu,Выйти к Меню,返回主選單,Quitter vers le Menu,,Salir al Menú,Powrót do Menu Głównego,
-PAUSE_RESET,Reset all options,Сбросить все настройки,重置選項,Réinitialiser options,,Reestablecer todas las opciones,Resetuj wszystkie ustawienia,
+PAUSE_RESET,Reset all options,Сбросить все настройки,重置選項,Réinitialiser options,,Reest. opciones,Resetuj wszystkie ustawienia,
 PAUSE_BACK,Back to Game,Обратно в Игру,返回遊戲,Retour au Jeu,,Regresar al Juego,Powrót do Gry,
 MAIN_HINT,"Middle/right mouse button to drag screen
 Scroll to zoom
@@ -139,14 +141,14 @@ Son alter ego privé d'éléctrons est connu sous le nom de Particule Alpha.",,E
 ELEMENT_DESC_3,Lightest alkali metal. Pretty jumpy and prone to mood swings. Good therapist.,Самый лёгкий щелочной металл. Очень нервный и склонный к перепадам настроения. Хороший терапевт.,,Le plus léger des métaux alcalins. Assez agité et susceptible à des sautes d'humeur. Bon thérapeute.,,El metal alcalino mas ligero. Bastante saltarín y propenso a cambios de humor. Buen terapeuta.,,
 ELEMENT_DESC_4,Lightest alkaline earth metal. Gemstone collector.,Самый лёгкий щелочноземельный металл. Коллекционерка драгоценных камней.,,La plus légère des métaux alcalino-terreux. Collectioneuse de gemmes.,,El metal alcalino-terreo mas ligero. Coleccióna piedras preciosas.,,
 ELEMENT_DESC_5,"Relatively strong metal, often eager to help others.","Относительно крепкий металл, часто жаждущий помогать.",,"Métal relativement fort, souvent prêt à aider son prochain.",,"Metal relativamente fuerte, ansioso por ayudar a otros.",,
-ELEMENT_DESC_6,"Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!","Глупенький и общительный металлоид полный жизнью. Лучший друг Водорода, Азота и кислорода. А, и ещё и Железа и Кремня. И... Ну, этот чувак просто обожает всех!",,"Métalloïde loufoque, sociable et plein de vie. Meilleurs ami d'Hydrogène, d'Azote et d'Oxygène. Ainsi que Fer et Silicium. Et puis... En fait, il adore tout le monde!",,"Metaloide extrovertido y lleno de vida. Es el mejor amigo del Hidrogeno, el Nitrógeno y el Oxígeno. Tambien del Hierry y el Silicio. Y... Bueno, este chico ama a todo el mundo!",,
-ELEMENT_DESC_7,"Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well.","Подруга Кислорода которая любит садоводство и мороженое. Часто пытается предотвращать всякий вред Кислорода, что не всегда заканчивается хорошим.",,"L'amie d'Oxygène qui adore jardiner et les crèmes glacées. Essaye souvent d'empêcher les frasques d'Oxygène, mais ça ne finit pas toujours bien.",,"Amiga del Oxígeno, quien ama hacer jardineria y los helados. Usualmente trata de detener cualquier travesura del Oxígeno, que no siempre termina bien.",,
-ELEMENT_DESC_8,"Notorious pyromaniac, but also cherished by living things.","Печально известная пироманьячка, но ещё и любимая живыми существами.",,"Pyromane notoire, mais aussi chérie des êtres vivants.",,"Notoria Piromaniaca, pero querida por los seres vivos",,
+ELEMENT_DESC_6,"Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!","Глупенький и общительный металлоид полный жизнью. Лучший друг Водорода, Азота и кислорода. А, и ещё и Железа и Кремня. И... Ну, этот чувак просто обожает всех!",,"Métalloïde loufoque, sociable et plein de vie. Meilleurs ami d'Hydrogène, d'Azote et d'Oxygène. Ainsi que Fer et Silicium. Et puis... En fait, il adore tout le monde!",,"Metaloide extrovertido y lleno de vida. Es el mejor amigo del Hidrogeno, el Nitrógeno y el Oxígeno. Tambien del Hierro y el Silicio. Y... Bueno, este chico ama a todo el mundo!",,
+ELEMENT_DESC_7,"Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well.","Подруга Кислорода которая любит садоводство и мороженое. Часто пытается предотвращать всякий вред Кислорода, что не всегда заканчивается хорошим.",,"L'amie d'Oxygène qui adore jardiner et les crèmes glacées. Essaye souvent d'empêcher les frasques d'Oxygène, mais ça ne finit pas toujours bien.",,"Amiga del Oxígeno que ama hacer jardineria y los helados. Usualmente trata de detener cualquier travesura del Oxígeno, que no siempre termina bien.",,
+ELEMENT_DESC_8,"Notorious pyromaniac, but also cherished by living things.","Печально известная пироманьячка, но ещё и любимая живыми существами.",,"Pyromane notoire, mais aussi chérie des êtres vivants.",,"Notoria Piromaniaca, pero querida por los seres vivos.",,
 ELEMENT_DESC_9,"The lightest halogen, a yellowish gas. Competent dentist despite her gremlin-like nature.","Самый лёгкий галоген, желтоватый газ. Компетентная стоматологка не смотря на её гремлинный характер.",,"La plus légère des halogènes, un gaz jaunâtre. Dentiste compétente malgré sa nature gremlinesque.",,El Halogeno mas ligero. Una competente dentista pese a su naturaleza de gremlin.,,
 ELEMENT_DESC_10,"Second-lightest noble gas, the only one lighter than air other than Helium. Shiny girl.","Второй по лёгкости благородный газ, единственная которая легче воздуха кроме Гелия. Блестящая девка.",,"La deuxième plus légère des gaz nobles, la seule qui est plus légère que l'air autre qu'Hélium. Une fille lumineuse.",,"El segundo gas noble mas ligero, La unica mas ligera que el aire aparte del Helio. Chica brillante.",,
 ELEMENT_DESC_11,"Second-lightest alkali. Besties with Chlorine, though their relationship is pretty salty. One of the animal-loving elements.","Второй по лёгкости щелочной. Хороший друг Хлора, но у них отношение очень солёное. Один из животнолюбящих элементов.",,"Le deuxième plus léger des alcalins. Meilleur ami de Chlore, bien que leur relation soit assez salée. L'un des éléments qui adorent les animaux.",,"El segundo alcalino mas ligero. Mejor amigo del Cloro, aunque su relación es un poco salada. Uno de los elementos que ama los animales.",,
 ELEMENT_DESC_12,Second-lightest alkaline earth. Firmly believes apples are better than oranges.,"Второй по лёгкости щелочноземельный металл. Твёрдо верит в то, что яблоки лучше апельсинов.",,La deuxième plus légère des alcalino-terreux. Pense catégoriquement que les pommes sont meilleures que les oranges.,,Segundo alcalino-terreo mas ligero. Firmemente cree que las manzanas son mejores que las naranjas.,,
-ELEMENT_DESC_13,Metalloid who hardly lets go of his comedically large spoon. Secretly a conspiracy theorist.,Металлоид который почти что никогда не отпускает свою комически большую ложку. По тайне сторонник теорий заговора.,,Métalloïde qui a du mal à se séparer de sa cuillère surdimensionnée. Secrètement un complotiste.,,Metaloide que rara vez deja su gran cuchara. Secretamente es un conspiracionista.,,
+ELEMENT_DESC_13,Metalloid who hardly lets go of his comedically large spoon. Secretly a conspiracy theorist.,Металлоид который почти что никогда не отпускает свою комически большую ложку. По тайне сторонник теорий заговора.,,Métalloïde qui a du mal à se séparer de sa cuillère surdimensionnée. Secrètement un complotiste.,,Metaloide que rara vez suelta su gran cuchara. Secretamente es un conspiracionista.,,
 ELEMENT_DESC_14,"Programmer and generally loves electronics. Good friends with Carbon and Oxygen; like the former, he is quite silly and friendly.","Программист и вообще любит электронику. Хороший друг Углерода и Кислорода; как первий из этих, он очень глупый и дружелюбный.",,"Programmeur qui adore l'éléctronique en général. Bon ami d'Oxygène et de Carbone; comme ce dernier, il est plutôt loufoque et amical.",,"Programador que generalmente ama las cosas electronicas. Es un buen amigo del Carbono y el Oxígeno; como el primero, es bastante alegre y juguetón.",,
 ELEMENT_DESC_15,"One of the lesser-known members of Team SPONCH along with Sulfur. Wears a hat to protect himself from sunlight, which turns him red (with no other negative effects, really - he just doesn't like being red).","Один из менее известных членов Команды СФАКУВ вместе с Серой. Носит шляпу чтобы защитить себя от солнечного света, который превращает его красным (ну, без других отрецательных последствий - он просто не обажает быть красным).",,"L'un des membres de la Team SPONCH les moins connus avec Soufre. Porte un chapeau pour le protéger de la lumière du soleil, qui le fait rougir (sans aucun autre effet négatif en fait - il n'aime juste pas être rouge).",,"Uno de los miembros menos conocidos del Equipo AFONCH junto con el Azufre. Lleva puesto un sombrero para protegerse de la luz solar, la cual lo hace ponerse rojo (sin ningún otro efecto negativo, simplemente no le gusta ser rojo).",,
 ELEMENT_DESC_16,"Friendly like her upstairs neighbour, but slightly more chaotic. Subject to rumours about her bad smell, but doesn't really mind it - all she wants is to be long.","Дружелюбная как и её сосед сверху, но немного более хаотичная. Идут об её плохой запах слухи, но ей они не важны - всё что она хочет это быть длинной.",,"Amicale comme sa voisine d'en-haut, mais légerement plus chaotique. Est sujet à rumeurs à propos de sa puenteur, mais elle ne s'en soucie pas - tout ce qu'elle veut c'est s'allonger.",,"Amigable como su vecina de arriba, pero un poco mas caotica. Sujeta a rumores sobre su mal olor, pero no le importa mucho - solo quiere ser larga.",,
@@ -154,12 +156,12 @@ ELEMENT_DESC_17,𝒮𝑜𝒹𝒾𝓊𝓂'𝓈 𝑔𝒶𝓈𝑒𝑜𝓊𝓈 𝒶�
 ELEMENT_DESC_18,Most Greek of the nobles.,Самое греческое из благородных.,,Lae plus grecx des nobles.,,El mas griego de los nobles.,,
 ELEMENT_DESC_19,"An alkali who loves bananas, potatoes, pomegranates and other funny foods.","Щелочная которая любит бананы, картофели, гранаты и ещё смешные пищи.",,"Une alcaline qui adore les bananes, les patates, les grenades et autres nourritures marrantes.",,"Una alcalina que ama las bananas, las papas, las granadas (La fruta, no la bomba) y otras comidas graciosas.",,
 ELEMENT_DESC_20,Spooky scary skeleton who loves milk.,Жуткий страшный скелет который обожает молоко.,,Un sac d'os sans squelette dans le placard et qui adore le lait.,,Esqueleto tenebroso que ama la leche.,,
-ELEMENT_DESC_21,Lightbulb boi. A bit of an airhead.,Парень-лампочка. Немночко болван.,,Tête d'ampoule. Un peu étourdi.,,Niño bombilla. Un poco cabeza hueca.,,
+ELEMENT_DESC_21,Lightbulb boi. A bit of an airhead.,Парень-лампочка. Немночко болван.,,Tête d'ampoule. Un peu étourdi.,,Niño bombilla. Un poco cabeza hueca (Literalmente).,,
 ELEMENT_DESC_22,𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙼𝙴𝚃𝙰𝙻 𝙺𝙽𝙾𝚆𝙽 𝙵𝙾𝚁 𝙸𝚃𝚂 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙰𝙻 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝚈.,ПЕРЕХОДНОЙ МЕТАЛЛ ИЗВЕТНАЯ ИЗ-ЗА ЕЁ ИСКЛЮЧИТЕЛЬНОЙ ДОЛГОВЕЧНОСТИ,,𝙼𝙴́𝚃𝙰𝙻 𝙳𝙴 𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙲𝙾𝙽𝙽𝚄 𝙿𝙾𝚄𝚁 𝚂𝙰 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝙴́ 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙴𝙻𝙻𝙴.,,𝙼𝙴𝚃𝙰𝙻 𝙳𝙴 𝚃𝚁𝙰𝙽𝚂𝙸𝙲𝙸Ó𝙽 𝙲𝙾𝙽𝙾𝙲𝙸𝙳𝙾 𝙿𝙾𝚁 𝚂𝚄 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝙳𝙰𝙳 𝙴𝚇𝙲𝙴𝙿𝙲𝙸𝙾𝙽𝙰𝙻.,,
 ELEMENT_DESC_23,Metallic hype-man.,Металлический хайпмен.,,Hype-man métallique.,,Un metalico hombre del hype.,,
 ELEMENT_DESC_24,Shiny girl (metal!). Friends with Oxygen and Gadolinium.,Блестащая девка (металлическая!). Подруга Кислорода и Гадолиния.,,Fille éclatante (et métallique!). Amie avec Oxygène et Gadolinium.,,Niña brillante (metal!). Amiga del Oxígeno y el Gadolinio.,,
 ELEMENT_DESC_25,Catto of few words.,Кошак малословный,,Catto de peu de mots.,,Un catto de pocas palabras.,,
-ELEMENT_DESC_26,Deathly afraid of water. Manages the Purriodic Table hotel.,Смертельно боющий воды. Управляет гостиницой Таблица Д. И. Мяунделеева.,,A une peur mortelle de l'eau. Gère l'hotel du Tableau Purriodique.,,Aterrado del agua. Administra el hotel de la Tabla Purriodica.,,
+ELEMENT_DESC_26,Deathly afraid of water. Manages the Purriodic Table hotel.,Смертельно боющийся воды. Управляет гостиницой Таблица Д. И. Мяунделеева.,,A une peur mortelle de l'eau. Gère l'hotel du Tableau Purriodique.,,Aterrado del agua. Administra el hotel de la Tabla Purriodica.,,
 ELEMENT_DESC_27,"Usually very shy, but quite a silly goblin once out of his shell. Likes pottery, DnD, Samarium, and assembling batteries with Lithium.","Обычно очень застенчивый, но вот какой глупенкий гоблин когда он выходет из панцеря. Уважает керамику, ДнД, Самария, и создавать батареи с Литием.",,"Généralement très timide, mais devient assez foufou quand il sort de sa coquille. Aime la poterie, D&D, Samarium, et assembler des piles avec Lithium.",,"Usualmente muy timido, pero un duende bastante gracioso cuando ""sale de su caparazón"". Le gusta la ceramica, el juego Dragones y Mazmorras, el Samario y ensamblar baterias con Litio.",,
 ELEMENT_DESC_28,Thinks about money most of the time.,Думает о деньгах почти всегда.,,Pense à l'argent la plupart du temps.,,Piensa en el dinero la mayoria del tiempo.,,
 ELEMENT_DESC_29,"Nicknamed Lady Liberty for reasons unclear to her. Friends with Silver, Nickel, Gold and other ""coin"" metals.","У неё прозвище Леди Свобода по неизвестним ей причинам. Подруга Серебра, Никеля, Золота и других ""монетных"" металлов.",,"Surnomée ""Lady Liberty"" pour des raisons qui lui sont peu claires. Amie avec Argent, Nickel, Or et tous les autres ""métaux de monnaie"".",,"Apodada ""Señorita Libertad"" por razones no muy claras para ella. Es amiga de la Plata, el Niquel, el Oro y otros ""metales moneda""",,
@@ -167,7 +169,7 @@ ELEMENT_DESC_30,"Iron's bestie, stands up for him whenever he can.","Лучши�
 ELEMENT_DESC_31,Asterix's droopiest fan.,Самый поникший поклонник Астерикса.,,Le fan d'Asterix le plus dégoulinant.,,El fan más efusivo de Asterix.,,
 ELEMENT_DESC_32,"""Ich war im ersten Spitzentransistor!""","""Их вар им эрстен Шпитцентранзистор!"" (Я был в первом высокопроизводительном транзисторе!)",「老子當初是第一個參與點接觸電晶體誕生滴！」,"""Ich war im ersten Spitzentransistor!""",,"""Ich war im ersten Spitzentransistor!""",,
 ELEMENT_DESC_33,"Toxic metalloid, lives up to the first four letters of his name. Nobody likes him, except maybe his sisters... as a prank target.","Токсичный металлоид,  оправдывает первые четыре буквы его имя. Некто его не обажает, кроме его сёстр, может быть... как цель шутки.",有毒的類金屬，名聲和名字一樣不太討喜。幾乎沒有人會喜歡它，連同族元素大概也只是拿他來開玩笑而已。,"Métalloïde toxique, dans tous les sens du terme. Personne ne l'aime, sauf peut-être ses sœurs... comme cible pour des farces.",,"Metaloide toxico. Es un imbecil. Nadie lo quiere, excepto sus hermanas quizas, como objetivo de broma.",,
-ELEMENT_DESC_34,"Colourful nonmetal, enamored with the Moon.","Цветной неметалл, влюблённый в луну.",,"Non-métal haut en couleur, épris de la lune.",,"no-metal colorido, enamorado de la Luna.",,
+ELEMENT_DESC_34,"Colourful nonmetal, enamored with the Moon.","Цветной неметалл, влюблённый в луну.",,"Non-métal haut en couleur, épris de la lune.",,"No-metal colorido, enamorado de la Luna.",,
 ELEMENT_DESC_35,"Mercury's bestie, a very mischievous liquid. Most notorious for his Horrid Miasma.","Лучший друг Ртути, очень озорная шидкость. Наипечальнее известин из-за его Ужасной Миазмы.",,"Le meilleur pote de Mercure, un liquide très malicieux. Surtout connu pour son Épouvantable Miasme.",,"El mejor amigo del Mercurio, un liquido muy travieso. Mas notorio por su miasma horrible.",,
 ELEMENT_DESC_36,"Noble gas. Never explodes, despite the name.","Благодарный газ. Никогда не взрывается, не как её имя.",,"Gaz noble. N'explose jamais, malgré son nom.",,"Gas noble. Nunca explota, pese a su nombre.",,
 ELEMENT_DESC_37,"Heavy alkali metal, dangerously obsessed with pyrotechnics.","Тяжёлый щелочной металл, опасно одержимый пиротехникой.",,"Métal alcalin lourd, dangereusement obsédaé par la pyrotechnique.",,"Metal alcalino pesado, peligrosamente obsesionado con la pirotecnia.",,
@@ -183,7 +185,7 @@ Demi-Vie: 211 000 ans",,"Alias Tech. Metal de transición unico sin isótopos es
 ELEMENT_DESC_44,"AKA Ruth, named after Russia, kind of. If you shake her too much her hat will fall off.","ТИК Рут, названа в честь России, можно сказать. Если вы слишком потресёте её упадёт её ушанка.",,"Alias Ruth, nommée à peu près d'après la Russie. Si tu la secoues trop, son chapeau va tomber.",,"Alias Ruth, Nombrada en honor a Rusia, mas o menos. Si la sacudes mucho, su gorro se caerá.",,
 ELEMENT_DESC_45,Palladium's spouse. Big fan of catalytic converters.,Супруг Палладия. Большой поклонник каталитических нейтрализаторов.,,Épouxe de Palladium. Grandx fan de catalyseurs.,,Marido del Paladio. Gran fan de los convertidores catalíticos,,
 ELEMENT_DESC_46,"Rhodium's wife, named after the asteroid Pallas.","Жена Родия, названа в честь астероида Паллада.",,"Femme de Rhodium, nommée d'après l'astéroïde Pallas.",,"Esposa del Rodio, nombrada en honor al asteroide Pallas.",,
-ELEMENT_DESC_47,Shiny fan of jewelry and tableware. Best friends with Gold.,Блестащая поклонница ожерелья и посуды. Лучшая подруга Золота.,,Brillante fan de bijoux et d'argenterie. Meilleure amie d'Or.,,Fan reluciente de la joyeria y los cubiertos. Mejor amigo del Oro.,,
+ELEMENT_DESC_47,Shiny fan of jewelry and tableware. Best friends with Gold.,Блестащая поклонница ожерелья и посуды. Лучшая подруга Золота.,,Brillante fan de bijoux et d'argenterie. Meilleure amie d'Or.,,Fan reluciente de la joyeria y los cubiertos. Mejor amiga del Oro.,,
 ELEMENT_DESC_48,Avid painter. Her eyes are little screens!,Страстная художница. Её глаза - маленкие экраны!,,Peintre passionnée. Ses yeux sont des petits écrans!,,Ávida pintora. Sus ojos son pequeñas pantallas!,,
 ELEMENT_DESC_49,"Soft, clay-like metal.
 Half-life: 441 trillion years","""Мягкий, глинаобразный металл.
@@ -296,7 +298,7 @@ Half-life: 100.5 days","""Названо в честь Энрико Ферми.
 Период полураспада: 100.5 дня""",,"Nommaé d'après Enrico Fermi, connu pour son paradoxe.
 Demi-Vie: 100,5 jours",,"Nombrado en honor a Enrico Fermi, conocido por la paradoja.",,
 ELEMENT_DESC_101,"Named after Dmitri Mendeleev, known for arranging the elements the way they are. Nicknamed Ethan.
-Half-life: 51.6 days","""Назван в честь Д. И. Менделеева, которого помнят из-за его таблицы, на которой основана современная версия. Прозвище Этан.
+Half-life: 51.6 days","""Назван в честь Димитрия Ивановича Менделеева, которого помнят из-за его таблицы, на которой основана современная версия. Прозвище Этан.
 Период полураспада: 51.6 дня""",,"Nommé d'après Dmitri Mendeleev, connu pour avoir arranger les éléments comme ils le sont. Surnommé Éthan.
 Demi-Vie: 51,6 jours",,"Nombrado en honor a Dmitri Mendeleev, conocido por colocar a los elementos de la forma en que lo estan ahora. Apodado Ethan.",,
 ELEMENT_DESC_102,"Named after Alfred Nobel, known for the prize and for inventing dynamite.
@@ -348,7 +350,7 @@ Half-life: 9.5 seconds","""Названа в честь Японии.
 Период полураспада: 9.5 секунд""",以日本為命名的元素。半衰期：9.5秒,"Nommée d'après le Japon.
 Demi-Vie: 9,5 secondes",,Nombrado en honor a Japón (que en Japonés es Nihon).,,
 ELEMENT_DESC_114,"Named after Georgy Flyorov.
-Half-life: 2.1 seconds","""Названо в честь Георгия Флёрова.
+Half-life: 2.1 seconds","""Названо в честь Георгия Николаевича Флёрова.
 Период полураспада: 2.1 секунд""",為了紀念蘇聯原子物理學家兼杜布納聯合原子核研究所的創立者格奧爾基·弗廖羅夫。半衰期：2.1秒,"Nommée d'après Georgy Flyorov.
 Demi-Vie: 2,1 secondes",,Nombrado en honor a Georgy Flyorov.,,
 ELEMENT_DESC_115,"Named after Moscow, Russia's capital city.
@@ -364,7 +366,7 @@ Half-life: 51 milliseconds","""Названа в честь американск
 Период полураспада: 51 миллисекунда""",,"Nommée d'après l'état américain de Tennessee. Actuellement l'élément la plus jeune, créée par les humains en 2009/2010.
 Demi-Vie: 51 millisecondes",,"Nombrada en honor al Estado (Estadounidense) de Tennessee. Actualmente es el elemento mas joven, creado por los humanos entre 2009 y 2010.",,
 ELEMENT_DESC_118,"The heaviest known ""noble gas"" and element overall. Incredibly unstable.
-Half-life: 700 microseconds","""Самый тяжёлый известный ""благородный газ"" и вообще элемент. Невероятно нестабильный. Назван в честь Ю. Ц. Оганесяна.
+Half-life: 700 microseconds","""Самый тяжёлый известный ""благородный газ"" и вообще элемент. Невероятно нестабильный. Назван в честь Юрия Цолаковича Оганесяна.
 Период полураспада: 700 микросекунд""",已知最重的「惰性氣體」，極不穩定。半衰期：700 微秒,"Le ""gaz noble"" et l'élément en général le plus lourd connu. Incroyablement instable.
 Demi-Vie: 700 microsecondes",,"El elemento y ""gas noble"" mas pesado. Increiblemente inestable. Nombrado en honor a Yuri Oganesián, quien sigue vivo hoy en día.",,
 INV_PROTON,Proton,Протон,質子,Proton,,Protón,,
@@ -393,13 +395,13 @@ ELEM_POSITRON,Positron,Позитрон,正子,Positon,,Positrón,,
 ELEM_POSITRON_DESC,"Positrons are the antimatter counterpart to electrons. Like all antimatter, they are mostly created by decaying atoms. Free positrons will scatter photons (change their direction). If a positron meets an electron, they will both become photons.","Позитроны - антиматериальные электроны. Как и вся антиматерия, они почти всегда созданы распадающеми атомами. Свободные позитроны рассеяют фотоны (меняют их направление). Если позитрон встречает электрон, они оба станут фотонами.",正電子是電子的反粒子，通常在原子衰變時產生。當正電子單獨存在時，會改變光子的方向；但如果它遇到電子，兩者會一起消失，變成光子並釋放能量。,"Les positons sont les équivalents des éléctrons en antimatière. Comme toute antimatière, ils sont principalement créés par des atomes en désintégration. Les positons libres diffusent les photons (ils changent leur directions). Si un positon rencontre un éléctron, tous deux deviendront des photons.",,"Los positrones son la versión de antimateria de los electrones. Como toda antimateria, son mayormente creados por átomos desintegrandose. Los positrones libres reflejarán los Fotones (Cambiarán su dirección). Si un positrón se encuentra con un electrón, ambos se convertiran en Fotones",,
 INV_BOX,Box,Коробка,箱子,Boîte,,Caja,,
 INV_BOX_DESC,A black square. Janky physics. Build whatever you want with it!,Чёрный квадрат. Кривая физика. Стройте с ней чего бы ни хотели!,黑色方塊一個，物理隨便來。想拿來幹嘛都行！,Un carré noir un peu bancal. Construis ce que tu veux avec!,,Un cuadrado negro con físicas raras. Construye lo que quieras con el!,,
-PURR_CLOSE,Close Table,Закрыть Таблицу,關閉週期表,Fermer,,Cerrar la Tabla,,
+PURR_CLOSE,Close Table,Закрыть Таблицу,關閉週期表,Fermer,,Cerrar Tabla,,
 PURR_SUMMON,Click a catto to summon it!,Нажмите на кошака чтобы его призвать!,點擊週期表生成對應的小貓,Clique sur un catto pour l'ajouter!,,Haz clic en un Catto para invocarlo!,,
 PURR_NUCLEUS_TOGGLE,Nucleus,Ядро,核鍾模式,Noyau,,Núcleo,,
 HUD_TIMERATE,Time Rate: ,Скорость Времени:,時間進行速度：,Vitesse du Temps :,,Velocidad del Tiempo:,,
 HUD_AIRPRESSURE,Air Pressure: ,Воздушное Давление:,氣壓：,Pression de l'Air :,,Presión Atmosférica:,,
 HUD_GRAVITY,Gravity: ,Гравитация:,重力：,Gravité :,,Gravedad:,,
-HUD_RESETCOND,Reset Conditions,Обнулить Условия,重置環境狀態,Réinit. Conditions,,Reestablecer las Condiciones ,,
+HUD_RESETCOND,Reset Conditions,Обнулить Условия,重置環境狀態,Réinit. Conditions,,Reest. Condiciones ,,
 PRESET_NONE,None,Ни какое,無,Aucun,,Ninguno,,
 PRESET_EARTH,Earth,Земля,地球,Terre,,La Tierra,,
 PRESET_MOON,Moon,Луна,月球,Lune,,La Luna,,

@@ -64,6 +64,9 @@ var frameskip = false
 var explosion = 0
 var language = 0
 
+var d_verbose_cattos = true
+var d_verbose_particles = true
+
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	OS.request_permissions()
@@ -108,6 +111,8 @@ func save():
 	config.set_value("Video", "lowperf", lowperf)
 	config.set_value("Video", "frameskip", frameskip)
 	config.set_value("Video", "language", language)
+	config.set_value("Debug", "d_verbose_cattos", d_verbose_cattos)
+	config.set_value("Debug", "d_verbose_particles", d_verbose_particles)
 	config.save(path)
 	
 func load_cfg():
@@ -134,6 +139,8 @@ func load_cfg():
 	lowperf = config.get_value("Video", "lowperf", false)
 	frameskip = config.get_value("Video", "frameskip", false)
 	language = config.get_value("Video", "language", 0)
+	d_verbose_cattos = config.get_value("Debug", "d_verbose_cattos", true)
+	d_verbose_particles = config.get_value("Debug", "d_verbose_particles", true)
 
 func update_lang():
 	match language:

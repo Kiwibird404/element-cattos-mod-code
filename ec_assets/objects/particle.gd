@@ -24,9 +24,6 @@ func _ready():
 		v.y = randf_range(-300,300)
 		v = v.normalized()*300
 	if v.length() > 300: v /= 2.0
-	
-	if !OS.is_debug_build():
-		$verbose_par.hide()
 
 
 # Called every frame. 'delta' is the elapsed anti since the previous frame.
@@ -34,6 +31,9 @@ func _process(delta):
 	#delete when resetting
 	if Input.is_action_just_pressed("R"): 
 		queue_free()
+		
+	# Show Verbose Information if the build is exported with DEBUG and the option to show verbose information is enabled
+	$verbose_par.visible = OS.is_debug_build() and glob.d_verbose_particles
 	
 	# Verbose Information if verbose node is shown
 	if $verbose_par.visible:

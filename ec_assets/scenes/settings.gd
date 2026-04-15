@@ -35,8 +35,13 @@ extends Control
 @onready var sfx = $ScrollContainer/categories/Audio/svol
 @onready var mus = $ScrollContainer/categories/Audio/mvol
 
+@onready var d_base = $ScrollContainer/categories/Debug
+@onready var d_catto = $ScrollContainer/categories/Debug/catto_verbose
+@onready var d_particle = $ScrollContainer/categories/Debug/particle_verbose
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	d_base.visible = OS.is_debug_build()
 	endworld.disabled = !glob.earth_exploded
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -89,6 +94,11 @@ func sync_options():
 	
 	sfx.value = glob.sfx_volume
 	mus.value = glob.music_volume
+	
+	d_catto.button_pressed = glob.d_verbose_cattos
+	d_particle.button_pressed = glob.d_verbose_particles
+	
+	
 
 func _on_hudanims_animation_started(_anim_name: StringName) -> void:
 	sync_options()
@@ -166,3 +176,13 @@ func _on_svol_value_changed(value: float) -> void:
 	
 func _on_mvol_value_changed(value: float) -> void:
 	glob.music_volume = value
+	
+##### Debug #####
+
+
+func _on_catto_verbose_toggled(toggled_on: bool) -> void:
+	glob.d_verbose_cattos = toggled_on
+
+
+func _on_particle_verbose_toggled(toggled_on: bool) -> void:
+	glob.d_verbose_particles = toggled_on

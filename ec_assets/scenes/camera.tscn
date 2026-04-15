@@ -1171,6 +1171,7 @@ offset_bottom = -16.0
 grow_horizontal = 0
 grow_vertical = 0
 pivot_offset = Vector2(379, 247)
+mouse_filter = 2
 
 [node name="sliders" type="VBoxContainer" parent="ui/botright" unique_id=1116292881]
 z_index = 10

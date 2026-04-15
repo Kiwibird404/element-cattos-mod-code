@@ -11,6 +11,7 @@ offset_top = 24.0
 offset_right = 20.0
 offset_bottom = 64.0
 grow_horizontal = 2
+mouse_filter = 2
 
 [node name="type" type="Label" parent="info" unique_id=285754597]
 layout_mode = 2

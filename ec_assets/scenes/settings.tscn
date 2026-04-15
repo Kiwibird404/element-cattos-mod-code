@@ -399,6 +399,17 @@ tooltip_text = "Control how loud the in-game music is."
 max_value = 1.0
 step = 0.01
 
+[node name="Debug" type="VBoxContainer" parent="ScrollContainer/categories" unique_id=1701534561]
+layout_mode = 2
+
+[node name="catto_verbose" type="CheckButton" parent="ScrollContainer/categories/Debug" unique_id=1586726994]
+layout_mode = 2
+text = "DEBUG_VERBOSECATTO"
+
+[node name="particle_verbose" type="CheckButton" parent="ScrollContainer/categories/Debug" unique_id=2124406457]
+layout_mode = 2
+text = "DEBUG_VERBOSEPARTICLE"
+
 [node name="hudanims" type="AnimationPlayer" parent="." unique_id=1566993068]
 libraries/ = SubResource("AnimationLibrary_etddn")
 
@@ -422,4 +433,6 @@ libraries/ = SubResource("AnimationLibrary_etddn")
 [connection signal="item_selected" from="ScrollContainer/categories/Video/lang" to="." method="_on_lang_item_selected"]
 [connection signal="value_changed" from="ScrollContainer/categories/Audio/svol" to="." method="_on_svol_value_changed"]
 [connection signal="value_changed" from="ScrollContainer/categories/Audio/mvol" to="." method="_on_mvol_value_changed"]
+[connection signal="toggled" from="ScrollContainer/categories/Debug/catto_verbose" to="." method="_on_catto_verbose_toggled"]
+[connection signal="toggled" from="ScrollContainer/categories/Debug/particle_verbose" to="." method="_on_particle_verbose_toggled"]
 [connection signal="animation_started" from="hudanims" to="." method="_on_hudanims_animation_started"]
