@@ -97,7 +97,11 @@ func _process(delta):
 	
 	if Input.is_action_just_pressed("space") and !glob.pause:
 		glob.inv_open = !glob.inv_open
-	$ui/center/inventory.visible = glob.inv_open and !glob.pause
+		if !glob.inv_open:
+			$ui/AnimationPlayer.play("invclose")
+		else:
+			$ui/AnimationPlayer.play("invopen")
+	#$ui/center/inventory.visible = glob.inv_open and !glob.pause
 	
 	#if Input.is_action_just_pressed("R"):
 		#glob.cattos = 0
@@ -171,7 +175,9 @@ func _on_electron_toy_pressed():
 	else: glob.tool = 9
 
 func _on_elementpicker_pressed():
+	$ui/AnimationPlayer.play("invopen")
 	glob.inv_open = true
+	
 func _on_pause_pressed(): # pause button
 	glob.pause = !glob.pause
 	get_tree().paused = glob.pause

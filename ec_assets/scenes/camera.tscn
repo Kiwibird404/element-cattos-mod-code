@@ -314,11 +314,12 @@ unicode = 57
 [sub_resource type="Shortcut" id="Shortcut_j1k5w"]
 events = [SubResource("InputEventKey_kxotm")]
 
-[sub_resource type="Gradient" id="Gradient_tuss5"]
+[sub_resource type="InputEventKey" id="InputEventKey_eup1h"]
+device = -1
+keycode = 4194305
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_r7ohn"]
-gradient = SubResource("Gradient_tuss5")
-fill_from = Vector2(1, 1)
+[sub_resource type="Shortcut" id="Shortcut_ujqsv"]
+events = [SubResource("InputEventKey_eup1h")]
 
 [sub_resource type="Gradient" id="Gradient_aenir"]
 offsets = PackedFloat32Array(0.9, 1)
@@ -344,19 +345,18 @@ fill = 2
 fill_from = Vector2(0.5, 0.5)
 metadata/_snap_enabled = true
 
+[sub_resource type="Gradient" id="Gradient_tuss5"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_r7ohn"]
+gradient = SubResource("Gradient_tuss5")
+fill_from = Vector2(1, 1)
+
 [sub_resource type="InputEventKey" id="InputEventKey_1eqwi"]
 device = -1
 keycode = 4194305
 
 [sub_resource type="Shortcut" id="Shortcut_ojmd4"]
 events = [SubResource("InputEventKey_1eqwi")]
-
-[sub_resource type="InputEventKey" id="InputEventKey_eup1h"]
-device = -1
-keycode = 4194305
-
-[sub_resource type="Shortcut" id="Shortcut_ujqsv"]
-events = [SubResource("InputEventKey_eup1h")]
 
 [sub_resource type="Animation" id="Animation_eup1h"]
 resource_name = "RESET"
@@ -479,6 +479,205 @@ tracks/1/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_1eqwi"]
 _data = {
 &"fadein": SubResource("Animation_yh276")
+}
+
+[sub_resource type="Animation" id="Animation_ojmd4"]
+resource_name = "RESET"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("center/inventory:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("center/inventory:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("pause:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath("pause:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("center/inventory:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_tuss5"]
+resource_name = "invclose"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("center/inventory:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("center/inventory:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("pause:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath("pause:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("center/inventory:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 2),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 500)]
+}
+
+[sub_resource type="Animation" id="Animation_6yro2"]
+resource_name = "invopen"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("center/inventory:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("center/inventory:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("pause:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath("pause:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("center/inventory:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(0, 500), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jlhq6"]
+_data = {
+&"RESET": SubResource("Animation_ojmd4"),
+&"invclose": SubResource("Animation_tuss5"),
+&"invopen": SubResource("Animation_6yro2")
 }
 
 [node name="camera" type="Camera2D" unique_id=1926335180]
@@ -868,152 +1067,6 @@ popup/item_6/text = "PRESET_FRANK"
 popup/item_6/icon = ExtResource("41_ojmd4")
 popup/item_6/id = 6
 
-[node name="center" type="Control" parent="ui" unique_id=498649191]
-z_index = 10
-layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_top = -8.0
-offset_bottom = -8.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(2, 2)
-
-[node name="inventory" parent="ui/center" unique_id=1167822486 instance=ExtResource("42_ujqsv")]
-visible = false
-
-[node name="pause" type="Control" parent="ui" unique_id=723045570]
-process_mode = 3
-visible = false
-z_index = 20
-texture_filter = 1
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="bg" type="Sprite2D" parent="ui/pause" unique_id=433558461]
-visible = false
-modulate = Color(1, 1, 1, 0.43137255)
-texture_filter = 4
-scale = Vector2(50, 50)
-texture = SubResource("GradientTexture2D_r7ohn")
-
-[node name="settings" parent="ui/pause" unique_id=762194237 instance=ExtResource("41_eup1h")]
-layout_mode = 1
-
-[node name="Label" type="Label" parent="ui/pause" unique_id=1965337358]
-layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -192.0
-offset_right = 192.0
-offset_bottom = 66.0
-grow_horizontal = 2
-theme = ExtResource("40_25m3f")
-theme_override_font_sizes/font_size = 42
-text = "PAUSE_TITLE"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="hint" type="Label" parent="ui/pause" unique_id=187224201]
-modulate = Color(0, 0, 0, 0.752941)
-layout_mode = 0
-offset_left = -148.0
-offset_top = -140.5
-offset_right = 444.0
-offset_bottom = -83.5
-scale = Vector2(0.5, 0.5)
-theme = ExtResource("40_25m3f")
-theme_override_font_sizes/font_size = 21
-text = "Hover over a button or slider for more info"
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 2
-
-[node name="mainmenu" type="TextureButton" parent="ui/pause" unique_id=729394118]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -248.0
-offset_top = -56.0
-offset_right = -88.0
-offset_bottom = -24.0
-grow_horizontal = 2
-grow_vertical = 0
-texture_normal = SubResource("GradientTexture2D_hpdug")
-texture_hover = SubResource("GradientTexture2D_8ke6j")
-
-[node name="text" type="Label" parent="ui/pause/mainmenu" unique_id=1806206514]
-layout_mode = 0
-offset_right = 160.0
-offset_bottom = 32.0
-theme_override_fonts/font = ExtResource("30_618eh")
-text = "PAUSE_QUIT"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="back" type="TextureButton" parent="ui/pause" unique_id=139005982]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = 88.0
-offset_top = -56.0
-offset_right = 248.0
-offset_bottom = -24.0
-grow_horizontal = 2
-grow_vertical = 0
-shortcut = SubResource("Shortcut_ojmd4")
-shortcut_in_tooltip = false
-texture_normal = SubResource("GradientTexture2D_hpdug")
-texture_hover = SubResource("GradientTexture2D_8ke6j")
-
-[node name="text" type="Label" parent="ui/pause/back" unique_id=1273298905]
-layout_mode = 0
-offset_right = 160.0
-offset_bottom = 32.0
-theme_override_fonts/font = ExtResource("30_618eh")
-text = "PAUSE_BACK"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="settings_reset" type="TextureButton" parent="ui/pause" unique_id=1176591033]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -80.0
-offset_top = -56.0
-offset_right = 80.0
-offset_bottom = -24.0
-grow_horizontal = 2
-grow_vertical = 0
-texture_normal = SubResource("GradientTexture2D_hpdug")
-texture_hover = SubResource("GradientTexture2D_8ke6j")
-
-[node name="text" type="Label" parent="ui/pause/settings_reset" unique_id=1400151807]
-layout_mode = 0
-offset_right = 160.0
-offset_bottom = 32.0
-theme_override_fonts/font = ExtResource("30_618eh")
-text = "PAUSE_RESET"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="botleft" type="HBoxContainer" parent="ui" unique_id=1701560200]
 texture_filter = 1
 anchors_preset = 2
@@ -1255,6 +1308,153 @@ text = "HUD_RESETCOND"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="center" type="Control" parent="ui" unique_id=498649191]
+z_index = 10
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = -8.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+
+[node name="inventory" parent="ui/center" unique_id=1167822486 instance=ExtResource("42_ujqsv")]
+visible = false
+modulate = Color(1, 1, 1, 0)
+
+[node name="pause" type="Control" parent="ui" unique_id=723045570]
+process_mode = 3
+visible = false
+z_index = 20
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="bg" type="Sprite2D" parent="ui/pause" unique_id=433558461]
+visible = false
+modulate = Color(1, 1, 1, 0.43137255)
+texture_filter = 4
+scale = Vector2(50, 50)
+texture = SubResource("GradientTexture2D_r7ohn")
+
+[node name="settings" parent="ui/pause" unique_id=762194237 instance=ExtResource("41_eup1h")]
+layout_mode = 1
+
+[node name="Label" type="Label" parent="ui/pause" unique_id=1965337358]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -192.0
+offset_right = 192.0
+offset_bottom = 66.0
+grow_horizontal = 2
+theme = ExtResource("40_25m3f")
+theme_override_font_sizes/font_size = 42
+text = "PAUSE_TITLE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hint" type="Label" parent="ui/pause" unique_id=187224201]
+modulate = Color(0, 0, 0, 0.752941)
+layout_mode = 0
+offset_left = -148.0
+offset_top = -140.5
+offset_right = 444.0
+offset_bottom = -83.5
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("40_25m3f")
+theme_override_font_sizes/font_size = 21
+text = "Hover over a button or slider for more info"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="mainmenu" type="TextureButton" parent="ui/pause" unique_id=729394118]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -248.0
+offset_top = -56.0
+offset_right = -88.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = SubResource("GradientTexture2D_hpdug")
+texture_hover = SubResource("GradientTexture2D_8ke6j")
+
+[node name="text" type="Label" parent="ui/pause/mainmenu" unique_id=1806206514]
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("30_618eh")
+text = "PAUSE_QUIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="back" type="TextureButton" parent="ui/pause" unique_id=139005982]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 88.0
+offset_top = -56.0
+offset_right = 248.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+shortcut = SubResource("Shortcut_ojmd4")
+shortcut_in_tooltip = false
+texture_normal = SubResource("GradientTexture2D_hpdug")
+texture_hover = SubResource("GradientTexture2D_8ke6j")
+
+[node name="text" type="Label" parent="ui/pause/back" unique_id=1273298905]
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("30_618eh")
+text = "PAUSE_BACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="settings_reset" type="TextureButton" parent="ui/pause" unique_id=1176591033]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -56.0
+offset_right = 80.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = SubResource("GradientTexture2D_hpdug")
+texture_hover = SubResource("GradientTexture2D_8ke6j")
+
+[node name="text" type="Label" parent="ui/pause/settings_reset" unique_id=1400151807]
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("30_618eh")
+text = "PAUSE_RESET"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="anim" type="Control" parent="ui" unique_id=1958926422]
 z_index = 99
 layout_mode = 3
@@ -1286,6 +1486,7 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_1eqwi")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="ui" unique_id=1675070509]
+libraries/ = SubResource("AnimationLibrary_jlhq6")
 
 [connection signal="animation_finished" from="tool/anim" to="." method="_on_anim_animation_finished"]
 [connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_hammer_mouse_entered"]
@@ -1325,9 +1526,6 @@ libraries/ = SubResource("AnimationLibrary_1eqwi")
 [connection signal="mouse_exited" from="ui/tools/electrontoy" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
 [connection signal="item_selected" from="ui/preset" to="." method="_on_preset_item_selected"]
-[connection signal="pressed" from="ui/pause/mainmenu" to="." method="_on_quit_pressed"]
-[connection signal="pressed" from="ui/pause/back" to="." method="_on_back_pressed"]
-[connection signal="pressed" from="ui/pause/settings_reset" to="." method="_on_settings_reset_pressed"]
 [connection signal="mouse_entered" from="ui/botleft/pause" to="." method="_on_pause_mouse_entered"]
 [connection signal="mouse_exited" from="ui/botleft/pause" to="." method="_on_pause_mouse_exited"]
 [connection signal="pressed" from="ui/botleft/pause" to="." method="_on_pause_pressed"]
@@ -1344,5 +1542,8 @@ libraries/ = SubResource("AnimationLibrary_1eqwi")
 [connection signal="value_changed" from="ui/botright/sliders/presslider" to="." method="_on_presslider_value_changed"]
 [connection signal="value_changed" from="ui/botright/sliders/gravslider" to="." method="_on_gravslider_value_changed"]
 [connection signal="pressed" from="ui/botright/reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="ui/pause/mainmenu" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="ui/pause/back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="ui/pause/settings_reset" to="." method="_on_settings_reset_pressed"]
 [connection signal="animation_finished" from="ui/anim/fadein" to="." method="_on_fadein_finished"]
 [connection signal="animation_finished" from="ui/anim/fadequit" to="." method="_on_fadequit_finished"]

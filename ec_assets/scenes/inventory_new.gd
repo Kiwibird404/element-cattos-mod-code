@@ -13,6 +13,9 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta):
+	#if glob.dragging: $".".modulate = Color(0.0, 0.0, 0.0, 0.235)
+	#else: $".".modulate = Color(1.0, 1.0, 1.0, 1.0) 
+	
 	if glob.inv_selected == null:
 		sel_name = ""
 		sel_desc = ""
@@ -41,7 +44,8 @@ func _on_nucleus_toggled(button_pressed):
 
 
 func _on_back_pressed():
-	get_tree().paused = false
+	$"../../AnimationPlayer".play("invclose")
+	#get_tree().paused = false
 	glob.pause = false
 	glob.inv_open = false
 	glob.save()

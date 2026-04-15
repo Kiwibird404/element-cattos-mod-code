@@ -35,7 +35,6 @@ visible = false
 texture = SubResource("GradientTexture2D_xc5lq")
 
 [node name="select" type="Sprite2D" parent="." unique_id=169156551]
-visible = false
 z_index = 1
 texture = SubResource("GradientTexture2D_vqaqo")
 
@@ -43,7 +42,6 @@ texture = SubResource("GradientTexture2D_vqaqo")
 shape = SubResource("RectangleShape2D_ipyfj")
 
 [node name="Label" type="Label" parent="." unique_id=465021873]
-visible = false
 offset_left = -16.0
 offset_top = -16.0
 offset_right = 24.0

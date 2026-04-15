@@ -13,23 +13,27 @@ func _ready() -> void:
 func _on_mouse_entered() -> void:
 	idiot = (randi_range(1, 1000) == 1)
 	glob.inv_selected = self
+	
 
 func _on_mouse_exited() -> void:
 	glob.inv_selected = null
 
 func _pressed() -> void:
 	glob.spawning = item
-	glob.inv_open = false 
+	#glob.inv_open = false 
 
 func _input(event: InputEvent) -> void:
 	var input:InputEvent = event
 	if input is InputEventMouseButton:
+		$"../..".modulate = Color(1.0, 1.0, 1.0, 0.255)
 		if input.is_released():
+			$"../..".modulate = Color(1.0, 1.0, 1.0, 1.0)
 			match input.button_index:
 				MOUSE_BUTTON_LEFT:
 					if glob.spawning == item:
 						spawn_item(item)
 						glob.spawning = null
+						
 
 func spawn_item(type:String):
 	match type:

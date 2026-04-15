@@ -81,6 +81,5 @@ func spawn_shape(t):
 	instance.global_position = $"../../../../../spawning".global_position
 	get_tree().current_scene.add_child.call_deferred(instance)
 
-func _on_input_event(_viewport, event, _shape_idx):
-	if event is InputEventMouseButton: glob.inv_open = false
+func _on_input_event(_viewport, _event, _shape_idx):
 	glob.dragging = true
