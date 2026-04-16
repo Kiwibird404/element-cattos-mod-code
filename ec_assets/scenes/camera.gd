@@ -12,6 +12,7 @@ var preset = 0
 @onready var h_sliders = $HUD/main/sliders
 @onready var h_center = $HUD/main/center
 @onready var h_pause = $HUD/pause
+@onready var h_reset = $HUD/main/reset
 
 # Control Sliders
 @onready var v_rateslider = $HUD/main/sliders/rateslider
@@ -89,24 +90,28 @@ func _process(delta):
 	if Input.is_action_just_pressed("wheelup") and zoom.x < 10 and !glob.pause: zoom *= 1.1
 	if Input.is_action_just_pressed("wheeldown") and zoom.x > 0.1 and !glob.pause: zoom /= 1.1
 	
-	# Debug Information
+	# Debug Camera Information
 	debug.caminfo = str(position) + " " + str(zoom) + " " + str(glob.tool)
 	
 	get_tree().paused = glob.pause
 	
+	# Scale HUD
 	h_tools.scale = (Vector2.ONE*2) * glob.hudscale
 	h_preset.scale = (Vector2.ONE) * glob.hudscale
 	h_center.scale = (Vector2.ONE*2) * glob.hudscale
 	h_gameplay.scale = (Vector2.ONE*2) * glob.hudscale
 	h_sliders.scale = Vector2(1.75,1.75) * glob.hudscale
-	#$ui/topleft/tooldesc.scale = (Vector2.ONE) * glob.hudscale
-	#$ui/botdesc.scale = (Vector2.ONE) * glob.hudscale
-		
+	h_reset.scale = (Vector2.ONE) * glob.hudscale
+	
+	# HUD Transparency
 	h_tools.modulate = Color(1,1,1,glob.hudparency)
+	h_preset.modulate = Color(1,1,1,glob.hudparency)
 	h_sliders.modulate = Color(1,1,1,glob.hudparency)
 	h_center.modulate = Color(1,1,1,glob.hudparency)
 	h_gameplay.modulate = Color(1,1,1,glob.hudparency)
+	h_reset.modulate = Color(1,1,1,glob.hudparency)
 	
+	# Slider Labels
 	l_rate.text = tr("HUD_TIMERATE") + str(glob.rate)
 	if glob.temperature < 100000:
 		l_temp.text = "T=" + str(snapped(glob.temperature,0.01)) + "°K (" + str(snapped(glob.temperature-273.15,0.01)) + "°C)"
@@ -114,14 +119,17 @@ func _process(delta):
 		l_temp.text = "T=1e" + str(snapped(glob.t_power+2.5,0.1)) + "K"
 	l_pressure.text = tr("HUD_AIRPRESSURE") + str(snapped(glob.pressure,0.01)) + " bar"
 	l_gravity.text = tr("HUD_GRAVITY") + str(snapped(glob.gravity/9.81,0.01)) + "g"
-  
+	
+	# Catto and Particle Count
 	l_cattocount.text = str(glob.cattos)
 	l_particlecount.text = str(glob.particles)
 	
+	# Temp slider acts as a joystick some thing??
 	if not Input.is_action_pressed("lmb"): v_tempslider.value = 0
 	glob.t_power += v_tempslider.value * delta / 200.0 * glob.t_speed
 	glob.temperature = 293.15*pow(10,glob.t_power)
 	
+	# Show/Hide Inventory
 	if Input.is_action_just_pressed("space") and !glob.pause:
 		glob.inv_open = !glob.inv_open
 		if !glob.inv_open:
@@ -129,14 +137,18 @@ func _process(delta):
 		else:
 			$HUD/AnimationPlayer.play("invopen")
 	
+	# Spawn from the cursors position
 	$spawning.global_position = get_global_mouse_position()
 	$spawning.visible = glob.spawning != null
 	
+	# Hide HUD if the inventory is open
 	h_tools.visible = !glob.inv_open and !glob.pause
 	h_preset.visible = !glob.inv_open and !glob.pause
 	h_gameplay.visible = !glob.inv_open and !glob.pause
 	h_sliders.visible = !glob.inv_open and !glob.pause
+	h_reset.visible = !glob.inv_open and !glob.pause
 	
+	# Tool Graphics, act on the cursors position
 	$tool.global_position = get_global_mouse_position()
 	$tool.visible = glob.tool != 0
 	$tool/hammer.visible = glob.tool == 1
@@ -193,7 +205,7 @@ func _on_electron_toy_pressed():
 	else: glob.tool = 9
 
 func _on_elementpicker_pressed():
-	$ui/AnimationPlayer.play("invopen")
+	$HUD/AnimationPlayer.play("invopen")
 	glob.inv_open = true
 	
 func _on_pause_pressed(): # pause button
@@ -201,7 +213,7 @@ func _on_pause_pressed(): # pause button
 	get_tree().paused = glob.pause
 	$HUD/pause/settings/hudanims.play("instantopen")
 func _on_reset_button_pressed(): # reset button
-	$ui/anim/fadein.play("fadein")
+	$HUD/anim/fadein.play("fadein")
 
 func _on_fadein_finished(_anim_name: StringName):
 	get_tree().reload_current_scene()
