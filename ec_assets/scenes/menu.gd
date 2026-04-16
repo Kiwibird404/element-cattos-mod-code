@@ -147,7 +147,7 @@ func _process(delta):
 	"" + tr("SETTINGS_V_LANG_ID") + "\n" + "Linerly" + "\n\n" +\
 	"" + tr("SETTINGS_V_LANG_ES") + "\n" + "Rodinia, Nova" + "\n\n" +\
 	"" + tr("SETTINGS_V_LANG_PL") + "\n" + "wk" +  "\n\n" +\
-	"" + tr("SETTINGS_V_LANG_FIL") + "\n" + "ir1sh" + "\n\n" +\
+	"" + tr("SETTINGS_V_LANG_TOKI") + "\n" + "i rember" + "\n\n" +\
 	
 	"" + tr("CREDITS_FONT") + "\n" + "Chemical Formula - Mr. Media2K" + "\n\n"
 

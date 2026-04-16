@@ -364,11 +364,12 @@ popup/item_4/text = "SETTINGS_V_LANG_FR"
 popup/item_4/id = 4
 popup/item_5/text = "SETTINGS_V_LANG_ID"
 popup/item_5/id = 5
+popup/item_5/disabled = true
 popup/item_6/text = "SETTINGS_V_LANG_ES"
 popup/item_6/id = 6
 popup/item_7/text = "SETTINGS_V_LANG_PL"
 popup/item_7/id = 7
-popup/item_8/text = "SETTINGS_V_LANG_FIL"
+popup/item_8/text = "SETTINGS_V_LANG_TOKI"
 popup/item_8/id = 8
 
 [node name="Audio" type="VBoxContainer" parent="ScrollContainer/categories" unique_id=1930956937]
