@@ -101,19 +101,14 @@ func _process(delta):
 			$ui/AnimationPlayer.play("invclose")
 		else:
 			$ui/AnimationPlayer.play("invopen")
-	#$ui/center/inventory.visible = glob.inv_open and !glob.pause
-	
-	#if Input.is_action_just_pressed("R"):
-		#glob.cattos = 0
-		#glob.particles = 0
 	
 	$spawning.global_position = get_global_mouse_position()
 	$spawning.visible = glob.spawning != null
 	
-	#$ui/tools.visible = !glob.inv_open and !glob.pause
-	#$ui/botright.visible = !glob.inv_open and !glob.pause
-	#$ui/botleft.visible = !glob.inv_open and !glob.pause
-	#$ui/preset.visible = !glob.inv_open and !glob.pause
+	$ui/tools.visible = !glob.inv_open and !glob.pause
+	$ui/botright.visible = !glob.inv_open and !glob.pause
+	$ui/botleft.visible = !glob.inv_open and !glob.pause
+	$ui/preset.visible = !glob.inv_open and !glob.pause
 	
 	$tool.global_position = get_global_mouse_position()
 	$tool.visible = glob.tool != 0
@@ -312,7 +307,6 @@ func _on_elementpicker_mouse_exited():
 func _on_back_pressed():
 	get_tree().paused = false
 	glob.pause = false
-	#glob.inv_open = false
 	glob.save()
 
 func _on_help_pressed():
