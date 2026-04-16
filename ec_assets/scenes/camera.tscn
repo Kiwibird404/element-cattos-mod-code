@@ -520,6 +520,54 @@ tracks/2/keys = {
 "update": 0,
 "values": [Vector2(0, 0)]
 }
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath("preset:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(821, 26)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = false
+tracks/4/path = NodePath("tools:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(32, 16)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("botleft:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(32, 720)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = false
+tracks/6/path = NodePath("botright:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(629, 505)]
+}
 
 [sub_resource type="Animation" id="Animation_tuss5"]
 resource_name = "invclose"
@@ -584,6 +632,54 @@ tracks/4/keys = {
 "update": 0,
 "values": [Vector2(0, 0), Vector2(0, 500)]
 }
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("preset:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(821, 26)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = false
+tracks/6/path = NodePath("tools:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(32, 16)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = false
+tracks/7/path = NodePath("botleft:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(-432, 720), Vector2(32, 720)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = false
+tracks/8/path = NodePath("botright:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(1029, 505), Vector2(629, 505)]
+}
 
 [sub_resource type="Animation" id="Animation_6yro2"]
 resource_name = "invopen"
@@ -647,6 +743,54 @@ tracks/4/keys = {
 "transitions": PackedFloat32Array(2, 1),
 "update": 0,
 "values": [Vector2(0, 500), Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("botright:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(629, 505), Vector2(1029, 505)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = false
+tracks/6/path = NodePath("botleft:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(32, 720), Vector2(-432, 720)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = false
+tracks/7/path = NodePath("tools:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(32, 16)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = false
+tracks/8/path = NodePath("preset:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(821, 26)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_jlhq6"]
@@ -1142,7 +1286,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -395.0
 offset_top = -263.0
-offset_right = -16.0
+offset_right = -16.000244
 offset_bottom = -16.0
 grow_horizontal = 0
 grow_vertical = 0
@@ -1484,36 +1628,36 @@ libraries/ = SubResource("AnimationLibrary_jlhq6")
 [connection signal="mouse_entered" from="ui/tools/hammer" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="ui/tools/hammer" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/hammer" to="." method="_on_hammer_pressed"]
-[connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/tweezers" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/tweezers" to="." method="_on_tweezers_pressed"]
-[connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/emagnet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/emagnet" to="." method="_on_emagnet_pressed"]
-[connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/flashlight" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/flashlight" to="." method="_on_flashlight_pressed"]
-[connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_weakray_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/weakray" to="." method="_on_weakray_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/weakray" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/weakray" to="." method="_on_weakray_pressed"]
-[connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_clone_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/clone" to="." method="_on_clone_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/clone" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/clone" to="." method="_on_clone_pressed"]
-[connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/blackhole" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/blackhole" to="." method="_on_blackhole_pressed"]
-[connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_pet_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/pet" to="." method="_on_pet_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/pet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/pet" to="." method="_on_pet_pressed"]
-[connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
 [connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="ui/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
 [connection signal="mouse_exited" from="ui/tools/electrontoy" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="ui/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
 [connection signal="item_selected" from="ui/preset" to="." method="_on_preset_item_selected"]
