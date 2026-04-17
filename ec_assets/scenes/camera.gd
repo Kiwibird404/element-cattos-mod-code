@@ -112,13 +112,13 @@ func _process(delta):
 	h_reset.modulate = Color(1,1,1,glob.hudparency)
 	
 	# Slider Labels
-	l_rate.text = tr("HUD_TIMERATE") + str(glob.rate)
+	l_rate.text = tr("SLIDER_TIMERATE") + str(glob.rate)
 	if glob.temperature < 100000:
 		l_temp.text = "T=" + str(snapped(glob.temperature,0.01)) + "°K (" + str(snapped(glob.temperature-273.15,0.01)) + "°C)"
 	else:
 		l_temp.text = "T=1e" + str(snapped(glob.t_power+2.5,0.1)) + "K"
-	l_pressure.text = tr("HUD_AIRPRESSURE") + str(snapped(glob.pressure,0.01)) + " bar"
-	l_gravity.text = tr("HUD_GRAVITY") + str(snapped(glob.gravity/9.81,0.01)) + "g"
+	l_pressure.text = tr("SLIDER_AIRPRESSURE") + str(snapped(glob.pressure,0.01)) + " bar"
+	l_gravity.text = tr("SLIDER_GRAVITY") + str(snapped(glob.gravity/9.81,0.01)) + "g"
 	
 	# Catto and Particle Count
 	l_cattocount.text = str(glob.cattos)
@@ -214,6 +214,10 @@ func _on_pause_pressed(): # pause button
 	$HUD/pause/settings/hudanims.play("instantopen")
 func _on_reset_button_pressed(): # reset button
 	$HUD/anim/fadein.play("fadein")
+	
+func _on_clear_all_pressed(): # reset button
+	#$HUD/anim/fadein.play("fadein")
+	pass
 
 func _on_fadein_finished(_anim_name: StringName):
 	get_tree().reload_current_scene()
@@ -294,23 +298,23 @@ func _on_button_unhover():
 	l_tooldesc.hide()
 
 func _on_hammer_mouse_entered():
-	l_tooldesc.text = "Fission Hammer\nSplits an element's mass in half."
+	l_tooldesc.text = tr("TOOL_HAMMER") + "\n" + tr("TOOL_HAMMER_DESC")
 func _on_tweezers_mouse_entered():
-	l_tooldesc.text = "Tweezers\nRemoves one neutron."
+	l_tooldesc.text = tr("TOOL_TWEEZERS") + "\n" + tr("TOOL_TWEEZERS_DESC")
 func _on_emagnet_mouse_entered():
-	l_tooldesc.text = "Electromagnet\nRemoves one electron."
+	l_tooldesc.text = tr("TOOL_EMAGNET") + "\n" + tr("TOOL_EMAGNET_DESC")
 func _on_flashlight_mouse_entered():
-	l_tooldesc.text = "Light Bulb\nCreates photons."
+	l_tooldesc.text = tr("TOOL_FLASHLIGHT") + "\n" + tr("TOOL_FLASHLIGHT_DESC")
 func _on_weakray_mouse_entered():
-	l_tooldesc.text = "Weak Ray\nVastly accelerates nuclear decay."
+	l_tooldesc.text = tr("TOOL_WEAKRAY") + "\n" + tr("TOOL_WEAKRAY_DESC")
 func _on_clone_mouse_entered():
-	l_tooldesc.text = "Matter Duplicator\nViolates the law of conservation of mass."
+	l_tooldesc.text = tr("TOOL_CLONE") + "\n" + tr("TOOL_CLONE_DESC")
 func _on_blackhole_mouse_entered():
-	l_tooldesc.text = "Black Hole\nDestroys matter."
+	l_tooldesc.text = tr("TOOL_BLACKHOLE") + "\n" + tr("TOOL_BLACKHOLE_DESC")
 func _on_pet_mouse_entered():
-	l_tooldesc.text = "Pet Cattos\nPet pet pet..."
+	l_tooldesc.text = tr("TOOL_PET") + "\n" + tr("TOOL_PET_DESC")
 func _on_electrontoy_mouse_entered():
-	l_tooldesc.text = "Fake Electron Ball\nSpawns a fake electron toy the cattos can play with."
+	l_tooldesc.text = tr("TOOL_ELECTRONTOY") + "\n" + tr("TOOL_ELECTRONTOY_DESC")
 
 func _on_quit_pressed():
 	$HUD/anim/fadequit.play("fadein")
@@ -324,22 +328,27 @@ func _on_fadequit_finished(_anim_name: StringName):
 
 func _on_pause_mouse_entered():
 	l_gameplaydesc.show()
-	l_gameplaydesc.text = "Pause\nPause the game and show settings."
+	l_gameplaydesc.text = tr("GPLAY_PAUSE") + "\n" + tr("GPLAY_PAUSE_DESC")
 func _on_pause_mouse_exited():
 	l_gameplaydesc.hide()
 func _on_reset_button_mouse_entered():
 	l_gameplaydesc.show()
-	l_gameplaydesc.text = "Reload Scene\nFully reloads the scene, unlike the R key."
+	l_gameplaydesc.text = tr("GPLAY_RESET") + "\n" + tr("GPLAY_RESET_DESC")
 func _on_reset_button_mouse_exited():
+	l_gameplaydesc.hide()
+func _on_clear_all_mouse_entered():
+	l_gameplaydesc.show()
+	l_gameplaydesc.text = tr("GPLAY_CLEARALL") + "\n" + tr("GPLAY_CLEARALL_DESC")
+func _on_clear_all_mouse_exited():
 	l_gameplaydesc.hide()
 func _on_help_mouse_entered():
 	l_gameplaydesc.show()
-	l_gameplaydesc.text = "Help\nShows the help graphic from the bottom center of the play area."
+	l_gameplaydesc.text = tr("GPLAY_HELP") + "\n" + tr("GPLAY_HELP_DESC")
 func _on_help_mouse_exited():
 	l_gameplaydesc.hide()
 func _on_elementpicker_mouse_entered():
 	l_gameplaydesc.show()
-	l_gameplaydesc.text = "Purriodic Table\nOpens the purriodic table to spawn cattos."
+	l_gameplaydesc.text = tr("GPLAY_PURRTABLE") + "\n" + tr("GPLAY_PURRTABLE_DESC")
 func _on_elementpicker_mouse_exited():
 	l_gameplaydesc.hide()
 	

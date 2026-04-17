@@ -965,8 +965,7 @@ offset_right = -32.0
 offset_bottom = 61.0
 grow_horizontal = 0
 pivot_offset = Vector2(171, 0)
-tooltip_text = "Background Presets
-(Also changes conditions)"
+tooltip_text = "TT_PRESETS"
 mouse_default_cursor_shape = 2
 theme = ExtResource("40_25m3f")
 theme_override_font_sizes/font_size = 21
@@ -1044,9 +1043,16 @@ texture_normal = ExtResource("32_knf1o")
 texture_pressed = ExtResource("33_ybjw0")
 texture_hover = ExtResource("33_ybjw0")
 
+[node name="clear_all" type="TextureButton" parent="HUD/main/gameplay" unique_id=1507481019]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 5
+texture_normal = ExtResource("32_knf1o")
+texture_pressed = ExtResource("33_ybjw0")
+texture_hover = ExtResource("33_ybjw0")
+
 [node name="help" type="TextureButton" parent="HUD/main/gameplay" unique_id=1657672646]
 layout_mode = 2
-tooltip_text = "Shows the tutorial graphic in the center of the play area."
 mouse_default_cursor_shape = 16
 theme = ExtResource("40_25m3f")
 texture_normal = ExtResource("34")
@@ -1098,10 +1104,12 @@ grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(1.75, 1.75)
 pivot_offset_ratio = Vector2(1, 1)
+theme = ExtResource("40_25m3f")
 
 [node name="rateslider" type="HSlider" parent="HUD/main/sliders" unique_id=2005686890]
 texture_filter = 1
 layout_mode = 2
+tooltip_text = "TT_SLIDER_TIMERATE"
 mouse_default_cursor_shape = 10
 min_value = -10.0
 max_value = 0.0
@@ -1124,6 +1132,7 @@ vertical_alignment = 1
 [node name="tempslider" type="HSlider" parent="HUD/main/sliders" unique_id=1280203014]
 texture_filter = 1
 layout_mode = 2
+tooltip_text = "TT_SLIDER_TEMPERATURE"
 mouse_default_cursor_shape = 10
 min_value = -10.0
 max_value = 10.0
@@ -1145,6 +1154,7 @@ horizontal_alignment = 1
 [node name="presslider" type="HSlider" parent="HUD/main/sliders" unique_id=1071056577]
 texture_filter = 1
 layout_mode = 2
+tooltip_text = "TT_SLIDER_AIRPRESSURE"
 mouse_default_cursor_shape = 10
 max_value = 5.0
 step = 0.05
@@ -1168,6 +1178,7 @@ vertical_alignment = 1
 [node name="gravslider" type="HSlider" parent="HUD/main/sliders" unique_id=1682718706]
 texture_filter = 1
 layout_mode = 2
+tooltip_text = "TT_SLIDER_GRAVITY"
 mouse_default_cursor_shape = 10
 max_value = 5.0
 step = 0.01
@@ -1202,8 +1213,8 @@ offset_right = -40.000244
 offset_bottom = -152.0
 grow_horizontal = 0
 grow_vertical = 0
-pivot_offset_ratio = Vector2(1, 1)
-tooltip_text = "Reset conditions to whatever preset you have selected"
+pivot_offset_ratio = Vector2(1, 5.5)
+tooltip_text = "TT_RESETCOND"
 mouse_default_cursor_shape = 2
 theme = ExtResource("40_25m3f")
 texture_normal = SubResource("GradientTexture2D_hpdug")
@@ -1422,36 +1433,36 @@ libraries/ = SubResource("AnimationLibrary_jlhq6")
 [connection signal="mouse_entered" from="HUD/main/tools/hammer" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/hammer" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/hammer" to="." method="_on_hammer_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/tweezers" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/tweezers" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/tweezers" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/tweezers" to="." method="_on_tweezers_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/emagnet" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/emagnet" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/emagnet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/emagnet" to="." method="_on_emagnet_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/flashlight" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/flashlight" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/flashlight" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/flashlight" to="." method="_on_flashlight_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_weakray_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/weakray" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/weakray" to="." method="_on_weakray_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_clone_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/clone" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/clone" to="." method="_on_clone_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/blackhole" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/blackhole" to="." method="_on_blackhole_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_pet_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/pet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/pet" to="." method="_on_pet_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/electrontoy" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
 [connection signal="item_selected" from="HUD/main/preset" to="." method="_on_preset_item_selected"]
@@ -1461,6 +1472,9 @@ libraries/ = SubResource("AnimationLibrary_jlhq6")
 [connection signal="mouse_entered" from="HUD/main/gameplay/reset_button" to="." method="_on_reset_button_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/gameplay/reset_button" to="." method="_on_reset_button_mouse_exited"]
 [connection signal="pressed" from="HUD/main/gameplay/reset_button" to="." method="_on_reset_button_pressed"]
+[connection signal="mouse_entered" from="HUD/main/gameplay/clear_all" to="." method="_on_clear_all_mouse_entered"]
+[connection signal="mouse_exited" from="HUD/main/gameplay/clear_all" to="." method="_on_clear_all_mouse_exited"]
+[connection signal="pressed" from="HUD/main/gameplay/clear_all" to="." method="_on_clear_all_pressed"]
 [connection signal="mouse_entered" from="HUD/main/gameplay/help" to="." method="_on_help_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/gameplay/help" to="." method="_on_help_mouse_exited"]
 [connection signal="pressed" from="HUD/main/gameplay/help" to="." method="_on_help_pressed"]

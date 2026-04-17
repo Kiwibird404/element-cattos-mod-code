@@ -25,7 +25,6 @@ boot_splash/use_filter=false
 boot_splash/image="uid://c433qu46ldooj"
 config/icon="uid://6fxi4a18iukf"
 config/macos_native_icon="res://ec_assets/textures/ui/ecgame_icon.icns"
-config/windows_native_icon="res://ec_assets/textures/ui/ecgame_icon.ico"
 
 [audio]
 

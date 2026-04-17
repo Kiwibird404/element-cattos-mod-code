@@ -178,7 +178,7 @@ size_flags_horizontal = 3
 
 [node name="explode" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=1447769784]
 layout_mode = 2
-tooltip_text = "Toggles explosion effects. Helpful if you're photosensitive."
+tooltip_text = "TT_SG_EXPLOSIONS"
 theme_override_colors/font_pressed_color = Color(1, 0.44313726, 0.105882354, 1)
 theme_override_colors/font_hover_pressed_color = Color(1, 0.5372549, 0, 1)
 text = "SETTINGS_G_EXPLOSIONS"
@@ -186,19 +186,19 @@ icon_alignment = 2
 
 [node name="opaque" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=595312095]
 layout_mode = 2
-tooltip_text = "Particles like photons will be unable to escape the room."
+tooltip_text = "TT_SG_OPAQUE"
 text = "SETTINGS_G_OPAQUE"
 icon_alignment = 2
 
 [node name="poof" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=214484281]
 layout_mode = 2
-tooltip_text = "Toggles the gaseous cattos turning into a cloud when they are hit hard enough."
+tooltip_text = "TT_SG_POOF"
 text = "SETTINGS_G_POOF"
 icon_alignment = 2
 
 [node name="weak" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=2050303490]
 layout_mode = 2
-tooltip_text = "Toggles radioactive decay."
+tooltip_text = "TT_SG_WKF"
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
 text = "SETTINGS_G_WKF"
@@ -206,20 +206,19 @@ icon_alignment = 2
 
 [node name="ai" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=1054291381]
 layout_mode = 2
-tooltip_text = "Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving."
+tooltip_text = "TT_SG_CT_AI"
 text = "SETTINGS_G_CT_AI"
 icon_alignment = 2
 
 [node name="rotate" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=306057156]
 layout_mode = 2
-tooltip_text = "Toggles whether or not the cattos will automatically rotate.
-If toggled off, Q will rotate left and E will rotate right"
+tooltip_text = "TT_SG_CT_ROTATION"
 text = "SETTINGS_G_CT_ROTATION"
 icon_alignment = 2
 
 [node name="endworld" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=389640929]
 layout_mode = 2
-tooltip_text = "Toggles world destruction scenes."
+tooltip_text = "TT_SG_ENDWORLD"
 theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(1, 0.08627451, 0, 1)
 theme_override_colors/font_disabled_color = Color(0.8745098, 0, 0, 0.5019608)
@@ -229,7 +228,7 @@ icon_alignment = 2
 
 [node name="ray" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=1612336813]
 layout_mode = 2
-tooltip_text = "Toggles radioactive decay."
+tooltip_text = "TT_SG_INSTANTWEAKRAY"
 theme_override_colors/font_pressed_color = Color(0.19215687, 1, 1, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.49019608, 1, 1, 1)
 text = "SETTINGS_G_INSTANTWEAKRAY"
@@ -238,7 +237,7 @@ icon_alignment = 2
 
 [node name="drag" type="CheckButton" parent="ScrollContainer/categories/Gameplay" unique_id=519098398]
 layout_mode = 2
-tooltip_text = "Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs."
+tooltip_text = "TT_SG_CAMERA_LC"
 text = "SETTINGS_G_CAMERA_LC"
 icon_alignment = 2
 
@@ -251,7 +250,7 @@ autowrap_mode = 2
 [node name="fusethres" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=1642380141]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Adjusts how easily the cattos fuse upon contact."
+tooltip_text = "TT_SG_FUSETHRES"
 max_value = 3.0
 step = 0.01
 value = 1.0
@@ -264,7 +263,7 @@ text = "Temperature Slider Speed: value"
 [node name="temp" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=831142154]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Adjusts how fast you can change the temperature."
+tooltip_text = "TT_SG_TEMPSLIDER"
 min_value = 0.1
 max_value = 10.0
 step = 0.1
@@ -279,8 +278,7 @@ autowrap_mode = 2
 [node name="box_x" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=1515092258]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Changes how wide the play area is.
-Default: 2500"
+tooltip_text = "TT_SG_BOX_X"
 min_value = 75.0
 max_value = 10000.1
 step = 0.1
@@ -289,8 +287,7 @@ value = 2500.0
 [node name="box_y" type="HSlider" parent="ScrollContainer/categories/Gameplay" unique_id=1691578641]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Changes how tall the play area is.
-Default: 0"
+tooltip_text = "TT_SG_BOX_Y"
 min_value = -1980.0
 max_value = 10000.1
 step = 0.1
@@ -301,13 +298,13 @@ size_flags_horizontal = 3
 
 [node name="scaleval" type="Label" parent="ScrollContainer/categories/Video" unique_id=1703102079]
 layout_mode = 2
-tooltip_text = "Scales the HUD relative to your resolution."
 mouse_filter = 1
 theme = ExtResource("1_wuvur")
 text = "SETTINGS_V_SCALEHUD"
 
 [node name="scale" type="HSlider" parent="ScrollContainer/categories/Video" unique_id=1709180792]
 layout_mode = 2
+tooltip_text = "TT_SV_SCALEHUD"
 min_value = 0.1
 max_value = 5.0
 step = 0.1
@@ -321,14 +318,14 @@ text = "HUD Transparency: "
 [node name="hudtrans" type="HSlider" parent="ScrollContainer/categories/Video" unique_id=1631962407]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Change how transparent the UI is."
+tooltip_text = "TT_SV_HUDTRANS"
 theme = ExtResource("1_wuvur")
 max_value = 1.0
 step = 0.01
 
 [node name="lowperf" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=2019051570]
 layout_mode = 2
-tooltip_text = "Lowers physics tickrate to 15 from 60, useful for lower end computers."
+tooltip_text = "TT_SV_LOWPERF"
 theme = ExtResource("1_wuvur")
 text = "SETTINGS_V_LOWPERF"
 autowrap_mode = 2
@@ -336,7 +333,7 @@ icon_alignment = 2
 
 [node name="frameskip" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=969357197]
 layout_mode = 2
-tooltip_text = "Skips video frames to keep the physics tick rate running at 60."
+tooltip_text = "TT_SV_FRAMESKIP"
 theme_override_fonts/font = ExtResource("2_juvld")
 theme_override_font_sizes/font_size = 21
 text = "SETTINGS_V_FRAMESKIP"
@@ -349,6 +346,7 @@ text = "SETTINGS_V_LANGSELECT"
 
 [node name="lang" type="OptionButton" parent="ScrollContainer/categories/Video" unique_id=1806264380]
 layout_mode = 2
+tooltip_text = "TT_SV_LANGSELECT"
 autowrap_mode = 2
 selected = 0
 item_count = 9
@@ -384,7 +382,7 @@ text = "Sound Volume:"
 [node name="svol" type="HSlider" parent="ScrollContainer/categories/Audio" unique_id=135325197]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Control how loud the in-game sounds are."
+tooltip_text = "TT_SA_SV"
 max_value = 1.0
 step = 0.01
 
@@ -396,7 +394,7 @@ text = "Music Volume:"
 [node name="mvol" type="HSlider" parent="ScrollContainer/categories/Audio" unique_id=163703629]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
-tooltip_text = "Control how loud the in-game music is."
+tooltip_text = "TT_SA_MV"
 max_value = 1.0
 step = 0.01
 
@@ -405,10 +403,12 @@ layout_mode = 2
 
 [node name="catto_verbose" type="CheckButton" parent="ScrollContainer/categories/Debug" unique_id=1586726994]
 layout_mode = 2
+tooltip_text = "TT_SD_VERBOSECATTO"
 text = "DEBUG_VERBOSECATTO"
 
 [node name="particle_verbose" type="CheckButton" parent="ScrollContainer/categories/Debug" unique_id=2124406457]
 layout_mode = 2
+tooltip_text = "TT_SD_VERBOSEPARTICLE"
 text = "DEBUG_VERBOSEPARTICLE"
 
 [node name="hudanims" type="AnimationPlayer" parent="." unique_id=1566993068]

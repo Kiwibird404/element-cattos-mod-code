@@ -57,20 +57,20 @@ const ElementTypeNames: Dictionary[ElementType, String] = {
 }
 
 const ElementGroupNames: Dictionary[ElementGroup, String] = {
-	ElementGroup.ALKALI_METAL: "alkali metal",
-	ElementGroup.ALKALINE_EARTH_METAL: "alkaline earth metal",
-	ElementGroup.LANTHANOID: "lanthanoid",
-	ElementGroup.ACTINOID: "actinoid",
-	ElementGroup.TRIEL: "triel",
-	ElementGroup.TETREL: "tetrel",
-	ElementGroup.PNICTOGEN: "pnictogen",
-	ElementGroup.CHALCOGEN: "chalcogen",
-	ElementGroup.HALOGEN: "halogen",
-	ElementGroup.NOBLE_GAS: "noble gas",
-	ElementGroup.NONMETAL: "nonmetal",
-	ElementGroup.EXOTIC_ELEMENT: "exotic element",
-	ElementGroup.TRANSITION_METAL: "transition metal",
-	ElementGroup.SYNTHETIC_ELEMENT: "synthetic element",
+	ElementGroup.ALKALI_METAL: "EGROUP_ALKALIMETAL",
+	ElementGroup.ALKALINE_EARTH_METAL: "EGROUP_ALKALINEEARTHMETAL",
+	ElementGroup.LANTHANOID: "EGROUP_LANTHANOID",
+	ElementGroup.ACTINOID: "EGROUP_ACTNOID",
+	ElementGroup.TRIEL: "EGROUP_TRIEL",
+	ElementGroup.TETREL: "EGROUP_TETREL",
+	ElementGroup.PNICTOGEN: "EGROUP_PNICTOGEN",
+	ElementGroup.CHALCOGEN: "EGROUP_CHALCOGEN",
+	ElementGroup.HALOGEN: "EGROUP_HALOGEN",
+	ElementGroup.NOBLE_GAS: "EGROUP_NOBLEGAS",
+	ElementGroup.NONMETAL: "EGROUP_NONMETAL",
+	ElementGroup.EXOTIC_ELEMENT: "EGROUP_EXOTICELEMENT",
+	ElementGroup.TRANSITION_METAL: "EGROUP_TRANSITIONMETAL",
+	ElementGroup.SYNTHETIC_ELEMENT: "EGROUP_SYNTHETICELEMENT",
 }
 
 const elements: PackedStringArray = ["Muonium","Hydrogen","Helium","Lithium","Beryllium","Boron","Carbon","Nitrogen","Oxygen","Fluorine","Neon","Sodium","Magnesium","Aluminium","Silicon","Phosphorus","Sulfur","Chlorine","Argon","Potassium","Calcium","Scandium","Titanium","Vanadium","Chromium","Manganese","Iron","Cobalt","Nickel","Copper","Zinc","Gallium","Germanium","Arsenic","Selenium","Bromine","Krypton","Rubidium","Strontium","Yttrium","Zirconium","Niobium","Molybdenum","Technetium","Ruthenium","Rhodium","Palladium","Silver","Cadmium","Indium","Tin","Antimony","Tellurium","Iodine","Xenon","Caesium","Barium","Lanthanum","Cerium","Praseodymium","Neodymium","Promethium","Samarium","Europium","Gadolinium","Terbium","Dysprosium","Holmium","Erbium","Thulium","Ytterbium","Lutetium","Hafnium","Tantalum","Tungsten","Rhenium","Osmium","Iridium","Platinum","Gold","Mercury","Thallium","Lead","Bismuth","Polonium","Astatine","Radon","Francium","Radium","Actinium","Thorium","Protactinium","Uranium","Neptunium","Plutonium","Americium","Curium","Berkelium","Californium","Einsteinium","Fermium","Mendelevium","Nobelium","Lawrencium","Rutherfordium","Dubnium","Seaborgium","Bohrium","Hassium","Meitnerium","Darmstadtium","Roentgenium","Copernicium","Nihonium","Flerovium","Moscovium","Livermorium","Tennessine","Oganesson","Ununennium","Unbinilium"]
@@ -2012,7 +2012,7 @@ func update() -> void:
 	if protons > 118: note = "In real life, this element has yet to be discovered.\nIt has a systematic name that quite literally means ''" + str(protons) + "-ium''."
 	else: note = ""
 	if protons > 120: $credit.tooltip_text = note
-	else: $credit.tooltip_text = "design by " + credit + "\n\n" + note
+	else: $credit.tooltip_text = tr("TT_DESIGNBY") + " " + credit + "\n\n" + note
 	
 	# jump to prevent bugs
 	if glob.catto_ai == true:
