@@ -115,8 +115,8 @@ func _physics_process(delta):
 	$info.visible = $model/select.visible
 	$info.rotation = -rotation
 	
-	$info/type.text = "bugin (" + state + ")"
-	$info/density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
+	$info/type.text = tr("EGROUP_BUNGY") + " (" + state + ")"
+	$info/density.text = tr("C_WEIGHT") + ": " + str(snapped(density,0.01)) + " kg/m^3"
 	
 	#looking around
 	looktimer -= delta

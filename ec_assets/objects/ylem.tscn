@@ -91,6 +91,7 @@ shape = SubResource("RectangleShape2D_30pp0")
 debug_color = Color(1, 1, 1, 0)
 
 [node name="info" type="Node2D" parent="." unique_id=389589756]
+visible = false
 
 [node name="bg" type="Sprite2D" parent="info" unique_id=1717636278]
 texture_filter = 2
@@ -107,7 +108,7 @@ offset_bottom = 16.0
 scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("5_ja753")
 theme_override_font_sizes/font_size = 32
-text = "Ylem"
+text = "EX_YLEM"
 horizontal_alignment = 1
 vertical_alignment = 2
 autowrap_mode = 2
@@ -120,7 +121,7 @@ offset_right = 192.0
 scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("5_ja753")
 theme_override_font_sizes/font_size = 16
-text = "exotic matter"
+text = "EGROUP_EXOTIC"
 horizontal_alignment = 1
 vertical_alignment = 2
 
@@ -142,10 +143,7 @@ offset_left = -24.0
 offset_top = -16.0
 offset_right = 24.0
 offset_bottom = 16.0
-tooltip_text = "Ylem is what physicists George Gamow and Ralph Alpher called the theoretical ultra-dense state of matter
-that existed in the first moments after the beginning of the Universe.
-A teaspoon of ylem would contain more mass than a galaxy.
-Modern science struggles to describe matter of such insane density."
+tooltip_text = "EX_YLEM_DESC"
 mouse_filter = 1
 theme_override_fonts/font = ExtResource("5_ja753")
 script = ExtResource("7")

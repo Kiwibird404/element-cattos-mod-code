@@ -149,7 +149,7 @@ Fullscreen={
 locale/translation_remaps={
 "res://ec_assets/textures/ui/ec_logo.png": PackedStringArray("res://ec_assets/textures/ui/ec_logo_ru.png:ru")
 }
-locale/translations=PackedStringArray("res://locales/translations.en.translation", "res://locales/translations.es.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.pl.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation", "res://locales/translations.toki.translation")
+locale/translations=PackedStringArray("res://locales/translations.en.translation", "res://locales/translations.es.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.pl.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation", "res://locales/translations.toki.translation", "res://locales/translations.ms.translation")
 locale/locale_filter_mode=0
 
 [navigation]

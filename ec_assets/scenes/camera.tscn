@@ -1230,7 +1230,7 @@ anchor_bottom = 0.020831943
 offset_right = 160.0
 offset_bottom = 32.0
 theme = ExtResource("40_25m3f")
-text = "HUD_RESETCOND"
+text = "SLIDER_RESETCOND"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -1429,40 +1429,40 @@ libraries/ = SubResource("AnimationLibrary_1eqwi")
 libraries/ = SubResource("AnimationLibrary_jlhq6")
 
 [connection signal="animation_finished" from="tool/anim" to="." method="_on_anim_animation_finished"]
-[connection signal="mouse_entered" from="HUD/main/tools/hammer" to="." method="_on_hammer_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/hammer" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/hammer" to="." method="_on_hammer_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/hammer" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/hammer" to="." method="_on_hammer_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/tweezers" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/tweezers" to="." method="_on_tweezers_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/tweezers" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/tweezers" to="." method="_on_tweezers_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/emagnet" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/emagnet" to="." method="_on_emagnet_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/emagnet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/emagnet" to="." method="_on_emagnet_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/flashlight" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/flashlight" to="." method="_on_flashlight_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/flashlight" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/flashlight" to="." method="_on_flashlight_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_weakray_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_weakray_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/weakray" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/weakray" to="." method="_on_weakray_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_clone_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_clone_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/clone" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/clone" to="." method="_on_clone_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/blackhole" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/blackhole" to="." method="_on_blackhole_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_pet_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_pet_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/pet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/pet" to="." method="_on_pet_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
 [connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_button_hover"]
+[connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
 [connection signal="mouse_exited" from="HUD/main/tools/electrontoy" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
 [connection signal="item_selected" from="HUD/main/preset" to="." method="_on_preset_item_selected"]

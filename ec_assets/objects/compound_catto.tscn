@@ -815,6 +815,7 @@ text = "base/acid (liquid)"
 horizontal_alignment = 1
 
 [node name="density" type="Label" parent="info" unique_id=1818083793]
+visible = false
 texture_filter = 1
 offset_left = -64.0
 offset_top = -68.0

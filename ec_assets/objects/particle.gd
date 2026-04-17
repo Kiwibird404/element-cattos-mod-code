@@ -57,36 +57,36 @@ func _process(delta):
 		color = [0,1,0]
 		charge = 1
 		anti = 0
-		$desc.tooltip_text = "Up quarks are elementary particles found inside protons and neutrons.\nThese have a positive charge. Due to an effect called color confinement\nquarks cannot exist on their own for more than a miniscule fraction of a second."
+		$desc.tooltip_text = tr("ELEM_UPQUARK_DESC") #"Up quarks are elementary particles found inside protons and neutrons.\nThese have a positive charge. Due to an effect called color confinement\nquarks cannot exist on their own for more than a miniscule fraction of a second."
 	if type == "down quark":
 		color = [0,1,1]
 		charge = -1
 		anti = 0
-		$desc.tooltip_text = "Down quarks are elementary particles found inside protons and neutrons.\nThese have a negative charge. Due to an effect called color confinement\nquarks cannot exist on their own for more than a miniscule fraction of a second."
+		$desc.tooltip_text = tr("ELEM_DOWNQUARK_DESC") #"Down quarks are elementary particles found inside protons and neutrons.\nThese have a negative charge. Due to an effect called color confinement\nquarks cannot exist on their own for more than a miniscule fraction of a second."
 	if type == "electron":
 		color = [1,1,0]
 		charge = -1
 		anti = 0
-		$desc.tooltip_text = "Electrons are low-mass leptons with a negative electric charge.\nThey are one of the three types of elementary particles, together with\nup quarks and down quarks, that make up pretty much all visible matter in the Universe.\nFree electrons will scatter photons (change their direction)."
+		$desc.tooltip_text = tr("INV_ELECTRON_DESC") #"Electrons are low-mass leptons with a negative electric charge.\nThey are one of the three types of elementary particles, together with\nup quarks and down quarks, that make up pretty much all visible matter in the Universe.\nFree electrons will scatter photons (change their direction)."
 	if type == "positron":
 		color = [1,0,0]
 		charge = 1
 		anti = 1
-		$desc.tooltip_text = "Positrons are the antimatter counterpart to electrons.\nLike all antimatter, they are mostly created by decaying atoms.\nFree positrons will scatter photons (change their direction).\nIf a positron meets an electron, they will both become photons."
+		$desc.tooltip_text = tr("ELEM_POSITRON_DESC") #"Positrons are the antimatter counterpart to electrons.\nLike all antimatter, they are mostly created by decaying atoms.\nFree positrons will scatter photons (change their direction).\nIf a positron meets an electron, they will both become photons."
 	if type == "neutrino":
 		color = [1,1,1]
 		charge = 0
 		anti = 0
-		$desc.tooltip_text = "Neutrinos are very light leptons with no electric charge.\nThey are usually created together with electrons or positrons in decaying atoms.\nDue to their extremely low mass, neutrinos almost never\ninteract with other matter and are therefore hard to detect."
+		$desc.tooltip_text = tr("ELEM_NEUTRINO_DESC") #"Neutrinos are very light leptons with no electric charge.\nThey are usually created together with electrons or positrons in decaying atoms.\nDue to their extremely low mass, neutrinos almost never\ninteract with other matter and are therefore hard to detect."
 	if type == "antineutrino":
 		color = [1,1,1]
 		charge = 0
 		anti = 1
-		$desc.tooltip_text = "Antineutrinos are the antimatter counterpart to neutrinos.\nLike neutrinos, they have no charge.\nIf an antineutrino meets a neutrino, they will both become photons."
+		$desc.tooltip_text = tr("ELEM_ANTINEUTRINO_DESC") #"Antineutrinos are the antimatter counterpart to neutrinos.\nLike neutrinos, they have no charge.\nIf an antineutrino meets a neutrino, they will both become photons."
 	if type == "neutron":
 		charge = 0
 		halflife = 900
-		$desc.tooltip_text = "Neutrons are particles found in the nucleus of an atom together with protons.\nThey have no charge and are composed of two down quarks and one up quark.\nOn their own neutrons are unstable with a half-life of about 15 minutes\nand become protons when they decay."
+		$desc.tooltip_text = tr("INV_NEUTRON_DESC") #"Neutrons are particles found in the nucleus of an atom together with protons.\nThey have no charge and are composed of two down quarks and one up quark.\nOn their own neutrons are unstable with a half-life of about 15 minutes\nand become protons when they decay."
 		if position.y < -15: v.y += glob.gravity*98.1*delta
 		elif dragged == false:
 			v.y = (-15-position.y)/delta
@@ -95,7 +95,7 @@ func _process(delta):
 		color = [0,1,1]
 		charge = 0
 		anti = 0
-		$desc.tooltip_text = "Photons are massless particles that make up electromagnetic radiation,\nwhich includes visible light, UV light, radio waves, etc.\nHigh-energy photons can knock electrons out of atoms -\nthis is called the photoelectric effect."
+		$desc.tooltip_text = tr("P_PHOTON_DESC") #"Photons are massless particles that make up electromagnetic radiation,\nwhich includes visible light, UV light, radio waves, etc.\nHigh-energy photons can knock electrons out of atoms -\nthis is called the photoelectric effect."
 	
 	if halflife != INF and glob.weakforce == true:
 		if decay == INF: decay = tan(deg_to_rad(randf_range(0,90)))*halflife
@@ -114,7 +114,7 @@ func _process(delta):
 	$sprite.frame_coords.x = -charge+1
 	$sprite.frame_coords.y = anti
 	$info/name.text = type
-	if type == "neutron" and glob.weakforce == true: $info/type.text = "decays in " + str(snapped(decay,0.1)) + "s"
+	if type == "neutron" and glob.weakforce == true: $info/type.text = tr("HL_DECAY")+ " " + str(snapped(decay,0.1)) + "s"
 	else: $info/type.text = group + ["-","","+"][charge+1]
 	
 	if glob.opaquewalls == true or type == "neutron":

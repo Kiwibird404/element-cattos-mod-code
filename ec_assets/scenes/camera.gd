@@ -112,13 +112,13 @@ func _process(delta):
 	h_reset.modulate = Color(1,1,1,glob.hudparency)
 	
 	# Slider Labels
-	l_rate.text = tr("SLIDER_TIMERATE") + str(glob.rate)
+	l_rate.text = tr("SLIDER_TIMERATE") + ": " + str(glob.rate)
 	if glob.temperature < 100000:
 		l_temp.text = "T=" + str(snapped(glob.temperature,0.01)) + "°K (" + str(snapped(glob.temperature-273.15,0.01)) + "°C)"
 	else:
 		l_temp.text = "T=1e" + str(snapped(glob.t_power+2.5,0.1)) + "K"
-	l_pressure.text = tr("SLIDER_AIRPRESSURE") + str(snapped(glob.pressure,0.01)) + " bar"
-	l_gravity.text = tr("SLIDER_GRAVITY") + str(snapped(glob.gravity/9.81,0.01)) + "g"
+	l_pressure.text = tr("SLIDER_AIRPRESSURE") + ": " + str(snapped(glob.pressure,0.01)) + " bar"
+	l_gravity.text = tr("SLIDER_GRAVITY") + ": " + str(snapped(glob.gravity/9.81,0.01)) + "g"
 	
 	# Catto and Particle Count
 	l_cattocount.text = str(glob.cattos)
