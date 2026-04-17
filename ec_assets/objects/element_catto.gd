@@ -215,7 +215,7 @@ func _process(delta: float) -> void:
 	$verbose.visible = OS.is_debug_build() and glob.d_verbose_cattos
 	
 	info_electrons.text = str(int(electrons)) + "e"
-	info_type.text = ElementGroupNames.get(group) + " (" + tr(MatterStateNames.get(state)) + ")"
+	info_type.text = tr(ElementGroupNames.get(group)) + " (" + tr(MatterStateNames.get(state)) + ")"
 	info_density.text = "density: " + str(snapped(density,0.01)) + " kg/m^3"
 	
 	info_halflife.visible = glob.weakforce
@@ -2142,14 +2142,14 @@ func update_info() -> void:
 		
 		element_name += "ium"
 		
-		info_name.text = get_antimuon_name(element_name)
-		info_symbol.text = get_antimuon_name(element_symbol, true)
+		info_name.text = get_antimuon_name(tr("ELEMENT_"+str(protons)))
+		info_symbol.text = get_antimuon_name(tr("ELEMENT_SYMBOL_"+str(protons)), true)
 	elif protons > 0:
-		info_name.text = get_antimuon_name(elements[protons])
-		info_symbol.text = get_antimuon_name(symbols[protons], true)
+		info_name.text = get_antimuon_name(tr("ELEMENT_"+str(protons)))
+		info_symbol.text = get_antimuon_name(tr("ELEMENT_SYMBOL_"+str(protons)), true)
 	else:
-		info_name.text = elements[protons]
-		info_symbol.text = symbols[protons]
+		info_name.text = tr("ELEMENT_"+str(protons))
+		info_symbol.text = tr("ELEMENT_SYMBOL_"+str(protons))
 	
 	info_num.text = str(protons)
 	info_mass.text = str(int(mass))
