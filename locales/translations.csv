@@ -8,79 +8,87 @@ MENU_BACK,< Back,< Назад,< 返回,< Retour,< Kembali,< Atrás ,< Wstecz,< o
 TITLE_ABOUT,What Is This Game?,О Чем Эта Игра?,遊戲的玩法是？,C'est Quoi Ce Jeu?,Gim Ini Apa Sih?,¿Qué Es Este Juego?,Co To Za Gra?,musi ni li seme?,Game ini apa?
 TITLE_CREDITS,Credits,Титры,開發人員名單,Crédits,Kredit,Creditos,,jan pali,Kredit
 SETTINGS_HINT,Hover on something for more info,"Наведите на что-нибудь курсор, чтобы узнать больше",滑鼠移至上方查看更多,Survole avec la souris pour plus d'info,Arahkan kursor pada sesuatu untuk info lanjut,Coloca el cursor sobre algo para mas información,,o poka e ijo tawa sona mute,Alih ke sesuatu untuk maklumat penuh
-SETTINGS_TAB_GAME,Gameplay,Игра,玩法,Jeu,Permainan,Juego,,musi ni li seme?,Permainan
-SETTINGS_TAB_VIDEO,Video,Видео,畫面,Vidéo,Video,Video,Wideo,lukin,Video
+SETTINGS_TAB_GAME,Gameplay,Игра,玩法,Jeu,Permainan,Juego,Gra,musi ni li seme?,Permainan
+SETTINGS_TAB_VIDEO,Video,Видео,畫面,Vidéo,Video,Video,Wideo,sitelen,Video
 SETTINGS_TAB_AUDIO,Audio,Аудио,音效,Audio,Audio,Audio,Dżwięk,kalama,Audio
 SETTINGS_G_EXPLOSIONS,Explosions,Взрывы,爆炸,Explosions,Ledakan,Explosiones,Wybuchy,pakala,Letupan
 SETTINGS_G_OPAQUE,Opaque Walls,Непрозрачные Стены,隱形牆,Murs Opaques,Dinding Tidak Transparan,Paredes opacas,Nieprzezroczyste Ściany,supa pi lukin insa ala,Dinding legap
-SETTINGS_G_POOF,Poofing Gases,Пуфуещие Газы,,Poufage des Gaz,Gas Pengembang,"Los gases hacen ""Puf""",,kon li tawa e lipu ala,Gas berawan
+SETTINGS_G_POOF,Poofing Gases,Пуфуещие Газы,雲朵氣體,Poufage des Gaz,Gas Pengembang,"Los gases hacen ""Puf""","Gazy Robią ""Puf""",kon li tawa e lipu ala,Gas berawan
 SETTINGS_G_WKF,Weak Nuclear Force,Слабое Ядерное Взаимодействие,弱核力,Force Nucléaire Faible,Gaya Nuklir Lemah,Fuerza Nuclear Débil ,Słaba Siła Jądrowa,wawa insa ijo,Daya nuklear lemah
 SETTINGS_G_CT_AI,Catto AI,ИИ Кошаков,小貓AI,IA des Cattos,Kecerdasan Buatan Catto,IA de los Cattos,AI Kotów,soweli li pilin,AI kato
 SETTINGS_G_CT_ROTATION,Catto Rotation,Вращение Кошаков,旋轉小貓,Rotation des Cattos,Rotasi Catto,Rotación de los Cattos,Obrót Kotów,soweli li sike,Putaran kato
 SETTINGS_G_ENDWORLD,Endable World,Конечный Мир,啟用世界選項,Monde Finissable,Dunia Dapat Diakhiri,Mundo Acabable,Możliwy Do Zakończenia Świat,ma li ken pini,Dunia boleh dimatikan
-SETTINGS_G_INSTANTWEAKRAY,Weak Ray Instantly Decays,Слабый Ядерлуч Разлогает Немедлено,弱射線,Désintégration par Rayon Faible,Sinar Lemah Langsung Terurai,El Rayo Débil desintegra Instantaneamente,Słaby Promień Natychmiast Rozpada,tenpo lili pi wawa insa ijo,
-SETTINGS_G_CAMERA_LC,Left Click Drags Camera,ЛКМ Tащит Камеру,左鍵拖曳鏡頭,Clic Gauche Déplace la Caméra,Klik Kiri Menarik Kamera,Click Derecho Arrastra la Cámara ,Lewy Przycisk Przeciąga Kamerę,luka anpa tawa lukin,
+SETTINGS_G_INSTANTWEAKRAY,Weak Ray Instantly Decays,Слабый Ядерлуч Разлогает Немедлено,弱射線,Désintégration par Rayon Faible,Sinar Lemah Langsung Terurai,El Rayo Débil desintegra Instantaneamente,Słaby Promień Natychmiast Rozpada,tenpo lili pi wawa insa ijo,Sinaran Lemah Reput Dengan Segera
+SETTINGS_G_CAMERA_LC,Left Click Drags Camera,ЛКМ Tащит Камеру,左鍵拖曳鏡頭,Clic Gauche Déplace la Caméra,Klik Kiri Menarik Kamera,Click Derecho Arrastra la Cámara ,Lewy Przycisk Przeciąga Kamerę,luka anpa tawa lukin,Butang Kiri Gerak Kamera
 SETTINGS_G_FUSETHRES,Fusion Threshold,Порог Слияния,融合閾值,Seuil de Fusion ,Ambang Batas Fusi,Umbral de Fusión,Próg Fuzji,poka pi wan,Kepayahan campuran
 SETTINGS_G_NOFUSION,No Fusion,Без Слияния,不融合,Aucune Fusion,Tidak Ada Fusi,Sin Fusión ,Brak Fuzji,wan ala,Tiada campuran
-SETTINGS_G_TEMPSLIDER,Temperature Slider Speed,Скорость Ползунок Температуры,溫度滑桿尺度,Vitesse du Curseur Température,Kecepatan Kendali Suhu,Velocidad del Control de la Temperatura,Szybkość Suwaka Temperatury,lawa tawa seli,
+SETTINGS_G_TEMPSLIDER,Temperature Slider Speed,Скорость Ползунок Температуры,溫度滑桿尺度,Vitesse du Curseur Température,Kecepatan Kendali Suhu,Velocidad del Control de la Temperatura,Szybkość Suwaka Temperatury,lawa tawa seli,Kelajuan tukar suhu
 SETTINGS_G_BOXSIZE,Box Size,Размер Коробки,箱子的尺寸,Taille de l'Aire de Jeu,Ukuran Kotak,Tamaño de la Caja ,Rozmiar Pudła,suli poki,Saiz kotak
-SETTINGS_G_FLOORONLY,Only Floor Collision,Только Столкновение с Полом,只有地面碰撞,Collision au Sol Uniquement,Hanya Tabrakan Lantai,Solo Colisión con el Suelo,Tylko Kolizja Podłogi,supa taso,
-SETTINGS_V_SCALEHUD,Scale HUD,Масштаб Проекционки,介面縮放,Redimensionner l'Interface,Skala HUD,Escalar la Interfaz,Rozmiar HUD,suli lukin,
-SETTINGS_V_HUDTRANS,HUD Transparency,Прозрачнасть Проекционки,介面透明度,Transparence de l'Interface,Transparansi HUD,Transparencia de la Interfaz,Przezroczystość HUD,lukin insa poki,
-SETTINGS_V_LOWPERF,Low Performance Mode,Режим Низкой Производительности,低性能模式,Mode Faible Performance,Mode Performa Rendah,Modo de Bajo Rendimiento,Tryb Niskiej Wydajności,nasin wawa lili,
-SETTINGS_V_FRAMESKIP,Frame Skip,Пропуск Кадров,跳幀,Saut de Frame,Lewati Bingkai,Omisión de Fotogramas,Przeskakiwanie Klatek,weka pi sitelen tawa,
-SETTINGS_V_LANGSELECT,Game Language,Язык Игры,顯示語言,Langue du Jeu,Bahasa Permainan,Idioma del Juego,,toki musi,Bahasa
-SETTINGS_V_LANG_SYSTEM,System Language,Системный Язык,系統語言,Langue du Système,Bahasa Sistem,Idioma del Sistema,,toki nasin,Bahasa sistem
-SETTINGS_V_LANG_EN,English,Английский,English,Anglais,Inggris,Inglés ,,toki Inli,Bahasa Inggeris
-SETTINGS_V_LANG_RU,Russian,Русский,Русский,Russe,Rusia,Ruso,,toki Lusi,bahasa Rusia
-SETTINGS_V_LANG_ZH-TW,Taiwanese Mandarin,Тайваньский Мандаринский,中文(繁體),Mandarin (Taïwan),Mandarin Taiwan,Mandarín Taiwanés ,,toki Koju Tawan,bahasa Mandarin Taiwan
-SETTINGS_V_LANG_FR,French,Французский,Français,Français,Prancis,Francés ,,toki Ponse,Bahasa Perancis
-SETTINGS_V_LANG_ID,Indonesian,Индонезийский,Bahasa Indonesia,Indonésien,Indonesia,Indonesio,,toki Indonesija,Bahasa Indonesia
-SETTINGS_V_LANG_ES,Spanish,Испанский,Español,Espagnol,Spanyol,Español,,toki Epanja,Bahasa Sepanyol
-SETTINGS_V_LANG_PL,Polish,Польский,Polski,Polonais,Polandia,Polaco,,toki Posi,Bahasa Poland
-SETTINGS_V_LANG_FIL,Filipino,Филиппинский,Filipino,Philippin,Filipina,Filipino,,toki Pilipino,Bahasa Tagalog
-SETTINGS_V_LANG_TOKI,Toki Pona,Токи Пона,,Toki Pona,Toki Pona,Toki Pona,,toki pona,Bahasa Toki Pona
-SETTINGS_V_VIBRATE,Vibrate Handheld,Вибрировать Портативное Устройство,,,Getarkan Genggaman,,,,
-SETTINGS_V_VIBRATEINTENSITY,Vibration Intensity,Сила Вибрирования,,,Intensitas Getaran,Intensidad de Vibración,,,
+SETTINGS_G_FLOORONLY,Only Floor Collision,Только Столкновение с Полом,只有地面碰撞,Collision au Sol Uniquement,Hanya Tabrakan Lantai,Solo Colisión con el Suelo,Tylko Kolizja Podłogi,supa taso,Hanya lantai
+SETTINGS_V_SCALEHUD,Scale HUD,Масштаб Проекционки,介面縮放,Agrandir l'Interface,Skala HUD,Escalar la Interfaz,Rozmiar HUD,suli lukin,Skala HUD
+SETTINGS_V_HUDTRANS,HUD Transparency,Прозрачнасть Проекционки,介面透明度,Transparence de l'Interface,Transparansi HUD,Transparencia de la Interfaz,Przezroczystość HUD,lukin insa poki,Kelutsinaran HUD
+SETTINGS_V_LOWPERF,Low Performance Mode,Режим Низкой Производительности,低性能模式,Mode Faible Performance,Mode Performa Rendah,Modo de Bajo Rendimiento,Tryb Niskiej Wydajności,nasin wawa lili,Mod Prestasi Rendah
+SETTINGS_V_FRAMESKIP,Frame Skip,Пропуск Кадров,跳幀,Saut de Frame,Lewati Bingkai,Omisión de Fotogramas,Przeskakiwanie Klatek,weka pi sitelen tawa,Abai Kadar Bidang
+SETTINGS_V_LANGSELECT,Game Language,Язык Игры,顯示語言,Langue du Jeu,Bahasa Permainan,Idioma del Juego,Język Gry,toki musi,Bahasa
+SETTINGS_V_LANG_SYSTEM,System Language,Системный Язык,系統語言,Langue du Système,Bahasa Sistem,Idioma del Sistema,Język Systemowy,toki nasin,Bahasa sistem
+SETTINGS_V_LANG_EN,English,Английский,English,Anglais,Inggris,Inglés ,Angielski,toki Inli,Bahasa Inggeris
+SETTINGS_V_LANG_RU,Russian,Русский,Русский,Russe,Rusia,Ruso,Rosyjski,toki Lusi,bahasa Rusia
+SETTINGS_V_LANG_ZH-TW,Taiwanese Mandarin,Тайваньский Мандаринский,中文(繁體),Mandarin (Taïwan),Mandarin Taiwan,Mandarín Taiwanés ,Tajwański Mandaryński,toki Koju Tawan,bahasa Mandarin Taiwan
+SETTINGS_V_LANG_FR,French,Французский,Français,Français,Prancis,Francés ,Francuski,toki Ponse,Bahasa Perancis
+SETTINGS_V_LANG_ID,Indonesian,Индонезийский,Bahasa Indonesia,Indonésien,Indonesia,Indonesio,Indonezyjski,toki Indonesija,Bahasa Indonesia
+SETTINGS_V_LANG_ES,Spanish,Испанский,Español,Espagnol,Spanyol,Español,Hiszpański,toki Epanja,Bahasa Sepanyol
+SETTINGS_V_LANG_PL,Polish,Польский,Polski,Polonais,Polandia,Polaco,Polski,toki Posi,Bahasa Poland
+SETTINGS_V_LANG_FIL,Filipino,Филиппинский,Filipino,Philippin,Filipina,Filipino,Filipiński,toki Pilipino,Bahasa Tagalog
+SETTINGS_V_LANG_TOKI,Toki Pona,Токи Пона,Toki Pona,Toki Pona,Toki Pona,Toki Pona,Toki Pona,toki pona,Bahasa Toki Pona
+SETTINGS_V_VIBRATE,Vibrate Handheld,Вибрировать Портативное Устройство,震動,Vibrations (Mobile),Getarkan Genggaman,Activar Vibración ,Wibracje,tawa lili,Getaran Pegangan
+SETTINGS_V_VIBRATEINTENSITY,Vibration Intensity,Сила Вибрирования,震動強度,Force des Vibrations,Intensitas Getaran,Intensidad de Vibración,Intensywność Wibracji,wawa tawa,Kekuatan Getaran
 SETTINGS_A_SOUNDVOLUME,Sound Volume,Громкость Звука,總音量,Volume Son,Volume Suara,Volumen del Sonido,Głośność Dżwięku,suli kalama,Kelantangan bunyi
-SETTINGS_A_MUSICVOLUME,Music Volume,Громкость Музыки,音樂音量,Volume Musique,Volume Musik,Volumen de la Música,Głośność Muzyki,suli kalama musi,Kelantangan musik
-DEBUG_VERBOSECATTO,Verbose Cattos,Многословные Кошаки,貓咪資訊框,Infoboîtes des Cattos,Kotak Informasi Catto,Info. de Depuración (Cattos),,soweli li jo e sitelen mute,
-DEBUG_VERBOSEPARTICLE,Verbose Particles,Многословные частицы,粒子資訊框,Infoboîtes des Particules,Kotak Informasi Partikel,Info. de Depuración (Partículas),,ijo li jo e sitelen mute,
-TT_SG_EXPLOSIONS,Toggles explosion effects. Helpful if you're photosensitive.,Переключает эффекты взрыва. Помогает если вы фоточувствительные.,,,Menyakelar efek ledakan. Berguna jika kamu sensitif terhadap cahaya.,,,,Untuk ada kesan letupan. Membantu kalau anda fotosensitif.
-TT_SG_OPAQUE,Particles like photons will be unable to escape the room.,Частицы как например фотоны не смогут вылетить из комнаты.,,,Partikel seperti foton akan tidak dapat keluar dari ruangan.,,,,Partikel macam foton tidak boleh keluar dari bilik.
-TT_SG_POOF,Toggles the gaseous cattos turning into a cloud when they are hit hard enough.,"Переключает то, что газовые кошаки преврощаются в облака когда достаточно сильно поражённы.",,,Menyakelar catto berbentuk gas menjadi awan menerima pukulan dengan cukup keras.,,,,Untuk kato gas boleh jadi awan bila dia berlanggar dengan cukup kuat.
-TT_SG_WKF,Toggles radioactive decay.,Переключает радиоактивный распад.,,,Menyakelar penguraian radioaktif.,,,,Untuk ada reputan radioaktif.
-TT_SG_CT_AI,Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving.,"Переключает поведение Кошаков. Полезно если вам хочется положить Кошаков один на другово без того, что они двигались.",,,Menyakelar perilaku catto. Berguna jika kamu ingin menumpuk beberapa catto tanpa mereka bergerak.,,,,
-TT_SG_CT_ROTATION,"Toggles whether or not the cattos will automatically rotate. If toggled off, Q will rotate left and E will rotate right","Переключает то, что кошаки будут автоматически вращаться. Если выключенно, то Й будет вращать влево, и У - вправо.",,,"Menyakelar jika catto akan berotasi secara otomatis. Jika dinonaktifkan, Q akan berotasi ke kiri dan E akan berotasi ke kanan",,,,
-TT_SG_ENDWORLD,Toggles world destruction scenes.,Переключает сцены уничтожения мира.,,,Menyakelar adegan perusakan dunia.,,,,
-TT_SG_INSTANTWEAKRAY,Toggles whether the weak ray tool will instantly decay an element catto.,"Переключает то, что слабый ядерлуч немедленно разложит элементново кошака.",,,,,,,
-TT_SG_CAMERA_LC,Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs.,"Переключает то, что ЛКМ тоже будет тащить камеру. Полезно экранам которые используют ЛКМ для косательново ввода вместо настоящих косательных вводов.",,,,,,,
-TT_SG_FUSETHRES,Adjusts how easily the cattos fuse upon contact.,Регулировает как легко кошаки слияются в момент косания.,,,,,,,
-TT_SG_TEMPSLIDER,Adjusts how fast you can change the temperature.,Регулировает как быстро вы можете менять температуру.,,,,,,,
+SETTINGS_A_MUSICVOLUME,Music Volume,Громкость Музыки,音樂音量,Volume Musique,Volume Musik,Volumen de la Música,Głośność Muzyki,suli pi kalama musi,Kelantangan musik
+DEBUG_VERBOSECATTO,Verbose Cattos,Многословные Кошаки,貓咪資訊框,Infoboîtes des Cattos,Kotak Informasi Catto,Info. de Depuración (Cattos),Gadatliwe Koty,soweli li jo e sitelen mute,Kato Berjela-jela
+DEBUG_VERBOSEPARTICLE,Verbose Particles,Многословные частицы,粒子資訊框,Infoboîtes des Particules,Kotak Informasi Partikel,Info. de Depuración (Partículas),Gadatliwe Cząstki,ijo li jo e sitelen mute,Partikel Berjela-jela
+TT_SG_EXPLOSIONS,Toggles explosion effects. Helpful if you're photosensitive.,Переключает эффекты взрыва. Помогает если вы фоточувствительные.,開啟/關閉爆炸特效。若你對閃光敏感可以開啟。,Active les effets d'explosions. Utile à désactiver en cas de photosensibilité.,Menyakelar efek ledakan. Berguna jika kamu sensitif terhadap cahaya.,Activa los efectos de explosiones. Es útil si eres fotosensible.,Przełącza efekty wybuchowe. Pomaga światłoczułym.,open la lukin pakala li lon. lukin nasa li ike la ni li pona.,Untuk ada kesan letupan. Membantu kalau anda fotosensitif.
+TT_SG_OPAQUE,Particles like photons will be unable to escape the room.,Частицы как например фотоны не смогут вылетить из комнаты.,粒子 (如光子等) 將無法離開區域。,"Empêche les particules, comme les photons, de sortir de l'aire de jeu.",Partikel seperti foton akan tidak dapat keluar dari ruangan.,Partículas como los fotones no podrán salir de la habitación.,,open la ijo pi sama ijo lukin li ken ala weka tomo.,Partikel macam foton tidak boleh keluar dari bilik.
+TT_SG_POOF,Toggles the gaseous cattos turning into a cloud when they are hit hard enough.,"Переключает то, что газовые кошаки преврощаются в облака когда достаточно сильно поражённы.",開啟/關閉氣態貓咪們在受衝撞時變成一團雲朵的效果。,Permet aux cattos gazeux de se transformer en nuage s'ils sont frappés assez fort.,Menyakelar catto berbentuk gas menjadi awan menerima pukulan dengan cukup keras.,Activa la habilidad de los cattos gaseosos de transformarse en una nube si se golpean lo suficientemente fuerte.,,open la pana wawa la soweli kon li ken kama kon sewi.,Untuk kato gas boleh jadi awan bila dia berlanggar dengan cukup kuat.
+TT_SG_WKF,Toggles radioactive decay.,Переключает радиоактивный распад.,開啟/關閉放射性衰變。,Active la décroissance radioactive.,Menyakelar penguraian radioaktif.,Activa la desintegración radioactiva.,,open la wawa weka li lon.,Untuk ada reputan radioaktif.
+TT_SG_CT_AI,Toggles the behavior of Cattos. Useful if you want to stack Cattos without them moving.,"Переключает поведение Кошаков. Полезно если вам хочется положить Кошаков один на другово без того, что они двигались.",開啟/關閉貓咪們的行動。若你想把貓咪們疊起來時他們不會跑掉可以啟用。,Active le comportement des cattos. Utile à désactiver pour empiler les cattos sans qu'ils bougent.,Menyakelar perilaku catto. Berguna jika kamu ingin menumpuk beberapa catto tanpa mereka bergerak.,Activa el comportamiento de los Cattos. Es útil si quieres apilar Cattos sin que se muevan.,,open la soweli li ken pilin. sina wile pali e nasin la ni li pona.,Untuk ada perangai kato. Berguna kalau anda nak letak kato ke atas kato tampa dia gerak.
+TT_SG_CT_ROTATION,"Toggles whether or not the cattos will automatically rotate. If toggled off, Q will rotate left and E will rotate right","Переключает то, что кошаки будут автоматически вращаться. Если выключенно, то Й будет вращать влево, и У - вправо.",開啟/關閉貓咪們是否會自主旋轉。若關閉，按 Q 或 E 可以向左或向右旋轉。,"Active la rotation automatique des cattos. Si désactivé, appuie sur Q pour les faire tourner à gauche, et E à droite.","Menyakelar jika catto akan berotasi secara otomatis. Jika dinonaktifkan, Q akan berotasi ke kiri dan E akan berotasi ke kanan","Activa si los cattos rotan automaticamente o no. Si esta apagado, Q rota hacia la Izq. y E rota hacia la Derecha.",,"open la soweli li ken tawa sike. pini la nena [Q] li tawa sike anpa, en nena E li tawa sike poka.","Untuk kato boleh berputar dengan sendiri. Kalau dimatikan, Q akan putar kiri dan E akan putar kanan"
+TT_SG_ENDWORLD,Toggles world destruction scenes.,Переключает сцены уничтожения мира.,開啟/關閉世界末日場景。,Active les scènes de destruction du monde.,Menyakelar adegan perusakan dunia.,Activa las escenas de destrucción del mundo.,,open la pakala ma li ken lon.,Untuk ada animasi hancuran dunia.
+TT_SG_INSTANTWEAKRAY,Toggles whether the weak ray tool will instantly decay an element catto.,"Переключает то, что слабый ядерлуч немедленно разложит элементново кошака.",開啟/關閉弱核力槍是否會瞬間導致貓咪衰變。,Permet au rayon faible de désintégrer instantanément un element catto.,Menyakelar jika alat sinar lemah akan mengurai catto elemen.,Activa si el rayo débil hace que un element catto se desintegre automaticamente.,,open la ilo pi wawa lili li pakala e soweli lon tenpo ala.,Untuk sinaran lemah boleh reput kato unsur dengan segera.
+TT_SG_CAMERA_LC,Toggles whether the left mouse button will drag the camera too. Useful for screens which use the left mouse button for touch inputs instead of real touch inputs.,"Переключает то, что ЛКМ тоже будет тащить камеру. Полезно экранам которые используют ЛКМ для косательново ввода вместо настоящих косательных вводов.",開啟/關閉滑鼠左鍵拖移畫面。適合某些使用左擊事件代替觸控事件的觸控螢幕。,Permet au clic gauche de déplacer la caméra aussi. Utile pour les interfaces qui interprètent l'appui sur l'écran comme un clic gauche.,Menyakelar jika tombol tetikus kiri akan menarik kamera juga. Berguna untuk layar yang menggunakan tombol tetikus kiri untuk masukan sentuhan daripada masukan sentuhan asli.,Activa si el boton izq. del mouse tambien arrastra la camara. Útil para pantallas que simulan un toque de la pantalla con el Clic izquierdo en lugar de usar una pantalla tactil real.,,open la luka anpa li kin ken tawa e lukin. luka li sama luka anpa la ni li pona.,Untuk butang kiri tetikus boleh alih kamera juga. Berguna untuk mana skrinnya guna butang kiri untuk input sentuhan daripada input sentuhan dengan benar.
+TT_SG_FUSETHRES,Adjusts how easily the cattos fuse upon contact.,Регулировает как легко кошаки слияются в момент косания.,調整貓咪們在碰撞時觸發融合的難易度。,Ajuste la facilité avec laquelle les cattos fusionnent entre eux au contact.,,Ajusta cuanto cuesta que los cattos se fusionen en contacto con otro.,,ni li ante e ken pi soweli kama wan.,Tukarkan kepayahan untuk kato dicampur bila disentuh.
+TT_SG_TEMPSLIDER,Adjusts how fast you can change the temperature.,Регулировает как быстро вы можете менять температуру.,調整環境溫度的調整速度。,Ajuste la vitesse avec laquelle tu peux changer la température.,,Ajusta que tan rapidamente puedes cambiar la temperatura.,,ni li ante e tawa wawa pi ante seli.,Tukarkan berberapa laju anda boleh tukar suhu.
 TT_SG_BOX_X,"Changes how wide the play area is.
 Default: 2500","Меняет ширину игровой площади.
-По умолчанию: 2500",,,,,,,
+По умолчанию: 2500","調整遊玩區域的寬度。
+預設：2500","Change la largeur de l'aire de jeu.
+Par défaut: 2500",,Cambia el ancho del área de juego.,,"ni li ante e suli poka tomo.
+nanpa open: 2500","Tukar berberapa luas kawasan mainannya.
+Lalai: 2500"
 TT_SG_BOX_Y,"Changes how tall the play area is.
 Default: 0","Меняет высоту игровой площади.
-По умолчанию: 0",,,,,,,
-TT_SV_SCALEHUD,"Multiplies the UI scale, useful to make the UI bigger for bigger resolutions.","Умножает размер ПИ, полезно чтобы сделать ПИ по-больше для разрешений по-больше.",,,,,,,
-TT_SV_HUDTRANS,Change how transparent the UI is.,Менает прозрачность ПИ.,,,,,,,
-TT_SV_LOWPERF,"Lowers physics tickrate from 60 to 15, useful for lower end computers. May cause weird bugs.","Уменшает скорость физики с 60 до 15, полезно для компютеров по-худже. Могут быть странные глюки.",,,,,,,
-TT_SV_FRAMESKIP,Skips video frames to keep the physics tick rate running at 60.,Пропускает кадры видео чтобы держать скорость физики на 60.,,,,,,,
-TT_SV_LANGSELECT,Change the games language. System Language uses the locales set by your system.,Поменять язык игры. Системный Язык использует локали вашей системи.,,,,,,,
-TT_SV_VIBRATE,Toggles whether supported handhelds will vibrate on explosions in-game.,Переключает если поддерживающиеся портативки будут вибрировать со взрывами в игре.,,,,,,,
-TT_SV_VIBRATIONINTENSITY,Changes how strong the handheld will vibrate.,Меняет силу вибрирования портативки.,,,,,,,
-TT_SA_SV,Control how loud the in-game sounds are.,Контролировать громкость игровых звуков.,,,,,,,
-TT_SA_MV,Control how loud the in-game music is.,Контролировать громкость игровой музыки.,,,,,,,
-TT_SD_VERBOSECATTO,Monitors variables of cattos. Left side shows sprites and animations while the right side shows the logic of the catto.,"Проверяет переменные кошаков. Левая сторона показывает спрайты и анимации, а правая - логику кошака.",,,,,,,
-TT_SD_VERBOSEPARTICLE,"Monitors variables of particles. Currently shows the particle id, position and velocity.","Проверяет переменные частиц. В этот момент показывает номер частицы, координаты и скорость.",,,,,,,
-CREDITS_MUSIC,Music,Музыка,音樂,Musique,,Música ,,kalama musi,
-CREDITS_PROGRAMMING,Programming,Программирование,代碼,Code,,Programación ,,nasin,
+По умолчанию: 0","調整遊玩區域的高度。
+預設：0","Change la hauteur de l'aire de jeu.
+Par défaut: 0",,Cambia la altura del área de juego.,,"ni li ante e suli sewi tomo.
+nanpa open: 0","Tukar berberapa tinggi kawasan mainannya.
+Lalai: 0"
+TT_SV_SCALEHUD,"Multiplies the UI scale, useful to make the UI bigger for bigger resolutions.","Умножает размер ПИ, полезно чтобы сделать ПИ по-больше для разрешений по-больше.",調整遊戲 UI 的大小倍率。可以在高解析度時讓 UI 變大。,Agrandit l'échelle de l'interface utilisateur. Utile pour rendre l'interface plus grande pour les écrans à haute résolution.,,Multiplica el tamaño de la interfaz. Sirve para hacer la interfaz más grande para mayores resoluciones.,,ni li ante e suli pi nasin lukin.,
+TT_SV_HUDTRANS,Change how transparent the UI is.,Менает прозрачность ПИ.,調整 UI 的透明度。,Change la transparence de l'interface utilisateur.,,Cambia la transparencia de la interfaz.,,ni li ante e ken lukin pi nasin lukin.,Tukar berberapa lutsinar dengan antara muka penggunanya
+TT_SV_LOWPERF,"Lowers physics tickrate from 60 to 15, useful for lower end computers. May cause weird bugs.","Уменшает скорость физики с 60 до 15, полезно для компютеров по-худже. Могут быть странные глюки.",將遊戲物理模擬從每秒 60 次變為 15 次，適合較低階的電腦。可能導致奇怪的 bug。,"Réduit la fréquence de simulation de 60Hz à 15Hz. Utile pour les ordinateurs plus bas de gamme, mais peut causer des bugs bizarres.",,"Baja la tasa de ticks de las fisicas de 60 a 15. Es útil para dispositivos de gama baja, pero puede causar bugs extraños.",,"open la tenpo pi kama sin li kama 15 tan 60. ilo pi wawa lili li ni li pona, taso ni li ken nasa.",
+TT_SV_FRAMESKIP,Skips video frames to keep the physics tick rate running at 60.,Пропускает кадры видео чтобы держать скорость физики на 60.,跳過一些顯示畫面使物理模擬能保持每秒 60 次。,Saute des frames vidéos pour garder la fréquence de simulation à 60Hz.,,Saltea fotogramas para mantener las fisicas a 60 ticks por segundo.,,"open la sitelen tawa li ken weka, en tenpo pi kama sin li ken sama.",Abaikan berberapa kadar bidang untuk tickrate fiziknya menginap ke 60.
+TT_SV_LANGSELECT,Change the games language. System Language uses the locales set by your system.,Поменять язык игры. Системный Язык использует локали вашей системи.,改變遊戲語言。預設使用本機設定的系統語言。,"Change la langue du jeu. ""Langue du système"" utilise la langue utilisée par ton système.",,"Cambia el idioma del juego. ""Idioma del Sistema"" usa el idioma configurado en tu sistema.",,ni li ante e toki musi.,Tukar bahasa. Bahasa sistem guna apa bahasa sistem (atau komputer) anda guna.
+TT_SV_VIBRATE,Toggles whether supported handhelds will vibrate on explosions in-game.,Переключает если поддерживающиеся портативки будут вибрировать со взрывами в игре.,開啟/關閉支援的手持裝置在有爆炸時是否會震動。,"Active les vibrations lors d'explosions dans le jeu, sur les appareils mobiles compatibles.",,Activa si los dispositivos móviles compatibles vibran cuando ocurran explosiones en el juego.,,open la pakala la ilo lili li tawa lili.,
+TT_SV_VIBRATIONINTENSITY,Changes how strong the handheld will vibrate.,Меняет силу вибрирования портативки.,調整手持裝置的震動強度。,Change la force des vibrations.,,Cambia cuanto vibrará el dispositivo móvil,,ni li ante e wawa pi tawa ilo.,
+TT_SA_SV,Control how loud the in-game sounds are.,Контролировать громкость игровых звуков.,調整遊戲內的音效音量大小。,Contrôle le volume des effets sonores du jeu.,,Cambia que tan fuertes son los sonidos del juego,,ni li ante e suli pi kalama musi.,
+TT_SA_MV,Control how loud the in-game music is.,Контролировать громкость игровой музыки.,調整遊戲內音樂大小。,Contrôle le volume de la musique du jeu.,,Cambia que tan fuerte es la música del juego.,,ni li ante e suli kalama.,
+TT_SD_VERBOSECATTO,Monitors variables of cattos. Left side shows sprites and animations while the right side shows the logic of the catto.,"Проверяет переменные кошаков. Левая сторона показывает спрайты и анимации, а правая - логику кошака.",顯示貓咪們的內部變數。左側顯示圖片及動畫資訊，右側顯示貓咪邏輯資訊。,"Active les bôites d'informations de débug sur les cattos. Le côté gauche montre les sprites et animations, tandis que le côté droit montre la logique du catto.",,Monitorea las variables de los Cattos. A la izquierda se muertra informacion de los sprites y las animaciones mientras que a la derecha se muestra la logica del catto.,,open la sitelen pi nanpa soweli li lon. poka open li sitelen e lukin; poka pini li sitelen e nasin.,
+TT_SD_VERBOSEPARTICLE,"Monitors variables of particles. Currently shows the particle id, position and velocity.","Проверяет переменные частиц. В этот момент показывает номер частицы, координаты и скорость.",顯示粒子的內部變數。目前顯示粒子ID，位置及速度。,"Active les bôites d'informations de débug sur les particules. Pour l'instant, montre l'ID, la position et la vélocité de la particule.",,"Monitorea las variables de las particulas. Actualmente muestra el ID de la particula, su posición y velocidad.",,open la sitelen pi nanpa ijo li lon. tenpo ni la ijo pi sitelen e nanpa e lon e tawa.,
+CREDITS_MUSIC,Music,Музыка,音樂,Musique,Musik,Música ,Muzyka,kalama musi,Musik
+CREDITS_PROGRAMMING,Programming,Программирование,代碼,Code,,Programación ,Programowanie,nasin,
 CREDITS_PROGCONTRIBS,Programming Contributors,"Участники Программирования
-",程式設計貢獻者,Contributions au Code,,Contribuidores a la Programación ,,namako nasin,
-CREDITS_SPRITEWORK,Spritework,Работа над Спрайтами,精靈圖,Sprites,,Sprites,,sitelen musi,
-CREDITS_TRANSLATORS,Translators,Переводчики,譯者,Traductions,,Traductores,,pana toki,
-CREDITS_FONT,Fonts,Шрифты,字體,Polices de Caractères,,Fuentes,,kulupu sitelen,
+",程式設計貢獻者,Contributions au Code,,Contribuidores a la Programación ,Kontrybutorzy Programowania,namako nasin,
+CREDITS_SPRITEWORK,Spritework,Работа над Спрайтами,精靈圖,Sprites,,Sprites,Tekstury,sitelen musi,
+CREDITS_TRANSLATORS,Translators,Переводчики,譯者,Traductions,,Traductores,Tłumacze,pana toki,
+CREDITS_FONT,Fonts,Шрифты,字體,Polices de Caractères,,Fuentes,Czcionki,kulupu sitelen,
 ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
@@ -117,7 +125,7 @@ Ce projet est de [color=Turquoise]Lily P. Irie[/color], et est rendu largement p
 Le code source se trouve sur
 [rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
 [url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Github Mirror)""",,"Esto es un sandbox donde puedes jugar con gatitos basados en los elementos quimicos. La personalidad y apariencia de cada catto esta basada en sus propiedades, aplicaciones o simplemente el origen del nombre de su respectivo elemento.
+[color=white] (Github Mirror)""",Ini merupakan sandbox,"Esto es un sandbox donde puedes jugar con gatitos basados en los elementos quimicos. La personalidad y apariencia de cada catto esta basada en sus propiedades, aplicaciones o simplemente el origen del nombre de su respectivo elemento.
 
 Este juego es un Trabajo en Progreso. Cosas como las reacciones químicas estan siendo dessrrolladas y seran implementadas pronto.
 
@@ -142,19 +150,19 @@ FACT_2,"The most common form of Hydrogen is Protium, an atom with one proton, on
 FACT_3,"Helium's freezing temperature is normally below absolute zero, which means solid Helium is normally impossible.","Температура замерзания у Гелия обычно ниже абсолютного нуля, то есть твёрдый Гелий обычно невозмутимый.",氦的凝固溫度低到連絕對零度都不夠，意思是——正常情況下它根本不會變成固體。,"Le point de fusion d'Hélium est normalement en dessous du zéro absolu, ce qui veut dire qu'il est normalement impossible de le trouver à l'état solide.",,"La temperatura de congelación del Helio normalmente está por debajo del cero absoluto, lo que significa que el Helio sólido es normalmente imposible.","Temperatura zamarzania Helu jest normalnie poniżej zera absolutnego, co znaczy, że solidny Hel jest normalnie niemożliwy.",anpa seli nanpa wan la Helium li kama ko. ni la Helium ko li ken ala lon.,
 FACT_4,"Lithium and other alkali metals are very reactive, catching fire or even exploding on contact with water.","Литий и другие щелочные металлы очень реактивные, загораясь или даже взрываясь коснувшись воды.",鋰和其他鹼金屬超級活潑，一碰到水就會起火，甚至直接爆炸。,"Lithium et les autres métaux alcalins sont très réactifs, ils prennent feu ou même explosent au contact de l'eau.",,"El litio y otros metales alcalinos son muy reactivos, prendiendose fuego o incluso explotando en contacto con el agua.","Lit i inne metale alkaliczne są bardzo reaktywne, mogą się zapalić, a nawet wybuchnąć w kontakcie z wodą.",ona li poka e telo la Lithium en ilo suli pi wawa mute ante li kama seli li pakala a lon tenpo lili.,
 FACT_5,"Pure beryllium is grey. The catto's color is based on emerald, which contains beryllium.","Чистый бериллий он серый. Цвет кошака основан на изумруде, в котором есть бериллий.",純鈹其實是灰色的，但這隻貓貓的顏色參考了祖母綠（裡面含有鈹）。,"Le béryllium pure est gris. La couleur du catto est basée sur les émeraudes, qui contiennent du béryllium.",,"El Berilio puro es gris. El color del catto esta basado en la esmeralda, la cual contiene Berilio.","Czysty Beryl jest szary. Color kota jest oparty na szmaragdzie, który zawiera Beryl.",Beryllium pi nasa ala li walo pimeja. kule soweli li sama kiwen Emelo; kiwen li jo e Beryllium.,
-FACT_6,Boron cannot be naturally created through nuclear fusion in stars; he is only produced by cosmic rays and supernovae.,Бор не может натурально создаватся ядерным синтезом в звёздах; он только создан космическими лучами и сверновымы.,,Bore ne peut pas être naturellement créé par la fusion nucléaire des étoiles; Il est seulement produit par des rayons cosmiques et des supernovas.,,El Boro no puede ser creado naturalmente mediante fusión nuclear en las estrellas; El solo es producido por rayos cosmicos y supernovas.,Bor nie może być naturalnie stworzony poprzez fuzję jądrową w gwiazdach; on jest tylko produkowany przez promienie kosmiczne i supernowe.,Boron li kama ala tan wawa insa suno; ona li kama tan kon sewi wawa en pini suno moli.,
-FACT_7,Carbon is the fourth most common element in the universe.,Углерод он четвёртый по распростанённости элемент во вселенной.,,Carbone est le quatrième élément le plus commun dans l'univers.,,El Carbono es el cuarto elemento mas común en el universo.,Węgiel jest czwartym najczęstrzym pierwiastkiem we wszechświecie.,Carbon li ijo nanpa tu tu pi lon mute insa sewi kon.,
+FACT_6,Boron cannot be naturally created through nuclear fusion in stars; he is only produced by cosmic rays and supernovae.,Бор не может натурально создаватся ядерным синтезом в звёздах; он только создан космическими лучами и сверновымы.,硼無法由恆星核融合產生，他只從宇宙射線及超新星爆炸中誕生。,Bore ne peut pas être naturellement créé par la fusion nucléaire des étoiles; Il est seulement produit par des rayons cosmiques et des supernovas.,,El Boro no puede ser creado naturalmente mediante fusión nuclear en las estrellas; El solo es producido por rayos cosmicos y supernovas.,Bor nie może być naturalnie stworzony poprzez fuzję jądrową w gwiazdach; on jest tylko produkowany przez promienie kosmiczne i supernowe.,Boron li kama ala tan wawa insa suno; ona li kama tan kon sewi wawa en pini suno moli.,
+FACT_7,Carbon is the fourth most common element in the universe.,Углерод он четвёртый по распростанённости элемент во вселенной.,碳是宇宙中第四常見的元素。,Carbone est le quatrième élément le plus commun dans l'univers.,,El Carbono es el cuarto elemento mas común en el universo.,Węgiel jest czwartym najczęstrzym pierwiastkiem we wszechświecie.,Carbon li ijo nanpa tu tu pi lon mute insa sewi kon.,
 FACT_8,"Nitrogen is called Azote in some languages, which means ''no life'' in Ancient Greek.","'Nitrogen'' называется Азотом в некоторых языках, значащий ''без жизни'' по Древнегреческому.",氮在日語中被稱為「窒素」，意思是「會讓生物窒息的物質」。,"Azote est encore appelée Nitrogène dans d'autres langues, qui signifie « formateur de salpêtre » en grec ancien.",,"El Nitrógeno se llama ""Azote"" en algunos idiomas, que significa ""Sin vida"" en Griego Antiguo.","Azot jest w niektórych językach nazywany Azote, co oznacza ''brak życia'' w Starożytnym Greckim.",Nitrogen li nimi “Azote” lon toki ante. nimi ni li kama tan toki Aniti: ‘lon ala pi ken lon jan’.,
 FACT_9,Oxygen is the third most common element in the universe.,Кислород он третый по распростанённости элемент во вселенной.,氧其實是宇宙中第三常見的元素。,Oxygène est le troisième élément le plus commun dans l'univers.,,El Oxígeno es el tercer elemento mas común en el universo.,Tlen jest trzecim najczęstrzym pierwiastkiem we wszechświecie.,Oxygen li ijo nanpa tu wan pi lon mute insa sewi kon.,
-FACT_10,"Fluorine is one of the few gases that actually have a colour, in this case a very pale yellow.","Фтор - одна из газов с настоящим цветом, в этом случее очень бледный жёлтый.",,"Fluor est l'une des seuls gaz qui a une couleur, dans son cas un jaune très pale.",,"El Flúor es uno de los pocos gases que realmente tiene color, en este caso es un amarillo muy pálido.","Fluor to jeden z kilku gazów, który naprawdę ma kolor, w tym przypadku bardzo bladożółty.","Fluorine li ijo kon pi lili mute lon poki kon, li wan tan ijo kon lili wan pi jo kule. kule ona li jelo mute lili.",
-FACT_11,Noble gases like Neon never burn.,"Благородные газы, например Неон, не могут гореть.",,Les gaz nobles tel que Néon ne brûlent jamais.,,Los gases nobles como el Neon nunca se queman.,"Gazy szlachetne takie jak Neon, nigdy się nie palą.",Neon en ijo pi kulupu sama li ken ala kama seli.,
-FACT_12,Magnesium is good for your body! You can find her in most fruits and vegetables.,Магний хорощая для вашего тела! Можете её найти в большинстве фруктов и овощей.,,Magnésium est bonne pour ton corps! Tu peux la trouver dans la plupart des fruits et légumes.,,El Magnesio es bueno para tu cuerpo! La puedes encontrar en la mayoria de las frutas y vegetales.,Magnez just dobry dla ciebie! Możesz ją znaleść w większości owoców i warzyw.,Magnesium li pona tawa sijelo sina! ona li lon kili mute.,
-FACT_13,"Aluminium won't protect you from aliens, sorry.","Алюминий не защитит вас от инопланетян, простите.",,"Aluminium ne te protégera pas des aliens, désolé.",,"El Aluminio no te protegerá de los aliens, lo siento.",Niestety Glin nie ochroni cię przed kosmitami.,"Aluminium li ken ala awen e sina tan jan pi sewi kon, pakala.",
-FACT_14,Silicon is in your walls.,Кремний - у вас в стенах.,,Silicium est dans tes murs.,,El Silicio está en tus paredes.,Krzem jest w twoich ścianach.,Silicon li insa e sinpin sina.,
-FACT_15,"Phosphorus is one of the six most common elements in living things, the others being Hydrogen, Carbon, Nitrogen, Oxygen and Sulfur.","Фосфор - один из шести найраспространённих элементов в живых существ, из которых остальные Водород, Углерод, Азот, Кислород и Сера.",,"Phosphore est l'un des six éléments les plus communs dans les êtres vivants, les autres étant Hydrogène, Carbone, Azote, Oxygène et Soufre.",,"El Fósforo es uno de los seis elementos mas comunes en los seres vivos, los otros siendo el Hidrogeno, el Carbono, el Nitrógeno, el Oxígeno y el Azufre","Fosfor jest jednym z sześciu najpowszechniejszych pierwiastków w żywych stworzeniach, pozostałe to: Wodór, Węgiel, Azot, Tlen i Siarka.","Phosphorus li ijo nanpa luka wan pi lon mute insa sijelo pi ken lon. ante li Hydrogen, li Carbon, li Nitrogen, li Oxygen, li Sulfur.",
-FACT_16,Sulfur tends to form eight-atom rings; she's called Octasulfur when she does that.,Сера имеет тенденцию формироватся в кольца по восьми атомам; она называется Восьмесера когда она так делает.,,Soufre a tendance à former des anneaux de huit atomes; Elle est appelée Octasoufre quand elle fait ça.,,El Azufre tiende a formar anillos de ocho átomos; se le llama Octasulfuro cuando hace eso.,Siarka ma tendencję do tworzenia ośmioatomowych pierścieni; w takim przypadku nazywa się ją Oktasiarką.,Sulfur li pali e sike pi ijo luka tu wan. ni la ona li nimi “Octasulfur”.,
-FACT_17,"Chlorine is a halogen, meaning she's extremely reactive and pretty dangerous. That's why she is used to kill bacteria in pools.","Хлор она галоген, то есть она очень сильно реактивная и очень опасная. Из-за этого её используят чтобы убить бактерий в бассейнах.",,"Chlore est un halogène, donc elle est extrêmement réactive et assez dangereuse. C'est pourquoi on l'utilise pour tuer les bactéries dans les piscines.",,"El Cloro es un Halogeno, lo que significa que es extremadamente reactiva y muy peligrosa. Por eso se usa para matar.","Chlor jest fluorowcem, co oznacza, że ona jest bardzo reaktywna i dość niebezpieczna. Właśnie dlatego jest używana do zabijania bakterii w basenach.",Chlorine li ijo wawa; ona li wawa mute li ken pali ike. tan ni la ona li moli e ijo lili ike lon telo moku jan.,
-FACT_18,"Argon is the third most common element in Earth's atmosphere, after Nitrogen and Oxygen.","Аргон третий по распространённости элемент в атмосфере земли, после Азота и Кислорода.",,"Argon est le troisième élément le plus commun dans l'atmosphère terrestre, après Azote et Oxygène.",,"El Argón es el tercer elemento mas común en la atmosfera terrestre, después del Nitrógeno y el Oxígeno.","Argon jest trzecim najczęstrzym pierwiastkiem w atmosferze Ziemii, po Azocie i Tlenie.",Argon li ijo nanpa tu wan pi lon mute insa kon ma. ona li kama tan Nitrogen tan Oxygen.,
+FACT_10,"Fluorine is one of the few gases that actually have a colour, in this case a very pale yellow.","Фтор - одна из газов с настоящим цветом, в этом случее очень бледный жёлтый.",氟是少數有顏色的氣體，她有一個非常淡的黃色。,"Fluor est l'une des seuls gaz qui a une couleur, dans son cas un jaune très pale.",,"El Flúor es uno de los pocos gases que realmente tiene color, en este caso es un amarillo muy pálido.","Fluor to jeden z kilku gazów, który naprawdę ma kolor, w tym przypadku bardzo bladożółty.","Fluorine li ijo kon pi lili mute lon poki kon, li wan tan ijo kon lili wan pi jo kule. kule ona li jelo mute lili.",
+FACT_11,Noble gases like Neon never burn.,"Благородные газы, например Неон, не могут гореть.",惰性氣體，如氖，永遠不會燃燒。,Les gaz nobles tel que Néon ne brûlent jamais.,,Los gases nobles como el Neon nunca se queman.,"Gazy szlachetne takie jak Neon, nigdy się nie palą.",Neon en ijo pi kulupu sama li ken ala kama seli.,
+FACT_12,Magnesium is good for your body! You can find her in most fruits and vegetables.,Магний хорощая для вашего тела! Можете её найти в большинстве фруктов и овощей.,鎂對人體很好！多數蔬菜水果內都有她的存在。,Magnésium est bonne pour ton corps! Tu peux la trouver dans la plupart des fruits et légumes.,,El Magnesio es bueno para tu cuerpo! La puedes encontrar en la mayoria de las frutas y vegetales.,Magnez just dobry dla ciebie! Możesz ją znaleść w większości owoców i warzyw.,Magnesium li pona tawa sijelo sina! ona li lon kili mute.,
+FACT_13,"Aluminium won't protect you from aliens, sorry.","Алюминий не защитит вас от инопланетян, простите.",鋁無法保護你不受外星人危害，抱歉啦。,"Aluminium ne te protégera pas des aliens, désolé.",,"El Aluminio no te protegerá de los aliens, lo siento.",Niestety Glin nie ochroni cię przed kosmitami.,"Aluminium li ken ala awen e sina tan jan pi sewi kon, pakala.",
+FACT_14,Silicon is in your walls.,Кремний - у вас в стенах.,矽... 他在你家的牆壁裡。,Silicium est dans tes murs.,,El Silicio está en tus paredes.,Krzem jest w twoich ścianach.,Silicon li insa e sinpin sina.,
+FACT_15,"Phosphorus is one of the six most common elements in living things, the others being Hydrogen, Carbon, Nitrogen, Oxygen and Sulfur.","Фосфор - один из шести найраспространённих элементов в живых существ, из которых остальные Водород, Углерод, Азот, Кислород и Сера.",磷是六個生物內常見的元素內的一個，其他的有氫、碳、氧、氮、硫。,"Phosphore est l'un des six éléments les plus communs dans les êtres vivants, les autres étant Hydrogène, Carbone, Azote, Oxygène et Soufre.",,"El Fósforo es uno de los seis elementos mas comunes en los seres vivos, los otros siendo el Hidrogeno, el Carbono, el Nitrógeno, el Oxígeno y el Azufre","Fosfor jest jednym z sześciu najpowszechniejszych pierwiastków w żywych stworzeniach, pozostałe to: Wodór, Węgiel, Azot, Tlen i Siarka.","Phosphorus li ijo nanpa luka wan pi lon mute insa sijelo pi ken lon. ante li Hydrogen, li Carbon, li Nitrogen, li Oxygen, li Sulfur.",
+FACT_16,Sulfur tends to form eight-atom rings; she's called Octasulfur when she does that.,Сера имеет тенденцию формироватся в кольца по восьми атомам; она называется Восьмесера когда она так делает.,硫常會自然形成八個原子的環，此時她被稱為環八硫。,Soufre a tendance à former des anneaux de huit atomes; Elle est appelée Octasoufre quand elle fait ça.,,El Azufre tiende a formar anillos de ocho átomos; se le llama Octasulfuro cuando hace eso.,Siarka ma tendencję do tworzenia ośmioatomowych pierścieni; w takim przypadku nazywa się ją Oktasiarką.,Sulfur li pali e sike pi ijo luka tu wan. ni la ona li nimi “Octasulfur”.,
+FACT_17,"Chlorine is a halogen, meaning she's extremely reactive and pretty dangerous. That's why she is used to kill bacteria in pools.","Хлор она галоген, то есть она очень сильно реактивная и очень опасная. Из-за этого её используят чтобы убить бактерий в бассейнах.",氯是一個鹵素，代表她非常容易發生反應，極為危險。這就是為何她常被拿來幫泳池殺菌。,"Chlore est un halogène, donc elle est extrêmement réactive et assez dangereuse. C'est pourquoi on l'utilise pour tuer les bactéries dans les piscines.",,"El Cloro es un Halogeno, lo que significa que es extremadamente reactiva y muy peligrosa. Por eso se usa para matar.","Chlor jest fluorowcem, co oznacza, że ona jest bardzo reaktywna i dość niebezpieczna. Właśnie dlatego jest używana do zabijania bakterii w basenach.",Chlorine li ijo wawa; ona li wawa mute li ken pali ike. tan ni la ona li moli e ijo lili ike lon telo moku jan.,
+FACT_18,"Argon is the third most common element in Earth's atmosphere, after Nitrogen and Oxygen.","Аргон третий по распространённости элемент в атмосфере земли, после Азота и Кислорода.",氬是地球大氣中第三常見的元素，在氧及氮之後。,"Argon est le troisième élément le plus commun dans l'atmosphère terrestre, après Azote et Oxygène.",,"El Argón es el tercer elemento mas común en la atmosfera terrestre, después del Nitrógeno y el Oxígeno.","Argon jest trzecim najczęstrzym pierwiastkiem w atmosferze Ziemii, po Azocie i Tlenie.",Argon li ijo nanpa tu wan pi lon mute insa kon ma. ona li kama tan Nitrogen tan Oxygen.,
 FACT_19,"Bananas contain a tiny bit of antimatter thanks to Potassium-40, who lives in them and spits out positrons.","В бананах есть немного антиматерии из-за Калия-40, который живёт в них и выпускает позитроны.",香蕉裡其實含有一點點反物質，因為裡面的鉀-40會「吐出」正子。,"Les bananes contiennent un tout petit peu d'antimatière grâce à Potassium 40, qui vit dedans et recrache des positons.",,"Las bananas contienen un poquito de antimateria gracias al Potasio-40, quien vive en ellas y escupe positrones.","Banany zawierają troszeczkę antymaterii dzięki Potasowi-40, który żyje w nich i wypluwa pozytrony.",kili palisa jelo li jo e ijo lili pi ante ijo tan Potassium-40. ona li pana e ijo wawa pona.,
 FACT_20,"Calcium is found not only in milk and bones, but also deep inside the Earth's core.","Кальций находется не только в молоке и в косьтах, но ещё и глубоко в ядре земли.",鈣不只在牛奶和骨頭裡，連地球深處的地核也有。,"Calcium se trouve non seulement dans le lait et les os, mais aussi au fin fond du noyau terrestre.",,"El Calcio no solo se encuentra en la leche y los huesos, sino que tambien dentro del Núcleo terrestre.","Wapń jest znaleziony nie tylko w mleku i w kościach, ale także głęboko w jądrze Ziemii.",Calcium li lon ala insa moku telo en kiwen sijelo taso. ona li lon kin insa lape suli pi ma suli.,
 FACT_21,Science is awesome!,Наука - удевительная!,科學，理所當『燃』！,"La science, c'est génial!",,La ciencia es asombrosa!,Nauka jest niesamowita!,nasin ma li wawa!,
@@ -174,48 +182,59 @@ Esc чтобы открыть/закрыть настройки","按下滑鼠�
 滾動滑鼠中鍵  縮放鏡頭
 按下空格鍵  開啟/關閉元素週期表
 退出鍵  開啟/關閉設定
-R鍵 重置場景",Déplace la caméra avec le clic milieu ou droit de la souris,,Botón derecho/del medio del mouse para arrastrar la pantalla,"Środkowy/prawy przycisk myszy, żeby przeciągnąć ekram",luka insa ala luka poka li tawa lukin,
+R鍵 重置場景","Déplace la caméra avec le clic milieu ou droit de la souris
+Zoom avec la molette
+Ouvre et ferme le tableau périodique avec Espace
+Ouvre et ferme les paramètres avec Échap",,"Botón derecho/del medio del mouse para arrastrar la pantalla
+Rueda del mouse para hacer Zoom
+Espacio para abrir o cerrar la tabla periodica
+Esc para abrir o cerrar la pantalla de ajustes
+NOTA DEL TRADUCTOR: En algunos elementos con una media vida demasiado larga, el numero de años puede estar en escala corta o escala larga. 
+La escala corta es usada mayormente en Estados Unidos, Brasil, La mayoria de Asia, gran parte de África, y Oceania. En la cual el numero ""1 000 000 000"" se conoce como ""Billón"". El prefijo cambia de nombre al multiplicar por mil.
+La escala larga es usada mayormente en Hispano-América, Europa y parte de África. En esta, ""1 000 000 000"" es ""Mil millones"", y un billón es ""1 000 000 000 000"". El prefijo cambia de nombre al multiplicar por un millón.","Środkowy/prawy przycisk myszy, żeby przeciągnąć ekran.  Spacja, żeby otworzyć/zamknąć układ okresowy. Esc, żeby otworzyć/zamknąć ustawienia","luka insa anu luka poka li tawa lukin
+sike lili li ante e suli lukin
+nena [Space] li open li pini e lipu pi ijo wan",
 MAIN_CHRISTMAS,Christmas Art,Рождественские Рисунки,聖誕賀圖,Art de Noël,,Arte de Navidad ,Sztuka Świąteczna,sitelen pi tenpo Kima,Lukisan Krismas
 OK,OK,Окей,OK,OK,,OK,OK,pona,Okey
-HL_DECAY,Decays in,Распадает через,,,,,,,
-HL_STABLE,Stable,Стабильный,,,,,,,
-C_WEIGHT,Density,Плотность,,,,,,,
+HL_DECAY,Decays in,Распадает через,衰變倒數:,Désintégration dans,,Decae en,Rozpad w,weka lon,Reput dalam
+HL_STABLE,Stable,Стабильный,穩定,Stable,,Estable,Stabilny,weka lon tenpo ala,Stabil
+C_WEIGHT,Density,Плотность,密度,Densité,,Densidad ,Gęstość,suli kipisi,Ketumpatan
 STATE_SOLID,solid,твёрдый,固體,solide,,sólido,stały,kiwen,pepejal
 STATE_LIQUID,liquid,жидкий,液體,liquide,,liquido,płynny,telo,cairan
 STATE_GAS,gas,газовый,氣體,gaz,,gaseoso ,gazowy,kon,gas
-ETYPE_NONMETAL,nonmetal,неметалл,非金屬,non-métal,,no-metal,niemetal,kiwen ala,
-ETYPE_METALLOID,metalloid,металлоид,類金屬,métalloïde,,metaloide,półmetal,sama kiwen,
-ETYPE_METAL,metal,металл,金屬,métal,,metal,metal,kiwen,
-EGROUP_ALKALIMETAL,alkali metal,щелочной металл,,,,metal alcalino,,,
-EGROUP_ALKALINEEARTHMETAL,alkaline earth metal,щелочноземельный метал,,,,metal alcalinotérreo,,,
-EGROUP_LANTHANOID,lanthanoid,лантаноид,,,,lantanoide,,,
-EGROUP_ACTINOID,actinoid,актиноид,,,,actinoide,,,
-EGROUP_TRIEL,triel,триель,,,,térreo,,,
-EGROUP_TETREL,tetrel,тетрель,,,,carbonoideo,,,
-EGROUP_PNICTOGEN,pnictogen,пниктоген,,,,pnictógeno,,,
-EGROUP_CHALCOGEN,chalcogen,халькоген,,,,anfígeno,,,
-EGROUP_HALOGEN,halogen,галоген,,,,halógeno,,,
-EGROUP_NOBLEGAS,noble gas,благородный газ,,,,gas noble,,,
-EGROUP_NONMETAL,nonmetal,неметалл,,,,no-metal,,,
-EGROUP_EXOTICELEMENT,exotic element,экзотичный элемент,,,,elemento exótico,,,
-EGROUP_TRANSITIONMETAL,transition metal,переходной металл,,,,metal de transición,,,
-EGROUP_SYNTHETICELEMENT,synthetic element,синтетический элемент,,,,elemento sintético,,,
-EGROUP_CAT,cat,кот,,,,gato,,,
-EGROUP_EXOTIC,exotic matter,экзотичная материя,,,,materia exotica,,,
-EGROUP_BUNGY,bugin,багин,,,,,,,
-PGROUP_NEUTRON,neutron,нейтрон,,,,neutrón,,,
-PGROUP_FERMION,fermion,фермион,,,,fermión,,,
-PGROUP_BOSON,boson,бозон,,,,bosón,,,
-PGROUP_NUCLEON,nucleon,нуклон,,,,,,,
-PGROUP_MESON,meson,мезон,,,,mesón,,,
-P_PROTON,Proton,Протон,,,,Protón,,,
-P_ALPHA_PARTICLE,Alpha Particle,Частица Альфа,,,,Particula Alfa,,,
-P_ANTIMUON,Antimuon,Антимюон,,,,Antimuón,,,
-P_PHOTON,Photon,Фотон,,,,,,,
+ETYPE_NONMETAL,nonmetal,неметалл,非金屬,non-métal,,no-metal,niemetal,kiwen ala,bukan logam
+ETYPE_METALLOID,metalloid,металлоид,類金屬,métalloïde,,metaloide,półmetal,sama kiwen,metaloid
+ETYPE_METAL,metal,металл,金屬,métal,,metal,metal,kiwen,logam
+EGROUP_ALKALIMETAL,alkali metal,щелочной металл,鹼金屬,métal alcalin,,metal alcalino,metal alkaliczny,kiwen telo,
+EGROUP_ALKALINEEARTHMETAL,alkaline earth metal,щелочноземельный метал,鹼土金屬,métal alcalino-terreux,,metal alcalinotérreo,metal ziem alkalicznych,kiwen ma,
+EGROUP_LANTHANOID,lanthanoid,лантаноид,鑭系元素,lanthanide,,lantanoide,lantanowiec,ijo pi kulupu wawa wan,
+EGROUP_ACTINOID,actinoid,актиноид,錒系元素,actinide,,actinoide,aktynowiec,ijo pi kulupu wawa tu,
+EGROUP_TRIEL,triel,триель,硼族,icosagène,,térreo,borowiec,ijo pi tu wan,
+EGROUP_TETREL,tetrel,тетрель,碳族,cristallogène,,carbonoideo,węglowiec,ijo pi tu tu,
+EGROUP_PNICTOGEN,pnictogen,пниктоген,氮族,pnictogène,,pnictógeno,azotowiec,ijo luka,
+EGROUP_CHALCOGEN,chalcogen,халькоген,氧族,chalcogène,,anfígeno,tlenowiec,ijo pi luka wan,
+EGROUP_HALOGEN,halogen,галоген,鹵素,halogène,,halógeno,fluorowiec,ijo pi wawa mute,
+EGROUP_NOBLEGAS,noble gas,благородный газ,惰性氣體,gaz noble,,gas noble,gaz szlachetny,kon suno,
+EGROUP_NONMETAL,nonmetal,неметалл,非金屬,non-métal,,no-metal,niemetal,kiwen ala,
+EGROUP_EXOTICELEMENT,exotic element,экзотичный элемент,奇異元素,élément exotique,,elemento exótico,pierwiastek egzotyczny,ijo mute,
+EGROUP_TRANSITIONMETAL,transition metal,переходной металл,過渡金屬,métal de transition,,metal de transición,metal przejściowy,kiwen ante,
+EGROUP_SYNTHETICELEMENT,synthetic element,синтетический элемент,合成元素,élément synthétique,,elemento sintético,pieriwastek syntetyczny,ijo jan,
+EGROUP_CAT,cat,кот,貓,chat,,gato,kot,soweli,
+EGROUP_EXOTIC,exotic matter,экзотичная материя,奇異物質,matière exotique,,materia exotica,materia egzotyczna,ijo wawa,
+EGROUP_BUNGY,bugin,багин,邦吉,bugin,,bugin,bugin,kulupu nasa,
+PGROUP_NEUTRON,neutron,нейтрон,中子,neutron,,neutrón,neutron,ijo pi wawa ala,
+PGROUP_FERMION,fermion,фермион,費米子,fermion,,fermión,fermion,ijo pi lon wan,
+PGROUP_BOSON,boson,бозон,波塞子,boson,,bosón,bozon,ijo pi ken lon poka,
+PGROUP_NUCLEON,nucleon,нуклон,核子,nucléon,,nucleón,nukleon,ijo insa,
+PGROUP_MESON,meson,мезон,介子,méson,,mesón,mezon,ijo pi pana wawa,
+P_PROTON,Proton,Протон,質子,Proton,,Protón,Proton,ijo pi wawa pona,
+P_ALPHA_PARTICLE,Alpha Particle,Частица Альфа,α粒子,Particule Alpha,,Particula Alfa,Cząstka Alfa,ijo tu tu,
+P_ANTIMUON,Antimuon,Антимюон,反緲子,Antimuon,,Antimuón,Antymion,ijo suli pi sama wawa ike,
+P_PHOTON,Photon,Фотон,光子,Photon,,Fotón,Foton,ijo lukin,
 P_PHOTON_DESC,"Photons are massless particles that make up electromagnetic radiation,which includes visible light, UV light, radio waves, etc. High-energy photons can knock electrons out of atoms, this is called the photoelectric effect.","Фотон - безмассные частицы электромагнитного излучения, в котором есть видимый свет, УФ свет, радио волны, и т.д и т.п.
-Высокоэнергитичные фотоны могут сбить электронов из атомов, то что называется Фотоэелктрищный Эффект.",,,,,,,
-EX_QUARKGLUON,Quark-Gluon Plasma,Кваркоглюоновая Плазма,,,,,,,
-EX_YLEM,Ylem,Илем,,,,,,,
+Высокоэнергитичные фотоны могут сбить электронов из атомов, то что называется Фотоэелктрищный Эффект.",光子無重量，是構成電磁波的粒子。電磁波包含可見光、紫外光、無線電波等。能量較高的光子可以把原子內的電子撞飛出去，此現象稱為光電效應。,"Les photons sont des particules sans masse qui constituent le rayonnement électromagnétique, lequel inclut la lumière visible, l'ultraviolet, les ondes radio, etc. Les photons d'un niveau d'énergie élevé peuvent éjecter les éléctrons des atomes, c'est ce qui s'appelle l'effet photoélectrique.",,"Los fotones son particulas sin masa que conforman la radiación electromagnetica, que incluye la luz visible, la luz UltraVioleta, Ondas de radio, etc. Fotones de alta energia pueden arrancar electrones fuera de los átomos, esto se llama el efecto fotoelectrico.",,"ijo lukin li ijo lili pi suli ala. ona li pali e wawa suno kon. wawa li jo e walo lukin, e walo lukin ala, e walo ante. ijo lukin pi wawa mute li ken weka e ijo pi wawa ike tan ijo kulupu. nimi ni li ""photoelectric effect"".",
+EX_QUARKGLUON,Quark-Gluon Plasma,Кваркоглюоновая Плазма,夸克-膠子電漿,Plasma quarks-gluons,,Plasma de Quarks y Gluones,Plazma Kwarko-Gluonowa,telo wawa pi ijo lili,
+EX_YLEM,Ylem,Илем,Ylem,Ylem,,Ylem,Ylem,ijo Ilen,
 EX_QUARKGLUON_DESC,"Quark-gluon plasma is a hot, dense soup of subatomic particles such as the quarks and gluons that give the substance its name.
 This type of matter is thought to have existed in the early moments of the Big Bang.
 QGP is full of violently interacting particles and emits a vast amount of electromagnetic radiation.
@@ -223,275 +242,287 @@ High-energy experiments in particle accelerators such as the Large Hadron Collid
 often briefly create this exotic substance in the process of smashing protons together.","Кваркоглюоновая Плазма - горячий, плотный суп податомных частиц как например кварки и глюоны из-за которых названо это вещиство.
 Думают что этот вид материи существовал в начале большого взрыва.
 КГП полна сильно взаимодействоющихся частиц и излучает очень много электромагнитного излучения.
-Высокоэнергитичные эксперементы в ускорителях частиц как например Большой Столкновитель Гадронов часто создают это экзотичное вещиство на мало времени в процессе столкновения протонов.",,,,,,,
+Высокоэнергитичные эксперементы в ускорителях частиц как например Большой Столкновитель Гадронов часто создают это экзотичное вещиство на мало времени в процессе столкновения протонов.",夸克-膠子電漿 (QGP) 是一團非常熱且高密度的次原子粒子，如夸克和膠子，所構成的物質。據信在宇宙大霹靂後最早的時刻這種物質曾經存在過。QGP 充滿劇烈互動的粒子，並會釋放非常多的電磁波。高能粒子加速器 (如 LHC) 的實驗常會在碰撞質子時短暫產生這種物質。,"Le plasma de quarks et de gluons (aussi appelé ""QGP"") est une soupe chaude et dense de particules subatomiques comme les quarks et les gluons qui donnent à la substance son nom.
+On pense que ce type de matière a existé durant les premiers moments du Big Bang.
+Le QGP est rempli de particules intéragissant violemment. Il émet une quantité vaste de rayonnement électromagnétique.
+Les expérimentations à haute énergie menées dans des accélérateurs de particules tels que le Grand Collisionneur de Hadrons créent souvent brièvement cette substance éxotique lors de collisions de protons.",,"El Plasma de Quarks y Gluones es una ""sopa"" caliente y densa de particulas subatomicas como los quarks y los gluones, las cuales dan el nombre a esta sustancia.
+Se cree quue este tipo de materia existió en los primeros momentos del Big Bang.
+El PQG esta lleno de particulas que interacciónan violentamente y emiten vastas cantidades de radiación electromagnetica.
+Experimentos de alta energia en aceleradores de particulas tales como el LHC suelen crear esta sustancia exotica por unos instantes en el proceso de chocar protones entre ellos.",,telo wawa pi ijo lili li kulupu seli suli pi ijo lili mute. ijo sama ni li ken lon lon tenpo open pi sewi kon. ni li jo e ijo wawa mute li pana e wawa suno kon mute. ijo pi wawa pona li pakala tu la pali pi wawa mute lon ilo pi wawa tawa ijo lili li ken lon e ni lon tenpo lili.,
 EX_YLEM_DESC,"Ylem is what physicists George Gamow and Ralph Alpher called the theoretical ultra-dense state of matter that existed in the first moments after the beginning of the Universe.
 A teaspoon of ylem would contain more mass than a galaxy.
 Modern science struggles to describe matter of such insane density.","Илем - имя которое дали физики Джордж Гамов и Ральф Альфер теоретичному очень плотному состоянию вещества который существовал в первых моментах после начала Вселенной.
 Чайноя ложка илема была бы более массивной чем целая галаксия.
-Современная наука не может понять вещество с такой безумной плотностью.",,,,,,,
-DARM_HI,HI,АЛЁ,,,,,,,
-DARM_HAI,HAI :3,АЛЁ :3,,,,,,,
-DARM_HUP,HUP!,ОПЬ!,,,,,,,
-DARM_BYE,BYE :3,ПОКА :3,,,,,,,
-DARM_SCREAM,AAAAH,ААААА,,,,,,,
-DARM_CONFUSE,!?!?!,ЧЁ?!?,,,,,,,
-ELEMENT_0,Muonium,Мюоний,,,,Muónio,,,
-ELEMENT_1,Hydrogen,Водород,,,,Hidrógeno ,,,
-ELEMENT_2,Helium,Гелий,,,,Helio,,,
-ELEMENT_3,Lithium,Литий,,,,Litio ,,,
-ELEMENT_4,Beryllium,Берилий,,,,Berilio,,,
-ELEMENT_5,Boron,Бор,,,,Boro,,,
-ELEMENT_6,Carbon,Углерод,,,,Carbono,,,
-ELEMENT_7,Nitrogen,Азот,,,,Nitrógeno ,,,
-ELEMENT_8,Oxygen,Кислород,,,,Oxígeno ,,,
-ELEMENT_9,Fluorine,Фтор,,,,Fluor,,,
-ELEMENT_10,Neon,Неон,,,,Neón ,,,
-ELEMENT_11,Sodium,Натрий,,,,Sodio,,,
-ELEMENT_12,Magnesium,Магнезий,,,,Magnesio ,,,
-ELEMENT_13,Aluminium,Алюминий,,,,Aluminio,,,
-ELEMENT_14,Silicon,Кремний,,,,Silicio,,,
-ELEMENT_15,Phosphorus,Фосфор,,,,Fosforo,,,
-ELEMENT_16,Sulfur,Сера,,,,Azufre,,,
-ELEMENT_17,Chlorine,Хлор,,,,Cloro,,,
-ELEMENT_18,Argon,Аргон,,,,Argón ,,,
-ELEMENT_19,Potassium,Калий,,,,Potasio ,,,
-ELEMENT_20,Calcium,Кальций,,,,Calcio,,,
-ELEMENT_21,Scandium,Скандий,,,,Escandio,,,
-ELEMENT_22,Titanium,Титаний,,,,Titanio,,,
-ELEMENT_23,Vanadium,Ванадий,,,,Vanadio,,,
-ELEMENT_24,Chromium,Хром,,,,Cromo,,,
-ELEMENT_25,Manganese,Марганец,,,,Manganeso,,,
-ELEMENT_26,Iron,Железо,,,,Hierro,,,
-ELEMENT_27,Cobalt,Кобальт,,,,Cobalto,,,
-ELEMENT_28,Nickel,Никель,,,,Niquel,,,
-ELEMENT_29,Copper,Медь,,,,Cobre,,,
-ELEMENT_30,Zinc,Цинк,,,,Zinc,,,
-ELEMENT_31,Gallium,Галлий,,,,Galio,,,
-ELEMENT_32,Germanium,Германий,,,,Germanio,,,
-ELEMENT_33,Arsenic,Мышьяк,,,,Arsenico,,,
-ELEMENT_34,Selenium,Селен,,,,Selenio,,,
-ELEMENT_35,Bromine,Бром,,,,Bromo,,,
-ELEMENT_36,Krypton,Криптон,,,,Kriptón,,,
-ELEMENT_37,Rubidium,Рубидий,,,,Rubidio,,,
-ELEMENT_38,Strontium,Стронций,,,,Estroncio,,,
-ELEMENT_39,Yttrium,Иттрий,,,,Itrio,,,
-ELEMENT_40,Zirconium,Цирконий,,,,Zirconio,,,
-ELEMENT_41,Niobium,Ниобий,,,,Niobio,,,
-ELEMENT_42,Molybdenum,Молибден,,,,Molibdeno ,,,
-ELEMENT_43,Technetium,Технеций,,,,Tecnecio,,,
-ELEMENT_44,Ruthenium,Рутений,,,,Rutenio,,,
-ELEMENT_45,Rhodium,Родий,,,,Rodii,,,
-ELEMENT_46,Palladium,Палладий,,,,Paladio,,,
-ELEMENT_47,Silver,Серебро,,,,Plata,,,
-ELEMENT_48,Cadmium,Кадмий,,,,Cadmio,,,
-ELEMENT_49,Indium,Индий,,,,Indio,,,
-ELEMENT_50,Tin,Олово,,,,Estaño,,,
-ELEMENT_51,Antimony,Сурьма,,,,Antimonio,,,
-ELEMENT_52,Tellurium,Теллур,,,,Telurio,,,
-ELEMENT_53,Iodine,Йод,,,,Iodo,,,
-ELEMENT_54,Xenon,Ксенон,,,,Xenón,,,
-ELEMENT_55,Caesium,Цезий,,,,Cesio,,,
-ELEMENT_56,Barium,Барий,,,,Bario,,,
-ELEMENT_57,Lanthanum,Лантан,,,,Lantano,,,
-ELEMENT_58,Cerium,Церий,,,,Cerio,,,
-ELEMENT_59,Praseodymium,Празеодим,,,,Praseodimio,,,
-ELEMENT_60,Neodymium,Неодим,,,,Neodimio,,,
-ELEMENT_61,Promethium,Прометий,,,,Prometio,,,
-ELEMENT_62,Samarium,Самарий,,,,Samario,,,
-ELEMENT_63,Europium,Европий,,,,Europio,,,
-ELEMENT_64,Gadolinium,Гадолиний,,,,Gadolinio,,,
-ELEMENT_65,Terbium,Тербий,,,,Terbio,,,
-ELEMENT_66,Dysprosium,Диспрозий,,,,Disprosio,,,
-ELEMENT_67,Holmium,Гольмий,,,,Holmio,,,
-ELEMENT_68,Erbium,Эрбий,,,,Erbio,,,
-ELEMENT_69,Thulium,Тулий,,,,Tulio,,,
-ELEMENT_70,Ytterbium,Иттербий,,,,Iterbio,,,
-ELEMENT_71,Lutetium,Лютеций,,,,Lutecio,,,
-ELEMENT_72,Hafnium,Гафний,,,,Hafnio,,,
-ELEMENT_73,Tantalum,Тантал,,,,Tántalo ,,,
-ELEMENT_74,Tungsten,Вольфрам,,,,Wolframio,,,
-ELEMENT_75,Rhenium,Рений,,,,Renio,,,
-ELEMENT_76,Osmium,Осмий,,,,Osmio,,,
-ELEMENT_77,Iridium,Иридий,,,,Iridio,,,
-ELEMENT_78,Platinum,Платина,,,,Platino,,,
-ELEMENT_79,Gold,Золото,,,,Oro,,,Emas
-ELEMENT_80,Mercury,Ртуть,,,,Mercurio,,,
-ELEMENT_81,Thallium,Таллий,,,,Talio,,,
-ELEMENT_82,Lead,Свинец,,,,Plomo,,,
-ELEMENT_83,Bismuth,Висмут,,,,Bismuto,,,
-ELEMENT_84,Polonium,Полоний,,,,Polonio,,,
-ELEMENT_85,Astatine,Астат,,,,Ástato,,,
-ELEMENT_86,Radon,Радон,,,,Radón,,,
-ELEMENT_87,Francium,Франций,,,,Francio,,,
-ELEMENT_88,Radium,Радий,,,,Radio,,,
-ELEMENT_89,Actinium,Актиний,,,,Actinio,,,
-ELEMENT_90,Thorium,Торий,,,,Torio,,,
-ELEMENT_91,Protactinium,Протактиний,,,,Protactinio,,,
-ELEMENT_92,Uranium,Уран,,,,Uranio,,,
-ELEMENT_93,Neptunium,Нептуний,,,,Neptunio,,,
-ELEMENT_94,Plutonium,Плутоний,,,,Plutonio,,,
-ELEMENT_95,Americium,Америций,,,,Americio,,,
-ELEMENT_96,Curium,Кюрий,,,,Curio,,,
-ELEMENT_97,Berkelium,Берклий,,,,,,,
-ELEMENT_98,Californium,Калифорний,,,,,,,
-ELEMENT_99,Einsteinium,Эйнштейний,,,,,,,
-ELEMENT_100,Fermium,Фермий,,,,,,,
-ELEMENT_101,Mendelevium,Менделевий,,,,,,,
-ELEMENT_102,Nobelium,Нобелий,,,,,,,
-ELEMENT_103,Lawrencium,Лоуренсий,,,,,,,
-ELEMENT_104,Rutherfordium,Резерфордий,,,,,,,
-ELEMENT_105,Dubnium,Дубний,,,,,,,
-ELEMENT_106,Seaborgium,Сиборгий,,,,,,,
-ELEMENT_107,Bohrium,Борий,,,,,,,
-ELEMENT_108,Hassium,Хассий,,,,,,,
-ELEMENT_109,Meitnerium,Мейтнерий,,,,,,,
-ELEMENT_110,Darmstadtium,Дармштадтий,,,,,,,
-ELEMENT_111,Roentgenium,Рентгений,,,,,,,
-ELEMENT_112,Copernicium,Коперниций,,,,,,,
-ELEMENT_113,Nihonium,Нихоний,,,,,,,
-ELEMENT_114,Flerovium,Флеровий,,,,,,,
-ELEMENT_115,Moscovium,Московий,,,,,,,
-ELEMENT_116,Livermorium,Ливерморий,,,,,,,
-ELEMENT_117,Tennessine,Теннессин,,,,,,,
-ELEMENT_118,Oganesson,Оганесон,,,,,,,
-ELEMENT_119,Ununennium,Унунэнний,,,,,,,
-ELEMENT_120,Unbinilium,Убинулий,,,,,,,
-ELEMENT_SYMBOL_0,Mu,Мю,,,,,,,
-ELEMENT_SYMBOL_1,H,Х,,,,,,,
-ELEMENT_SYMBOL_2,He,Хе,,,,,,,
-ELEMENT_SYMBOL_3,Li,Ли,,,,,,,
-ELEMENT_SYMBOL_4,Be,Бе,,,,,,,
-ELEMENT_SYMBOL_5,B,Б,,,,,,,
-ELEMENT_SYMBOL_6,C,Ц,,,,,,,
-ELEMENT_SYMBOL_7,N,Н,,,,,,,
-ELEMENT_SYMBOL_8,O,О,,,,,,,
-ELEMENT_SYMBOL_9,F,Ф,,,,,,,
-ELEMENT_SYMBOL_10,Ne,Не,,,,,,,
-ELEMENT_SYMBOL_11,Na,На,,,,,,,
-ELEMENT_SYMBOL_12,Mg,Мг,,,,,,,
-ELEMENT_SYMBOL_13,Al,Ал,,,,,,,
-ELEMENT_SYMBOL_14,Si,Си,,,,,,,
-ELEMENT_SYMBOL_15,P,П,,,,,,,
-ELEMENT_SYMBOL_16,S,С,,,,,,,
-ELEMENT_SYMBOL_17,Cl,Кл,,,,,,,
-ELEMENT_SYMBOL_18,Ar,Ар,,,,,,,
-ELEMENT_SYMBOL_19,K,К,,,,,,,
-ELEMENT_SYMBOL_20,Ca,Ка,,,,,,,
-ELEMENT_SYMBOL_21,Sc,Ск,,,,,,,
-ELEMENT_SYMBOL_22,Ti,Ти,,,,,,,
-ELEMENT_SYMBOL_23,V,В,,,,,,,
-ELEMENT_SYMBOL_24,Cr,Кр,,,,,,,
-ELEMENT_SYMBOL_25,Mn,Мн,,,,,,,
-ELEMENT_SYMBOL_26,Fe,Фе,,,,,,,
-ELEMENT_SYMBOL_27,Co,Ко,,,,,,,
-ELEMENT_SYMBOL_28,Ni,Ни,,,,,,,
-ELEMENT_SYMBOL_29,Cu,Ку,,,,,,,
-ELEMENT_SYMBOL_30,Zn,Цн,,,,,,,
-ELEMENT_SYMBOL_31,Ga,Га,,,,,,,
-ELEMENT_SYMBOL_32,Ge,Ге,,,,,,,
-ELEMENT_SYMBOL_33,As,Ас,,,,,,,
-ELEMENT_SYMBOL_34,Se,Се,,,,,,,
-ELEMENT_SYMBOL_35,Br,Бр,,,,,,,
-ELEMENT_SYMBOL_36,Kr,Кр,,,,,,,
-ELEMENT_SYMBOL_37,Rb,Рб,,,,,,,
-ELEMENT_SYMBOL_38,Sr,Ср,,,,,,,
-ELEMENT_SYMBOL_39,Y,И,,,,,,,
-ELEMENT_SYMBOL_40,Zr,Цр,,,,,,,
-ELEMENT_SYMBOL_41,Nb,Нб,,,,,,,
-ELEMENT_SYMBOL_42,Mo,Мо,,,,,,,
-ELEMENT_SYMBOL_43,Tc,Тк,,,,,,,
-ELEMENT_SYMBOL_44,Ru,Ру,,,,,,,
-ELEMENT_SYMBOL_45,Rh,Рх,,,,,,,
-ELEMENT_SYMBOL_46,Pd,Пд,,,,,,,
-ELEMENT_SYMBOL_47,Ag,Аг,,,,,,,
-ELEMENT_SYMBOL_48,Cd,Кд,,,,,,,
-ELEMENT_SYMBOL_49,In,Ин,,,,,,,
-ELEMENT_SYMBOL_50,Sn,Сн,,,,,,,
-ELEMENT_SYMBOL_51,Sb,Сб,,,,,,,
-ELEMENT_SYMBOL_52,Te,Те,,,,,,,
-ELEMENT_SYMBOL_53,I,Й,,,,,,,
-ELEMENT_SYMBOL_54,Xe,Ксе,,,,,,,
-ELEMENT_SYMBOL_55,Cs,Цс,,,,,,,
-ELEMENT_SYMBOL_56,Ba,Ба,,,,,,,
-ELEMENT_SYMBOL_57,La,Ла,,,,,,,
-ELEMENT_SYMBOL_58,Ce,Це,,,,,,,
-ELEMENT_SYMBOL_59,Pr,Пр,,,,,,,
-ELEMENT_SYMBOL_60,Nd,Нд,,,,,,,
-ELEMENT_SYMBOL_61,Pm,Пм,,,,,,,
-ELEMENT_SYMBOL_62,Sm,См,,,,,,,
-ELEMENT_SYMBOL_63,Eu,Еу,,,,,,,
-ELEMENT_SYMBOL_64,Gd,Гд,,,,,,,
-ELEMENT_SYMBOL_65,Tb,Тб,,,,,,,
-ELEMENT_SYMBOL_66,Dy,Ди,,,,,,,
-ELEMENT_SYMBOL_67,Ho,Го,,,,,,,
-ELEMENT_SYMBOL_68,Er,Эр,,,,,,,
-ELEMENT_SYMBOL_69,Tm,Тм,,,,,,,
-ELEMENT_SYMBOL_70,Yb,Иб,,,,,,,
-ELEMENT_SYMBOL_71,Lu,Лю,,,,,,,
-ELEMENT_SYMBOL_72,Hf,Гф,,,,,,,
-ELEMENT_SYMBOL_73,Ta,Та,,,,,,,
-ELEMENT_SYMBOL_74,W,Во,,,,,,,
-ELEMENT_SYMBOL_75,Re,Ре,,,,,,,
-ELEMENT_SYMBOL_76,Os,Ос,,,,,,,
-ELEMENT_SYMBOL_77,Ir,Ир,,,,,,,
-ELEMENT_SYMBOL_78,Pt,Пт,,,,,,,
-ELEMENT_SYMBOL_79,Au,Ау,,,,,,,
-ELEMENT_SYMBOL_80,Hg,Хг,,,,,,,
-ELEMENT_SYMBOL_81,Tl,Тл,,,,,,,
-ELEMENT_SYMBOL_82,Pb,Пб,,,,,,,
-ELEMENT_SYMBOL_83,Bi,Би,,,,,,,
-ELEMENT_SYMBOL_84,Po,По,,,,,,,
-ELEMENT_SYMBOL_85,At,Ат,,,,,,,
-ELEMENT_SYMBOL_86,Rn,Рн,,,,,,,
-ELEMENT_SYMBOL_87,Fr,Фр,,,,,,,
-ELEMENT_SYMBOL_88,Ra,Ра,,,,,,,
-ELEMENT_SYMBOL_89,Ac,Ак,,,,,,,
-ELEMENT_SYMBOL_90,Th,Тх,,,,,,,
-ELEMENT_SYMBOL_91,Pa,Па,,,,,,,
-ELEMENT_SYMBOL_92,U,У,,,,,,,
-ELEMENT_SYMBOL_93,Np,Нп,,,,,,,
-ELEMENT_SYMBOL_94,Pu,Пу,,,,,,,
-ELEMENT_SYMBOL_95,Am,Ам,,,,,,,
-ELEMENT_SYMBOL_96,Cm,Км,,,,,,,
-ELEMENT_SYMBOL_97,Bk,Бк,,,,,,,
-ELEMENT_SYMBOL_98,Cf,Кф,,,,,,,
-ELEMENT_SYMBOL_99,Es,Эс,,,,,,,
-ELEMENT_SYMBOL_100,Fm,Фм,,,,,,,
-ELEMENT_SYMBOL_101,Md,Мд,,,,,,,
-ELEMENT_SYMBOL_102,No,Но,,,,,,,
-ELEMENT_SYMBOL_103,Lr,Лр,,,,,,,
-ELEMENT_SYMBOL_104,Rf,Рф,,,,,,,
-ELEMENT_SYMBOL_105,Db,Дб,,,,,,,
-ELEMENT_SYMBOL_106,Sg,Сг,,,,,,,
-ELEMENT_SYMBOL_107,Bh,Бх,,,,,,,
-ELEMENT_SYMBOL_108,Hs,Хс,,,,,,,
-ELEMENT_SYMBOL_109,Mt,Мт,,,,,,,
-ELEMENT_SYMBOL_110,Ds,Дш,,,,,,,
-ELEMENT_SYMBOL_111,Rg,Рг,,,,,,,
-ELEMENT_SYMBOL_112,Cn,Кн,,,,,,,
-ELEMENT_SYMBOL_113,Nh,Нх,,,,,,,
-ELEMENT_SYMBOL_114,Fl,Фл,,,,,,,
-ELEMENT_SYMBOL_115,Mc,Мк,,,,,,,
-ELEMENT_SYMBOL_116,Lv,Лв,,,,,,,
-ELEMENT_SYMBOL_117,Ts,Тс,,,,,,,
-ELEMENT_SYMBOL_118,Og,Ог,,,,,,,
-ELEMENT_SYMBOL_119,Uue,Ууэ,,,,,,,
-ELEMENT_SYMBOL_120,Ubn,Убн,,,,,,,
+Современная наука не может понять вещество с такой безумной плотностью.","Ylem 是 George Gamow 及 Ralph Alpher 兩位物理學家具理論推測大霹靂後最初的時刻可能存在一種超高密度的物質態，他們稱其為 Yelm。
+一茶匙大小的 Yelm 比一整個銀河系還要更重。
+現代科學難以描述這種密度實在誇張高的物質。","Ylem est ce que les physiciens George Gamow et Ralph Alpher ont appelé l'état de matière théorique ultra-dense qui aurait existé durant les tout premiers moments après le début de l'Univers.
+Une cuillère à café d'ylem contiendrait plus de masse qu'une galaxie.
+La science moderne a du mal à décrire la matière d'une telle densité démesurée.",,"El Ylem es lo que los Fisicos George Gamow y Ralph Alpher llamaron al teoretico estado ultra-denso de la materia que existió en los primeros instantes justo despues del inicio del Universo.
+Una cucharada de té llena de ""Ylem"" contendria mas masa que una galaxia entera.
+A la ciencia moderna le cuesta describir la materia de tal densidad.",,"iji Ilen li ijo suli pi wawa mute a, lon tenpo open pi sewi kon. ni li jo e suli mute; kulupu lili li jo e suli sama kulupu sewi kon. sona pi nasin ma lon tenpo ni li ken ala toki e ijo sama ni.",
+DARM_HI,HI,АЛЁ,你好,SLT,,HOLA,CZEŚĆ,TOKI,HAI
+DARM_HAI,HAI :3,АЛЁ :3,嗨 :3,BJR :3,,HOLI :3,CZEŚĆ :3,TOKII :3,HAI :3
+DARM_HUP,HUP!,ОПЬ!,喝！,HOP!,,HUP!,HOP!,A!,HUP!
+DARM_BYE,BYE :3,ПОКА :3,掰 :3,A+ :3,,BYE :3,PA :3,MI TAWA :3,BAI :3
+DARM_SCREAM,AAAAH,ААААА,啊啊啊啊啊,AAAAH,,AAAAH,AAAAH,AAAAAA,AAAAH
+DARM_CONFUSE,!?!?!,ЧЁ?!?,!?!?!,!?!?!,,!?!?!,!?!?!,!?!?!,!?!?!
+ELEMENT_0,Muonium,Мюоний,緲子偶素,Muonium,,Muónio,Mionium,ijo wawa Mulonijan,Muonium
+ELEMENT_1,Hydrogen,Водород,氫,Hydrogène,,Hidrógeno ,Wodór,telo Pasosen,Hidrogen
+ELEMENT_2,Helium,Гелий,氦,Hélium,,Helio,Hel,suno Pilijan,Helium
+ELEMENT_3,Lithium,Литий,鋰,Lithium,,Litio ,Lit,kiwen Lisijan,Litium
+ELEMENT_4,Beryllium,Берилий,鈹,Béryllium,,Berilio,Beryl,kiwen Pelilijan,Berilium
+ELEMENT_5,Boron,Бор,硼,Bore,,Boro,Bor,kiwen Polon,Boron
+ELEMENT_6,Carbon,Углерод,碳,Carbone,,Carbono,Węgiel,ko Kapon,Karbon
+ELEMENT_7,Nitrogen,Азот,氮,Azote,,Nitrógeno ,Azot,telo Nasosen,Nitrogen
+ELEMENT_8,Oxygen,Кислород,氧,Oxygène,,Oxígeno ,Tlen,telo Osisen,Oksigen
+ELEMENT_9,Fluorine,Фтор,氟,Fluor,,Fluor,Fluor,ko Polin,Fluorin
+ELEMENT_10,Neon,Неон,氖,Néon,,Neón ,Neon,suno Nijon,Neon
+ELEMENT_11,Sodium,Натрий,鈉,Sodium,,Sodio,Sód,kiwen Sosijan,Natrium
+ELEMENT_12,Magnesium,Магнезий,鎂,Magnésium,,Magnesio ,Magnez,kiwen Manisijan,Magnesium
+ELEMENT_13,Aluminium,Алюминий,鋁,Aluminium,,Aluminio,Glin,kiwen Aluminijan,Aluminium
+ELEMENT_14,Silicon,Кремний,矽,Silicium,,Silicio,Krzem,kiwen Silikon,Silikon
+ELEMENT_15,Phosphorus,Фосфор,磷,Phosphore,,Fosforo,Fosfor,ko Posolo,Fosforus
+ELEMENT_16,Sulfur,Сера,硫,Soufre,,Azufre,Siarka,ko Sopo,Sulfur
+ELEMENT_17,Chlorine,Хлор,氯,Chlore,,Cloro,Chlor,ko Kolin,Klorin
+ELEMENT_18,Argon,Аргон,氬,Argon,,Argón ,Argon,suno Akon,Argon
+ELEMENT_19,Potassium,Калий,鉀,Potassium,,Potasio ,Potas,kiwen Potasijan,Kalium
+ELEMENT_20,Calcium,Кальций,鈣,Calcium,,Calcio,Wapń,kiwen Kasijan,Kalsium
+ELEMENT_21,Scandium,Скандий,鈧,Scandium,,Escandio,Skand,kiwen Sansijan,Skandium
+ELEMENT_22,Titanium,Титаний,鈦,Titane,,Titanio,Tytan,kiwen Tatenijan,Titanium
+ELEMENT_23,Vanadium,Ванадий,釩,Vanadium,,Vanadio,Wanad,kiwen Panesijan,Vanadium
+ELEMENT_24,Chromium,Хром,鉻,Chrome,,Cromo,Chrom,kiwen Komijan,Kromium
+ELEMENT_25,Manganese,Марганец,錳,Manganèse,,Manganeso,Mangan,kiwen Mankani,Mangan
+ELEMENT_26,Iron,Железо,鐵,Fer,,Hierro,Żelazo,kiwen Ilon,Ferum
+ELEMENT_27,Cobalt,Кобальт,鈷,Cobalt,,Cobalto,Kobalt,kiwen Kopata,Kobalt
+ELEMENT_28,Nickel,Никель,鎳,Nickel,,Niquel,Nikiel,kiwen Niko,Nikel
+ELEMENT_29,Copper,Медь,銅,Cuivre,,Cobre,Miedź,kiwen Kopa,Kuprum
+ELEMENT_30,Zinc,Цинк,鋅,Zinc,,Zinc,Cynk,kiwen Sin,Zink
+ELEMENT_31,Gallium,Галлий,鎵,Gallium,,Galio,Gal,kiwen Kalijan,Galium
+ELEMENT_32,Germanium,Германий,鍺,Germanium,,Germanio,German,kiwen Somenijan,Germanium
+ELEMENT_33,Arsenic,Мышьяк,砷,Arsenic,,Arsenico,Arsen,ko Aseni,Arsenik
+ELEMENT_34,Selenium,Селен,硒,Sélénium,,Selenio,Selen,ko Selinijan,Selenium
+ELEMENT_35,Bromine,Бром,溴,Brome,,Bromo,Brom,ko Pomin,Bromin
+ELEMENT_36,Krypton,Криптон,氪,Krypton,,Kriptón,Krypton,suno Kiton,Kripton
+ELEMENT_37,Rubidium,Рубидий,銣,Rubidium,,Rubidio,Rubid,,Rubidium
+ELEMENT_38,Strontium,Стронций,鍶,Strontium,,Estroncio,Stront,,Strontium
+ELEMENT_39,Yttrium,Иттрий,釔,Yttrium,,Itrio,Itr,,Ytrium
+ELEMENT_40,Zirconium,Цирконий,鋯,Zirconium,,Zirconio,Cyrkon,,Zirkonium
+ELEMENT_41,Niobium,Ниобий,鈮,Niobium,,Niobio,Niob,,Niobium
+ELEMENT_42,Molybdenum,Молибден,鉬,Molybdène,,Molibdeno ,Molibden,,Molibdenum
+ELEMENT_43,Technetium,Технеций,鎝,Technétium,,Tecnecio,Technet,,Teknetium
+ELEMENT_44,Ruthenium,Рутений,釕,Ruthénium,,Rutenio,Ruten,,Rutenium
+ELEMENT_45,Rhodium,Родий,銠,Rhodium,,Rodio,Rod,,Rodium
+ELEMENT_46,Palladium,Палладий,鈀,Palladium,,Paladio,Pallad,,Paladium
+ELEMENT_47,Silver,Серебро,銀,Argent,,Plata,Srebro,,Argentum
+ELEMENT_48,Cadmium,Кадмий,鎘,Cadmium,,Cadmio,Kadm,,Kadmium
+ELEMENT_49,Indium,Индий,銦,Indium,,Indio,Ind,,Indium
+ELEMENT_50,Tin,Олово,錫,Étain,,Estaño,Cyna,,Stanum
+ELEMENT_51,Antimony,Сурьма,銻,Antimoine,,Antimonio,Antymon,,Antimoni
+ELEMENT_52,Tellurium,Теллур,碲,Tellure,,Telurio,Tellur,,Telurium
+ELEMENT_53,Iodine,Йод,碘,Iode,,Iodo,Jod,,Iodin
+ELEMENT_54,Xenon,Ксенон,氙,Xénon,,Xenón,Ksenon,,Xenon
+ELEMENT_55,Caesium,Цезий,銫,Césium,,Cesio,Cez,,Sesium
+ELEMENT_56,Barium,Барий,鋇,Baryum,,Bario,Bar,,Barium
+ELEMENT_57,Lanthanum,Лантан,鑭,Lanthane,,Lantano,Lantan,,Lantanum
+ELEMENT_58,Cerium,Церий,,Cérium,,Cerio,Cer,,Serium
+ELEMENT_59,Praseodymium,Празеодим,,Praséodyme,,Praseodimio,Prazeodym,,Praseodimium
+ELEMENT_60,Neodymium,Неодим,,Néodyme,,Neodimio,Neodym,,Neodimium
+ELEMENT_61,Promethium,Прометий,,Prométhium,,Prometio,Promet,,Prometium
+ELEMENT_62,Samarium,Самарий,,Samarium,,Samario,Samar,,Samarium
+ELEMENT_63,Europium,Европий,,Europium,,Europio,Europ,,Europium
+ELEMENT_64,Gadolinium,Гадолиний,,Gadolinium,,Gadolinio,Gadolin,,Gadolinium
+ELEMENT_65,Terbium,Тербий,,Terbium,,Terbio,Terb,,Terbium
+ELEMENT_66,Dysprosium,Диспрозий,,Dysprosium,,Disprosio,Dysproz,,Disprosium
+ELEMENT_67,Holmium,Гольмий,,Holmium,,Holmio,Holm,,Holmium
+ELEMENT_68,Erbium,Эрбий,,Erbium,,Erbio,Erb,,Erbium
+ELEMENT_69,Thulium,Тулий,,Thulium,,Tulio,Tul,,Tulium
+ELEMENT_70,Ytterbium,Иттербий,,Ytterbium,,Iterbio,Iterb,,Yterbium
+ELEMENT_71,Lutetium,Лютеций,,Lutécium,,Lutecio,Lutet,,Lutetium
+ELEMENT_72,Hafnium,Гафний,,Hafnium,,Hafnio,Hafn,,Hafnium
+ELEMENT_73,Tantalum,Тантал,,Tantale,,Tántalo ,Tantal,,Tantalum
+ELEMENT_74,Tungsten,Вольфрам,,Tungstène,,Wolframio,Wolfram,,Tungsten
+ELEMENT_75,Rhenium,Рений,,Rhénium,,Renio,Ren,,Renium
+ELEMENT_76,Osmium,Осмий,,Osmium,,Osmio,Osm,,Osmium
+ELEMENT_77,Iridium,Иридий,,Iridium,,Iridio,Iryd,,Iridium
+ELEMENT_78,Platinum,Платина,,Platine,,Platino,Platyna,,Platinum
+ELEMENT_79,Gold,Золото,,Or,,Oro,Złoto,,Aurum
+ELEMENT_80,Mercury,Ртуть,,Mercure,,Mercurio,Rtęć,,Hidrargirum
+ELEMENT_81,Thallium,Таллий,,Thallium,,Talio,Tal,,Talium
+ELEMENT_82,Lead,Свинец,,Plomb,,Plomo,Ołów,,Plumbum
+ELEMENT_83,Bismuth,Висмут,,Bismuth,,Bismuto,Bizmut,,Bismut
+ELEMENT_84,Polonium,Полоний,,Polonium,,Polonio,Polon,,Polonium
+ELEMENT_85,Astatine,Астат,,Astate,,Ástato,Astat,,Astatin
+ELEMENT_86,Radon,Радон,,Radon,,Radón,Radon,,Radon
+ELEMENT_87,Francium,Франций,,Francium,,Francio,Frans,,Fransium
+ELEMENT_88,Radium,Радий,,Radium,,Radio,Rad,,Radium
+ELEMENT_89,Actinium,Актиний,,Actinium,,Actinio,Aktyn,,Aktinium
+ELEMENT_90,Thorium,Торий,,Thorium,,Torio,Tor,,Torium
+ELEMENT_91,Protactinium,Протактиний,,Protactinium,,Protactinio,Protaktyn,,Protaktinium
+ELEMENT_92,Uranium,Уран,,Uranium,,Uranio,Uran,,Uranium
+ELEMENT_93,Neptunium,Нептуний,,Neptunium,,Neptunio,Neptun,,Neptunium
+ELEMENT_94,Plutonium,Плутоний,,Plutonium,,Plutonio,Pluton,,Plutonium
+ELEMENT_95,Americium,Америций,,Américium,,Americio,Ameryk,,Amerisium
+ELEMENT_96,Curium,Кюрий,,Curium,,Curio,Kiur,,Kurium
+ELEMENT_97,Berkelium,Берклий,,Berkélium,,Berkelio,Berkel,,Berkelium
+ELEMENT_98,Californium,Калифорний,,Californium,,Californio,Kaliforn,,Kalifornium
+ELEMENT_99,Einsteinium,Эйнштейний,,Einsteinium,,Einstenio,Einstein,,Einsteinium
+ELEMENT_100,Fermium,Фермий,,Fermium,,Fermio,Ferm,,Fermium
+ELEMENT_101,Mendelevium,Менделевий,,Mendélévium,,Mendelevio,Mendelew,,Mendelevium
+ELEMENT_102,Nobelium,Нобелий,,Nobélium,,Nobelio,Nobel,,Nobelium
+ELEMENT_103,Lawrencium,Лоуренсий,,Lawrencium,,Lawrencio,Lawrans,,Lawrensium
+ELEMENT_104,Rutherfordium,Резерфордий,,Rutherfordium,,Rutherfordio,Ruterford,,Ruterfordium
+ELEMENT_105,Dubnium,Дубний,,Dubnium,,Dubnio,Dubn,,Dubnium
+ELEMENT_106,Seaborgium,Сиборгий,,Seaborgium,,Seaborgio,Seaborg,,Siborgium
+ELEMENT_107,Bohrium,Борий,,Bohrium,,Bohrio,Bohr,,Bohrium
+ELEMENT_108,Hassium,Хассий,,Hassium,,Hasio,Has,,Hasium
+ELEMENT_109,Meitnerium,Мейтнерий,,Meitnérium,,Meitnerio,Meitner,,Meitnerium
+ELEMENT_110,Darmstadtium,Дармштадтий,,Darmstadtium,,Darmstatio,Darmsztad,,Darmstadtium
+ELEMENT_111,Roentgenium,Рентгений,,Roentgenium,,Roentgenio,Roentgen,,Roentgenium
+ELEMENT_112,Copernicium,Коперниций,,Copernicium,,Copernicio,Kopernik,,Kopernisium
+ELEMENT_113,Nihonium,Нихоний,,Nihonium,,Nihonio,Nihon,,Nihonium
+ELEMENT_114,Flerovium,Флеровий,,Flérovium,,Flerovio,Flerow,,Flerovium
+ELEMENT_115,Moscovium,Московий,,Moscovium,,Moscovio,Moskow,,Ununpentium
+ELEMENT_116,Livermorium,Ливерморий,,Livermorium,,Livermorio,Liwermor,,Livermorium
+ELEMENT_117,Tennessine,Теннессин,,Tennesse,,Teneso,Tenes,,Ununseptium
+ELEMENT_118,Oganesson,Оганесон,,Oganesson,,Oganeson,Oganeson,,Oganesson
+ELEMENT_119,Ununennium,Унунэнний,,Ununennium,,Ununenio,Ununenn,,Ununennium
+ELEMENT_120,Unbinilium,Убинулий,,Unbinilium,,Unbinilio,Unbinil,,Unbinilium
+ELEMENT_SYMBOL_0,Mu,Мю,Mu,Mu,,Mu,Mu,Mu,Mu
+ELEMENT_SYMBOL_1,H,Х,H,H,,H,H,H,
+ELEMENT_SYMBOL_2,He,Хе,He,He,,He,He,He,
+ELEMENT_SYMBOL_3,Li,Ли,Li,Li,,Li,Li,Li,
+ELEMENT_SYMBOL_4,Be,Бе,Be,Be,,Be,Be,Be,
+ELEMENT_SYMBOL_5,B,Б,B,B,,B,B,B,
+ELEMENT_SYMBOL_6,C,Ц,C,C,,C,C,C,
+ELEMENT_SYMBOL_7,N,Н,N,N,,N,N,N,
+ELEMENT_SYMBOL_8,O,О,O,O,,O,O,O,
+ELEMENT_SYMBOL_9,F,Ф,F,F,,F,F,F,
+ELEMENT_SYMBOL_10,Ne,Не,Ne,Ne,,Ne,Ne,Ne,
+ELEMENT_SYMBOL_11,Na,На,Na,Na,,Na,Na,Na,
+ELEMENT_SYMBOL_12,Mg,Мг,Mg,Mg,,Mg,Mg,Mg,
+ELEMENT_SYMBOL_13,Al,Ал,Al,Al,,Al,Al,Al,
+ELEMENT_SYMBOL_14,Si,Си,Si,Si,,Si,Si,Si,
+ELEMENT_SYMBOL_15,P,П,P,P,,P,P,P,
+ELEMENT_SYMBOL_16,S,С,S,S,,S,S,S,
+ELEMENT_SYMBOL_17,Cl,Кл,Cl,Cl,,Cl,Cl,Cl,
+ELEMENT_SYMBOL_18,Ar,Ар,Ar,Ar,,Ar,Ar,Ar,
+ELEMENT_SYMBOL_19,K,К,K,K,,K,K,K,
+ELEMENT_SYMBOL_20,Ca,Ка,Ca,Ca,,Ca,Ca,Ca,
+ELEMENT_SYMBOL_21,Sc,Ск,Sc,Sc,,Sc,Sc,Sc,
+ELEMENT_SYMBOL_22,Ti,Ти,Ti,Ti,,Ti,Ti,Ti,
+ELEMENT_SYMBOL_23,V,В,V,V,,V,V,V,
+ELEMENT_SYMBOL_24,Cr,Кр,Cr,Cr,,Cr,Cr,Cr,
+ELEMENT_SYMBOL_25,Mn,Мн,Mn,Mn,,Mn,Mn,Mn,
+ELEMENT_SYMBOL_26,Fe,Фе,Fe,Fe,,Fe,Fe,Fe,
+ELEMENT_SYMBOL_27,Co,Ко,Co,Co,,Co,Co,Co,
+ELEMENT_SYMBOL_28,Ni,Ни,Ni,Ni,,Ni,Ni,Ni,
+ELEMENT_SYMBOL_29,Cu,Ку,Cu,Cu,,Cu,Cu,Cu,
+ELEMENT_SYMBOL_30,Zn,Цн,Zn,Zn,,Zn,Zn,Zn,
+ELEMENT_SYMBOL_31,Ga,Га,Ga,Ga,,Ga,Ga,Ga,
+ELEMENT_SYMBOL_32,Ge,Ге,Ge,Ge,,Ge,Ge,Ge,
+ELEMENT_SYMBOL_33,As,Ас,As,As,,As,As,As,
+ELEMENT_SYMBOL_34,Se,Се,Se,Se,,Se,Se,Se,
+ELEMENT_SYMBOL_35,Br,Бр,Br,Br,,Br,Br,Br,
+ELEMENT_SYMBOL_36,Kr,Кр,Kr,Kr,,Kr,Kr,Kr,
+ELEMENT_SYMBOL_37,Rb,Рб,Rb,Rb,,Rb,Rb,Rb,
+ELEMENT_SYMBOL_38,Sr,Ср,Sr,Sr,,Sr,Sr,Sr,
+ELEMENT_SYMBOL_39,Y,И,Y,Y,,Y,Y,Y,
+ELEMENT_SYMBOL_40,Zr,Цр,Zr,Zr,,Zr,Zr,Zr,
+ELEMENT_SYMBOL_41,Nb,Нб,Nb,Nb,,Nb,Nb,Nb,
+ELEMENT_SYMBOL_42,Mo,Мо,Mo,Mo,,Mo,Mo,Mo,
+ELEMENT_SYMBOL_43,Tc,Тк,Tc,Tc,,Tc,Tc,Tc,
+ELEMENT_SYMBOL_44,Ru,Ру,Ru,Ru,,Ru,Ru,Ru,
+ELEMENT_SYMBOL_45,Rh,Рх,Rh,Rh,,Rh,Rh,Rh,
+ELEMENT_SYMBOL_46,Pd,Пд,Pd,Pd,,Pd,Pd,Pd,
+ELEMENT_SYMBOL_47,Ag,Аг,Ag,Ag,,Ag,Ag,Ag,
+ELEMENT_SYMBOL_48,Cd,Кд,Cd,Cd,,Cd,Cd,Cd,
+ELEMENT_SYMBOL_49,In,Ин,In,In,,In,In,In,
+ELEMENT_SYMBOL_50,Sn,Сн,Sn,Sn,,Sn,Sn,Sn,
+ELEMENT_SYMBOL_51,Sb,Сб,Sb,Sb,,Sb,Sb,Sb,
+ELEMENT_SYMBOL_52,Te,Те,Te,Te,,Te,Te,Te,
+ELEMENT_SYMBOL_53,I,Й,I,I,,I,I,I,
+ELEMENT_SYMBOL_54,Xe,Ксе,Xe,Xe,,Xe,Xe,Xe,
+ELEMENT_SYMBOL_55,Cs,Цс,Cs,Cs,,Cs,Cs,Cs,
+ELEMENT_SYMBOL_56,Ba,Ба,Ba,Ba,,Ba,Ba,Ba,
+ELEMENT_SYMBOL_57,La,Ла,La,La,,La,La,La,
+ELEMENT_SYMBOL_58,Ce,Це,Ce,Ce,,Ce,Ce,Ce,
+ELEMENT_SYMBOL_59,Pr,Пр,Pr,Pr,,Pr,Pr,Pr,
+ELEMENT_SYMBOL_60,Nd,Нд,Nd,Nd,,Nd,Nd,Nd,
+ELEMENT_SYMBOL_61,Pm,Пм,Pm,Pm,,Pm,Pm,Pm,
+ELEMENT_SYMBOL_62,Sm,См,Sm,Sm,,Sm,Sm,Sm,
+ELEMENT_SYMBOL_63,Eu,Еу,Eu,Eu,,Eu,Eu,Eu,
+ELEMENT_SYMBOL_64,Gd,Гд,Gd,Gd,,Gd,Gd,Gd,
+ELEMENT_SYMBOL_65,Tb,Тб,Tb,Tb,,Tb,Tb,Tb,
+ELEMENT_SYMBOL_66,Dy,Ди,Dy,Dy,,Dy,Dy,Dy,
+ELEMENT_SYMBOL_67,Ho,Го,Ho,Ho,,Ho,Ho,Ho,
+ELEMENT_SYMBOL_68,Er,Эр,Er,Er,,Er,Er,Er,
+ELEMENT_SYMBOL_69,Tm,Тм,Tm,Tm,,Tm,Tm,Tm,
+ELEMENT_SYMBOL_70,Yb,Иб,Yb,Yb,,Yb,Yb,Yb,
+ELEMENT_SYMBOL_71,Lu,Лю,Lu,Lu,,Lu,Lu,Lu,
+ELEMENT_SYMBOL_72,Hf,Гф,Hf,Hf,,Hf,Hf,Hf,
+ELEMENT_SYMBOL_73,Ta,Та,Ta,Ta,,Ta,Ta,Ta,
+ELEMENT_SYMBOL_74,W,Во,W,W,,W,W,W,
+ELEMENT_SYMBOL_75,Re,Ре,Re,Re,,Re,Re,Re,
+ELEMENT_SYMBOL_76,Os,Ос,Os,Os,,Os,Os,Os,
+ELEMENT_SYMBOL_77,Ir,Ир,Ir,Ir,,Ir,Ir,Ir,
+ELEMENT_SYMBOL_78,Pt,Пт,Pt,Pt,,Pt,Pt,Pt,
+ELEMENT_SYMBOL_79,Au,Ау,Au,Au,,Au,Au,Au,
+ELEMENT_SYMBOL_80,Hg,Хг,Hg,Hg,,Hg,Hg,Hg,
+ELEMENT_SYMBOL_81,Tl,Тл,Tl,Tl,,Tl,Tl,Tl,
+ELEMENT_SYMBOL_82,Pb,Пб,Pb,Pb,,Pb,Pb,Pb,
+ELEMENT_SYMBOL_83,Bi,Би,Bi,Bi,,Bi,Bi,Bi,
+ELEMENT_SYMBOL_84,Po,По,Po,Po,,Po,Po,Po,
+ELEMENT_SYMBOL_85,At,Ат,At,At,,At,At,At,
+ELEMENT_SYMBOL_86,Rn,Рн,Rn,Rn,,Rn,Rn,Rn,
+ELEMENT_SYMBOL_87,Fr,Фр,Fr,Fr,,Fr,Fr,Fr,
+ELEMENT_SYMBOL_88,Ra,Ра,Ra,Ra,,Ra,Ra,Ra,
+ELEMENT_SYMBOL_89,Ac,Ак,Ac,Ac,,Ac,Ac,Ac,
+ELEMENT_SYMBOL_90,Th,Тх,Th,Th,,Th,Th,Th,
+ELEMENT_SYMBOL_91,Pa,Па,Pa,Pa,,Pa,Pa,Pa,
+ELEMENT_SYMBOL_92,U,У,U,U,,U,U,U,
+ELEMENT_SYMBOL_93,Np,Нп,Np,Np,,Np,Np,Np,
+ELEMENT_SYMBOL_94,Pu,Пу,Pu,Pu,,Pu,Pu,Pu,
+ELEMENT_SYMBOL_95,Am,Ам,Am,Am,,Am,Am,Am,
+ELEMENT_SYMBOL_96,Cm,Км,Cm,Cm,,Cm,Cm,Cm,
+ELEMENT_SYMBOL_97,Bk,Бк,Bk,Bk,,Bk,Bk,Bk,
+ELEMENT_SYMBOL_98,Cf,Кф,Cf,Cf,,Cf,Cf,Cf,
+ELEMENT_SYMBOL_99,Es,Эс,Es,Es,,Es,Es,Es,
+ELEMENT_SYMBOL_100,Fm,Фм,Fm,Fm,,Fm,Fm,Fm,
+ELEMENT_SYMBOL_101,Md,Мд,Md,Md,,Md,Md,Md,
+ELEMENT_SYMBOL_102,No,Но,No,No,,No,No,No,
+ELEMENT_SYMBOL_103,Lr,Лр,Lr,Lr,,Lr,Lr,Lr,
+ELEMENT_SYMBOL_104,Rf,Рф,Rf,Rf,,Rf,Rf,Rf,
+ELEMENT_SYMBOL_105,Db,Дб,Db,Db,,Db,Db,Db,
+ELEMENT_SYMBOL_106,Sg,Сг,Sg,Sg,,Sg,Sg,Sg,
+ELEMENT_SYMBOL_107,Bh,Бх,Bh,Bh,,Bh,Bh,Bh,
+ELEMENT_SYMBOL_108,Hs,Хс,Hs,Hs,,Hs,Hs,Hs,
+ELEMENT_SYMBOL_109,Mt,Мт,Mt,Mt,,Mt,Mt,Mt,
+ELEMENT_SYMBOL_110,Ds,Дш,Ds,Ds,,Ds,Ds,Ds,
+ELEMENT_SYMBOL_111,Rg,Рг,Rg,Rg,,Rg,Rg,Rg,
+ELEMENT_SYMBOL_112,Cn,Кн,Cn,Cn,,Cn,Cn,Cn,
+ELEMENT_SYMBOL_113,Nh,Нх,Nh,Nh,,Nh,Nh,Nh,
+ELEMENT_SYMBOL_114,Fl,Фл,Fl,Fl,,Fl,Fl,Fl,
+ELEMENT_SYMBOL_115,Mc,Мк,Mc,Mc,,Mc,Mc,Mc,
+ELEMENT_SYMBOL_116,Lv,Лв,Lv,Lv,,Lv,Lv,Lv,
+ELEMENT_SYMBOL_117,Ts,Тс,Ts,Ts,,Ts,Ts,Ts,
+ELEMENT_SYMBOL_118,Og,Ог,Og,Og,,Og,Og,Og,
+ELEMENT_SYMBOL_119,Uue,Ууэ,Uue,Uue,,Uue,Uue,Uue,
+ELEMENT_SYMBOL_120,Ubn,Убн,Ubn,Ubn,,Ubn,Ubn,Ubn,
 ELEMENT_DESC_0,"Hydrogen's little sibling. Extremely unstable.
 Half-Life: ~1 microsecond","Маленькяа стреса Водорода. Очень не стабильняа.
 Период полураспада: ~1 микросекунда",,"Petite frœur d'Hydrogène. Extrêmement instable.
-Demi-Vie: ~1 microseconde",,El/La Hermano/a menor del Hidrogeno. Extremadamente inestable.,,ona li jo e sama mama Hydrogen. pakala wawa lili.,
-ELEMENT_DESC_1,"Grandmother of all elements. Readily bonds with many others, but tends to leave the party when a metal comes in. Usually peaceful, but has an explosive side.","Бабушка всех элементов. Легко образует связи с многими другими, но имеет тенденцию покидать вечеринку когда приходит металл. Обычно дружелюбная, но имеет взрывную сторону.",,"Grand-mère de tous les éléments. Prête à se lier avec beaucoup d'autres, mais a tendance à quitter la fête quand un métal arrive. Généralement tranquille, mais a un côté explosif.",,"La abuela de todos los elementos. Se une con muchos otros, pero tiende a irse del grupo cuando entra un metal.",,"mama suli pi ijo ale li ken poka e ijo mute. ijo kiwen li kama la ona li weka. ona li pilin pona, taso li ken pakala wawa.",
+Demi-Vie: ~1 microseconde",,El/La Hermano/a menor del Hidrogeno. Extremadamente inestable.,Młodsze rodzeńswto wodoru. Bardzo niestabilne. Półtrwanie: ~1 mikrosekunda,ona li jo e sama mama pi telo Pasosen. pakala wawa lili.,
+ELEMENT_DESC_1,"Grandmother of all elements. Readily bonds with many others, but tends to leave the party when a metal comes in. Usually peaceful, but has an explosive side.","Бабушка всех элементов. Легко образует связи с многими другими, но имеет тенденцию покидать вечеринку когда приходит металл. Обычно дружелюбная, но имеет взрывную сторону.",,"Grand-mère de tous les éléments. Prête à se lier avec beaucoup d'autres, mais a tendance à quitter la fête quand un métal arrive. Généralement tranquille, mais a un côté explosif.",,"La abuela de todos los elementos. Se une con muchos otros, pero tiende a irse del grupo cuando entra un metal.","Babcia wszystkich pierwiastków. Chętnie wiąże się z innymi, ale wychodzi, gdy metal wchodzi. Normalnie spokojna, ale ma stonę wybuchową.","mama suli pi ijo ale li ken poka e ijo mute. ijo kiwen li kama la ona li weka. ona li pilin pona, taso li ken pakala wawa.",
 ELEMENT_DESC_2,"The first and lightest noble gas. Sleepy and sunny little guy. Shortest of all element cattos.
 Has an electronless alter ego known as Alpha Decay.",Первый и самый лёгкий благородный газ. Сонный и солнечный паренёк. Самый короткий из элементный кошаков.,,"Le premier gaz noble et le plus léger. Petit gars radieux et endormi. Le plus petit de tous les element cattos.
-Son alter ego privé d'éléctrons est connu sous le nom de Particule Alpha.",,El primer gas noble y el mas ligero. Pequeño dormilón rayito de sol. El mas bajito de todos los Element Cattos.,,ijo nanpa wan lon kulupu kon sewi. ona li lape li suno pona. ona li lili nanpa wan lon kulupu pi soweli ijo ale. ona li jo e jan ante: weka pi ijo lili tu tu.,
-ELEMENT_DESC_3,Lightest alkali metal. Pretty jumpy and prone to mood swings. Good therapist.,Самый лёгкий щелочной металл. Очень нервный и склонный к перепадам настроения. Хороший терапевт.,,Le plus léger des métaux alcalins. Assez agité et susceptible à des sautes d'humeur. Bon thérapeute.,,El metal alcalino mas ligero. Bastante saltarín y propenso a cambios de humor. Buen terapeuta.,,ilo suli lili nanpa wan. ona li tawa mute li ante pilin. ona li pona tawa pilin jan.,
-ELEMENT_DESC_4,Lightest alkaline earth metal. Gemstone collector.,Самый лёгкий щелочноземельный металл. Коллекционерка драгоценных камней.,,La plus légère des métaux alcalino-terreux. Collectioneuse de gemmes.,,El metal alcalino-terreo mas ligero. Coleccióna piedras preciosas.,,ilo suli nanpa wan lon kulupu pi ijo suli tu. ona li jo e kiwen suwi mute.,
-ELEMENT_DESC_5,"Relatively strong metal, often eager to help others.","Относительно крепкий металл, часто жаждущий помогать.",,"Métal relativement fort, souvent prêt à aider son prochain.",,"Metal relativamente fuerte, ansioso por ayudar a otros.",,ilo suli wawa. ona li pali pona.,
-ELEMENT_DESC_6,"Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!","Глупенький и общительный металлоид полный жизнью. Лучший друг Водорода, Азота и кислорода. А, и ещё и Железа и Кремня. И... Ну, этот чувак просто обожает всех!",,"Métalloïde loufoque, sociable et plein de vie. Meilleurs ami d'Hydrogène, d'Azote et d'Oxygène. Ainsi que Fer et Silicium. Et puis... En fait, il adore tout le monde!",,"Metaloide extrovertido y lleno de vida. Es el mejor amigo del Hidrogeno, el Nitrógeno y el Oxígeno. Tambien del Hierro y el Silicio. Y... Bueno, este chico ama a todo el mundo!",,ona li nasa wawa li jo e pilin pona mute. Hydrogen en Nitrogen en Oxygen li pona wawa tawa ona.,
-ELEMENT_DESC_7,"Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well.","Подруга Кислорода которая любит садоводство и мороженое. Часто пытается предотвращать всякий вред Кислорода, что не всегда заканчивается хорошим.",,"L'amie d'Oxygène qui adore jardiner et les crèmes glacées. Essaye souvent d'empêcher les frasques d'Oxygène, mais ça ne finit pas toujours bien.",,"Amiga del Oxígeno que ama hacer jardineria y los helados. Usualmente trata de detener cualquier travesura del Oxígeno, que no siempre termina bien.",,,
-ELEMENT_DESC_8,"Notorious pyromaniac, but also cherished by living things.","Печально известная пироманьячка, но ещё и любимая живыми существами.",,"Pyromane notoire, mais aussi chérie des êtres vivants.",,"Notoria Piromaniaca, pero querida por los seres vivos.",,,
-ELEMENT_DESC_9,"The lightest halogen, a yellowish gas. Competent dentist despite her gremlin-like nature.","Самый лёгкий галоген, желтоватый газ. Компетентная стоматологка не смотря на её гремлинный характер.",,"La plus légère des halogènes, un gaz jaunâtre. Dentiste compétente malgré sa nature gremlinesque.",,El Halogeno mas ligero. Una competente dentista pese a su naturaleza de gremlin.,,,
+Son alter ego privé d'éléctrons est connu sous le nom de Particule Alpha.",,El primer gas noble y el mas ligero. Pequeño dormilón rayito de sol. El mas bajito de todos los Element Cattos.,Pierwszy i najlżejszy gaz szlachetny. Senny i słoneczny gościu. Najniższy z wszystkich.,ijo nanpa wan lon kulupu kon sewi. ona li lape li suno pona. ona li lili nanpa wan lon kulupu pi soweli ijo ale. ona li jo e jan ante: weka pi ijo lili tu tu.,
+ELEMENT_DESC_3,Lightest alkali metal. Pretty jumpy and prone to mood swings. Good therapist.,Самый лёгкий щелочной металл. Очень нервный и склонный к перепадам настроения. Хороший терапевт.,,Le plus léger des métaux alcalins. Assez agité et susceptible à des sautes d'humeur. Bon thérapeute.,,El metal alcalino mas ligero. Bastante saltarín y propenso a cambios de humor. Buen terapeuta.,Najlżejszy metal alkaliczny. Dość nerwowy i jest podatny na wahania nastroju. Dobry terapeuta.,ilo suli lili nanpa wan. ona li tawa mute li ante pilin. ona li pona tawa pilin jan.,
+ELEMENT_DESC_4,Lightest alkaline earth metal. Gemstone collector.,Самый лёгкий щелочноземельный металл. Коллекционерка драгоценных камней.,,La plus légère des métaux alcalino-terreux. Collectioneuse de gemmes.,,El metal alcalino-terreo mas ligero. Coleccióna piedras preciosas.,Najlżejszy metal ziem alkalicznych. Kolekcjoner kamieni szlachetnych.,ilo suli nanpa wan lon kulupu pi ijo suli tu. ona li jo e kiwen suwi mute.,
+ELEMENT_DESC_5,"Relatively strong metal, often eager to help others.","Относительно крепкий металл, часто жаждущий помогать.",,"Métal relativement fort, souvent prêt à aider son prochain.",,"Metal relativamente fuerte, ansioso por ayudar a otros.","Stosunkowo mocny metal, często chętny do pomocy innym.",ilo suli wawa. ona li pali pona.,
+ELEMENT_DESC_6,"Silly and outgoing metalloid full of life. Besties with Hydrogen, Nitrogen and Oxygen. Also Iron and Silicon. And... Well this guy just loves everybody!","Глупенький и общительный металлоид полный жизнью. Лучший друг Водорода, Азота и кислорода. А, и ещё и Железа и Кремня. И... Ну, этот чувак просто обожает всех!",,"Métalloïde loufoque, sociable et plein de vie. Meilleurs ami d'Hydrogène, d'Azote et d'Oxygène. Ainsi que Fer et Silicium. Et puis... En fait, il adore tout le monde!",,"Metaloide extrovertido y lleno de vida. Es el mejor amigo del Hidrogeno, el Nitrógeno y el Oxígeno. Tambien del Hierro y el Silicio. Y... Bueno, este chico ama a todo el mundo!","Trochę głupi i towarzyski metaloid pełny życia. Przyjażni się z Wodorem, Azotem, Tlenem. Oraz Żelazem i Krzemem. I... Cóż, on się lubi z wszystkimi!","ona li nasa wawa li jo e pilin pona mute. telo Pasosen en telo Nasosen en telo Osisen li pona wawa tawa ona. en kiwen Ilon en kiwen Silikon. en... a, ale li pona tawa ona!",
+ELEMENT_DESC_7,"Oxygen's friend who loves gardening and ice cream. Often attempts to prevent any mischief by Oxygen, which doesn't always end well.","Подруга Кислорода которая любит садоводство и мороженое. Часто пытается предотвращать всякий вред Кислорода, что не всегда заканчивается хорошим.",,"L'amie d'Oxygène qui adore jardiner et les crèmes glacées. Essaye souvent d'empêcher les frasques d'Oxygène, mais ça ne finit pas toujours bien.",,"Amiga del Oxígeno que ama hacer jardineria y los helados. Usualmente trata de detener cualquier travesura del Oxígeno, que no siempre termina bien.","Przyjacielka Tlenu. Kocha ogrodnictwo i lody. Często próbuje zapobiec Tlena psoty, co nie zawsze kończą się dobrze.",,
+ELEMENT_DESC_8,"Notorious pyromaniac, but also cherished by living things.","Печально известная пироманьячка, но ещё и любимая живыми существами.",,"Pyromane notoire, mais aussi chérie des êtres vivants.",,"Notoria Piromaniaca, pero querida por los seres vivos.","Notoryczna pyromaniaczka, ale też ceniona przez żywe istoty.",,
+ELEMENT_DESC_9,"The lightest halogen, a yellowish gas. Competent dentist despite her gremlin-like nature.","Самый лёгкий галоген, желтоватый газ. Компетентная стоматологка не смотря на её гремлинный характер.",,"La plus légère des halogènes, un gaz jaunâtre. Dentiste compétente malgré sa nature gremlinesque.",,El Halogeno mas ligero. Una competente dentista pese a su naturaleza de gremlin.,"Najlżejszy fluorowiec, bladożółty gaz. Kompetentny dentysta pomimo jej gremlinowatej natury.",,
 ELEMENT_DESC_10,"Second-lightest noble gas, the only one lighter than air other than Helium. Shiny girl.","Второй по лёгкости благородный газ, единственная которая легче воздуха кроме Гелия. Блестящая девка.",,"La deuxième plus légère des gaz nobles, la seule qui est plus légère que l'air autre qu'Hélium. Une fille lumineuse.",,"El segundo gas noble mas ligero, La unica mas ligera que el aire aparte del Helio. Chica brillante.",,,
 ELEMENT_DESC_11,"Second-lightest alkali. Besties with Chlorine, though their relationship is pretty salty. One of the animal-loving elements.","Второй по лёгкости щелочной. Хороший друг Хлора, но у них отношение очень солёное. Один из животнолюбящих элементов.",,"Le deuxième plus léger des alcalins. Meilleur ami de Chlore, bien que leur relation soit assez salée. L'un des éléments qui adorent les animaux.",,"El segundo alcalino mas ligero. Mejor amigo del Cloro, aunque su relación es un poco salada. Uno de los elementos que ama los animales.",,,
 ELEMENT_DESC_12,Second-lightest alkaline earth. Firmly believes apples are better than oranges.,"Второй по лёгкости щелочноземельный металл. Твёрдо верит в то, что яблоки лучше апельсинов.",,La deuxième plus légère des alcalino-terreux. Pense catégoriquement que les pommes sont meilleures que les oranges.,,Segundo alcalino-terreo mas ligero. Firmemente cree que las manzanas son mejores que las naranjas.,,,
@@ -499,36 +530,37 @@ ELEMENT_DESC_13,Metalloid who hardly lets go of his comedically large spoon. Sec
 ELEMENT_DESC_14,"Programmer and generally loves electronics. Good friends with Carbon and Oxygen; like the former, he is quite silly and friendly.","Программист и вообще любит электронику. Хороший друг Углерода и Кислорода; как первий из этих, он очень глупый и дружелюбный.",,"Programmeur qui adore l'éléctronique en général. Bon ami d'Oxygène et de Carbone; comme ce dernier, il est plutôt loufoque et amical.",,"Programador que generalmente ama las cosas electronicas. Es un buen amigo del Carbono y el Oxígeno; como el primero, es bastante alegre y juguetón.",,,
 ELEMENT_DESC_15,"One of the lesser-known members of Team SPONCH along with Sulfur. Wears a hat to protect himself from sunlight, which turns him red (with no other negative effects, really - he just doesn't like being red).","Один из менее известных членов Команды СФАКУВ вместе с Серой. Носит шляпу чтобы защитить себя от солнечного света, который превращает его красным (ну, без других отрецательных последствий - он просто не обажает быть красным).",,"L'un des membres de la Team SPONCH les moins connus avec Soufre. Porte un chapeau pour le protéger de la lumière du soleil, qui le fait rougir (sans aucun autre effet négatif en fait - il n'aime juste pas être rouge).",,"Uno de los miembros menos conocidos del Equipo AFONCH junto con el Azufre. Lleva puesto un sombrero para protegerse de la luz solar, la cual lo hace ponerse rojo (sin ningún otro efecto negativo, simplemente no le gusta ser rojo).",,,
 ELEMENT_DESC_16,"Friendly like her upstairs neighbour, but slightly more chaotic. Subject to rumours about her bad smell, but doesn't really mind it - all she wants is to be long.","Дружелюбная как и её сосед сверху, но немного более хаотичная. Идут об её плохой запах слухи, но ей они не важны - всё что она хочет это быть длинной.",,"Amicale comme sa voisine d'en-haut, mais légerement plus chaotique. Est sujet à rumeurs à propos de sa puenteur, mais elle ne s'en soucie pas - tout ce qu'elle veut c'est s'allonger.",,"Amigable como su vecina de arriba, pero un poco mas caotica. Sujeta a rumores sobre su mal olor, pero no le importa mucho - solo quiere ser larga.",,,
-ELEMENT_DESC_17,𝒮𝑜𝒹𝒾𝓊𝓂'𝓈 𝑔𝒶𝓈𝑒𝑜𝓊𝓈 𝒶𝒸𝓆𝓊𝒶𝒾𝓃𝓉𝒶𝓃𝒸𝑒.,Газовая знакомая Натрия.,鈉的氣態老熟人,𝐿𝒶 𝒸𝑜𝓃𝓃𝒶𝒾𝓈𝓈𝒶𝓃𝒸𝑒 𝑔𝒶𝓏𝑒𝓊𝓈𝑒 𝒹𝑒 𝒮𝑜𝒹𝒾𝓊𝓂.,,𝐿𝒶 𝒸𝑜𝓃𝑜𝒸𝒾𝒹𝒶 𝑔𝒶𝓈𝑒𝑜𝓈𝒶 𝒹𝑒𝓁 𝒮𝑜𝒹𝒾𝑜,,,
+ELEMENT_DESC_17,𝒮𝑜𝒹𝒾𝓊𝓂'𝓈 𝑔𝒶𝓈𝑒𝑜𝓊𝓈 𝒶𝒸𝓆𝓊𝒶𝒾𝓃𝓉𝒶𝓃𝒸𝑒.,Газовая знакомая Натрия.,鈉之气㑷(氣態)故知也,𝐿𝒶 𝒸𝑜𝓃𝓃𝒶𝒾𝓈𝓈𝒶𝓃𝒸𝑒 𝑔𝒶𝓏𝑒𝓊𝓈𝑒 𝒹𝑒 𝒮𝑜𝒹𝒾𝓊𝓂.,,𝐿𝒶 𝒸𝑜𝓃𝑜𝒸𝒾𝒹𝒶 𝑔𝒶𝓈𝑒𝑜𝓈𝒶 𝒹𝑒𝓁 𝒮𝑜𝒹𝒾𝑜,,,
 ELEMENT_DESC_18,Most Greek of the nobles.,Самое греческое из благородных.,,Lae plus grecx des nobles.,,El mas griego de los nobles.,,,
 ELEMENT_DESC_19,"An alkali who loves bananas, potatoes, pomegranates and other funny foods.","Щелочная которая любит бананы, картофели, гранаты и ещё смешные пищи.",,"Une alcaline qui adore les bananes, les patates, les grenades et autres nourritures marrantes.",,"Una alcalina que ama las bananas, las papas, las granadas (La fruta, no la bomba) y otras comidas graciosas.",,,
-ELEMENT_DESC_20,Spooky scary skeleton who loves milk.,Жуткий страшный скелет который обожает молоко.,,Un sac d'os sans squelette dans le placard et qui adore le lait.,,Esqueleto tenebroso que ama la leche.,,,
+ELEMENT_DESC_20,Spooky scary skeleton who loves milk.,Жуткий страшный скелет который обожает молоко.,,Un sac d'os sans squelette dans le placard et qui adore le lait.,,Esqueleto tenebroso que ama la leche.,,,Rangka yang menakutkan. Dia suka susu.
 ELEMENT_DESC_21,Lightbulb boi. A bit of an airhead.,Парень-лампочка. Немночко болван.,,Tête d'ampoule. Un peu étourdi.,,Niño bombilla. Un poco cabeza hueca (Literalmente).,,,
 ELEMENT_DESC_22,𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙼𝙴𝚃𝙰𝙻 𝙺𝙽𝙾𝚆𝙽 𝙵𝙾𝚁 𝙸𝚃𝚂 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙰𝙻 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝚈.,ПЕРЕХОДНОЙ МЕТАЛЛ ИЗВЕТНАЯ ИЗ-ЗА ЕЁ ИСКЛЮЧИТЕЛЬНОЙ ДОЛГОВЕЧНОСТИ,,𝙼𝙴́𝚃𝙰𝙻 𝙳𝙴 𝚃𝚁𝙰𝙽𝚂𝙸𝚃𝙸𝙾𝙽 𝙲𝙾𝙽𝙽𝚄 𝙿𝙾𝚄𝚁 𝚂𝙰 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝚃𝙴́ 𝙴𝚇𝙲𝙴𝙿𝚃𝙸𝙾𝙽𝙴𝙻𝙻𝙴.,,𝙼𝙴𝚃𝙰𝙻 𝙳𝙴 𝚃𝚁𝙰𝙽𝚂𝙸𝙲𝙸Ó𝙽 𝙲𝙾𝙽𝙾𝙲𝙸𝙳𝙾 𝙿𝙾𝚁 𝚂𝚄 𝙳𝚄𝚁𝙰𝙱𝙸𝙻𝙸𝙳𝙰𝙳 𝙴𝚇𝙲𝙴𝙿𝙲𝙸𝙾𝙽𝙰𝙻.,,,
 ELEMENT_DESC_23,Metallic hype-man.,Металлический хайпмен.,,Hype-man métallique.,,Un metalico hombre del hype.,,,
-ELEMENT_DESC_24,Shiny girl (metal!). Friends with Oxygen and Gadolinium.,Блестащая девка (металлическая!). Подруга Кислорода и Гадолиния.,,Fille éclatante (et métallique!). Amie avec Oxygène et Gadolinium.,,Niña brillante (metal!). Amiga del Oxígeno y el Gadolinio.,,,
-ELEMENT_DESC_25,Catto of few words.,Кошак малословный,,Catto de peu de mots.,,Un catto de pocas palabras.,,soweli pi toki lili.,
-ELEMENT_DESC_26,Deathly afraid of water. Manages the Purriodic Table hotel.,Смертельно боющийся воды. Управляет гостиницой Таблица Д. И. Мяунделеева.,,A une peur mortelle de l'eau. Gère l'hotel du Tableau Purriodique.,,Aterrado del agua. Administra el hotel de la Tabla Purriodica.,,,
+ELEMENT_DESC_24,Shiny girl (metal!). Friends with Oxygen and Gadolinium.,Блестащая девка (металлическая!). Подруга Кислорода и Гадолиния.,,Fille éclatante (et métallique!). Amie avec Oxygène et Gadolinium.,,Niña brillante (y metalica!). Amiga del Oxígeno y el Gadolinio.,,,
+ELEMENT_DESC_25,Catto of few words.,Кошак малословный,,Catto de peu de mots.,,Un catto de pocas palabras.,,soweli pi toki lili.,Kato ini guna sedikit huruf.
+ELEMENT_DESC_26,Deathly afraid of water. Manages the Purriodic Table hotel.,Смертельно боющийся воды. Управляет гостиницой Таблица Д. И. Мяунделеева.,,A une peur mortelle de l'eau. Gère l'hotel du Tableau Purriodique.,,Aterrado del agua. Administra el hotel de la Tabla Purriodica.,,,Sangat takut dengan air. Urus hotel Jadual Berkala
 ELEMENT_DESC_27,"Usually very shy, but quite a silly goblin once out of his shell. Likes pottery, DnD, Samarium, and assembling batteries with Lithium.","Обычно очень застенчивый, но вот какой глупенкий гоблин когда он выходет из панцеря. Уважает керамику, ДнД, Самария, и создавать батареи с Литием.",,"Généralement très timide, mais devient assez foufou quand il sort de sa coquille. Aime la poterie, D&D, Samarium, et assembler des piles avec Lithium.",,"Usualmente muy timido, pero un duende bastante gracioso cuando ""sale de su caparazón"". Le gusta la ceramica, el juego Dragones y Mazmorras, el Samario y ensamblar baterias con Litio.",,,
-ELEMENT_DESC_28,Thinks about money most of the time.,Думает о деньгах почти всегда.,,Pense à l'argent la plupart du temps.,,Piensa en el dinero la mayoria del tiempo.,,,
+ELEMENT_DESC_28,Thinks about money most of the time.,Думает о деньгах почти всегда.,,Pense à l'argent la plupart du temps.,,Piensa en el dinero la mayoria del tiempo.,,,Dia fikir tentang duit berberapa kali dah.
 ELEMENT_DESC_29,"Nicknamed Lady Liberty for reasons unclear to her. Friends with Silver, Nickel, Gold and other ""coin"" metals.","У неё прозвище Леди Свобода по неизвестним ей причинам. Подруга Серебра, Никеля, Золота и других ""монетных"" металлов.",,"Surnomée ""Lady Liberty"" pour des raisons qui lui sont peu claires. Amie avec Argent, Nickel, Or et tous les autres ""métaux de monnaie"".",,"Apodada ""Señorita Libertad"" por razones no muy claras para ella. Es amiga de la Plata, el Niquel, el Oro y otros ""metales moneda""",,,
 ELEMENT_DESC_30,"Iron's bestie, stands up for him whenever he can.","Лучший друг Железа, защищает его когда он может.",,"Le meilleur ami de Fer, il le défend à chaque fois qu'il le peut.",,Mejor amigo del Hierro. Lo defiende cuando puede.,,,
 ELEMENT_DESC_31,Asterix's droopiest fan.,Самый поникший поклонник Астерикса.,,Le fan d'Astérix le plus dégoulinant.,,El fan más efusivo de Asterix.,,,
-ELEMENT_DESC_32,"""Ich war im ersten Spitzentransistor!""","""Их вар им эрстен Шпитцентранзистор!"" (Я был в первом высокопроизводительном транзисторе!)",「老子當初是第一個參與點接觸電晶體誕生滴！」,"""Ich war im ersten Spitzentransistor!""",,"""Ich war im ersten Spitzentransistor!""",,,
+ELEMENT_DESC_32,"""Ich war im ersten Spitzentransistor!""","""Их вар им эрстен Шпитцентранзистор!"" (Я был в первом высокопроизводительном транзисторе!)",「老子當初是第一個參與點接觸電晶體誕生滴！」,"""Ich war im ersten Spitzentransistor!""",,"""Ich war im ersten Spitzentransistor!""",,,"""Ich war im ersten Spitzentransistor!"""
 ELEMENT_DESC_33,"Toxic metalloid, lives up to the first four letters of his name. Nobody likes him, except maybe his sisters... as a prank target.","Токсичный металлоид,  оправдывает первые четыре буквы его имя. Некто его не обажает, кроме его сёстр, может быть... как цель шутки.",有毒的類金屬，名聲和名字一樣不太討喜。幾乎沒有人會喜歡它，連同族元素大概也只是拿他來開玩笑而已。,"Métalloïde toxique, dans tous les sens du terme. Personne ne l'aime, sauf peut-être ses sœurs... comme cible pour des farces.",,"Metaloide toxico. Es un imbecil. Nadie lo quiere, excepto sus hermanas quizas, como objetivo de broma.",,,
 ELEMENT_DESC_34,"Colourful nonmetal, enamored with the Moon.","Цветной неметалл, влюблённый в луну.",,"Non-métal haut en couleur, épris de la lune.",,"No-metal colorido, enamorado de la Luna.",,,
 ELEMENT_DESC_35,"Mercury's bestie, a very mischievous liquid. Most notorious for his Horrid Miasma.","Лучший друг Ртути, очень озорная шидкость. Наипечальнее известин из-за его Ужасной Миазмы.",,"Le meilleur pote de Mercure, un liquide très malicieux. Surtout connu pour son Épouvantable Miasme.",,"El mejor amigo del Mercurio, un liquido muy travieso. Mas notorio por su miasma horrible.",,,
 ELEMENT_DESC_36,"Noble gas. Never explodes, despite the name.","Благодарный газ. Никогда не взрывается, не как её имя.",,"Gaz noble. N'explose jamais, malgré son nom.",,"Gas noble. Nunca explota, pese a su nombre.",,,
 ELEMENT_DESC_37,"Heavy alkali metal, dangerously obsessed with pyrotechnics.","Тяжёлый щелочной металл, опасно одержимый пиротехникой.",,"Métal alcalin lourd, dangereusement obsédaé par la pyrotechnique.",,"Metal alcalino pesado, peligrosamente obsesionado con la pirotecnia.",,,
-ELEMENT_DESC_38,Pretty abrasive alkaline earth metal.,Очень шлифующий щелочноземельный металл.,,Métal alcalino-terreux assez agressive.,,Metal alcalino-terreo bastante abrasivo.,,,
+ELEMENT_DESC_38,Pretty abrasive alkaline earth metal.,Очень шлифующий щелочноземельный металл.,,Métal alcalino-terreux pas très câline.,,Metal alcalino-terreo bastante abrasivo.,,,
 ELEMENT_DESC_39,"Part of Team Ytterby, four elements found in and named after said Swedish village.","Часть Команды Иттербю, четыре элемента которых нашли в, и назвали в честь, той же шведской деревни.",,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby.",,"Parte del Equipo Ytterby, cuatro elementos encontrados y nombrados en honor a dicho pueblo sueco.",,,
 ELEMENT_DESC_40,Heavily crystallized catto; became such after getting sand in xeir eye once.,"Очень закристаленный кошак; стало таким после того, как влетел песок в его глаз один раз.",,Catto largement cristallisxé; devenux comme ça après avoir reçu du sable dans son œil une fois.,,Catto muy cristalizado; Se convirtió en eso luego de que mucha arena entrara en su ojo una vez.,,,
 ELEMENT_DESC_41,Tantalum's upstairs neighbour.,Сосед Тантала сверху,,Lae voisaine de plafond de Tantalum.,,El vecino de arriba del Tantalo.,,,
 ELEMENT_DESC_42,"""Gifted boy"". He likes cauliflowers!","""Одарённый мальчик"". Он любит цветные капусты!",,"""Garçon prodige"". Il aime les choux-fleurs!",,"""Chico superdotado"". Le gustan las coliflores!",,,
 ELEMENT_DESC_43,"AKA Tech. Unique transition metal with no stable isotopes. Besties with Rhenium, considers him her brother. Not a hat.
 Half-life: 211,000 years","""ТИК Тех. Особенный переходной металл без стабильных изотопов. Лучшая подруга Рения, считает его её братам. Не шляпа.
-Период полураспада: 211,000 лет""",綽號阿鍀。沒有任何穩定同位素的過渡金屬。和錸是死黨，還把他當哥哥。不是給你拿來當帽子戴的。,"Alias Tech. Métal de transition unique avec aucun isotope stable. Meilleure amie de Rhénium, lequel elle considère comme son frère. Pas un chapeau.
-Demi-Vie: 211 000 ans",,"Alias Tech. Metal de transición unico sin isótopos estables. Amiga del Renio, lo considera su hermano. No un sombrero.",,,
+Период полураспада: 211,000 лет""",綽號小鍀。沒有任何穩定同位素的過渡金屬。和錸是死黨，還把他當哥哥。不是給你拿來當帽子戴的。,"Alias Tech. Métal de transition unique avec aucun isotope stable. Meilleure amie de Rhénium, lequel elle considère comme son frère. Pas un chapeau.
+Demi-Vie: 211 000 ans",,"Alias Tech. Metal de transición unico sin isótopos estables. Amiga del Renio, lo considera su hermano. No un sombrero.
+Media-vida: 211000 años",,,
 ELEMENT_DESC_44,"AKA Ruth, named after Russia, kind of. If you shake her too much her hat will fall off.","ТИК Рут, названа в честь России, можно сказать. Если вы слишком потресёте её упадёт её ушанка.",,"Alias Ruth, nommée à peu près d'après la Russie. Si tu la secoues trop, son chapeau va tomber.",,"Alias Ruth, Nombrada en honor a Rusia, mas o menos. Si la sacudes mucho, su gorro se caerá.",,,
 ELEMENT_DESC_45,Palladium's spouse. Big fan of catalytic converters.,Супруг Палладия. Большой поклонник каталитических нейтрализаторов.,,Épouxe de Palladium. Grandx fan de catalyseurs.,,Marido del Paladio. Gran fan de los convertidores catalíticos,,,
 ELEMENT_DESC_46,"Rhodium's wife, named after the asteroid Pallas.","Жена Родия, названа в честь астероида Паллада.",,"Femme de Rhodium, nommée d'après l'astéroïde Pallas.",,"Esposa del Rodio, nombrada en honor al asteroide Pallas.",,,
@@ -537,12 +569,13 @@ ELEMENT_DESC_48,Avid painter. Her eyes are little screens!,Страстная х
 ELEMENT_DESC_49,"Soft, clay-like metal.
 Half-life: 441 trillion years","""Мягкий, глинаобразный металл.
 Период полураспада: 441 триллион лет""",,"Métal mou, comme de l'argile.
-Demi-Vie: 441 billions d'années",,Metal blando como la arcilla.,,,
+Demi-Vie: 441 billions d'années",,"Metal blando como la arcilla.
+Media-vida: 441 Billones de años (Escala larga)",,,
 ELEMENT_DESC_50,"Although he's pretty soft, it usually takes a lot to break him; however he shows a more fragile side in cold environments.","Смотря на то, что он очень мягкий, обычно надо много чтобы его сломать; но он показывает более хрупкую сторону в холодный средах.",,"Bien qu'il soit plutôt tendre, il en faut beaucoup en général pour le briser; néanmoins il montre un côté plus fragile dans les environnements froids.",,"Aunque es bastante blando, cuesta bastante romperlo; Sin embargo muestra un lado mas frágil en entornos frios.",,,
-ELEMENT_DESC_51,,,,-,,,,"ona li pilin ike ala tawa seli, li wawa e kiwen pi ijo mute, li jo e nimi nasa",
+ELEMENT_DESC_51,,,,-,,,,"ona li pilin ike ala tawa seli, li wawa e kiwen pi ijo mute, li jo e nimi nasa.",
 ELEMENT_DESC_52,Half-life: 791 quintillion years,Период полураспада: 791 квинтиллион лет,,Demi-Vie: 791 trillions d'années,,Media-vida: 791 quintillones de años (Escala corta),,,
 ELEMENT_DESC_53,"The medical halogen. If you're hurt, they got you!","Медицинсский галоген. Если вам болит, они с вами!",,"L'halogène médecinal. Si t'es blessé(e), iel est là pour toi!",,"El halogeno medico. Si estas lastimado, el te tiene!",,,
-ELEMENT_DESC_54,Watches movies in xer rare waking hours.,Смотрит фильмы в их редких часах бодрствования.,平常都在睡，偶爾醒來就看看電影。,Regarde des films pendant ses rares heures d'éveil.,,Mira peliculas en las pocas horas que esta despiertx.,,,
+ELEMENT_DESC_54,Watches movies in xer rare waking hours.,Смотрит фильмы в их редких часах бодрствования.,氙蘿嗜睡，睜眼就看電影。,Regarde des films pendant ses rares heures d'éveil.,,Mira peliculas en las pocas horas que esta despiertx.,,,
 ELEMENT_DESC_55,"The tallest element catto. Nicknamed ""Grandpa Clock"" (and hates it). Loses his temper if you as much as call him ""Cesium"".","Самый высокий элементный кошак. Прозвище: ""Дедушкины Часы"" (и этого ненавидет). Теряет самообладание если вы даже назавёте его американским ""Cesium"".",,"Le plus grand des element cattos. Surnommé ""Grande pendule"" (et il déteste ça). Perd son sang froid si on épelle son nom autrement que ""Cæsium"".",,"El Element Catto mas alto. Apodado ""Abuelo Reloj"" (y lo odia).",,,
 ELEMENT_DESC_56,,,,-,,,,jan li kepeken e ona tawa lukin insa sijelo tawa pakala sewi pi laso kasi.,
 ELEMENT_DESC_57,The first lanthanoid. Soft and shy. Has a crush on Cerium.,Первый лантаноид. Мягкий эмоциянально и застенчивый. Секретно любит Церий.,,Le premier lanthanide. Doux et timide. A le béguin pour Cérium.,,El primer lantanido. Suave y timido. Su crush es el Cerio.,,,
@@ -559,236 +592,278 @@ ELEMENT_DESC_67,Quantum computer enthusiast (she even attached one to her eye!),
 ELEMENT_DESC_68,"Part of Team Ytterby, four elements found in and named after said Swedish village.","Часть Команды Иттербю, четыре элемента которых нашли в, и назвали в честь, той же шведской деревни.",,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby.",,"Parte del Equipo Ytterby, cuatro elementos encontrados y nombrados en honor a dicho pueblo sueco.",,,
 ELEMENT_DESC_69,,,,-,,,,ijo ante ala pi ijo lon ala mute.,
 ELEMENT_DESC_70,"Part of Team Ytterby, four elements found in and named after said Swedish village.","Часть Команды Иттербю, четыре элемента которых нашли в, и назвали в честь, той же шведской деревни.",,"Membre de la Team Ytterby, quatre éléments trouvés dans et nommés d'après le village suédois d'Ytterby.",,"Parte del Equipo Ytterby, cuatro elementos encontrados y nombrados en honor a dicho pueblo sueco.",,,
-ELEMENT_DESC_71,Dedicates herself to telling the time as precisely as possible.,Предназначает себя к как можно точному определениею времени.,,Se consacre à donner l'heure le plus aussi précisement que possible.,,Se dedica a mostrar la hora tan precisamente como sea posible,,,
+ELEMENT_DESC_71,Dedicates herself to telling the time as precisely as possible.,Предназначает себя к как можно точному определениею времени.,,Se consacre à donner l'heure le plus précisement possible.,,Se dedica a mostrar la hora tan precisamente como sea posible,,,
 ELEMENT_DESC_72,"Zirconium's downstairs neighbour. The two used to look much more similar. Went to the Moon, but doesn't bring it up a lot.","Сосед Циркония снизу. Оба однажды выглядили более похоже. Полетел на луну, но не очень говорит об этом.",,"Lae voisaine du dessous de Zirconium. Dans le passé, les deux se ressemblaient bien plus. A été sur la lune, mais ne le mentionne pas beaucoup.",,"El vecino de abajo del Zirconio. Los dos eran mucho mas parecidos. Fue a la luna, pero no lo menciona mucho.",,,
 ELEMENT_DESC_73,Skilled mechanic.,Квалифицированный механик,,Méchano talentueuse.,,Mecanica habilidosa.,,,
-ELEMENT_DESC_74,AKA Wolfram. Very dense and heavy.,ТИК Тунгстен. Очень плотный и тяжёлый.,,Alias Wolfram. Très dense et lourd.,,Alias Wolframio. Muy denso y pesado.,,,
+ELEMENT_DESC_74,AKA Wolfram. Very dense and heavy.,ТИК Тунгстен. Очень плотный и тяжёлый.,,Alias Wolfram. Très dense et lourd.,,Alias Tungsteno. Muy denso y pesado.,,,
 ELEMENT_DESC_75,"Tech's bestie, considers her his sister.
 Half-life: 41.6 billion years","Лучший друг Техи, думает о ней как о сестре.
 Период полураспада: 41.6 миллард лет",,"Meilleur ami de Tech, laquelle il considère comme une sœur.
-Demi-Vie: 41,6 milliards d'années",,"Mejor amigo de Tech, la considera su hermana.",,,
+Demi-Vie: 41,6 milliards d'années",,"Mejor amigo de Tech, la considera su hermana.
+Media-vida: 41.6 Mil Millones de años",,,
 ELEMENT_DESC_76,Densest element known (but still tries his best). Writer.,Самий плотный известный элемент (но всё равно пытается). Автор.,,L'élement le plus dense connu (mais il continue de faire de son mieux). Écrivain.,,El elemento mas denso conocido (pero lo hace lo mejor que puede). Es un escritor.,,,
 ELEMENT_DESC_77,Very extraterrestrial metal. Hobbies include riding meteors and being extremely verbose.,Очень инопланетный металл. Её хобби: катанее на метеорах и разгавор многословный.,,Métal très extra-terrestre. Ses loisirs incluent monter à dos de météores et avoir un vocabulaire surdéveloppé.,,Metal muy extraterrestre. Sus pasatiempos incluyen montar meteoros y ser extremadamente verbosa.,,,
 ELEMENT_DESC_78,Osmium's wife. Quite bright and knowledgeable about lots of things.,Жена Озмия. Очень светлая и знательная в многих вещах.,,Femme d'Osmium. Assez brillante et compétente dans beaucoup de choses.,,Esposa del Osmio. Bastante brillante y experta sobre muchas cosas.,,,
-ELEMENT_DESC_79,Posh and royal transition metal. Remarkably yellow due to the size of her atoms (she thinks that's an insult).,Пошный и королевский переходной металл. Очень жёлтая смотря на размер её атомов (она думает что это обида).,,Métal de transition distinguée et royale. D'un jaune remarquable de par la taille de ses atomes (elle croit que c'est une insulte).,,Metal de transición elegante y de la realeza. Remarcablemente amarilla debido al tamaño de sus átomos (ella cree que eso es un insulto).,,,
+ELEMENT_DESC_79,Posh and royal transition metal. Remarkably yellow due to the size of her atoms (she thinks that's an insult).,Пошный и королевский переходной металл. Очень жёлтая смотря на размер её атомов (она думает что это обида).,,Métal de transition distinguée et royale. D'un jaune remarquable de par la taille de ses atomes (elle croit que c'est une insulte).,,Metal de transición elegante y de la realeza. Remarcablemente amarilla debido al tamaño de sus átomos (ella cree que eso es un insulto).,,,"Juga dikenali sebagai ""emas"" dan ""mas"". logam peralihan ini adalah permaisuri yang berkelas. Dia nampak kuning sebab saiz atom dia (dia fikir itu hinaan)."
 ELEMENT_DESC_80,"Toxic, aggressive liquid metal.","Токсичный, агрессивный жидкий металл.",有毒、兇巴巴的液態金屬。,Métal liquide toxique et agressive.,,Metal toxico y agresivo.,,,
 ELEMENT_DESC_81,"Mercury and Lead's neighbour, inbetween them in terms of danger. Shares Lead's distaste for humans.","Сосед Ртути и Свинца, между ними по опасности. Ненавидет людей так же, как и Свинец.",是汞和鉛的鄰居，危險程度剛好卡在兩者之間。跟鉛一樣討厭人類。,"Voisin de Mercure et de Plomb, entre elles deux en termes de danger. Partage son dégoût des humains avec Plomb.",,"Vecino del Mercurio y el Plomo, esta en el medio en terminos de peligrosidad. Repudia a los humanos tanto como el Plomo.",,,
-ELEMENT_DESC_82,"Metal who wishes she had more character like the other metals. Doesn't like humans, tends to bite.","Металл которая хочет больше характера, как у других металлов. Ненавидет людей, может кусатся.",覺得自己不如其他金屬有戲的金屬。不喜歡人類，會咬，而且咬了會出事。,"Métal qui souhaiterait avoir plus de personalité comme les autres métaux. N'aime pas les humains, aurait tendance à les mordre.",,"Metal que desea tener mas caracter como los otros metales. No le gustan los humanos, tiende a morder.",,,
+ELEMENT_DESC_82,"Metal who wishes she had more character like the other metals. Doesn't like humans, tends to bite.","Металл которая хочет больше характера, как у других металлов. Ненавидет людей, может кусатся.",覺得自己不如其他金屬有戲的金屬。不喜歡人類，會咬，而且咬了會出事。,"Métal qui souhaiterait avoir plus de personalité comme les autres métaux. N'aime pas les humains, aurait tendance à les mordre.",,"Metal que desea tener mas caracter como los otros metales. No le gustan los humanos, tiende a morder.",,"""well! damn""",
 ELEMENT_DESC_83,"Colourful, veeeeeeeeeeeeeeeeeeeeeeeeeeery slightly radioactive metal. Besties with Oxygen since she owes his colours to her.
 Half-life: 20.1 quintillion years","""Цветной, сооооооооооооооооооооооооооовсем немного радиоактивный металл. Лучший друг Кислорода потому, что его цвета - из-за неё.
 Период полураспада: 20.1 квинтиллион лет""","一種色彩繽紛、超～～～～～～～～～～～～～～～～～～～～～～～～級微弱放射性的金屬。
 因為顏色是靠氧才有的，所以跟氧是好麻吉。半衰期：2010京年","Haut en couleur, métal trèèèèèèèèèèèèèèèèèèèèèèèèèèès légèrement radioactif. Meilleure amie d'Oxygène puisque qu'il lui doit ses couleurs.
-Demi-Vie: 20,1 trillions d'années",,Metal colorida y muuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuy poco radiactiva. Mejor amiga del Oxígeno ya que le debe sus colores a ella.,,,
+Demi-Vie: 20,1 trillions d'années",,"Metal colorida y muuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuy poco radiactiva. Mejor amiga del Oxígeno ya que le debe sus colores a ella.
+Media-vida: 20.1 Quintillones de años (Escala corta)",,,
 ELEMENT_DESC_84,"Named after Poland. Radium's old friend, since they were both discovered by Marie Curie.
 Half-life: 138 days","""Названа в честь Польши. Старая подруга Радия, потому что обоих обнаружила Мари Кюри.
 Период полураспада: 138 дней.""",,"Nommée d'après la Pologne. Vieille amie de Radium, depuis qu'ils ont tous les deux été découverts par Marie Curie.
-Demi-Vie: 138 jours",,"Nombrada en honor a Polonia. Vieja amiga del Radio, ya que ambos fueron descubiertos por Marie Curie.",,,
+Demi-Vie: 138 jours",,"Nombrada en honor a Polonia. Vieja amiga del Radio, ya que ambos fueron descubiertos por Marie Curie.
+Media-visa: 138 días",,,
 ELEMENT_DESC_85,"Extremely elusive, mysterious element. Keep your eye on them.
 Half-life: 56 seconds","""Сильно неуловимый, тайный элемент. Смотрите за ними.
 Период полураспада: 56 секунд""",,"Élement mystérieux, extrêmement fugace. Garde un œil sur lui.
-Demi-Vie: 56 secondes",,Elemento misterioso y extremadamente elusivo. Mantenlo vigilado.,,,
+Demi-Vie: 56 secondes",,"Elemento misterioso y extremadamente elusivo. Mantenlo vigilado.
+Media-vida: 56 segundos",,,
 ELEMENT_DESC_86,"A rather chaotic noble gas, likes breaking and entering and has a history of questionable medical practices.
 Half-life: 3.8 days","""Как-то хаотичный благородный газ, любит взломавать и проникать и у неё история сомнительных медицинских практик
 Период полураспада: 3.8 дня""",,"Un gaz noble plutôt chaotique, qui aime entrer par effraction et a un passé de pratiques médicales douteuses.
-Demi-Vie: 3,8 jours",,Una gas noble bastante caotica. le gusta allanar(?) y tiene un historial de practicas medicas cuestionables.,,,
+Demi-Vie: 3,8 jours",,"Una gas noble bastante caotica. le gusta allanar(?) y tiene un historial de practicas medicas cuestionables.
+Media-vida: 3.8 días",,,
 ELEMENT_DESC_87,"Named after France. Pretty irritable alkali metal.
 Half-life: 4.8 minutes","""Названа в честь Франции. Очень раздражимый щелочный металл.
 Период полураспада: 4.8 минут""",,"Nommée d'après la France. Métal alcalin plutôt irritable.
-Demi-Vie: 4,8 minutes",,Nombrada en honor a Francia. Metal alcalino bastante irritable.,,,
+Demi-Vie: 4,8 minutes",,"Nombrada en honor a Francia. Metal alcalino bastante irritable.
+Media-vida: 4.8 minutos",,,
 ELEMENT_DESC_88,"Helped Marie Curie win the Nobel Prize. Got their hairstyle from her too!
 Half-life: 1599 years","""Помогло Мари Кюри получить приз Нобеля. Оно также получило свою причёску от неё!
 Период полураспада: 1599 лет""",,"A aidé Marie Curie à gagner le Prix Nobel. Lui a aussi piqué sa coiffure!
-Demi-Vie: 1599 ans",,Ayudó a Marie Curie a ganar el premio nobel. Tambien lleva su peinado!,,,
+Demi-Vie: 1599 ans",,"Ayudó a Marie Curie a ganar el premio nobel. Tambien lleva su peinado!
+Media-vida: 1599 años",,,
 ELEMENT_DESC_89,"The first actinoid. Scared of nails.
 Half-life: 21.8 years","""Первый актиноид. Боится гвоздей.
 Период полураспада: 21.8 лет""",,"Le premier actinide. A peur des clous.
-Demi-Vie: 21,8 ans",,El primer actinido. Le tiene miedo a los clavos,,,
+Demi-Vie: 21,8 ans",,"El primer actinido. Le tiene miedo a los clavos
+Media-vida: 21.8 años",,,
 ELEMENT_DESC_90,Half-life: 14 billion years,Период полураспада: 14 миллиард лет,,Demi-Vie: 14 milliards d'années,,Media-vida: 14 Mil millones de años,,,
 ELEMENT_DESC_91,"A work-in-progress of Actinium (their eventual decay product).
 Half-life: 36250 years","""Недаконченый Актиний (его конечный результат распада).
 Период полураспада: 36250 лет""",,"Une esquisse d'Actinium (son produit de désintégration).
-Demi-Vie: 36250 ans",,"Un ""Trabajo en progreso"" del Actinio (Su eventual producto de desintegración).",,,
+Demi-Vie: 36250 ans",,"Un ""Trabajo en progreso"" del Actinio (Su eventual producto de desintegración).
+Media-vida: 36250 años",,,
 ELEMENT_DESC_92,"Named after the planet Uranus. Likes baking yellow cakes, offers them at every other dinner.
 Half-life: 4.5 billion years","""Назван в честь планеты Уран. Уважает печь жёлтые торты, раздаёт их каждый второй ужин.
 Период полураспада: 4.5 миллард лет""",,"Nommé d'après la planète Uranus. Aime faire des gâteaux jaunes, et les offrir à la plupart des dîners.
-Demi-Vie: 4,5 milliards d'années",,"Nombrado en honor al planeta Urano. Le gusta preparar tortas amarillas, las ofrece cena de por medio.",,,
+Demi-Vie: 4,5 milliards d'années",,"Nombrado en honor al planeta Urano. Le gusta preparar tortas amarillas, las ofrece cena de por medio.
+Media-vida: 4.5 Mil Millones de años",,,
 ELEMENT_DESC_93,"Named after the planet Neptune.
 Half-life: 2.1 million years","""Назван в честь планеты Нептун.
 Период полураспада: 2.1 миллион лет""",,"Nommé d'après la planète Neptune.
-Demi-Vie: 2,1 millions d'années",,Nombrado en honor al planeta Neptuno.,,,
+Demi-Vie: 2,1 millions d'années",,"Nombrado en honor al planeta Neptuno.
+Media-vida: 2.1 Millones de años",,,
 ELEMENT_DESC_94,"Named after the dwarf planet Pluto.
 Half-life: 81.3 million years","""Назван в честь карликовой планеты Плутон.
 Период полураспада: 81.3 миллион лет""",,"Nommé d'après la planète naine Pluton.
-Demi-Vie: 81,3 millions d'années",,Nombrado en honor al planeta enano Plutón.,,,
+Demi-Vie: 81,3 millions d'années",,"Nombrado en honor al planeta enano Plutón.
+Media-vida: 81.3 Millones de años",,,
 ELEMENT_DESC_95,"Lightest man-made element, named after the United States of America, or both North and South America depending on who you ask.
 Half-life: 7350 years","""Самый лёгкий элемент созданый людьми. Основан на Соединённых Штатах Америки, или Северная и Южная Америка обе взяты, смотря на кого спрашивайте.
 Период полураспада: 7350 лет""",,"L'élément le plus léger créé par l'homme, nommaé d'après les États-Unis d'Amérique, ou alors le continent d'Amérique selon qui on demande.
-Demi-Vie: 7350 ans",,"El elemento mas ligero creado por el hombre, nombrado en honor a los Estados Unidos de America, o ambos America del Norte y del Sur (pero si es esto ultimo, porque parece un patriota estadounidense?).",,,
+Demi-Vie: 7350 ans",,"El elemento mas ligero creado por el hombre, nombrado en honor a los Estados Unidos de America, o ambos America del Norte y del Sur (pero si es esto ultimo, porque parece un patriota estadounidense?).
+Media-vida: 7350 años",,,
 ELEMENT_DESC_96,"Named after Marie Curie. No real relation to Radium.
 Half-life: 15.6 million years","""Названа в честь Мари Кюри. Нет реального отношения к Радию.
 Период полураспада: 15.6 миллион лет""",,"Nommée d'après Marie Curie. Aucune vraie relation à Radium.
-Demi-Vie: 15,6 millions d'années",,Nombrada en honor a Marie Curie. Sin relacion con el Radio.,,,
+Demi-Vie: 15,6 millions d'années",,"Nombrada en honor a Marie Curie. Sin relacion con el Radio.
+Media-vida: 15.6 Millones de años",,,
 ELEMENT_DESC_97,"Named after the city and university of Berkeley. Programmer and Tennessine's dad (his atoms were used to create her).
 Half-life: 1380 years","""Назван в честь города и университета Беркли. Программист и отец Теннессин (его атомы использовали чтобы создать её).
 Период полураспада: 1380 лет""",,"Nommé d'après la ville et l'université de Berkeley. Programmeur et père de Tennesse (ses atomes ont été utilisés pour la créer).
-Demi-Vie: 1380 ans",,Nombrado en honor a la ciudad y la universidad de Berkeley. Es un programador y el padre del Teneso (sus átomos fueron usados para crearla).,,,
+Demi-Vie: 1380 ans",,"Nombrado en honor a la ciudad y la universidad de Berkeley. Es un programador y el padre del Teneso (sus átomos fueron usados para crearla).
+Media-vida: 1380 años",,,
 ELEMENT_DESC_98,"Named after the US state of California.
 Half life: 898 years","""Названа в честь американского штата Калифорния.
 Период полураспада: 898 лет""",,"Nommée d'après l'état américain de Californie.
-Demi-Vie: 898 ans",,Nombrada en honor al Estado (Estadounidense) de California.,,,
+Demi-Vie: 898 ans",,"Nombrada en honor al Estado (Estadounidense) de California.
+Media-vida: 898 años",,,
 ELEMENT_DESC_99,"Named after Albert Einstein.
 Half-life: 472 days","""Назван в честь Алберта Эйнштейна.
 Период полураспада: 472 дня""",,"Nommé d'après Albert Einstein.
-Demi-Vie: 472 jours",,Nombrado en honor a Albert Einstein.,,,
+Demi-Vie: 472 jours",,"Nombrado en honor a Albert Einstein.
+Media-vida: 472 días",,,
 ELEMENT_DESC_100,"Named after Enrico Fermi, known for the paradox.
 Half-life: 100.5 days","""Названо в честь Энрико Ферми.
 Период полураспада: 100.5 дня""",,"Nommaé d'après Enrico Fermi, connu pour son paradoxe.
-Demi-Vie: 100,5 jours",,"Nombrado en honor a Enrico Fermi, conocido por la paradoja.",,,
+Demi-Vie: 100,5 jours",,"Nombrado en honor a Enrico Fermi, conocido por la paradoja.
+Media-vida: 100.5 días",,,
 ELEMENT_DESC_101,"Named after Dmitri Mendeleev, known for arranging the elements the way they are. Nicknamed Ethan.
 Half-life: 51.6 days","""Назван в честь Димитрия Ивановича Менделеева, которого помнят из-за его таблицы, на которой основана современная версия. Прозвище Этан.
 Период полураспада: 51.6 дня""",,"Nommé d'après Dmitri Mendeleev, connu pour avoir arranger les éléments comme ils le sont. Surnommé Éthan.
-Demi-Vie: 51,6 jours",,"Nombrado en honor a Dmitri Mendeleev, conocido por colocar a los elementos de la forma en que lo estan ahora. Apodado Ethan.",,,
+Demi-Vie: 51,6 jours",,"Nombrado en honor a Dmitri Mendeleev, conocido por colocar a los elementos de la forma en que lo estan ahora. Apodado Ethan.
+Media-vida: 51.6 días",,,
 ELEMENT_DESC_102,"Named after Alfred Nobel, known for the prize and for inventing dynamite.
 Half-life: 58 minutes","""Названо в честь Альфреда Нобела, знаменитен из-за приза и из-за создавания динамита.
 Период полураспада: 58 минут""",,"Nommaé d'après Alfred Nobel, connu pour le Prix Nobel et pour avoir inventé la dynamite.
-Demi-Vie: 58 minutes",,"Nombrado en honor a Alfred Nobel, conocido por el premio y por crear la dinamita.",,,
+Demi-Vie: 58 minutes",,"Nombrado en honor a Alfred Nobel, conocido por el premio y por crear la dinamita.
+Media-vida: 58 minutos",,,
 ELEMENT_DESC_103,"Named after Ernest Lawrence, the inventor of the cyclotron.
 Half-life: 11 hours","""Назван в честь Эрнста Лоренса, изобритатель циклотрона.
 Период полураспада: 11 часов""",,"Nommé d'après Ernest Lawrence, l'inventeur du cyclotron.
-Demi-Vie: 11 heures",,"Nombrado en honor a Ernest Lawrence, el inventor del ciclotrón",,,
+Demi-Vie: 11 heures",,"Nombrado en honor a Ernest Lawrence, el inventor del ciclotrón.
+Media-vida: 11 horas",,,
 ELEMENT_DESC_104,"Named after Ernest Rutherford. Avid golfer.
 Half-life: 48 minutes","""Названо в честь Эрнста Разерфода. Страстный игрок в гольф.
 Период полураспада: 48 минут""",,"Nommaé d'après Ernest Rutherford. Golfeuxe passionnaé.
-Demi-Vie: 48 minutes",,Nombrado en honor a Ernest Rutherford. Ávido jugador de golf.,,,
+Demi-Vie: 48 minutes",,"Nombrado en honor a Ernest Rutherford. Ávido jugador de golf.
+Media-vida: 48 minutos",,,
 ELEMENT_DESC_105,"Named after the Russian city of Dubna.
 Half-life: 16 hours","""Названо в честь российского города Дубна.
 Период полураспада: 16 часов""",,"Nommaé d'après la ville de Dubna en Russie.
-Demi-Vie: 16 heures",,Nombrado en honor a la ciudad Rusa de Dubna.,,,
+Demi-Vie: 16 heures",,"Nombrado en honor a la ciudad Rusa de Dubna.
+Media-vida: 16 horas",,,
 ELEMENT_DESC_106,"Named after Glenn Seaborg.
 Half-life: 9.8 minutes","""Названа в честь Гленна Сиборга.
 Период полураспада: 9.8 минут""",,"Nommée d'après Glenn Seaborg.
-Demi-Vie: 9,8 minutes",,Nombrada en honor a Glenn Seaborg.,,,
+Demi-Vie: 9,8 minutes",,"Nombrada en honor a Glenn Seaborg.
+Media-vida: 9.8 minutos",,,
 ELEMENT_DESC_107,"Named after Niels Bohr, known for his model of the atom.
 Half-life: 2.4 minutes","""Названо в честь Нильза Бора, знаменитен из-за его модели атома.
 Период полураспада: 2.4 минуты""",,"Nommaé d'après Niels Bohr, connu pour son modèle de l'atome.
-Demi-Vie: 2,4 minutes",,"Nombrado en honor a Niels Bohr, conocido por su modelo del átomo.",,,
+Demi-Vie: 2,4 minutes",,"Nombrado en honor a Niels Bohr, conocido por su modelo del átomo.
+Media-vida: 2.4 minutos",,,
 ELEMENT_DESC_108,"Named after the German state of Hesse, where Darmstadt is.
 Half-life: 130 seconds","""Названы в честь немецково штата Гессе, где находется Дармштадт.
 Период полураспада: 130 секунд""",,"Nommaé d'après l'état allemand d'Hesse, où est situé Darmstadt.
-Demi-Vie: 130 secondes",,"Nombrado en honor al estado Alemán de Hesse, donde esta Darmstadt.",,,
+Demi-Vie: 130 secondes",,"Nombrado en honor al estado Alemán de Hesse, donde esta Darmstadt.
+Media-vida: 130 segundos",,,
 ELEMENT_DESC_109,"Named after Lise Meitner. In a relationship with Curium.
 Half-life: 4 seconds","""Названа в честь Лизы Мейтнер. В отношениях с Кюрий.
 Период полураспада: 4 секунд""",,"Nommée d'après Lise Meitner. Est en couple avec Curium.
-Demi-Vie: 4 secondes",,Nombrada en honor a Lise Meitner. Está en una relación con Curio.,,,
+Demi-Vie: 4 secondes",,"Nombrada en honor a Lise Meitner. Está en una relación con Curio.
+Media-vida: 4 segundos",,,
 ELEMENT_DESC_110,"Named after the German city of Darmstadt.
 Half-life: 14 seconds","""Назван в честь немецкого города Дармштадт.
 Период полураспада: 14 секунд""",,"Nommé d'après la ville de Darmstadt en Allemagne.
-Demi-Vie: 14 secondes",,Nombrado en honor a la ciudad Alemán de Darmstadt.,,,
+Demi-Vie: 14 secondes",,"Nombrado en honor a la ciudad Alemán de Darmstadt.
+Media-vida: 14 segundos",,,
 ELEMENT_DESC_111,"Named after Wilhelm Röntgen (Roentgen).
 Half-life: 130 seconds","""Названо в честь Вильхельма Рентгена.
 Период полураспада: 130 секунд""",以威廉·倫琴命名（他發現了X射線）。半衰期：130秒,"Nommaé d'après Wilhelm Röntgen.
-Demi-Vie: 130 secondes",,Nombrado en honor a Wilhelm Röntgen (Roentgen).,,,
+Demi-Vie: 130 secondes",,"Nombrado en honor a Wilhelm Röntgen (Roentgen).
+Media-vida: 130 segundos",,,
 ELEMENT_DESC_112,"Named after Nicolaus Copernicus.
 Half-life: 30 seconds","""Названо в честь Николая Коперника.
 Период полураспада: 30 секунд""",以尼古拉·哥白尼為名，著名天文學家。半衰期：30秒,"Nommé d'après Nicolaus Copernicus.
-Demi-Vie: 30 secondes",,Nombrado en honor a Nicolaus Copernicus (Nicolás Copernico),,,
+Demi-Vie: 30 secondes",,"Nombrado en honor a Nicolaus Copernicus (Nicolás Copernico)
+Media-vida: 30 segundos",,,
 ELEMENT_DESC_113,"Named after Japan.
 Half-life: 9.5 seconds","""Названа в честь Японии.
 Период полураспада: 9.5 секунд""",以日本為命名的元素。半衰期：9.5秒,"Nommée d'après le Japon.
-Demi-Vie: 9,5 secondes",,Nombrado en honor a Japón (que en Japonés es Nihon).,,,
+Demi-Vie: 9,5 secondes",,"Nombrado en honor a Japón (que en Japonés es Nihon).
+Media-vida: 9.5 segundos",,,
 ELEMENT_DESC_114,"Named after Georgy Flyorov.
 Half-life: 2.1 seconds","""Названо в честь Георгия Николаевича Флёрова.
 Период полураспада: 2.1 секунд""",以格奧爾基·弗廖羅夫為名，蘇聯原子物理學家，也是杜布納聯合原子核研究所的創立者之一。半衰期：2.1秒,"Nommée d'après Georgy Flyorov.
-Demi-Vie: 2,1 secondes",,Nombrado en honor a Georgy Flyorov.,,,
+Demi-Vie: 2,1 secondes",,"Nombrado en honor a Georgy Flyorov.
+Media-vida: 2.1 segundos",,,
 ELEMENT_DESC_115,"Named after Moscow, Russia's capital city.
 Half-life: 650 milliseconds","""Назван в честь Москвы, столицы России.
 Период полураспада: 650 миллисекунд""",以俄羅斯首都莫斯科為名。半衰期：650毫秒,"Nommé d'après Moscou, la capitale de la Russie.
-Demi-Vie: 650 millisecondes",,"Nombrado en honor a Moscú, la ciudad capitál de Rusia.",,,
+Demi-Vie: 650 millisecondes",,"Nombrado en honor a Moscú, la ciudad capitál de Rusia.
+Media-vida: 650 milisegundos",,,
 ELEMENT_DESC_116,"Named after the Lawrence Livermore National Lab (LLNL).
 Half-life: 80 milliseconds","""Назван в честь Национальной Лаборатории Лоренса Ливермора (НЛЛЛ).
 Период полураспада: 80 миллисекунд""",以勞倫斯利佛摩國家實驗室命名。半衰期：80毫秒,"Nommée d'après le laboratoire national Lawrence Livermore.
-Demi-Vie: 80 millisecondes",,Nombrado en honor al Laboratorio Nacional de Lawrence Livermore (LLNL por sus siglas en inglés).,,,
+Demi-Vie: 80 millisecondes",,"Nombrado en honor al Laboratorio Nacional de Lawrence Livermore (LLNL por sus siglas en inglés).
+Media-vida: 80 milisegundos",,,
 ELEMENT_DESC_117,"Named after the US state of Tennessee. Currently the youngest element, created by humans in 2009-2010.
 Half-life: 51 milliseconds","""Названа в честь американского штата Теннесси. В этот момент, самый младший элемент, создана людьми в 2009-2010 гг.
 Период полураспада: 51 миллисекунда""",,"Nommée d'après l'état américain de Tennessee. Actuellement l'élément la plus jeune, créée par les humains en 2009/2010.
-Demi-Vie: 51 millisecondes",,"Nombrada en honor al Estado (Estadounidense) de Tennessee. Actualmente es el elemento mas joven, creado por los humanos entre 2009 y 2010.",,,
+Demi-Vie: 51 millisecondes",,"Nombrada en honor al Estado (Estadounidense) de Tennessee. Actualmente es el elemento mas joven, creado por los humanos entre 2009 y 2010.
+Media-vida: 51 milisegundos",,,
 ELEMENT_DESC_118,"The heaviest known ""noble gas"" and element overall. Incredibly unstable.
 Half-life: 700 microseconds","""Самый тяжёлый известный ""благородный газ"" и вообще элемент. Невероятно нестабильный. Назван в честь Юрия Цолаковича Оганесяна.
-Период полураспада: 700 микросекунд""",已知最重的「惰性氣體」，極不穩定。半衰期：700 微秒,"Le ""gaz noble"" et l'élément en général le plus lourd connu. Incroyablement instable.
-Demi-Vie: 700 microsecondes",,"El elemento y ""gas noble"" mas pesado. Increiblemente inestable. Nombrado en honor a Yuri Oganesián, quien sigue vivo hoy en día.",,,
-INV_PROTON,Proton,Протон,質子,Proton,,Protón,,,
-INV_NEUTRON,Neutron,Нейтрон,中子,Neutron,,Neutrón,,,
-INV_ELECTRON,Electron,Электрон,電子,Éléctron,,Electrón,,,
-INV_PURRCENT,Purrcent,Мурцент,阿嚕,Purrcent,,Purrcent,,soweli Posen,Purrcent
-INV_BUNGY,Bungy,Банги,邦吉,Bungy,,Bungy,,soweli Panki,Bungy
-INV_PROTON_DESC,"The Hydrogen nucleus, but also the building block of other atomic nuclei.","Ядро Водорода, но ещё и создательный блок других атомных ядер.",質子是氫-1原子的原子核，也是其他原子核的基本組成單位。,"Le noyau d'Hydrogène, mais aussi la composante de base des autres noyaux atomiques.",,"El núcleo de Hidrogeno, pero tambien la base de otros núcleos atómicos.",,,
+Период полураспада: 700 микросекунд""",已知最重的「惰性氣體」，極不穩定。半衰期：700 微秒,"Nommé d'après Iouri Tsolakovitch Oganessian.
+Le ""gaz noble"" et l'élément en général le plus lourd connu. Incroyablement instable.
+Demi-Vie: 700 microsecondes",,"El elemento y ""gas noble"" mas pesado. Increiblemente inestable. Nombrado en honor a Yuri Oganesián, quien sigue vivo hoy en día.
+Media-vida: 700 microsegundos",,,
+INV_PROTON,Proton,Протон,質子,Proton,,Protón,Proton,ijo pi wawa pona,Proton
+INV_NEUTRON,Neutron,Нейтрон,中子,Neutron,,Neutrón,Neutron,ijo pi wawa ala,Neutron
+INV_ELECTRON,Electron,Электрон,電子,Éléctron,,Electrón,Elektron,ijo lili pi wawa ike,Elektron
+INV_PURRCENT,Purrcent,Мурцент,阿嚕,Purrcent,,Purrcent,Purrcent,soweli Posen,Purrcent
+INV_BUNGY,Bungy,Банги,邦吉,Bungy,,Bungy,Bungy,soweli Panki,Bungy
+INV_PROTON_DESC,"The Hydrogen nucleus, but also the building block of other atomic nuclei.","Ядро Водорода, но ещё и создательный блок других атомных ядер.",質子是氫-1原子的原子核，也是其他原子核的基本組成單位。,"Le noyau d'Hydrogène, mais aussi la composante de base des autres noyaux atomiques.",,"El núcleo de Hidrogeno, pero tambien la base de otros núcleos atómicos.",,"ijo insa pi telo Pasosen, kin leko pi ijo insa ante.",
 INV_NEUTRON_DESC,"Like a proton, but with no electric charge. Adds mass to atoms, creating isotopes.
-Half-life: 15 minutes","Как и протон, но без электрического заряда. Добавляет массу атомам, создав изотопы.","像質子一樣，但沒有電荷。中子會增加原子的質量，並形成同位素。
-半衰期：約15分鐘。","Comme un proton, mais sans charge éléctrique. Donne de la masse aux atomes, ce qui fait des isotopes.",,"Como un protón, pero sin carga electrica. Añade masa a los átomos, creando isótopos.",,,
-INV_ELECTRON_DESC,"Zippy-zappy little thing. If a catto has unequal numbers of protons and electrons, they are ionized (charged) and are pulled towards ions with the opposite charge.","Бицная-бацная вещинка. Если у кошака есть разные количества протонов и электронов, то они ионизированны (заряжены) и становятся притяжены к ионам другово заряда.",會滋滋亂跑的小傢伙。如果某隻元素貓的質子和電子數不一樣，就會變成帶電（被電離）的狀態，然後被相反電荷的離子吸過去。,"Petit machin vif comme un éclair. Si un catto a un nombre inégal de protons et d'éléctrons, il est ionisé (chargé) et est attiré par des ions de charge opposée.",,"Pequeña cosa electrica. Si un catto tiene un número desigual de Protones y Electrones, estan ionizados (cargados) y son atraídos hacia iones con la carga opuesta.",,,
-INV_PURRCENT_DESC,Our lab cat. Make sure to keep him safe.,Наш лабораторный кот. Следите что он в безопасности.,這是我們實驗室的貓，要記得保護好牠。,Notre chat de labo. Veille bien sur lui.,,Nuestro gato de laboratorio. Mantenlo seguro.,,,Kucing makmal kami. Tolong jagakan dia.
-INV_BUNGY_DESC,???some kind of alien fellow???,???какой-то там чувак инопланетянен???,???某種外星夥伴???,???une sorte d'alien???,,Alguna clase de alien???,,,???dia macam makhluk asing???
-COMPOUND_H2O,Water,Вода,水,Eau,,Agua,,telo,Air
-COMPOUND_H2O_DESC,She solos.,Она сама побеждает.,她能一打全部。,C'est la meilleure.,,"que no has de beber, dejala correr.",,,Orang Melayu dan orang Indonesia tidak bernafas air.
-ELEM_UPQUARK,Up Quark,Кварк Вверх,上夸克,Quark Up,,Quark Arriba,,,
-ELEM_DOWNQUARK,Down Quark,Кварк Вниз,下夸克,Quark Down,,Quark Abajo,,,
-ELEM_NEUTRINO,Neutrino,Нейтрино,電微中子,Neutrino,,Neutrino,,,
-ELEM_ANTINEUTRINO,Anti-Neutrino,Анти-Нейтрино,反電微中子,Antineutrino,,Anti-Neutrino,,,
-ELEM_POSITRON,Positron,Позитрон,正子,Positon,,Positrón,,,
+Half-life: 15 minutes","Как и протон, но без электрического заряда. Добавляет массу атомам, создав изотопы.
+Период полураспада: 15 минут","像質子一樣，但沒有電荷。中子會增加原子的質量，並形成同位素。
+半衰期：約15分鐘。","Comme un proton, mais sans charge éléctrique. Donne de la masse aux atomes, ce qui fait des isotopes.",,"Como un protón, pero sin carga electrica. Añade masa a los átomos, creando isótopos.",,"sama ijo wawa, taso jo e wawa ala. namako e suli tawa ijo, tan ijo sama.
+",
+INV_ELECTRON_DESC,"Zippy-zappy little thing. If a catto has unequal numbers of protons and electrons, they are ionized (charged) and are pulled towards ions with the opposite charge.","Бицная-бацная вещинка. Если у кошака неодинаковые количества протонов и электронов, они ионизированы (заряжены) и притяжены к ионом другово заряда.",會滋滋亂跑的小傢伙。如果某隻元素貓的質子和電子數不一樣，就會變成帶電（被電離）的狀態，然後被相反電荷的離子吸過去。,"Petit machin vif comme un éclair. Si un catto a un nombre inégal de protons et d'éléctrons, il est ionisé (chargé) et est attiré par des ions de charge opposée.",,"Pequeña cosa electrica. Si un catto tiene un número desigual de Protones y Electrones, estan ionizados (cargados) y son atraídos hacia iones con la carga opuesta.",,,
+INV_PURRCENT_DESC,Our lab cat. Make sure to keep him safe.,Наш лабораторный кот. Следите что он в безопасности.,這是我們實驗室的貓，要記得保護好牠。,Notre chat de labo. Veille bien sur lui.,,Nuestro gato de laboratorio. Mantenlo seguro.,,soweli nasin. o awen e ona.,Kucing makmal kami. Tolong jagakan dia.
+INV_BUNGY_DESC,???some kind of alien fellow???,???какой-то там чувак инопланетянен???,¿¿¿某種外星夥伴???,???une sorte d'alien???,,???alguna clase de alien???,,???soweli nasa pi jan ante???,???dia macam makhluk asing???
+COMPOUND_H2O,Water,Вода,水,Eau,,Agua,Woda,telo,Air
+COMPOUND_H2O_DESC,She solos.,Она сама побеждает.,她曼妙獨舞。,C'est la meilleure.,,"que no has de beber, dejala correr.",Ona solo.,ona li tawa kepeken nasin tawa.,Orang Melayu dan orang Indonesia tidak bernafas air.
+ELEM_UPQUARK,Up Quark,Кварк Вверх,上夸克,Quark Up,,Quark Arriba,Kwark Górny,,
+ELEM_DOWNQUARK,Down Quark,Кварк Вниз,下夸克,Quark Down,,Quark Abajo,Kwark Dolny,,
+ELEM_NEUTRINO,Neutrino,Нейтрино,電微中子,Neutrino,,Neutrino,Neutrino,,
+ELEM_ANTINEUTRINO,Anti-Neutrino,Анти-Нейтрино,反電微中子,Antineutrino,,Anti-Neutrino,Antyneutrino,,
+ELEM_POSITRON,Positron,Позитрон,正子,Positon,,Positrón,Pozytron,,
 ELEM_UPQUARK_DESC,Up quarks are elementary particles found inside protons and neutrons. These have a positive charge. Due to an effect called color confinement quarks cannot exist on their own for more than a miniscule fraction of a second.,Кварки вверх - элементарные частицы найдены в протонах и в нейтронах. У них положительный заряд. Из-за эффекта названым цветовым заключением кварки не могут существовать сами более чем малюсенкая часть секунды.,上夸克是存在於質子和中子裡的一種基本粒子，帶有正電荷。由於「夸克禁閉」（color confinement）的現象，夸克不能單獨存在，只能被束縛在質子或中子這類粒子裡。,"Les quarks up sont des particules élémentaires qu'on trouve dans les protons et les neutrons. Ils ont une charge positive. À cause d'un effet qu'on appelle le confinement de couleur, les quarks ne peuvent éxister tout seuls plus d'une minuscule fraction de seconde.",,"Los quarks arriba son partículas elementales que se encuentran dentro de protones y neutrones. Estos tienen una carga positiva. Debido a un efecto llamado confinamiento de color, los quarks no pueden existir por si solos por mas de una minúscula fracción de un segundo.",,,
 ELEM_DOWNQUARK_DESC,Down quarks are elementary particles found inside protons and neutrons. These have a negative charge. Due to an effect called color confinement quarks cannot exist on their own for more than a miniscule fraction of a second.,Кварки вниз - элементарные частицы найдены в протонах и в нейтронах. У них отрецательный заряд. Из-за эффекта названым цветовым заключением кварки не могут существовать сами более чем малюсенкая часть секунды.,下夸克是存在於質子和中子裡的一種基本粒子，帶有負電荷。由於「夸克禁閉」（color confinement）這種現象，夸克不能單獨存在，只能被束縛在質子或中子這類粒子裡。,"Les quarks down sont des particules élémentaires qu'on trouve dans les protons et les neutrons. Ils ont une charge négative. À cause d'un effet qu'on appelle le confinement de couleur, les quarks ne peuvent éxister tout seuls plus d'une minuscule fraction de seconde.",,"Los quarks abajo son particulas elementales que se encuentran dentro de protones y neutrones. Estos tienen una carga negativa. Debido a un efecto llamado confinamiento de color, los quarks no pueden existir por si solos por mas de una minúscula fracción de un segundo.",,,
 ELEM_NEUTRINO_DESC,"Neutrinos are very light leptons with no electric charge. They are usually created together with electrons or positrons in decaying atoms. Due to their extremely low mass, neutrinos almost never interact with other matter and are therefore hard to detect.","Нейтрино - очень лёгкие лептоны без электрическово заряда. Они обычно созданы вместе с электронами или позитронами в распадающихся атомах. Из-за их очень малой массы, нейтрино почти никогда не взаимодействуют с другой материей и из-за этого тяжело их поймать.",電中微子是一種非常輕、沒有電荷的粒子。它們通常在原子衰變時，和電子或正電子一起產生。因為質量極小，中微子幾乎不會和其他物質互相作用，所以很難被偵測到。,"Les neutrinos sont des leptons très légers sans aucune charge éléctrique. Ils sont généralement créés avec des éléctrons et des positons dans les atomes en désintégration. De par leur masse extrêmement basse, les neutrinos n'intéragissent presque jamais avec d'autres matières et sont donc difficilement détectables.",,"Los neutrinos son leptones muy ligeros sin carga electrica. Usualmente son creados junto con electrones o positrones en átomos en desintegración. Debido a su masa tan extremadamente baja, los neutrinos casi nunca interactuan con la materia y por ende son dificiles de detectar.",,,
 ELEM_ANTINEUTRINO_DESC,"Anti-Neutrinos are the antimatter counterpart to neutrinos. Like neutrinos, they have no charge. If an antineutrino meets a neutrino, they will both become photons.","Анти-Нейтрино - антиматериальные нейтрино. Как и нейтрино, у них нет заряда. Если анти-нейтрино встречает нейтрино, они оба станут фотонами.",反電微中子就是電微中子的「反物質版本」。它們同樣沒有電荷。如果反電微中子和電微中子碰在一起，會互相消失，變成光子或其他粒子。,"Les antineutrinos sont les équivalents des neutrinos en antimatière. Comme les neutrinos, ils n'ont pas de charge. Si un antineutrino rencontre un neutrino, tous deux deviendront des photons.",,"Los Anti-Neutrinos son la versión de antimateria de los neutrinos. Como los neutrinos, no tienen carga. Si un antineutrino se encuentra con un neutrino, ambos se convertirán en fotones.",,,
 ELEM_POSITRON_DESC,"Positrons are the antimatter counterpart to electrons. Like all antimatter, they are mostly created by decaying atoms. Free positrons will scatter photons (change their direction). If a positron meets an electron, they will both become photons.","Позитроны - антиматериальные электроны. Как и вся антиматерия, они почти всегда созданы распадающеми атомами. Свободные позитроны рассеяют фотоны (меняют их направление). Если позитрон встречает электрон, они оба станут фотонами.",正電子是電子的反粒子，通常在原子衰變時產生。當正電子單獨存在時，會改變光子的方向；但如果它遇到電子，兩者會一起消失，變成光子並釋放能量。,"Les positons sont les équivalents des éléctrons en antimatière. Comme toute antimatière, ils sont principalement créés par des atomes en désintégration. Les positons libres diffusent les photons (ils changent leur directions). Si un positon rencontre un éléctron, tous deux deviendront des photons.",,"Los positrones son la versión de antimateria de los electrones. Como toda antimateria, son mayormente creados por átomos desintegrandose. Los positrones libres reflejarán los Fotones (Cambiarán su dirección). Si un positrón se encuentra con un electrón, ambos se convertiran en Fotones",,,
-INV_BOX,Box,Коробка,箱子,Boîte,,Caja,,leko,
-INV_BOX_DESC,A black square. Janky physics. Build whatever you want with it!,Чёрный квадрат. Кривая физика. Стройте с ней чего бы ни хотели!,黑色方塊一個，物理隨便來。想拿來幹嘛都行！,Un carré noir un peu bancal. Construis ce que tu veux avec!,,Un cuadrado negro con físicas raras. Construye lo que quieras con el!,,leko pimeja. nasin tawa li nasa. sina wile e seme la o pali kepeken ni!,
-PURR_CLOSE,Close Table,Закрыть Таблицу,關閉週期表,Fermer,,Cerrar Tabla,,o pini,
-PURR_SUMMON,Click a catto to summon it!,Нажмите на кошака чтобы его призвать!,點擊週期表生成對應的小貓,Clique sur un catto pour l'ajouter!,,Haz clic en un Catto para invocarlo!,,,
-PURR_NUCLEUS_TOGGLE,Nucleus,Ядро,核種,Noyau,,Núcleo,,,
-GPLAY_PAUSE,Pause Game,Остановить Игру,,,,Pausar el Juego,,,
-GPLAY_RESET,Reload Scene,Перезагрзить Сцену,,,,Recargar Escena,,,
-GPLAY_CLEARALL,Clear Cattos and Particles,Убрать Кошаков и Частиц,,,,Eliminar Cattos y Particulas,,,
-GPLAY_HELP,Show Help,Показать Помощь,,,,Mostrar Ayuda,,,
-GPLAY_PURRTABLE,Purriodic Table,Таблица Мяунделеева,,,,Tabla Purriodica,,,
-GPLAY_PAUSE_DESC,Pause the game and show settings.,Остановить игру и показать настройки.,,,,,,,
-GPLAY_RESET_DESC,Fully reloads the scene.,Полностью перезагружает сцену.,,,,,,,
-GPLAY_CLEARALL_DESC,Clears all cattos and particles.,Уберает всех кошаков и частиц.,,,,,,,
-GPLAY_HELP_DESC,Shows the help graphic from the bottom center of the play area.,Показивает графику помощи с низу центра игровой площади.,,,,,,,
-GPLAY_PURRTABLE_DESC,Opens the purriodic table.,Открывает таблицу Мяунделеева.,,,,,,,
-TOOL_HAMMER,Fission Hammer,Молоток Деления,,,,Martillo de Fisión ,,,
-TOOL_TWEEZERS,Tweezers,Пинцет,,,,Pinzas,,,
-TOOL_EMAGNET,Electromagnet,Электромагнит,,,,Electroimán ,,,
-TOOL_FLASHLIGHT,Light Bulb,Лампочка,,,,Bombilla,,,
-TOOL_WEAKRAY,Weak Ray,Слабый Ядролуч,,,,Rayo Débil,,,
-TOOL_CLONE,Matter Duplicator,Дубликатор Материи,,,,Duplicador de Materia,,,Mesin Penduplikasi Jirim
-TOOL_BLACKHOLE,Black Hole,Чёрная Дыра,,,,Agujero Negro,,,Lohong Hitam
-TOOL_PET,Pet Cattos,Погладить Кошаков,,,,Acaricia a los Cattos,,,Membelai Kato
-TOOL_ELECTRONTOY,Fake Electron Ball,Фальшивый Шарик-Электрон,,,,Balón de Electrón falso,,,Bola Elektron palsu
-TOOL_HAMMER_DESC,Splits an element's mass in half.,Делит массу элемента на два.,,,,,,,
-TOOL_TWEEZERS_DESC,Removes one neutron.,Уберает один нейтрон.,,,,,,,
-TOOL_EMAGNET_DESC,Removes one electron.,Уберает один электрон.,,,,,,,
-TOOL_FLASHLIGHT_DESC,Creates Photons,Создаёт Фотоны,,,,,,,
-TOOL_WEAKRAY_DESC,Vastly accelerates nuclear decay.,Соовсем ускаряет ядерный распад.,,,,,,,
-TOOL_CLONE_DESC,Violates the law of conservation of mass.,Нарушает закон сохранения массы.,,,,,,,
-TOOL_BLACKHOLE_DESC,Destroys matter.,Уничтожает материю,,,,,,,Musnahkan jirim
-TOOL_PET_DESC,Pet cattos with your cursor/finger,Погладте кошаков с вашой мышкой/с вашим пальцем.,,,,,,,Membelaikan kato dengan kursor/jari anda
-TOOL_ELECTRONTOY_DESC,Spawns a fake electron toy that cattos can play with.,Создаёт игрушку фальшивого электрона с которой могут играть кошаки.,,,,,,,Buatkan mainan elektron palsu mana kato boleh main
-PRESET_NONE,None,Ни какое,無,Aucun,,Ninguno,,ala,Tiada
-PRESET_EARTH,Earth,Земля,地球,Terre,,La Tierra,,ma,Bumi
-PRESET_MOON,Moon,Луна,月球,Lune,,La Luna,,mun,Bulan
-PRESET_SPACE,Deep Space,Глубокий Космос,外太空,Espace Profond,,Espacio Profundo ,,sewi weka,Angkasa
-PRESET_SUNCORE,Sun Core,Ядро Солнца,太陽核心,Noyau Solaire,,Núcleo Solar,,insa suno,Teras matahari
-PRESET_FRANK,Frank,Фрэнк,法蘭克,Frank,,Frank,,ma Pen,Frank
+INV_BOX,Box,Коробка,箱子,Boîte,,Caja,Pudło,leko,Kotak
+INV_BOX_DESC,A black square. Janky physics. Build whatever you want with it!,Чёрный квадрат. Кривая физика. Стройте с ней чего бы ни хотели!,黑色方塊一個，物理隨便來。想拿來幹嘛都行！,Un carré noir un peu bancal. Construis ce que tu veux avec!,,Un cuadrado negro con físicas raras. Construye lo que quieras con el!,,leko pimeja. nasin tawa li nasa. sina wile e seme la o pali kepeken ni!,Kotak hitam. Fizik ia pelik. Binalah apa anda mau dengan ini!
+PURR_CLOSE,Close Table,Закрыть Таблицу,關閉週期表,Fermer,,Cerrar Tabla,Zamknij Układ,o pini e lipu,Tutup jadual
+PURR_SUMMON,Click a catto to summon it!,Нажмите на кошака чтобы его призвать!,點擊週期表生成對應的小貓！,Clique sur un catto pour l'ajouter!,,Haz clic en un Catto para invocarlo!,"Kliknij kota, aby go przywołać!",,
+PURR_NUCLEUS_TOGGLE,Nucleus,Ядро,核種,Noyau,,Núcleo,Jądro,,
+GPLAY_PAUSE,Pause Game,Остановить Игру,暫停遊戲,Pause,,Pausar el Juego,Wstrzymaj Grę,,Berhenti
+GPLAY_RESET,Reload Scene,Перезагрзить Сцену,,Recharger Scène,,Recargar Escena,Ponownie Załaduj Scene,,Buat semula
+GPLAY_CLEARALL,Clear Cattos and Particles,Убрать Кошаков и Частиц,清除貓咪和粒子,Effacer Cattos et Particules,,Eliminar Cattos y Particulas,Wyczyść Koty i Cząstki,,Buang Semua Kato dan Partikel
+GPLAY_HELP,Show Help,Показать Помощь,幫助,Montrer Aide,,Mostrar Ayuda,Pokaż Pomoc,,Tunjuk Bantuan
+GPLAY_PURRTABLE,Purriodic Table,Таблица Мяунделеева,,Tableau Purriodique,,Tabla Purriodica,,,Jadual Berkala
+GPLAY_PAUSE_DESC,Pause the game and show settings.,Остановить игру и показать настройки.,,Met en pause le jeu et affiche les paramètres.,,Pausa el juego y muestra los ajustes.,,,Berhentikan Game dan tunjuk opsyen
+GPLAY_RESET_DESC,Fully reloads the scene.,Полностью перезагружает сцену.,,Recharge entièrement la scène.,,Recarga la escena completamente.,,,Buat semula tempat dengan penuh.
+GPLAY_CLEARALL_DESC,Clears all cattos and particles.,Уберает всех кошаков и частиц.,,Efface tous les cattos et les particules.,,Elimina todos los Cattos y Particulas.,,,Buangkan semua kato dan partikel.
+GPLAY_HELP_DESC,Shows the help graphic from the bottom center of the play area.,Показивает графику помощи с низу центра игровой площади.,,Montre le graphique d'aide au centre bas de l'aire de jeu.,,Muestra el grafico de ayuda en la parte baja del centro del área de juego.,,,Tunjukkan grafik bantuan di tengah dan bawah kawasan mainannya
+GPLAY_PURRTABLE_DESC,Opens the purriodic table.,Открывает таблицу Мяунделеева.,,Ouvre le tableau purriodique.,,Abre la tabla purriodica.,,,Buka jadual berkala.
+TOOL_HAMMER,Fission Hammer,Молоток Деления,,Marteau à Fission,,Martillo de Fisión ,Młotek Rozszczepu,,Penukul Pembelahan
+TOOL_TWEEZERS,Tweezers,Пинцет,,Pinces,,Pinzas,Pinceta,,Penyepit
+TOOL_EMAGNET,Electromagnet,Электромагнит,,Électro-aimant,,Electroimán ,Elektromagnes,,Elektromagnet
+TOOL_FLASHLIGHT,Light Bulb,Лампочка,,Ampoule,,Bombilla,Żarówka,,Mentol Lampu
+TOOL_WEAKRAY,Weak Ray,Слабый Ядролуч,,Rayon Faible,,Rayo Débil,Słaby Promień,ilo pi wawa lili,Sinaran Lemah
+TOOL_CLONE,Matter Duplicator,Дубликатор Материи,,Duplicateur de Matière,,Duplicador de Materia,Duplikator Materii,,Mesin Penduplikasi Jirim
+TOOL_BLACKHOLE,Black Hole,Чёрная Дыра,,Trou Noir,,Agujero Negro,Czarna Dziura,,Lohong Hitam
+TOOL_PET,Pet Cattos,Погладить Кошаков,,Câlins,,Acaricia a los Cattos,Głaskaj Koty,,Membelai Kato
+TOOL_ELECTRONTOY,Fake Electron Ball,Фальшивый Шарик-Электрон,,Balle Faux-Éléctron,,Balón de Electrón falso,Fałszywa Piłka Elektronowa,,Bola Elektron palsu
+TOOL_HAMMER_DESC,Splits an element's mass in half.,Делит массу элемента на два.,,Sépare la masse d'un élément en deux.,,Separa la masa de un elemento a la mitad.,,,
+TOOL_TWEEZERS_DESC,Removes one neutron.,Уберает один нейтрон.,,Enlève un neutron.,,Quita un neutrón.,,,Buang satu neutron.
+TOOL_EMAGNET_DESC,Removes one electron.,Уберает один электрон.,,Enlève un éléctron.,,Quita un electrón.,,,Buang satu elektron.
+TOOL_FLASHLIGHT_DESC,Creates Photons,Создаёт Фотоны,,Crée des photons.,,Crea fotones.,,,Buatkan Foton
+TOOL_WEAKRAY_DESC,Vastly accelerates nuclear decay.,Соовсем ускаряет ядерный распад.,,Accelère amplement la décomposition nucléaire.,,Acelera considerablemente la desintegración nuclear.,,,
+TOOL_CLONE_DESC,Violates the law of conservation of mass.,Нарушает закон сохранения массы.,,Viole les lois de la conservation de la masse.,,Viola la ley de conservación de la masa.,,,
+TOOL_BLACKHOLE_DESC,Destroys matter.,Уничтожает материю,,Détruit la matière.,,Destruye la materia.,,,Musnahkan jirim
+TOOL_PET_DESC,Pet cattos with your cursor/finger,Погладте кошаков с вашой мышкой/с вашим пальцем.,,Fais des câlins aux cattos avec ton curseur ou ton doigt.,,Acaricia a los cattos con tu cursor o tu dedo.,,,Membelaikan kato dengan kursor/jari anda
+TOOL_ELECTRONTOY_DESC,Spawns a fake electron toy that cattos can play with.,Создаёт игрушку фальшивого электрона с которой могут играть кошаки.,,Ajoute un jouet en forme de faux éléctron que les cattos peuvent jouer avec.,,Genera un electrón de juguete. Los cattos pueden jugar con el.,,,Buatkan mainan elektron palsu mana kato boleh main
+PRESET_NONE,None,Ни какое,無,Aucun,,Ninguno,Brak,ala,Tiada
+PRESET_EARTH,Earth,Земля,地球,Terre,,La Tierra,Ziemia,ma,Bumi
+PRESET_MOON,Moon,Луна,月球,Lune,,La Luna,Księżyc,mun,Bulan
+PRESET_SPACE,Deep Space,Глубокий Космос,外太空,Espace Profond,,Espacio Profundo ,Głęboki Kosmos,sewi weka,Angkasa
+PRESET_SUNCORE,Sun Core,Ядро Солнца,太陽核心,Noyau Solaire,,Núcleo Solar,Rdzeń Słońca,insa suno,Teras matahari
+PRESET_FRANK,Frank,Фрэнк,法蘭克,Frank,,Frank,Frank,ma Pen,Frank
 TT_PRESETS,"Background Presets
 (Also changes conditions)","Предустановки Фона
-(Также меняет условия)",,,,,,,
-SLIDER_TIMERATE,Time Rate,Скорость Времени,時間流逝速度,Vitesse du Temps,,Velocidad del Tiempo,,,Kelajuan masa
-SLIDER_AIRPRESSURE,Air Pressure,Воздушное Довление,氣壓,Pression de l'Air,,Presión Atmosférica,,,
-SLIDER_GRAVITY,Gravity,Гравитация,重力,Gravité,,Gravedad,,,
-SLIDER_RESETCOND,Reset Conditions,Обнулить Условия,重置環境狀態,Réinit. Conditions,,Reest. Condiciones ,,o kama sin,
-TT_SLIDER_TIMERATE,Configures how fast time goes,Настраивает скорость времени,,,,,,,
-TT_SLIDER_TEMPERATURE,Configures how hot or cold the area is,Настраивет на сколько горачая или холодная площадь,,,,,,,
-TT_SLIDER_AIRPRESSURE,Configures the air pressure of the area,Настраивает воздушное довление площади,,,,,,,
-TT_SLIDER_GRAVITY,Configures the G-Force of the area,Настраивает гравитационую силу площади,,,,,,,
-TT_RESETCOND,Resets the sliders to whatever preset you have selected,Обнуляет ползунки к предустановке которой у вас есть,,,,,,,
-TT_DESIGNBY,Design by,Создал(и) дизайн:,,,,Diseño hecho por,,,
+(Также меняет условия)",,"Préréglages Arrière-Plan
+(Change aussi les conditions)",,"Preajustes de Fondo
+(También cambia las condiciones)",,,"Set Lokasi
+(Akan tukar keadaan juga)"
+SLIDER_TIMERATE,Time Rate,Скорость Времени,時間流逝速度,Vitesse du Temps,,Velocidad del Tiempo,Szybkość Czasu,,Kelajuan masa
+SLIDER_AIRPRESSURE,Air Pressure,Воздушное Довление,氣壓,Pression de l'Air,,Presión Atmosférica,Ciśnienie Atmosferyczne,,Tekanan
+SLIDER_GRAVITY,Gravity,Гравитация,重力,Gravité,,Gravedad,Grawitacja,,Graviti
+SLIDER_RESETCOND,Reset Conditions,Обнулить Условия,重置環境狀態,Réinit. Conditions,,Reest. Condiciones ,Zresetuj Warunki,o kama sin,Buat semula keadaan
+TT_SLIDER_TIMERATE,Configures how fast time goes,Настраивает скорость времени,,Configure la vitesse de la simulation,,Configura que tan rápido pasa el tiempo.,,,
+TT_SLIDER_TEMPERATURE,Configures how hot or cold the area is,Настраивет на сколько горачая или холодная площадь,,Configure la température,,Configura que tan frío o caliente esta el área de juego.,,,
+TT_SLIDER_AIRPRESSURE,Configures the air pressure of the area,Настраивает воздушное довление площади,,Configure la pression atmosphèrique,,Configura la presión atmósfera del area.,,,
+TT_SLIDER_GRAVITY,Configures the G-Force of the area,Настраивает гравитационую силу площади,,Configure la force 𝑔,,Configura la Fuerza G del área.,,,
+TT_RESETCOND,Resets the sliders to whatever preset you have selected,Обнуляет ползунки к предустановке которой у вас есть,,Réinitialise les curseurs selon le préréglage séléctionné,,Reestablece los controles al preajuste seleccionado.,,,
+TT_DESIGNBY,Design by,Создал(и) дизайн:,設計者: ,Désign par,,Diseño hecho por,,,
