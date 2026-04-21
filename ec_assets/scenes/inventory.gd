@@ -36,8 +36,9 @@ func _process(_delta):
 	if descontop == true: $desc/bg.position.y = -233
 	else: $desc/bg.position.y = 233
 	$desc/bg.flip_v = descontop
-	$desc/name.position.y = $desc/bg.position.y-57
-	$desc/text.position.y = $desc/bg.position.y-9
+	$desc/name.position.y = $desc/bg.position.y-64
+	$desc/text.position.y = $desc/bg.position.y-16
+	
 
 func _on_nucleus_toggled(button_pressed):
 	glob.spawn_nucleus = button_pressed

@@ -5,7 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://c34oinudy1iae" path="res://ec_assets/textures/particles/neutron.png" id="3"]
 [ext_resource type="SpriteFrames" uid="uid://bit7ybgb1ps46" path="res://ec_assets/textures/element_eyes.tres" id="4"]
 [ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="5"]
-[ext_resource type="FontFile" uid="uid://cqb672ltyq5wd" path="res://ec_assets/fonts/PIXEARG_.TTF" id="5_ja753"]
+[ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="5_4u0d2"]
+[ext_resource type="FontFile" uid="uid://0pxgcy2i6kte" path="res://ec_assets/fonts/Arial.TTF" id="5_jugoj"]
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="6"]
 [ext_resource type="Script" uid="uid://dya55vroy053d" path="res://ec_assets/objects/exp_tooltip.gd" id="7"]
 [ext_resource type="PackedScene" uid="uid://c715apco1qyhn" path="res://ec_assets/objects/verbose_par.tscn" id="9_jugoj"]
@@ -100,26 +101,24 @@ scale = Vector2(2, 2)
 texture = SubResource("GradientTexture2D_lcrh8")
 
 [node name="name" type="Label" parent="info" unique_id=2142776733]
-texture_filter = 2
 offset_left = -64.0
 offset_top = -80.0
 offset_right = 192.0
 offset_bottom = 16.0
 scale = Vector2(0.5, 0.5)
-theme_override_fonts/font = ExtResource("5_ja753")
-theme_override_font_sizes/font_size = 32
+theme_override_fonts/font = ExtResource("5_4u0d2")
+theme_override_font_sizes/font_size = 42
 text = "EX_YLEM"
 horizontal_alignment = 1
 vertical_alignment = 2
 autowrap_mode = 2
 
 [node name="type" type="Label" parent="info" unique_id=1237674304]
-texture_filter = 2
 offset_left = -64.0
 offset_top = -48.0
 offset_right = 192.0
 scale = Vector2(0.5, 0.5)
-theme_override_fonts/font = ExtResource("5_ja753")
+theme_override_fonts/font = ExtResource("5_jugoj")
 theme_override_font_sizes/font_size = 16
 text = "EGROUP_EXOTIC"
 horizontal_alignment = 1
@@ -145,7 +144,6 @@ offset_right = 24.0
 offset_bottom = 16.0
 tooltip_text = "EX_YLEM_DESC"
 mouse_filter = 1
-theme_override_fonts/font = ExtResource("5_ja753")
 script = ExtResource("7")
 
 [node name="verbose_par" parent="." unique_id=1483080901 instance=ExtResource("9_jugoj")]

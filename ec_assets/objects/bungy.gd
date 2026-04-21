@@ -198,7 +198,7 @@ func flash():
 	tween.tween_property($flash, "modulate", Color(1,1,1,0), 0.25)
 
 func destroy(eff):
-	var scene = load("res://ec_assets/objects/"+eff+".tscn")
+	var scene = load("res://ec_assets/objects/"+eff+".scn")
 	var instance = scene.instantiate()
 	instance.position = position
 	if instance.name == "poof": instance.color = $gas.color

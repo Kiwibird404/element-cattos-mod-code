@@ -324,7 +324,7 @@ func _on_fadequit_finished(_anim_name: StringName):
 	glob.pause = false
 	glob.inv_open = false
 	glob.save()
-	get_tree().change_scene_to_file("res://ec_assets/scenes/menu.tscn")
+	get_tree().change_scene_to_file("res://ec_assets/scenes/menu.scn")
 
 func _on_pause_mouse_entered():
 	l_gameplaydesc.show()

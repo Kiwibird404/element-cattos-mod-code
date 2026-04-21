@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cfsucpkv4vnhb"]
 
 [ext_resource type="Texture2D" uid="uid://tmiaj0ripe2a" path="res://ec_assets/textures/ui/inventory_table.png" id="1_i8mdx"]
-[ext_resource type="PackedScene" uid="uid://dmpids2hpgdr5" path="res://ec_assets/scenes/inventory_item_new.tscn" id="2_vfdqj"]
+[ext_resource type="PackedScene" uid="uid://dmpids2hpgdr5" path="res://ec_assets/scenes/inventory_item.tscn" id="2_vfdqj"]
 
 [node name="inv_bg" type="TextureRect" unique_id=771238429]
 custom_minimum_size = Vector2(950, 610)

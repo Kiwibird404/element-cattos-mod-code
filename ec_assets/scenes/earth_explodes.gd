@@ -10,4 +10,4 @@ func _on_animation_player_animation_finished(_anim_name):
 	glob.t_power = 0
 	glob.pressure = 1
 	glob.gravity = 9.81
-	get_tree().change_scene_to_file("res://ec_assets/scenes/main.tscn")
+	get_tree().change_scene_to_file("res://ec_assets/scenes/main.scn")

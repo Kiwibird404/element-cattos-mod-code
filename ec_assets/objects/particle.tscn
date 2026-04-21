@@ -7,7 +7,8 @@
 [ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="5"]
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="6"]
 [ext_resource type="Script" uid="uid://dya55vroy053d" path="res://ec_assets/objects/exp_tooltip.gd" id="7"]
-[ext_resource type="FontFile" uid="uid://cqb672ltyq5wd" path="res://ec_assets/fonts/PIXEARG_.TTF" id="7_u17vy"]
+[ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="7_l8fil"]
+[ext_resource type="FontFile" uid="uid://0pxgcy2i6kte" path="res://ec_assets/fonts/Arial.TTF" id="7_w1f0t"]
 [ext_resource type="PackedScene" uid="uid://c715apco1qyhn" path="res://ec_assets/objects/verbose_par.tscn" id="8_w1f0t"]
 
 [sub_resource type="Gradient" id="Gradient_xvqea"]
@@ -152,8 +153,8 @@ offset_left = -64.0
 offset_top = -48.0
 offset_right = 192.0
 scale = Vector2(0.5, 0.5)
-theme_override_fonts/font = ExtResource("7_u17vy")
-theme_override_font_sizes/font_size = 32
+theme_override_fonts/font = ExtResource("7_l8fil")
+theme_override_font_sizes/font_size = 42
 text = "up quark"
 horizontal_alignment = 1
 vertical_alignment = 2
@@ -165,7 +166,7 @@ offset_top = -40.0
 offset_right = 192.0
 offset_bottom = 8.0
 scale = Vector2(0.5, 0.5)
-theme_override_fonts/font = ExtResource("7_u17vy")
+theme_override_fonts/font = ExtResource("7_w1f0t")
 theme_override_font_sizes/font_size = 16
 text = "fermion +"
 horizontal_alignment = 1
@@ -175,6 +176,7 @@ vertical_alignment = 2
 
 [node name="desc" type="Label" parent="." unique_id=1750954223]
 process_mode = 3
+visible = false
 offset_left = -24.0
 offset_top = -24.0
 offset_right = 24.0

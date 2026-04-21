@@ -205,7 +205,7 @@ func flash():
 	$spawn.play()
 
 func destroy(eff):
-	var scene = load("res://ec_assets/objects/"+eff+".tscn")
+	var scene = load("res://ec_assets/objects/"+eff+".scn")
 	var instance = scene.instantiate()
 	instance.position = position
 	if instance.name == "poof": instance.color = $gas.color
@@ -213,7 +213,7 @@ func destroy(eff):
 	queue_free()
 
 func spawn_catto(p,n,e):
-	var scene = load("res://ec_assets/objects/element_catto.tscn")
+	var scene = load("res://ec_assets/objects/element_catto.scn")
 	var instance = scene.instantiate()
 	instance.position.x = position.x
 	instance.position.y = position.y-100
