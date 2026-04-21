@@ -11,7 +11,7 @@ func _ready() -> void:
 	item = name
 
 func _on_mouse_entered() -> void:
-	idiot = (randi_range(1, 2) == 1)
+	idiot = (randi_range(1, 1000) == 1)
 	glob.inv_selected = self
 
 func _on_mouse_exited() -> void:
