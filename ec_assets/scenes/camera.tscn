@@ -1069,14 +1069,14 @@ texture_hover = ExtResource("27_ybjw0")
 
 [node name="particlecount" type="Label" parent="HUD/main/gameplay/elementpicker" unique_id=1073584284]
 layout_mode = 0
-offset_left = 4.0
-offset_top = 22.0
-offset_right = 30.0
-offset_bottom = 34.0
-theme_override_fonts/font = ExtResource("30_618eh")
+offset_left = 3.0
+offset_top = 20.5
+offset_right = 29.0
+offset_bottom = 32.5
+theme_override_colors/font_color = Color(1, 1, 1, 0.5294118)
+theme_override_fonts/font = ExtResource("31_aenir")
 theme_override_font_sizes/font_size = 8
 text = "0"
-horizontal_alignment = 2
 
 [node name="cattocount" type="Label" parent="HUD/main/gameplay/elementpicker" unique_id=1288670338]
 layout_mode = 0
@@ -1084,7 +1084,8 @@ offset_left = 3.0
 offset_top = 1.0
 offset_right = 28.0
 offset_bottom = 14.0
-theme_override_fonts/font = ExtResource("30_618eh")
+theme_override_colors/font_color = Color(1, 1, 1, 0.5294118)
+theme_override_fonts/font = ExtResource("31_aenir")
 theme_override_font_sizes/font_size = 8
 text = "0"
 

@@ -82,3 +82,10 @@ func _on_range_body_exited(body: Node2D) -> void:
 			match int(sign(body.affinity)):
 				-1: repel = null
 				1: attract = null
+
+
+func _on_tree_entered() -> void:
+	glob.particles += 1
+
+func _on_tree_exiting() -> void:
+	glob.particles -= 1

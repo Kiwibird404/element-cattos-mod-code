@@ -5,13 +5,12 @@ class_name QGP
 var dragged = false
 
 func _ready():
-	if !OS.is_debug_build():
-		$verbose_par.hide()
-	
 	$flash.modulate.a = 1
 	
 
 func _process(_delta: float) -> void:
+	# Show verbose information if on debug build and verbose catto is on
+	$verbose_par.visible = OS.is_debug_build() and glob.d_verbose_cattos
 	# Verbose Information if verbose node is shown
 	if $verbose_par.visible:
 		$verbose_par/info/pos.text = str(position)
@@ -77,3 +76,10 @@ func _on_body_entered(body):
 			$flash.modulate.a = 1
 			$blorp.play()
 			body.queue_free()
+
+
+func _on_tree_entered() -> void:
+	glob.cattos += 1
+
+func _on_tree_exiting() -> void:
+	glob.cattos -= 1

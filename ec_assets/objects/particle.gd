@@ -232,6 +232,5 @@ func destroy(eff):
 func _on_tree_entered() -> void:
 	glob.particles += 1
 
-
 func _on_tree_exiting() -> void:
 	glob.particles -= 1

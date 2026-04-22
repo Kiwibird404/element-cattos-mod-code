@@ -3,11 +3,11 @@ extends CharacterBody2D
 var dragged = false
 
 func _ready() -> void:
-	if !OS.is_debug_build():
-		$verbose_par.hide()
-	
+	pass
 
 func _process(_delta: float) -> void:
+	# Show verbose information if on debug build and verbose catto is on
+	$verbose_par.visible = OS.is_debug_build() and glob.d_verbose_cattos
 	# Verbose Information if verbose node is shown
 	if $verbose_par.visible:
 		$verbose_par/info/pos.text = str(position)
@@ -53,3 +53,10 @@ func _on_mouse_exited():
 
 func _on_body_entered(_body: Node2D) -> void:
 	pass # Replace with function body.
+
+
+func _on_tree_entered() -> void:
+	glob.cattos += 1
+
+func _on_tree_exiting() -> void:
+	glob.cattos -= 1
