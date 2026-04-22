@@ -10,6 +10,23 @@ const c_prog = "Oberorka, Mups, TehAwesomestKitteh"
 const c_progcontrib = "Unexian, Flamebit"
 const c_spritework = "Oberorka, SciphonPylon, Velcrow101, Mobropro, CiaaiK, Shard, ir1sh, truserwav, wk, nostuyx, Inky, capitanerge"
 
+var about_text = tr("ABOUT_DESC")
+var about_string = about_text % \
+# Authors :b
+["[color=Turquoise]Lily P. Irie[/color]", "[color=#d684ff]Mups/Akky Yuyu[/color]",\
+# Community Links
+"[color=orange][wave amp=25.0 freq=2.0 connected=1][url=https://www.tumblr.com/elementcattos]@elementcattos[/url][/wave][/color]",\
+"[color=yellow][wave amp=25.0 freq=2.0 connected=1][url=https://www.tumblr.com/elementcattium]@elementcattium[/url][/wave][/color]",\
+"[color=#5539CC][wave amp=25.0 freq=2.0 connected=1][url=https://discord.gg/ZzneczS6Ec]https://discord.gg/ZzneczS6Ec[/url][/wave][/color]",\
+"[color=red][wave amp=25.0 freq=2.0 connected=1][url=https://www.youtube.com/@ElementCattos]@ElementCattos[/url][/wave][/color]",\
+"[color=#cc07db][wave amp=25.0 freq=2.0 connected=1][url=https://www.instagram.com/elementcattos]@elementcattos[/url][/wave][/color]",\
+"[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://elementcattos.miraheze.org/]https://elementcattos.miraheze.org/[/url][/wave][/rainbow]",\
+# Source Code cuz I like open source :3
+"[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp[/url][/wave][/rainbow]",\
+"[color=turquoise][wave amp=25.0 freq=2.0 connected=1][url=https://github.com/MarGar12/ecatto-decomp]https://github.com/MarGar12/ecatto-decomp[/url][/wave][/color]"\
+]
+
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -132,6 +149,8 @@ func _process(delta):
 	$hover.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	$click.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	if $version/iris.scale.x < 0.02: get_tree().change_scene_to_file("res://ec_assets/scenes/main.tscn")
+	
+	$HUD/about/text.text = str(about_string)
 	
 	# Made so that credits can update when the language is changed. Kinda jank but at least readable hopefully...
 	$HUD/credits/text2.text =\

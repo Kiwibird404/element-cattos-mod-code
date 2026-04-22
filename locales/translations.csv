@@ -5,8 +5,8 @@ MENU_SETTINGS,Settings,Настройки,設定,Paramètres,Pengaturan,Ajustes,
 MENU_CREDITS,Credits,Титры,開發人員名單,Crédits,Kredit,Creditos ,,jan pali,Kredit
 MENU_QUIT,Quit,Выход,離開,Quitter,Keluar,Salir,Wyjdź,o pini,Keluar
 MENU_BACK,< Back,< Назад,< 返回,< Retour,< Kembali,< Atrás ,< Wstecz,< o weka,< Kembali
-MENU_SKIP,Skip,,,,,,,,Skip
-TITLE_ABOUT,What Is This Game?,О Чем Эта Игра?,遊戲的玩法是？,C'est Quoi Ce Jeu?,Gim Ini Apa Sih?,¿Qué Es Este Juego?,Co To Za Gra?,musi ni li seme?,Game ini apa?
+MENU_SKIP,Skip,,,Passer,,Omitir,,,Skip
+TITLE_ABOUT,About This Game,,,,,,,,
 TITLE_CREDITS,Credits,Титры,開發人員名單,Crédits,Kredit,Creditos,,jan pali,Kredit
 SETTINGS_HINT,Hover on something for more info,"Наведите на что-нибудь курсор, чтобы узнать больше",滑鼠移至上方查看更多,Survole avec la souris pour plus d'info,Arahkan kursor pada sesuatu untuk info lanjut,Coloca el cursor sobre algo para mas información,,o poka e ijo tawa sona mute,Alih ke sesuatu untuk maklumat penuh
 SETTINGS_TAB_GAME,Gameplay,Игра,玩法,Jeu,Permainan,Juego,Gra,musi ni li seme?,Permainan
@@ -94,57 +94,19 @@ ABOUT_DESC,"This is a sandbox where you can play around with kitties based on th
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
 
-This project was made by [color=Turquoise]Lily P. Irie[/color], and largely made possible by the amazing Element Cattos community! Be sure to check out the original blog at[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
+This project was made by %s, continued by %s and largely made possible by the amazing Element Cattos community!
 
-Find the source code here:
-[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
-[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Github Mirror)","Эта игра - песочница, в которой вы можете поиграть с кисами основанных на элементах таблицы Д. И. Менделеева. Характер и внешность каждого кошака основан на свойства, пользования, или иногда просто тезку, его соответствующего элемента.
+--------------- Community Links ---------------
+Official Tumblr Blog (on hiatus): %s
+Community Tumblr Blog: %s
+Community Discord: %s
+YouTube: %s
+Instagram: %s
+Miraheze Wiki: %s
 
-Эта игра - работа в процессе. Всё ещё ведётся работа над вещами как например химические реакции, которые будут осуществлённые достаточно скоро.
-
-Этот проект был создан [color=Turquoise]Лили П. Аири[/color], и в основном стал возможным с помощью удивительного сообщества Element Cattos! Вам обязательно посмотреть оригинальный блог по ссылке[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
-
-Можете найти исходный код тут:
-[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
-[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Перезалив на Github)","這是一個沙盒，你可以在裡面遊玩各種以化學元素為靈感的貓咪。每隻貓咪的個性和外觀，都是根據對應元素的性質、用途，或有時只是名字來設計的。
-
-這款遊戲目前還在開發中。像是化學反應之類的功能仍在製作，之後或許會慢慢加入。
-
-這個專案由 [color=Turquoise]Lily P. Irie[/color] 製作，並且很大程度上要感謝超棒的 Element Cattos 社群！記得去看看原始部落格：
-
-[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
-
-原始碼在這裡：
-[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url] [url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow] [color=white] (Github 鏡像)","C'est un bac à sable où tu peux jouer avec des chats basés sur des éléments chimiques. Chaque catto a une personalité et une apparance basées sur les propriétés, les usages, ou des fois juste le nom, de leur élément respectif.
-
-Ce jeu est encore inachevé. Certaines choses comme les réactions chimiques sont toujours en préparation, et vont être implémentées dans peu.
-
-Ce projet est de [color=Turquoise]Lily P. Irie[/color], et est rendu largement possible par l'incroyable communauté des Element Cattos! Pense à aller voir le blog sur[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
-
-Le code source se trouve sur
-[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
-[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Github Mirror)""",Ini merupakan sandbox,"Esto es un sandbox donde puedes jugar con gatitos basados en los elementos quimicos. La personalidad y apariencia de cada catto esta basada en sus propiedades, aplicaciones o simplemente el origen del nombre de su respectivo elemento.
-
-Este juego es un Trabajo en Progreso. Cosas como las reacciones químicas estan siendo dessrrolladas y seran implementadas pronto.
-
-Este proyecto fue hecho por [color=Turquoise]Lily P. Irie[/color], no sería posible sin la asombrosa comunidad de Element Cattos! Asegúrate de echarle un vistazo al blog original en[br][rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
-
-El código fuente esta en [rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
-[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Copia en Github)",,"ni li musi pi lawa ala. lon la, sina ken musi kepeken soweli pi ijo wan. pilin soweli en lukin soweli li sama nasin, anu kepeken, anu nimi (lon tenpo lili) pi ijo ona.
-
-musi li pini ala. ijo pi sama pali ante li awen pali li kama namako.
-
-nasin pali ni li pali tan [color=Turquoise]jan Opeloka[/color], li ken pali tan kulupu pi musi Element Cattos! sina o lukin e lipu toki mama:
-[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://tumblr.com/elementcattos][img]res://ec_assets/textures/ui/tumblrico.png[/img] https://tumblr.com/elementcattos[img]res://ec_assets/textures/ui/tumblrico.png[/img][/url][/wave][/rainbow]
-
-nasin pali li lin ni:
-[rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
-[url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
-[color=white] (Github Mirror)",
+--------------- Source Code ---------------
+git.gay: %s
+Github: %s",,,,,,,,
 FACTS_TITLE,Random Science Fact,Случайный Научный Факт,你知道嗎？,Anectode Scientifique au Hasard,,Hecho Cientifico Aleatorio,Losowy Fakt Naukowy,sona pi nasin ma,Fakta Sains Rawak
 FACT_1,"Muonium is an exotic element, one of several that you won't find on a real periodic table.","Мюоний - экзотический элемент, один из нескольких которых вам не найти на настоящей таблице Д. И. Менделеева.",緲子偶素是一種「奇特的元素」，也是那種你在真正元素週期表上找不到的東西之一。,"Muonium est un élément exotique, l'un de ceux que tu ne trouveras pas sur un vrai tableau périodique.",,"El Muonio es un elemento exotico, uno de los varios que no encontrarás en una tabla periodica real.","Mionium to egzotyczny pierwiastek, jeden z kilku których nie znajdziesz na prawdziwym układzie okresowym.","Muonium li ijo sin nasa. ona li wan tan mute pi ijo sama, li lon ala lon lipu pi ijo lon nasin lon.",
 FACT_2,"The most common form of Hydrogen is Protium, an atom with one proton, one electron and no neutrons.","Самая распространённая форма Водорода - Протий, атом с одним протоном, одним электроном, и без нейтронов",氫最常見的同位素是氕（Protium），它由一個質子、一個電子組成，且沒有中子。,"La forme la plus commune d'Hydrogène est Protium, un atome avec un proton, un éléctron et aucun neutron.",,"La forma mas común del Hidrogeno es el Protio, un átomo con un protón, un electrón y ningún neutrón.","Najczęstsza forma Wodoru to Prot, atom z jednym protonem, jednym elektronem i brak neutronów.","nasin pi ken mute Hydrogen li Protium. ona li jo e ijo pona wan, e ijo ike wan, e ijo wawa ala ala.",
@@ -190,7 +152,7 @@ Ouvre et ferme les paramètres avec Échap",,"Botón derecho/del medio del mouse
 Rueda del mouse para hacer Zoom
 Espacio para abrir o cerrar la tabla periodica
 Esc para abrir o cerrar la pantalla de ajustes
-NOTA DEL TRADUCTOR: En algunos elementos con una media vida demasiado larga, el numero de años puede estar en escala corta o escala larga. 
+NOTA DEL TRADUCTOR: En algunos elementos con una semivida demasiado larga, el numero de años puede estar en escala corta o escala larga. 
 La escala corta es usada mayormente en Estados Unidos, Brasil, La mayoria de Asia, gran parte de África, y Oceania. En la cual el numero ""1 000 000 000"" se conoce como ""Billón"". El prefijo cambia de nombre al multiplicar por mil.
 La escala larga es usada mayormente en Hispano-América, Europa y parte de África. En esta, ""1 000 000 000"" es ""Mil millones"", y un billón es ""1 000 000 000 000"". El prefijo cambia de nombre al multiplicar por un millón.","Środkowy/prawy przycisk myszy, żeby przeciągnąć ekran.  Spacja, żeby otworzyć/zamknąć układ okresowy. Esc, żeby otworzyć/zamknąć ustawienia","luka insa anu luka poka li tawa lukin
 sike lili li ante e suli lukin
@@ -265,15 +227,15 @@ La science moderne a du mal à décrire la matière d'une telle densité démesu
 Una cucharada de té llena de ""Ylem"" contendria mas masa que una galaxia entera.
 A la ciencia moderna le cuesta describir la materia de tal densidad.",,"iji Ilen li ijo suli pi wawa mute a, lon tenpo open pi sewi kon. ni li jo e suli mute; kulupu lili li jo e suli sama kulupu sewi kon. sona pi nasin ma lon tenpo ni li ken ala toki e ijo sama ni.",
 DARM_HI,HI,АЛЁ,你好,SLT,,HOLA,CZEŚĆ,TOKI,HAI
-DARM_HAI,HAI :3,АЛЁ :3,嗨 :3,BJR :3,,HOLI :3,CZEŚĆ :3,TOKII :3,HAI :3
+DARM_HAI,HAI :3,АЛЁ :3,嗨 :3,BJR :3,,HOLI :3,CZEŚĆ :3,TOKII :3,HAIII :3
 DARM_HUP,HUP!,ОПЬ!,喝！,HOP!,,HUP!,HOP!,A!,HUP!
 DARM_BYE,BYE :3,ПОКА :3,掰 :3,A+ :3,,BYE :3,PA :3,MI TAWA :3,BAI :3
 DARM_SCREAM,AAAAH,ААААА,啊啊啊啊啊,AAAAH,,AAAAH,AAAAH,AAAAAA,AAAAH
 DARM_CONFUSE,!?!?!,ЧЁ?!?,!?!?!,!?!?!,,!?!?!,!?!?!,!?!?!,!?!?!
 ELEMENT_0,Muonium,Мюоний,緲子偶素,Muonium,,Muónio,Mionium,ijo wawa Mulonijan,Muonium
 ELEMENT_1,Hydrogen,Водород,氫,Hydrogène,,Hidrógeno ,Wodór,telo Pasosen,Hidrogen
-ELEMENT_1_2,Deuterium,,,,,,,,
-ELEMENT_1_3,Tritium,,,,,,,,
+ELEMENT_1_2,Deuterium,,,Deutérium,,Deuterio,,,
+ELEMENT_1_3,Tritium,,,Tritium,,Tritio,,,
 ELEMENT_2,Helium,Гелий,氦,Hélium,,Helio,Hel,suno Pilijan,Helium
 ELEMENT_3,Lithium,Литий,鋰,Lithium,,Litio ,Lit,kiwen Lisijan,Litium
 ELEMENT_4,Beryllium,Берилий,鈹,Béryllium,,Berilio,Beryl,kiwen Pelilijan,Berilium
@@ -308,7 +270,7 @@ ELEMENT_32,Germanium,Германий,鍺,Germanium,,Germanio,German,kiwen Somen
 ELEMENT_33,Arsenic,Мышьяк,砷,Arsenic,,Arsenico,Arsen,ko Aseni,Arsenik
 ELEMENT_34,Selenium,Селен,硒,Sélénium,,Selenio,Selen,ko Selinijan,Selenium
 ELEMENT_35,Bromine,Бром,溴,Brome,,Bromo,Brom,ko Pomin,Bromin
-ELEMENT_36,Krypton,Криптон,氪,Krypton,,Kriptón,Krypton,suno Kiton,Kripton
+ELEMENT_36,Krypton,Криптон,氪,Krypton,,Criptón,Krypton,suno Kiton,Kripton
 ELEMENT_37,Rubidium,Рубидий,銣,Rubidium,,Rubidio,Rubid,,Rubidium
 ELEMENT_38,Strontium,Стронций,鍶,Strontium,,Estroncio,Stront,,Strontium
 ELEMENT_39,Yttrium,Иттрий,釔,Yttrium,,Itrio,Itr,,Ytrium
@@ -445,7 +407,7 @@ ELEMENT_DESC_43,"AKA Tech. Unique transition metal with no stable isotopes. Best
 Half-life: 211,000 years","""ТИК Тех. Особенный переходной металл без стабильных изотопов. Лучшая подруга Рения, считает его её братам. Не шляпа.
 Период полураспада: 211,000 лет""",綽號小鍀。沒有任何穩定同位素的過渡金屬。和錸是死黨，還把他當哥哥。不是給你拿來當帽子戴的。,"Alias Tech. Métal de transition unique avec aucun isotope stable. Meilleure amie de Rhénium, lequel elle considère comme son frère. Pas un chapeau.
 Demi-Vie: 211 000 ans",,"Alias Tech. Metal de transición unico sin isótopos estables. Amiga del Renio, lo considera su hermano. No un sombrero.
-Media-vida: 211000 años",,,
+Semivida: 211000 años",,,
 ELEMENT_DESC_44,"AKA Ruth, named after Russia, kind of. If you shake her too much her hat will fall off.","ТИК Рут, названа в честь России, можно сказать. Если вы слишком потресёте её упадёт её ушанка.",,"Alias Ruth, nommée à peu près d'après la Russie. Si tu la secoues trop, son chapeau va tomber.",,"Alias Ruth, Nombrada en honor a Rusia, mas o menos. Si la sacudes mucho, su gorro se caerá.",,,
 ELEMENT_DESC_45,Palladium's spouse. Big fan of catalytic converters.,Супруг Палладия. Большой поклонник каталитических нейтрализаторов.,,Épouxe de Palladium. Grandx fan de catalyseurs.,,Marido del Paladio. Gran fan de los convertidores catalíticos,,,
 ELEMENT_DESC_46,"Rhodium's wife, named after the asteroid Pallas.","Жена Родия, названа в честь астероида Паллада.",,"Femme de Rhodium, nommée d'après l'astéroïde Pallas.",,"Esposa del Rodio, nombrada en honor al asteroide Pallas.",,,
@@ -455,10 +417,10 @@ ELEMENT_DESC_49,"Soft, clay-like metal.
 Half-life: 441 trillion years","""Мягкий, глинаобразный металл.
 Период полураспада: 441 триллион лет""",,"Métal mou, comme de l'argile.
 Demi-Vie: 441 billions d'années",,"Metal blando como la arcilla.
-Media-vida: 441 Billones de años (Escala larga)",,,
+Semivida: 441 Billones de años (Escala larga)",,,
 ELEMENT_DESC_50,"Although he's pretty soft, it usually takes a lot to break him; however he shows a more fragile side in cold environments.","Смотря на то, что он очень мягкий, обычно надо много чтобы его сломать; но он показывает более хрупкую сторону в холодный средах.",,"Bien qu'il soit plutôt tendre, il en faut beaucoup en général pour le briser; néanmoins il montre un côté plus fragile dans les environnements froids.",,"Aunque es bastante blando, cuesta bastante romperlo; Sin embargo muestra un lado mas frágil en entornos frios.",,,
 ELEMENT_DESC_51,,,,-,,,,"ona li pilin ike ala tawa seli, li wawa e kiwen pi ijo mute, li jo e nimi nasa.",
-ELEMENT_DESC_52,Half-life: 791 quintillion years,Период полураспада: 791 квинтиллион лет,,Demi-Vie: 791 trillions d'années,,Media-vida: 791 quintillones de años (Escala corta),,,
+ELEMENT_DESC_52,Half-life: 791 quintillion years,Период полураспада: 791 квинтиллион лет,,Demi-Vie: 791 trillions d'années,,Semivida: 791 quintillones de años (Escala corta),,,
 ELEMENT_DESC_53,"The medical halogen. If you're hurt, they got you!","Медицинсский галоген. Если вам болит, они с вами!",,"L'halogène médecinal. Si t'es blessé(e), iel est là pour toi!",,"El halogeno medico. Si estas lastimado, el te tiene!",,,
 ELEMENT_DESC_54,Watches movies in xer rare waking hours.,Смотрит фильмы в их редких часах бодрствования.,氙蘿嗜睡，睜眼就看電影。,Regarde des films pendant ses rares heures d'éveil.,,Mira peliculas en las pocas horas que esta despiertx.,,,
 ELEMENT_DESC_55,"The tallest element catto. Nicknamed ""Grandpa Clock"" (and hates it). Loses his temper if you as much as call him ""Cesium"".","Самый высокий элементный кошак. Прозвище: ""Дедушкины Часы"" (и этого ненавидет). Теряет самообладание если вы даже назавёте его американским ""Cesium"".",,"Le plus grand des element cattos. Surnommé ""Grande pendule"" (et il déteste ça). Perd son sang froid si on épelle son nom autrement que ""Cæsium"".",,"El Element Catto mas alto. Apodado ""Abuelo Reloj"" (y lo odia).",,,
@@ -467,7 +429,7 @@ ELEMENT_DESC_57,The first lanthanoid. Soft and shy. Has a crush on Cerium.,Пе�
 ELEMENT_DESC_58,Named after the dwarf planet Ceres.,Названа в честь карликовой планеты Церера.,,Nommée d'après la planète naine Cérès.,,Nombrada en honor al planeta enano Ceres.,,,
 ELEMENT_DESC_59,Huge fan of Hatsune Miku.,Большая поклонница Хацунэ Мику.,,Énorme fan d'Hatsune Miku.,,Gran fan de Hatsune Miku.,,,
 ELEMENT_DESC_60,"Finds Iron, Cobalt and Nickel very attractive.","Для них, Железо, Кобальт и Никель очень притягательны.",,"Trouve Fer, Cobalt et Nickel très attirants.",,"Encuentra al Hierro, el Cobalto y el Niquel muy atractivos.",,,
-ELEMENT_DESC_61,Half life: 2.6 years,Период полураспада: 2.6 года,,"Demi-Vie: 2,6 ans",,Media-vida: 2.6 años,,,
+ELEMENT_DESC_61,Half life: 2.6 years,Период полураспада: 2.6 года,,"Demi-Vie: 2,6 ans",,Semivida: 2.6 años,,,
 ELEMENT_DESC_62,Lanthanide who likes music and Cobalt.,Лантанид любящий музыку и Кобальт.,,Lanthanide qui aime la musique et Cobalt.,,Lantanido al que le gusta la musica y el Cobalto.,,,
 ELEMENT_DESC_63,,,,-,,,,ona li loje lon ilo lukin lon ilo LED.,
 ELEMENT_DESC_64,MRI monitor catto. Eagerly assists doctors in their work.,Кошак монитор МРТ. С нетерпением помагает врачам в их деле.,,Catto écran d'IRM. Aide avec ardeur les docteurs avec leur travail.,,Catto monitor de MRI. Asiste ansiosamente a los doctores en su trabajo.,,,
@@ -485,7 +447,7 @@ ELEMENT_DESC_75,"Tech's bestie, considers her his sister.
 Half-life: 41.6 billion years","Лучший друг Техи, думает о ней как о сестре.
 Период полураспада: 41.6 миллард лет",,"Meilleur ami de Tech, laquelle il considère comme une sœur.
 Demi-Vie: 41,6 milliards d'années",,"Mejor amigo de Tech, la considera su hermana.
-Media-vida: 41.6 Mil Millones de años",,,
+Semivida: 41.6 Mil Millones de años",,,
 ELEMENT_DESC_76,Densest element known (but still tries his best). Writer.,Самий плотный известный элемент (но всё равно пытается). Автор.,,L'élement le plus dense connu (mais il continue de faire de son mieux). Écrivain.,,El elemento mas denso conocido (pero lo hace lo mejor que puede). Es un escritor.,,,
 ELEMENT_DESC_77,Very extraterrestrial metal. Hobbies include riding meteors and being extremely verbose.,Очень инопланетный металл. Её хобби: катанее на метеорах и разгавор многословный.,,Métal très extra-terrestre. Ses loisirs incluent monter à dos de météores et avoir un vocabulaire surdéveloppé.,,Metal muy extraterrestre. Sus pasatiempos incluyen montar meteoros y ser extremadamente verbosa.,,,
 ELEMENT_DESC_78,Osmium's wife. Quite bright and knowledgeable about lots of things.,Жена Озмия. Очень светлая и знательная в многих вещах.,,Femme d'Osmium. Assez brillante et compétente dans beaucoup de choses.,,Esposa del Osmio. Bastante brillante y experta sobre muchas cosas.,,,
@@ -498,7 +460,7 @@ Half-life: 20.1 quintillion years","""Цветной, соооооооооооо
 Период полураспада: 20.1 квинтиллион лет""","一種色彩繽紛、超～～～～～～～～～～～～～～～～～～～～～～～～級微弱放射性的金屬。
 因為顏色是靠氧才有的，所以跟氧是好麻吉。半衰期：2010京年","Haut en couleur, métal trèèèèèèèèèèèèèèèèèèèèèèèèèèès légèrement radioactif. Meilleure amie d'Oxygène puisque qu'il lui doit ses couleurs.
 Demi-Vie: 20,1 trillions d'années",,"Metal colorida y muuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuy poco radiactiva. Mejor amiga del Oxígeno ya que le debe sus colores a ella.
-Media-vida: 20.1 Quintillones de años (Escala corta)",,,
+Semivida: 20.1 Quintillones de años (Escala corta)",,,
 ELEMENT_DESC_84,"Named after Poland. Radium's old friend, since they were both discovered by Marie Curie.
 Half-life: 138 days","""Названа в честь Польши. Старая подруга Радия, потому что обоих обнаружила Мари Кюри.
 Период полураспада: 138 дней.""",,"Nommée d'après la Pologne. Vieille amie de Radium, depuis qu'ils ont tous les deux été découverts par Marie Curie.
@@ -508,170 +470,170 @@ ELEMENT_DESC_85,"Extremely elusive, mysterious element. Keep your eye on them.
 Half-life: 56 seconds","""Сильно неуловимый, тайный элемент. Смотрите за ними.
 Период полураспада: 56 секунд""",,"Élement mystérieux, extrêmement fugace. Garde un œil sur lui.
 Demi-Vie: 56 secondes",,"Elemento misterioso y extremadamente elusivo. Mantenlo vigilado.
-Media-vida: 56 segundos",,,
+Semivida: 56 segundos",,,
 ELEMENT_DESC_86,"A rather chaotic noble gas, likes breaking and entering and has a history of questionable medical practices.
 Half-life: 3.8 days","""Как-то хаотичный благородный газ, любит взломавать и проникать и у неё история сомнительных медицинских практик
 Период полураспада: 3.8 дня""",,"Un gaz noble plutôt chaotique, qui aime entrer par effraction et a un passé de pratiques médicales douteuses.
 Demi-Vie: 3,8 jours",,"Una gas noble bastante caotica. le gusta allanar(?) y tiene un historial de practicas medicas cuestionables.
-Media-vida: 3.8 días",,,
+Semivida: 3.8 días",,,
 ELEMENT_DESC_87,"Named after France. Pretty irritable alkali metal.
 Half-life: 4.8 minutes","""Названа в честь Франции. Очень раздражимый щелочный металл.
 Период полураспада: 4.8 минут""",,"Nommée d'après la France. Métal alcalin plutôt irritable.
 Demi-Vie: 4,8 minutes",,"Nombrada en honor a Francia. Metal alcalino bastante irritable.
-Media-vida: 4.8 minutos",,,
+Semivida: 4.8 minutos",,,
 ELEMENT_DESC_88,"Helped Marie Curie win the Nobel Prize. Got their hairstyle from her too!
 Half-life: 1599 years","""Помогло Мари Кюри получить приз Нобеля. Оно также получило свою причёску от неё!
 Период полураспада: 1599 лет""",,"A aidé Marie Curie à gagner le Prix Nobel. Lui a aussi piqué sa coiffure!
 Demi-Vie: 1599 ans",,"Ayudó a Marie Curie a ganar el premio nobel. Tambien lleva su peinado!
-Media-vida: 1599 años",,,
+Semivida: 1599 años",,,
 ELEMENT_DESC_89,"The first actinoid. Scared of nails.
 Half-life: 21.8 years","""Первый актиноид. Боится гвоздей.
 Период полураспада: 21.8 лет""",,"Le premier actinide. A peur des clous.
 Demi-Vie: 21,8 ans",,"El primer actinido. Le tiene miedo a los clavos
-Media-vida: 21.8 años",,,
-ELEMENT_DESC_90,Half-life: 14 billion years,Период полураспада: 14 миллиард лет,,Demi-Vie: 14 milliards d'années,,Media-vida: 14 Mil millones de años,,,
+Semivida: 21.8 años",,,
+ELEMENT_DESC_90,Half-life: 14 billion years,Период полураспада: 14 миллиард лет,,Demi-Vie: 14 milliards d'années,,Semivida: 14 Mil millones de años,,,
 ELEMENT_DESC_91,"A work-in-progress of Actinium (their eventual decay product).
 Half-life: 36250 years","""Недаконченый Актиний (его конечный результат распада).
 Период полураспада: 36250 лет""",,"Une esquisse d'Actinium (son produit de désintégration).
 Demi-Vie: 36250 ans",,"Un ""Trabajo en progreso"" del Actinio (Su eventual producto de desintegración).
-Media-vida: 36250 años",,,
+Semivida: 36250 años",,,
 ELEMENT_DESC_92,"Named after the planet Uranus. Likes baking yellow cakes, offers them at every other dinner.
 Half-life: 4.5 billion years","""Назван в честь планеты Уран. Уважает печь жёлтые торты, раздаёт их каждый второй ужин.
 Период полураспада: 4.5 миллард лет""",,"Nommé d'après la planète Uranus. Aime faire des gâteaux jaunes, et les offrir à la plupart des dîners.
 Demi-Vie: 4,5 milliards d'années",,"Nombrado en honor al planeta Urano. Le gusta preparar tortas amarillas, las ofrece cena de por medio.
-Media-vida: 4.5 Mil Millones de años",,,
+Semivida: 4.5 Mil Millones de años",,,
 ELEMENT_DESC_93,"Named after the planet Neptune.
 Half-life: 2.1 million years","""Назван в честь планеты Нептун.
 Период полураспада: 2.1 миллион лет""",,"Nommé d'après la planète Neptune.
 Demi-Vie: 2,1 millions d'années",,"Nombrado en honor al planeta Neptuno.
-Media-vida: 2.1 Millones de años",,,
+Semivida: 2.1 Millones de años",,,
 ELEMENT_DESC_94,"Named after the dwarf planet Pluto.
 Half-life: 81.3 million years","""Назван в честь карликовой планеты Плутон.
 Период полураспада: 81.3 миллион лет""",,"Nommé d'après la planète naine Pluton.
 Demi-Vie: 81,3 millions d'années",,"Nombrado en honor al planeta enano Plutón.
-Media-vida: 81.3 Millones de años",,,
+Semivida: 81.3 Millones de años",,,
 ELEMENT_DESC_95,"Lightest man-made element, named after the United States of America, or both North and South America depending on who you ask.
 Half-life: 7350 years","""Самый лёгкий элемент созданый людьми. Основан на Соединённых Штатах Америки, или Северная и Южная Америка обе взяты, смотря на кого спрашивайте.
 Период полураспада: 7350 лет""",,"L'élément le plus léger créé par l'homme, nommaé d'après les États-Unis d'Amérique, ou alors le continent d'Amérique selon qui on demande.
 Demi-Vie: 7350 ans",,"El elemento mas ligero creado por el hombre, nombrado en honor a los Estados Unidos de America, o ambos America del Norte y del Sur (pero si es esto ultimo, porque parece un patriota estadounidense?).
-Media-vida: 7350 años",,,
+Semivida: 7350 años",,,
 ELEMENT_DESC_96,"Named after Marie Curie. No real relation to Radium.
 Half-life: 15.6 million years","""Названа в честь Мари Кюри. Нет реального отношения к Радию.
 Период полураспада: 15.6 миллион лет""",,"Nommée d'après Marie Curie. Aucune vraie relation à Radium.
 Demi-Vie: 15,6 millions d'années",,"Nombrada en honor a Marie Curie. Sin relacion con el Radio.
-Media-vida: 15.6 Millones de años",,,
+Semivida: 15.6 Millones de años",,,
 ELEMENT_DESC_97,"Named after the city and university of Berkeley. Programmer and Tennessine's dad (his atoms were used to create her).
 Half-life: 1380 years","""Назван в честь города и университета Беркли. Программист и отец Теннессин (его атомы использовали чтобы создать её).
 Период полураспада: 1380 лет""",,"Nommé d'après la ville et l'université de Berkeley. Programmeur et père de Tennesse (ses atomes ont été utilisés pour la créer).
 Demi-Vie: 1380 ans",,"Nombrado en honor a la ciudad y la universidad de Berkeley. Es un programador y el padre del Teneso (sus átomos fueron usados para crearla).
-Media-vida: 1380 años",,,
+Semivida: 1380 años",,,
 ELEMENT_DESC_98,"Named after the US state of California.
 Half life: 898 years","""Названа в честь американского штата Калифорния.
 Период полураспада: 898 лет""",,"Nommée d'après l'état américain de Californie.
 Demi-Vie: 898 ans",,"Nombrada en honor al Estado (Estadounidense) de California.
-Media-vida: 898 años",,,
+Semivida: 898 años",,,
 ELEMENT_DESC_99,"Named after Albert Einstein.
 Half-life: 472 days","""Назван в честь Алберта Эйнштейна.
 Период полураспада: 472 дня""",,"Nommé d'après Albert Einstein.
 Demi-Vie: 472 jours",,"Nombrado en honor a Albert Einstein.
-Media-vida: 472 días",,,
+Semivida: 472 días",,,
 ELEMENT_DESC_100,"Named after Enrico Fermi, known for the paradox.
 Half-life: 100.5 days","""Названо в честь Энрико Ферми.
 Период полураспада: 100.5 дня""",,"Nommaé d'après Enrico Fermi, connu pour son paradoxe.
 Demi-Vie: 100,5 jours",,"Nombrado en honor a Enrico Fermi, conocido por la paradoja.
-Media-vida: 100.5 días",,,
+Semivida: 100.5 días",,,
 ELEMENT_DESC_101,"Named after Dmitri Mendeleev, known for arranging the elements the way they are. Nicknamed Ethan.
 Half-life: 51.6 days","""Назван в честь Димитрия Ивановича Менделеева, которого помнят из-за его таблицы, на которой основана современная версия. Прозвище Этан.
 Период полураспада: 51.6 дня""",,"Nommé d'après Dmitri Mendeleev, connu pour avoir arranger les éléments comme ils le sont. Surnommé Éthan.
 Demi-Vie: 51,6 jours",,"Nombrado en honor a Dmitri Mendeleev, conocido por colocar a los elementos de la forma en que lo estan ahora. Apodado Ethan.
-Media-vida: 51.6 días",,,
+Semivida: 51.6 días",,,
 ELEMENT_DESC_102,"Named after Alfred Nobel, known for the prize and for inventing dynamite.
 Half-life: 58 minutes","""Названо в честь Альфреда Нобела, знаменитен из-за приза и из-за создавания динамита.
 Период полураспада: 58 минут""",,"Nommaé d'après Alfred Nobel, connu pour le Prix Nobel et pour avoir inventé la dynamite.
 Demi-Vie: 58 minutes",,"Nombrado en honor a Alfred Nobel, conocido por el premio y por crear la dinamita.
-Media-vida: 58 minutos",,,
+Semivida: 58 minutos",,,
 ELEMENT_DESC_103,"Named after Ernest Lawrence, the inventor of the cyclotron.
 Half-life: 11 hours","""Назван в честь Эрнста Лоренса, изобритатель циклотрона.
 Период полураспада: 11 часов""",,"Nommé d'après Ernest Lawrence, l'inventeur du cyclotron.
 Demi-Vie: 11 heures",,"Nombrado en honor a Ernest Lawrence, el inventor del ciclotrón.
-Media-vida: 11 horas",,,
+Semivida: 11 horas",,,
 ELEMENT_DESC_104,"Named after Ernest Rutherford. Avid golfer.
 Half-life: 48 minutes","""Названо в честь Эрнста Разерфода. Страстный игрок в гольф.
 Период полураспада: 48 минут""",,"Nommaé d'après Ernest Rutherford. Golfeuxe passionnaé.
 Demi-Vie: 48 minutes",,"Nombrado en honor a Ernest Rutherford. Ávido jugador de golf.
-Media-vida: 48 minutos",,,
+Semivida: 48 minutos",,,
 ELEMENT_DESC_105,"Named after the Russian city of Dubna.
 Half-life: 16 hours","""Названо в честь российского города Дубна.
 Период полураспада: 16 часов""",,"Nommaé d'après la ville de Dubna en Russie.
 Demi-Vie: 16 heures",,"Nombrado en honor a la ciudad Rusa de Dubna.
-Media-vida: 16 horas",,,
+Semivida: 16 horas",,,
 ELEMENT_DESC_106,"Named after Glenn Seaborg.
 Half-life: 9.8 minutes","""Названа в честь Гленна Сиборга.
 Период полураспада: 9.8 минут""",,"Nommée d'après Glenn Seaborg.
 Demi-Vie: 9,8 minutes",,"Nombrada en honor a Glenn Seaborg.
-Media-vida: 9.8 minutos",,,
+Semivida: 9.8 minutos",,,
 ELEMENT_DESC_107,"Named after Niels Bohr, known for his model of the atom.
 Half-life: 2.4 minutes","""Названо в честь Нильза Бора, знаменитен из-за его модели атома.
 Период полураспада: 2.4 минуты""",,"Nommaé d'après Niels Bohr, connu pour son modèle de l'atome.
 Demi-Vie: 2,4 minutes",,"Nombrado en honor a Niels Bohr, conocido por su modelo del átomo.
-Media-vida: 2.4 minutos",,,
+Semivida: 2.4 minutos",,,
 ELEMENT_DESC_108,"Named after the German state of Hesse, where Darmstadt is.
 Half-life: 130 seconds","""Названы в честь немецково штата Гессе, где находется Дармштадт.
 Период полураспада: 130 секунд""",,"Nommaé d'après l'état allemand d'Hesse, où est situé Darmstadt.
 Demi-Vie: 130 secondes",,"Nombrado en honor al estado Alemán de Hesse, donde esta Darmstadt.
-Media-vida: 130 segundos",,,
+Semivida: 130 segundos",,,
 ELEMENT_DESC_109,"Named after Lise Meitner. In a relationship with Curium.
 Half-life: 4 seconds","""Названа в честь Лизы Мейтнер. В отношениях с Кюрий.
 Период полураспада: 4 секунд""",,"Nommée d'après Lise Meitner. Est en couple avec Curium.
 Demi-Vie: 4 secondes",,"Nombrada en honor a Lise Meitner. Está en una relación con Curio.
-Media-vida: 4 segundos",,,
+Semivida: 4 segundos",,,
 ELEMENT_DESC_110,"Named after the German city of Darmstadt.
 Half-life: 14 seconds","""Назван в честь немецкого города Дармштадт.
 Период полураспада: 14 секунд""",,"Nommé d'après la ville de Darmstadt en Allemagne.
 Demi-Vie: 14 secondes",,"Nombrado en honor a la ciudad Alemán de Darmstadt.
-Media-vida: 14 segundos",,,
+Semivida: 14 segundos",,,
 ELEMENT_DESC_111,"Named after Wilhelm Röntgen (Roentgen).
 Half-life: 130 seconds","""Названо в честь Вильхельма Рентгена.
 Период полураспада: 130 секунд""",以威廉·倫琴命名（他發現了X射線）。半衰期：130秒,"Nommaé d'après Wilhelm Röntgen.
 Demi-Vie: 130 secondes",,"Nombrado en honor a Wilhelm Röntgen (Roentgen).
-Media-vida: 130 segundos",,,
+Semivida: 130 segundos",,,
 ELEMENT_DESC_112,"Named after Nicolaus Copernicus.
 Half-life: 30 seconds","""Названо в честь Николая Коперника.
 Период полураспада: 30 секунд""",以尼古拉·哥白尼為名，著名天文學家。半衰期：30秒,"Nommé d'après Nicolaus Copernicus.
 Demi-Vie: 30 secondes",,"Nombrado en honor a Nicolaus Copernicus (Nicolás Copernico)
-Media-vida: 30 segundos",,,
+Semivida: 30 segundos",,,
 ELEMENT_DESC_113,"Named after Japan.
 Half-life: 9.5 seconds","""Названа в честь Японии.
 Период полураспада: 9.5 секунд""",以日本為命名的元素。半衰期：9.5秒,"Nommée d'après le Japon.
 Demi-Vie: 9,5 secondes",,"Nombrado en honor a Japón (que en Japonés es Nihon).
-Media-vida: 9.5 segundos",,,
+Semivida: 9.5 segundos",,,
 ELEMENT_DESC_114,"Named after Georgy Flyorov.
 Half-life: 2.1 seconds","""Названо в честь Георгия Николаевича Флёрова.
 Период полураспада: 2.1 секунд""",以格奧爾基·弗廖羅夫為名，蘇聯原子物理學家，也是杜布納聯合原子核研究所的創立者之一。半衰期：2.1秒,"Nommée d'après Georgy Flyorov.
 Demi-Vie: 2,1 secondes",,"Nombrado en honor a Georgy Flyorov.
-Media-vida: 2.1 segundos",,,
+Semivida: 2.1 segundos",,,
 ELEMENT_DESC_115,"Named after Moscow, Russia's capital city.
 Half-life: 650 milliseconds","""Назван в честь Москвы, столицы России.
 Период полураспада: 650 миллисекунд""",以俄羅斯首都莫斯科為名。半衰期：650毫秒,"Nommé d'après Moscou, la capitale de la Russie.
 Demi-Vie: 650 millisecondes",,"Nombrado en honor a Moscú, la ciudad capitál de Rusia.
-Media-vida: 650 milisegundos",,,
+Semivida: 650 milisegundos",,,
 ELEMENT_DESC_116,"Named after the Lawrence Livermore National Lab (LLNL).
 Half-life: 80 milliseconds","""Назван в честь Национальной Лаборатории Лоренса Ливермора (НЛЛЛ).
 Период полураспада: 80 миллисекунд""",以勞倫斯利佛摩國家實驗室命名。半衰期：80毫秒,"Nommée d'après le laboratoire national Lawrence Livermore.
 Demi-Vie: 80 millisecondes",,"Nombrado en honor al Laboratorio Nacional de Lawrence Livermore (LLNL por sus siglas en inglés).
-Media-vida: 80 milisegundos",,,
+Semivida: 80 milisegundos",,,
 ELEMENT_DESC_117,"Named after the US state of Tennessee. Currently the youngest element, created by humans in 2009-2010.
 Half-life: 51 milliseconds","""Названа в честь американского штата Теннесси. В этот момент, самый младший элемент, создана людьми в 2009-2010 гг.
 Период полураспада: 51 миллисекунда""",,"Nommée d'après l'état américain de Tennessee. Actuellement l'élément la plus jeune, créée par les humains en 2009/2010.
 Demi-Vie: 51 millisecondes",,"Nombrada en honor al Estado (Estadounidense) de Tennessee. Actualmente es el elemento mas joven, creado por los humanos entre 2009 y 2010.
-Media-vida: 51 milisegundos",,,
+Semivida: 51 milisegundos",,,
 ELEMENT_DESC_118,"The heaviest known ""noble gas"" and element overall. Incredibly unstable.
 Half-life: 700 microseconds","""Самый тяжёлый известный ""благородный газ"" и вообще элемент. Невероятно нестабильный. Назван в честь Юрия Цолаковича Оганесяна.
 Период полураспада: 700 микросекунд""",已知最重的「惰性氣體」，極不穩定。半衰期：700 微秒,"Nommé d'après Iouri Tsolakovitch Oganessian.
 Le ""gaz noble"" et l'élément en général le plus lourd connu. Incroyablement instable.
 Demi-Vie: 700 microsecondes",,"El elemento y ""gas noble"" mas pesado. Increiblemente inestable. Nombrado en honor a Yuri Oganesián, quien sigue vivo hoy en día.
-Media-vida: 700 microsegundos",,,
-ELEMENT_DESC_ABOVE118,"In real life, this element has yet to be discovered. It has a systematic name that quite literally means ""%s-ium"".",,,,,,,,
+Semivida: 700 microsegundos",,,
+ELEMENT_DESC_ABOVE118,"In real life, this element has yet to be discovered. It has a systematic name that quite literally means ""%s-ium"".",,,"Dans la vraie vie, cet élément n'a pas encore été découvert. Il a un nom systématique qui veut littéralement dire ""%s-ium"".",,,,,
 INV_PROTON,Proton,Протон,質子,Proton,,Protón,Proton,ijo pi wawa pona,Proton
 INV_NEUTRON,Neutron,Нейтрон,中子,Neutron,,Neutrón,Neutron,ijo pi wawa ala,Neutron
 INV_ELECTRON,Electron,Электрон,電子,Éléctron,,Electrón,Elektron,ijo lili pi wawa ike,Elektron
@@ -753,4 +715,4 @@ TT_SLIDER_AIRPRESSURE,Configures the air pressure of the area,Настраива
 TT_SLIDER_GRAVITY,Configures the G-Force of the area,Настраивает гравитационую силу площади,,Configure la force 𝑔,,Configura la Fuerza G del área.,,,
 TT_RESETCOND,Resets the sliders to whatever preset you have selected,Обнуляет ползунки к предустановке которой у вас есть,,Réinitialise les curseurs selon le préréglage séléctionné,,Reestablece los controles al preajuste seleccionado.,,,
 TT_DESIGNBY,Design by,Создал(и) дизайн:,設計者: ,Désign par,,Diseño hecho por,,,
-TT_SPRITEBY,Spritework by,,,,,,,,
+TT_SPRITEBY,Spritework by,,,Sprite par,,Sprite hecho por,,,

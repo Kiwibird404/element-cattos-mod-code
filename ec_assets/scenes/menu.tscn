@@ -51,7 +51,6 @@
 [ext_resource type="AudioStream" uid="uid://dd5c467nxmy5e" path="res://ec_assets/music/ElementcattosMenu.ogg" id="49_mwgha"]
 [ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="50_vwp7w"]
 [ext_resource type="AudioStream" uid="uid://br6jdtf30ogv2" path="res://ec_assets/sounds/atom.mp3" id="51_mo2j3"]
-[ext_resource type="Texture2D" uid="uid://d1jd5tqxuen53" path="res://ec_assets/textures/ui/tumblrico.png" id="52_2no18"]
 [ext_resource type="Texture2D" uid="uid://cm5mktdycjakp" path="res://ec_assets/textures/ui/iris.png" id="53_7bbu0"]
 
 [sub_resource type="Gradient" id="Gradient_s7vfl"]
@@ -4373,21 +4372,6 @@ speed_scale = 0.7
 
 [node name="version" type="CanvasLayer" parent="." unique_id=1701963459]
 
-[node name="tumblr" type="LinkButton" parent="version" unique_id=510328795]
-visible = false
-anchors_preset = 2
-anchor_top = 1.0
-anchor_bottom = 1.0
-offset_left = 48.0
-offset_top = -40.0
-offset_right = 88.0
-grow_vertical = 0
-uri = "https://tumblr.com/elementcattos"
-
-[node name="icon" type="Sprite2D" parent="version/tumblr" unique_id=869112621]
-position = Vector2(20, 20)
-texture = ExtResource("52_2no18")
-
 [node name="iris" type="Control" parent="version" unique_id=81502510]
 visible = false
 texture_filter = 1
@@ -4451,5 +4435,3 @@ texture = ExtResource("53_7bbu0")
 [connection signal="mouse_entered" from="HUD/about/back" to="." method="_button_hover"]
 [connection signal="pressed" from="HUD/about/back" to="." method="_button_press"]
 [connection signal="pressed" from="HUD/about/back" to="." method="_on_aboutback_pressed"]
-[connection signal="mouse_entered" from="version/tumblr" to="." method="_button_hover"]
-[connection signal="pressed" from="version/tumblr" to="." method="_button_press"]
