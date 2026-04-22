@@ -2145,7 +2145,7 @@ func update_info() -> void:
 		
 		element_name += "ium"
 		
-		info_name.text = get_antimuon_name(tr("ELEMENT_"+str(protons)))
+		info_name.text = get_antimuon_name(element_name)
 		info_symbol.text = get_antimuon_name(element_symbol, true)
 	elif protons > 0:
 		info_name.text = get_antimuon_name(tr("ELEMENT_"+str(protons)))
