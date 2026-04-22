@@ -5,7 +5,7 @@ MENU_SETTINGS,Settings,Настройки,設定,Paramètres,Pengaturan,Ajustes,
 MENU_CREDITS,Credits,Титры,開發人員名單,Crédits,Kredit,Creditos ,,jan pali,Kredit
 MENU_QUIT,Quit,Выход,離開,Quitter,Keluar,Salir,Wyjdź,o pini,Keluar
 MENU_BACK,< Back,< Назад,< 返回,< Retour,< Kembali,< Atrás ,< Wstecz,< o weka,< Kembali
-MENU_SKIP,Skip,,,,,,,,
+MENU_SKIP,Skip,,,,,,,,Skip
 TITLE_ABOUT,What Is This Game?,О Чем Эта Игра?,遊戲的玩法是？,C'est Quoi Ce Jeu?,Gim Ini Apa Sih?,¿Qué Es Este Juego?,Co To Za Gra?,musi ni li seme?,Game ini apa?
 TITLE_CREDITS,Credits,Титры,開發人員名單,Crédits,Kredit,Creditos,,jan pali,Kredit
 SETTINGS_HINT,Hover on something for more info,"Наведите на что-нибудь курсор, чтобы узнать больше",滑鼠移至上方查看更多,Survole avec la souris pour plus d'info,Arahkan kursor pada sesuatu untuk info lanjut,Coloca el cursor sobre algo para mas información,,o poka e ijo tawa sona mute,Alih ke sesuatu untuk maklumat penuh
@@ -79,8 +79,8 @@ TT_SV_FRAMESKIP,Skips video frames to keep the physics tick rate running at 60.,
 TT_SV_LANGSELECT,Change the games language. System Language uses the locales set by your system.,Поменять язык игры. Системный Язык использует локали вашей системи.,改變遊戲語言。預設使用本機設定的系統語言。,"Change la langue du jeu. ""Langue du système"" utilise la langue utilisée par ton système.",,"Cambia el idioma del juego. ""Idioma del Sistema"" usa el idioma configurado en tu sistema.",,ni li ante e toki musi.,Tukar bahasa. Bahasa sistem guna apa bahasa sistem (atau komputer) anda guna.
 TT_SV_VIBRATE,Toggles whether supported handhelds will vibrate on explosions in-game.,Переключает если поддерживающиеся портативки будут вибрировать со взрывами в игре.,開啟/關閉支援的手持裝置在有爆炸時是否會震動。,"Active les vibrations lors d'explosions dans le jeu, sur les appareils mobiles compatibles.",,Activa si los dispositivos móviles compatibles vibran cuando ocurran explosiones en el juego.,,open la pakala la ilo lili li tawa lili.,
 TT_SV_VIBRATIONINTENSITY,Changes how strong the handheld will vibrate.,Меняет силу вибрирования портативки.,調整手持裝置的震動強度。,Change la force des vibrations.,,Cambia cuanto vibrará el dispositivo móvil,,ni li ante e wawa pi tawa ilo.,
-TT_SA_SV,Control how loud the in-game sounds are.,Контролировать громкость игровых звуков.,調整遊戲內的音效音量大小。,Contrôle le volume des effets sonores du jeu.,,Cambia que tan fuertes son los sonidos del juego,,ni li ante e suli pi kalama musi.,
-TT_SA_MV,Control how loud the in-game music is.,Контролировать громкость игровой музыки.,調整遊戲內音樂大小。,Contrôle le volume de la musique du jeu.,,Cambia que tan fuerte es la música del juego.,,ni li ante e suli kalama.,
+TT_SA_SV,Control how loud the in-game sounds are.,Контролировать громкость игровых звуков.,調整遊戲內的音效音量大小。,Contrôle le volume des effets sonores du jeu.,,Cambia que tan fuertes son los sonidos del juego,,ni li ante e suli pi kalama musi.,Tukar berberapa kuat bunyi gamenya.
+TT_SA_MV,Control how loud the in-game music is.,Контролировать громкость игровой музыки.,調整遊戲內音樂大小。,Contrôle le volume de la musique du jeu.,,Cambia que tan fuerte es la música del juego.,,ni li ante e suli kalama.,Tukar berberapa kuat musiknya.
 TT_SD_VERBOSECATTO,Monitors variables of cattos. Left side shows sprites and animations while the right side shows the logic of the catto.,"Проверяет переменные кошаков. Левая сторона показывает спрайты и анимации, а правая - логику кошака.",顯示貓咪們的內部變數。左側顯示圖片及動畫資訊，右側顯示貓咪邏輯資訊。,"Active les bôites d'informations de débug sur les cattos. Le côté gauche montre les sprites et animations, tandis que le côté droit montre la logique du catto.",,Monitorea las variables de los Cattos. A la izquierda se muertra informacion de los sprites y las animaciones mientras que a la derecha se muestra la logica del catto.,,open la sitelen pi nanpa soweli li lon. poka open li sitelen e lukin; poka pini li sitelen e nasin.,
 TT_SD_VERBOSEPARTICLE,"Monitors variables of particles. Currently shows the particle id, position and velocity.","Проверяет переменные частиц. В этот момент показывает номер частицы, координаты и скорость.",顯示粒子的內部變數。目前顯示粒子ID，位置及速度。,"Active les bôites d'informations de débug sur les particules. Pour l'instant, montre l'ID, la position et la vélocité de la particule.",,"Monitorea las variables de las particulas. Actualmente muestra el ID de la particula, su posición y velocidad.",,open la sitelen pi nanpa ijo li lon. tenpo ni la ijo pi sitelen e nanpa e lon e tawa.,
 CREDITS_MUSIC,Music,Музыка,音樂,Musique,Musik,Música ,Muzyka,kalama musi,Musik
@@ -88,8 +88,8 @@ CREDITS_PROGRAMMING,Programming,Программирование,代碼,Code,,Pr
 CREDITS_PROGCONTRIBS,Programming Contributors,"Участники Программирования
 ",程式設計貢獻者,Contributions au Code,,Contribuidores a la Programación ,Kontrybutorzy Programowania,namako nasin,
 CREDITS_SPRITEWORK,Spritework,Работа над Спрайтами,精靈圖,Sprites,,Sprites,Tekstury,sitelen musi,
-CREDITS_TRANSLATORS,Translators,Переводчики,譯者,Traductions,,Traductores,Tłumacze,pana toki,
-CREDITS_FONT,Fonts,Шрифты,字體,Polices de Caractères,,Fuentes,Czcionki,kulupu sitelen,
+CREDITS_TRANSLATORS,Translators,Переводчики,譯者,Traductions,,Traductores,Tłumacze,pana toki,Penterjemah
+CREDITS_FONT,Fonts,Шрифты,字體,Polices de Caractères,,Fuentes,Czcionki,kulupu sitelen,Fon
 ABOUT_DESC,"This is a sandbox where you can play around with kitties based on the chemical elements. Each catto's personality and appearance is based on the properties, applications, or sometimes just the namesake, of their respective element.
 
 The game is a work in progress. Things like chemical reactions are still being worked on and will be implemented soon enough.
@@ -145,7 +145,7 @@ nasin pali li lin ni:
 [rainbow freq=0.3 sat=1 val=0.8 speed=1.0][wave amp=25.0 freq=2.0 connected=1][url=https://git.gay/mupsie/ecatto-decomp.git]https://git.gay/mupsie/ecatto-decomp.git[/url]
 [url=https://github.com/MarGar12/ecatto-decomp.git]https://github.com/MarGar12/ecatto-decomp.git[/url][/wave][/rainbow]
 [color=white] (Github Mirror)",
-FACTS_TITLE,Random Science Fact,Случайный Научный Факт,你知道嗎？,Anectode Scientifique au Hasard,,Hecho Cientifico Aleatorio,Losowy Fakt Naukowy,sona pi nasin ma,
+FACTS_TITLE,Random Science Fact,Случайный Научный Факт,你知道嗎？,Anectode Scientifique au Hasard,,Hecho Cientifico Aleatorio,Losowy Fakt Naukowy,sona pi nasin ma,Fakta Sains Rawak
 FACT_1,"Muonium is an exotic element, one of several that you won't find on a real periodic table.","Мюоний - экзотический элемент, один из нескольких которых вам не найти на настоящей таблице Д. И. Менделеева.",緲子偶素是一種「奇特的元素」，也是那種你在真正元素週期表上找不到的東西之一。,"Muonium est un élément exotique, l'un de ceux que tu ne trouveras pas sur un vrai tableau périodique.",,"El Muonio es un elemento exotico, uno de los varios que no encontrarás en una tabla periodica real.","Mionium to egzotyczny pierwiastek, jeden z kilku których nie znajdziesz na prawdziwym układzie okresowym.","Muonium li ijo sin nasa. ona li wan tan mute pi ijo sama, li lon ala lon lipu pi ijo lon nasin lon.",
 FACT_2,"The most common form of Hydrogen is Protium, an atom with one proton, one electron and no neutrons.","Самая распространённая форма Водорода - Протий, атом с одним протоном, одним электроном, и без нейтронов",氫最常見的同位素是氕（Protium），它由一個質子、一個電子組成，且沒有中子。,"La forme la plus commune d'Hydrogène est Protium, un atome avec un proton, un éléctron et aucun neutron.",,"La forma mas común del Hidrogeno es el Protio, un átomo con un protón, un electrón y ningún neutrón.","Najczęstsza forma Wodoru to Prot, atom z jednym protonem, jednym elektronem i brak neutronów.","nasin pi ken mute Hydrogen li Protium. ona li jo e ijo pona wan, e ijo ike wan, e ijo wawa ala ala.",
 FACT_3,"Helium's freezing temperature is normally below absolute zero, which means solid Helium is normally impossible.","Температура замерзания у Гелия обычно ниже абсолютного нуля, то есть твёрдый Гелий обычно невозмутимый.",氦的凝固溫度低到連絕對零度都不夠，意思是——正常情況下它根本不會變成固體。,"Le point de fusion d'Hélium est normalement en dessous du zéro absolu, ce qui veut dire qu'il est normalement impossible de le trouver à l'état solide.",,"La temperatura de congelación del Helio normalmente está por debajo del cero absoluto, lo que significa que el Helio sólido es normalmente imposible.","Temperatura zamarzania Helu jest normalnie poniżej zera absolutnego, co znaczy, że solidny Hel jest normalnie niemożliwy.",anpa seli nanpa wan la Helium li kama ko. ni la Helium ko li ken ala lon.,
@@ -194,7 +194,10 @@ NOTA DEL TRADUCTOR: En algunos elementos con una media vida demasiado larga, el 
 La escala corta es usada mayormente en Estados Unidos, Brasil, La mayoria de Asia, gran parte de África, y Oceania. En la cual el numero ""1 000 000 000"" se conoce como ""Billón"". El prefijo cambia de nombre al multiplicar por mil.
 La escala larga es usada mayormente en Hispano-América, Europa y parte de África. En esta, ""1 000 000 000"" es ""Mil millones"", y un billón es ""1 000 000 000 000"". El prefijo cambia de nombre al multiplicar por un millón.","Środkowy/prawy przycisk myszy, żeby przeciągnąć ekran.  Spacja, żeby otworzyć/zamknąć układ okresowy. Esc, żeby otworzyć/zamknąć ustawienia","luka insa anu luka poka li tawa lukin
 sike lili li ante e suli lukin
-nena [Space] li open li pini e lipu pi ijo wan",
+nena [Space] li open li pini e lipu pi ijo wan","Butang tengah/kanan untuk alihkan skrinnya
+Skrol untuk zum
+Space untuk bukak/tutup jadual berkala
+Esc untuk bukak/tutup opsyen"
 MAIN_CHRISTMAS,Christmas Art,Рождественские Рисунки,聖誕賀圖,Art de Noël,,Arte de Navidad ,Sztuka Świąteczna,sitelen pi tenpo Kima,Lukisan Krismas
 OK,OK,Окей,OK,OK,,OK,OK,pona,Okey
 HL_DECAY,Decays in,Распадает через,衰變倒數:,Désintégration dans,,Decae en,Rozpad w,weka lon,Reput dalam
@@ -220,18 +223,18 @@ EGROUP_NONMETAL,nonmetal,неметалл,非金屬,non-métal,,no-metal,niemeta
 EGROUP_EXOTICELEMENT,exotic element,экзотичный элемент,奇異元素,élément exotique,,elemento exótico,pierwiastek egzotyczny,ijo mute,
 EGROUP_TRANSITIONMETAL,transition metal,переходной металл,過渡金屬,métal de transition,,metal de transición,metal przejściowy,kiwen ante,
 EGROUP_SYNTHETICELEMENT,synthetic element,синтетический элемент,合成元素,élément synthétique,,elemento sintético,pieriwastek syntetyczny,ijo jan,
-EGROUP_CAT,cat,кот,貓,chat,,gato,kot,soweli,
+EGROUP_CAT,cat,кот,貓,chat,,gato,kot,soweli,Kucing
 EGROUP_EXOTIC,exotic matter,экзотичная материя,奇異物質,matière exotique,,materia exotica,materia egzotyczna,ijo wawa,
-EGROUP_BUNGY,bugin,багин,邦吉,bugin,,bugin,bugin,kulupu nasa,
-PGROUP_NEUTRON,neutron,нейтрон,中子,neutron,,neutrón,neutron,ijo pi wawa ala,
+EGROUP_BUNGY,bugin,багин,邦吉,bugin,,bugin,bugin,kulupu nasa,Bugin
+PGROUP_NEUTRON,neutron,нейтрон,中子,neutron,,neutrón,neutron,ijo pi wawa ala,Neutron
 PGROUP_FERMION,fermion,фермион,費米子,fermion,,fermión,fermion,ijo pi lon wan,
 PGROUP_BOSON,boson,бозон,波塞子,boson,,bosón,bozon,ijo pi ken lon poka,
 PGROUP_NUCLEON,nucleon,нуклон,核子,nucléon,,nucleón,nukleon,ijo insa,
 PGROUP_MESON,meson,мезон,介子,méson,,mesón,mezon,ijo pi pana wawa,
-P_PROTON,Proton,Протон,質子,Proton,,Protón,Proton,ijo pi wawa pona,
+P_PROTON,Proton,Протон,質子,Proton,,Protón,Proton,ijo pi wawa pona,Proton
 P_ALPHA_PARTICLE,Alpha Particle,Частица Альфа,α粒子,Particule Alpha,,Particula Alfa,Cząstka Alfa,ijo tu tu,
-P_ANTIMUON,Antimuon,Антимюон,反緲子,Antimuon,,Antimuón,Antymion,ijo suli pi sama wawa ike,
-P_PHOTON,Photon,Фотон,光子,Photon,,Fotón,Foton,ijo lukin,
+P_ANTIMUON,Antimuon,Антимюон,反緲子,Antimuon,,Antimuón,Antymion,ijo suli pi sama wawa ike,Antimuon
+P_PHOTON,Photon,Фотон,光子,Photon,,Fotón,Foton,ijo lukin,Foton
 P_PHOTON_DESC,"Photons are massless particles that make up electromagnetic radiation,which includes visible light, UV light, radio waves, etc. High-energy photons can knock electrons out of atoms, this is called the photoelectric effect.","Фотон - безмассные частицы электромагнитного излучения, в котором есть видимый свет, УФ свет, радио волны, и т.д и т.п.
 Высокоэнергитичные фотоны могут сбить электронов из атомов, то что называется Фотоэелктрищный Эффект.",光子無重量，是構成電磁波的粒子。電磁波包含可見光、紫外光、無線電波等。能量較高的光子可以把原子內的電子撞飛出去，此現象稱為光電效應。,"Les photons sont des particules sans masse qui constituent le rayonnement électromagnétique, lequel inclut la lumière visible, l'ultraviolet, les ondes radio, etc. Les photons d'un niveau d'énergie élevé peuvent éjecter les éléctrons des atomes, c'est ce qui s'appelle l'effet photoélectrique.",,"Los fotones son particulas sin masa que conforman la radiación electromagnetica, que incluye la luz visible, la luz UltraVioleta, Ondas de radio, etc. Fotones de alta energia pueden arrancar electrones fuera de los átomos, esto se llama el efecto fotoelectrico.",,"ijo lukin li ijo lili pi suli ala. ona li pali e wawa suno kon. wawa li jo e walo lukin, e walo lukin ala, e walo ante. ijo lukin pi wawa mute li ken weka e ijo pi wawa ike tan ijo kulupu. nimi ni li ""photoelectric effect"".",
 EX_QUARKGLUON,Quark-Gluon Plasma,Кваркоглюоновая Плазма,夸克-膠子電漿,Plasma quarks-gluons,,Plasma de Quarks y Gluones,Plazma Kwarko-Gluonowa,telo wawa pi ijo lili,
@@ -269,6 +272,8 @@ DARM_SCREAM,AAAAH,ААААА,啊啊啊啊啊,AAAAH,,AAAAH,AAAAH,AAAAAA,AAAAH
 DARM_CONFUSE,!?!?!,ЧЁ?!?,!?!?!,!?!?!,,!?!?!,!?!?!,!?!?!,!?!?!
 ELEMENT_0,Muonium,Мюоний,緲子偶素,Muonium,,Muónio,Mionium,ijo wawa Mulonijan,Muonium
 ELEMENT_1,Hydrogen,Водород,氫,Hydrogène,,Hidrógeno ,Wodór,telo Pasosen,Hidrogen
+ELEMENT_1_2,Deuterium,,,,,,,,
+ELEMENT_1_3,Tritium,,,,,,,,
 ELEMENT_2,Helium,Гелий,氦,Hélium,,Helio,Hel,suno Pilijan,Helium
 ELEMENT_3,Lithium,Литий,鋰,Lithium,,Litio ,Lit,kiwen Lisijan,Litium
 ELEMENT_4,Beryllium,Берилий,鈹,Béryllium,,Berilio,Beryl,kiwen Pelilijan,Berilium
@@ -748,3 +753,4 @@ TT_SLIDER_AIRPRESSURE,Configures the air pressure of the area,Настраива
 TT_SLIDER_GRAVITY,Configures the G-Force of the area,Настраивает гравитационую силу площади,,Configure la force 𝑔,,Configura la Fuerza G del área.,,,
 TT_RESETCOND,Resets the sliders to whatever preset you have selected,Обнуляет ползунки к предустановке которой у вас есть,,Réinitialise les curseurs selon le préréglage séléctionné,,Reestablece los controles al preajuste seleccionado.,,,
 TT_DESIGNBY,Design by,Создал(и) дизайн:,設計者: ,Désign par,,Diseño hecho por,,,
+TT_SPRITEBY,Spritework by,,,,,,,,

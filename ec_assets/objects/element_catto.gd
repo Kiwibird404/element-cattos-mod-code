@@ -132,6 +132,7 @@ var melttemp := 14.0
 var halflife := INF
 var gender: int = 0
 var credit := ""
+var spritecredit := ""
 var note := ""
 
 var max_electrons: int = 2
@@ -1339,12 +1340,12 @@ func update() -> void:
 	if protons < 119 and mass != main_isotopes[protons]:
 		$model/body.play("isotopes")
 		if [protons,mass] == [1,2]:
-			info_name.text = get_antimuon_name("Deuterium")
+			info_name.text = get_antimuon_name(tr("ELEMENT_1_2"))
 			info_symbol.text = get_antimuon_name("D", true)
 			$model/body.frame = 1
 		elif [protons,mass] == [1,3]:
 			halflife = 86400*365.25*12.32
-			info_name.text = get_antimuon_name("Tritium")
+			info_name.text = get_antimuon_name(tr("ELEMENT_1_3"))
 			info_symbol.text = get_antimuon_name("T", true)
 			$model/body.frame = 2
 			eye1 = 1
@@ -2006,6 +2007,7 @@ func update() -> void:
 			$rift.modulate.a = (protons - 120.0) / 1000.0
 	
 	credit = get_designer_credit(protons, mass)
+	spritecredit = get_spriter_credit(protons,mass)
 	
 	$credit.visible = electrons > 0
 	var format_protons = tr("ELEMENT_DESC_ABOVE118")
@@ -2013,7 +2015,7 @@ func update() -> void:
 	if protons > 118: note = note_protons #"In real life, this element has yet to be discovered.\nIt has a systematic name that quite literally means ''" + str(protons) + "-ium''."
 	else: note = ""
 	if protons > 120: $credit.tooltip_text = note
-	else: $credit.tooltip_text = tr("TT_DESIGNBY") + " " + credit + "\n\n" + note
+	else: $credit.tooltip_text = tr("TT_DESIGNBY") + " " + credit + "\n" + tr("TT_SPRITEBY") + " " + spritecredit + "\n\n" + note
 	
 	# jump to prevent bugs
 	if glob.catto_ai == true:
@@ -2192,7 +2194,7 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 	# Isotopes. If no match occurs, moves on to Main designs
 	match [input_protons, input_mass]:
 		[1, 4], [1, 6], [1, 7]:
-			return "CiaaiK"
+			return "CiaaiK/Tundra"
 		[1, 5], [3, 6], [7, 13], [8, 15], [13, 26]:
 			return "gammaray-burst"
 		[20, 47]:
@@ -2281,7 +2283,7 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 		61:
 			return "nonbinarymissingno & wk"
 		63:
-			return "ir1sh, Velcrow101, SciphonPylon & Oberorka"
+			return "ir1sh, Velcrow102, SciphonPylon & Oberorka"
 		67:
 			return "leaf404"
 		72:
@@ -2329,6 +2331,42 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 	
 	# No matches, default to Oberorka
 	return "Oberorka"
+
+func get_spriter_credit(input_protons: int, input_mass: int) -> String:
+	# Isotopes. If no match occurs, moves on to Main designs
+	match [input_protons, input_mass]:
+		[1,2], [1,3], [1,4], [1,6], [1,7], [2,2]:
+			return "CiaaiK/Tundra"
+		[2,3], [20,47], [22,44], [26,55], [26,60], [27,60], [33,71], [33,72], [33,73], [33,74], [33,75],\
+		[33,76], [33,77], [38,90], [42,99], [42,100], [54,133], [77,192], [78,190], [86,203]:
+			return "SciphonPylon"
+		[59,142], [59,143], [61,142], [61,143]:
+			return "Shard"
+	
+	# Main designs
+	match input_protons:
+		0, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 22, 31, 32, 34, 35, 36, 37, 38, 53, 55,\
+		56, 87, 88, 106, 107, 108, 110, 111, 112, 119:
+			return "CiaaiK/Tundra" # Radium's Green Varient
+		21, 26, 27, 29, 30, 33, 40, 41, 43, 49, 50, 51, 54, 62, 65, 67, 68, 69, 70, 72, 73, 74, 75,\
+		76, 77, 78, 79, 82, 83, 86, 90, 95, 97, 99, 100, 102, 104, 114, 115, 116, 117, 118:
+			return "SciphonPylon"
+		42:
+			return "SciphonPylon & ir1sh"
+		44, 46, 52, 64, 71, 81:
+			return "Velcrow102" # Thallium Base
+		60, 92:
+			return "Truserwav"
+		61:
+			return "SciphonPylon & wk"
+		84:
+			return "mobropro"
+		98, 105, 109:
+			return "ir1sh"
+	
+	# No matches, default to Oberorka
+	return "Oberorka"
+
 
 func _on_body_entered(body) -> void:
 	if body == null:

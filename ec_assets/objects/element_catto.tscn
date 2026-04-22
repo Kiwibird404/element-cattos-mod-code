@@ -231,6 +231,7 @@
 [ext_resource type="AudioStream" uid="uid://dbaapl67otkmk" path="res://ec_assets/sounds/anime_spark_thing.wav" id="229_4a8ua"]
 [ext_resource type="AudioStream" uid="uid://kkhc7nvm857k" path="res://ec_assets/sounds/punch.wav" id="230_wolgt"]
 [ext_resource type="PackedScene" uid="uid://c8d77tm8wup8m" path="res://ec_assets/objects/verbose.tscn" id="231_ldqod"]
+[ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="232_edewc"]
 [ext_resource type="Script" uid="uid://dya55vroy053d" path="res://ec_assets/objects/exp_tooltip.gd" id="232_t4cka"]
 
 [sub_resource type="Gradient" id="Gradient_wu5qn"]
@@ -2346,7 +2347,7 @@ offset_left = -32.0
 offset_top = -56.0
 offset_right = 32.0
 offset_bottom = 32.0
-mouse_filter = 1
+theme = ExtResource("232_edewc")
 script = ExtResource("232_t4cka")
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
