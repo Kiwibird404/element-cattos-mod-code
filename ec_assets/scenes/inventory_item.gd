@@ -6,9 +6,29 @@ var sel_name:String = ""
 @export var idiot_text:String = "idiot"
 @export_multiline var idiot_desc:String = "idiot"
 var idiot:bool = false
+
 func _ready() -> void:
-	sel_name = name.capitalize()
+	sel_name = name
 	item = name
+	
+func _process(_delta):
+	# Translate name of element by index number
+	if get_index() < 119:
+		sel_name = tr("ELEMENT_"+str(get_index()))
+	# Translate misc items manually ;-;
+	match name:
+		"proton": sel_name = tr("INV_PROTON")
+		"neutron": sel_name = tr("INV_NEUTRON")
+		"electron": sel_name = tr("INV_ELECTRON")
+		"purrcent": sel_name = tr("INV_PURRCENT")
+		"bungy": sel_name = tr("INV_BUNGY")
+		"water": sel_name = tr("COMPOUND_H2O")
+		"up_quark": sel_name = tr("ELEM_UPQUARK")
+		"down_quark": sel_name = tr("ELEM_DOWNQUARK")
+		"neutrino": sel_name = tr("ELEM_NEUTRINO")
+		"antineutrino": sel_name = tr("ELEM_ANTINEUTRINO")
+		"positron": sel_name = tr("ELEM_POSITRON")
+		"square": sel_name = tr("INV_BOX")
 
 func _on_mouse_entered() -> void:
 	idiot = (randi_range(1, 1000) == 1)
@@ -20,7 +40,7 @@ func _on_mouse_exited() -> void:
 func _pressed() -> void:
 	glob.spawning = item
 	#glob.inv_open = false 
-
+	
 func _input(event: InputEvent) -> void:
 	var input:InputEvent = event
 	if input is InputEventMouseButton:

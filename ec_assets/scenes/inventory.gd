@@ -25,7 +25,7 @@ func _process(_delta):
 				sel_name = glob.inv_selected.idiot_text
 				sel_desc = glob.inv_selected.idiot_desc
 			else:
-				sel_name = glob.inv_selected.sel_name
+				sel_name = tr(glob.inv_selected.sel_name)
 				sel_desc = glob.inv_selected.sel_desc
 	$desc/name.text = sel_name
 	$desc/text.text = sel_desc
