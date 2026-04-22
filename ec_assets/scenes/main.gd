@@ -11,7 +11,7 @@ func _ready():
 	glob.pause = false
 	glob.cattos = 0
 	glob.particles = 0
-	get_window().title = "Element Cattos"
+	glob.explosion = 0
 	
 	for c in range(150):
 		var cloud = $bg/earth_fk/ground3/cloud_front1/cloud1.duplicate() # dupe the frontest cloud

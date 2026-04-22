@@ -3,6 +3,7 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	glob.explosion = 0
 	if glob.earth_exploded:
 		$HUD/skip.show()
 	debug.caminfo = ""
