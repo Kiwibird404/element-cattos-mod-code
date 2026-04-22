@@ -7,6 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://bxmbstp5pyy52" path="res://ec_assets/sounds/nova.mp3" id="5"]
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="6"]
 [ext_resource type="Texture2D" uid="uid://ciaiewoip5ys" path="res://ec_assets/textures/effects/zoomcloud0.png" id="7"]
+[ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="8_ixdw6"]
 
 [sub_resource type="Gradient" id="Gradient_32lgr"]
 offsets = PackedFloat32Array(0)
@@ -334,4 +335,32 @@ texture = SubResource("GradientTexture2D_lvtmg")
 libraries/ = SubResource("AnimationLibrary_xi6xi")
 autoplay = &"blam"
 
+[node name="vibrate" type="Timer" parent="." unique_id=1472797299]
+wait_time = 0.8
+one_shot = true
+autostart = true
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1839382684]
+
+[node name="skip" type="Button" parent="HUD" unique_id=941288403]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -138.0
+offset_top = -94.0
+offset_right = -64.0
+offset_bottom = -32.0
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset_ratio = Vector2(1, 1)
+theme = ExtResource("8_ixdw6")
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 42
+text = "MENU_SKIP"
+flat = true
+
 [connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="timeout" from="vibrate" to="." method="_on_vibrate_timeout"]
+[connection signal="pressed" from="HUD/skip" to="." method="_on_skip_pressed"]

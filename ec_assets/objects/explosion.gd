@@ -12,7 +12,8 @@ func _ready():
 			$sound.play()
 			$smoke.emitting = true
 			$sparks.emitting = true
-			# Input.vibrate_handheld(100, -1.0) tbd
+			if glob.vibrate:
+				Input.vibrate_handheld(100, -1.0)
 		else:
 			$pop.play()
 			$poof.emitting = true

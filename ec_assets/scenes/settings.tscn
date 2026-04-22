@@ -370,6 +370,14 @@ popup/item_7/id = 7
 popup/item_8/text = "SETTINGS_V_LANG_TOKI"
 popup/item_8/id = 8
 
+[node name="vibrate" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=2044761006]
+layout_mode = 2
+tooltip_text = "TT_SV_VIBRATE"
+theme_override_fonts/font = ExtResource("4_ftkhh")
+theme_override_font_sizes/font_size = 21
+text = "SETTINGS_V_VIBRATE"
+icon_alignment = 2
+
 [node name="Audio" type="VBoxContainer" parent="ScrollContainer/categories" unique_id=1930956937]
 layout_mode = 2
 size_flags_horizontal = 3
@@ -432,6 +440,7 @@ libraries/ = SubResource("AnimationLibrary_etddn")
 [connection signal="toggled" from="ScrollContainer/categories/Video/lowperf" to="." method="_on_lowperf_toggled"]
 [connection signal="toggled" from="ScrollContainer/categories/Video/frameskip" to="." method="_on_frameskip_toggled"]
 [connection signal="item_selected" from="ScrollContainer/categories/Video/lang" to="." method="_on_lang_item_selected"]
+[connection signal="toggled" from="ScrollContainer/categories/Video/vibrate" to="." method="_on_vibrate_toggled"]
 [connection signal="value_changed" from="ScrollContainer/categories/Audio/svol" to="." method="_on_svol_value_changed"]
 [connection signal="value_changed" from="ScrollContainer/categories/Audio/mvol" to="." method="_on_mvol_value_changed"]
 [connection signal="toggled" from="ScrollContainer/categories/Debug/catto_verbose" to="." method="_on_catto_verbose_toggled"]

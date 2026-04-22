@@ -31,6 +31,7 @@ extends Control
 @onready var lowperf = $ScrollContainer/categories/Video/lowperf
 @onready var frameskip = $ScrollContainer/categories/Video/frameskip
 @onready var lang = $ScrollContainer/categories/Video/lang
+@onready var vibrate = $ScrollContainer/categories/Video/vibrate
 
 @onready var sfx = $ScrollContainer/categories/Audio/svol
 @onready var mus = $ScrollContainer/categories/Audio/mvol
@@ -91,6 +92,7 @@ func sync_options():
 	hud_scale.value = glob.hudscale
 	hud_trans.value = glob.hudparency
 	lang.selected = glob.language
+	vibrate.button_pressed = glob.vibrate
 	
 	sfx.value = glob.sfx_volume
 	mus.value = glob.music_volume
@@ -169,6 +171,9 @@ func _on_frameskip_toggled(toggled_on: bool) -> void:
 func _on_lang_item_selected(index: int) -> void:
 	glob.language = index
 	glob.update_lang()
+	
+func _on_vibrate_toggled(toggled_on: bool) -> void:
+	glob.vibrate = toggled_on
 
 ##### Audio #####
 func _on_svol_value_changed(value: float) -> void:
@@ -178,8 +183,6 @@ func _on_mvol_value_changed(value: float) -> void:
 	glob.music_volume = value
 	
 ##### Debug #####
-
-
 func _on_catto_verbose_toggled(toggled_on: bool) -> void:
 	glob.d_verbose_cattos = toggled_on
 
