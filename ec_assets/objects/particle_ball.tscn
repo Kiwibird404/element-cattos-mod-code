@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://caauk26spbpi" path="res://ec_assets/textures/particles/fermions.png" id="2_8lbgq"]
 [ext_resource type="Texture2D" uid="uid://c6701ajltr22l" path="res://ec_assets/textures/particles/electron.png" id="2_golfs"]
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="4_golfs"]
+[ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="4_ldw77"]
 [ext_resource type="AudioStream" uid="uid://kkhc7nvm857k" path="res://ec_assets/sounds/punch.wav" id="4_tomyp"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4gavj"]
@@ -33,6 +34,13 @@ texture = ExtResource("2_8lbgq")
 hframes = 3
 vframes = 2
 frame = 3
+
+[node name="spawnsnd" type="AudioStreamPlayer2D" parent="." unique_id=1513677640]
+stream = ExtResource("4_ldw77")
+volume_db = 5.0
+pitch_scale = 2.0
+autoplay = true
+script = ExtResource("4_golfs")
 
 [node name="punch" type="AudioStreamPlayer2D" parent="." unique_id=1043158263]
 stream = ExtResource("4_tomyp")

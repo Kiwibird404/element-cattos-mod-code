@@ -946,7 +946,7 @@ func flash() -> void:
 func destroy(eff) -> void:
 	#glob.cattos -= 1
 	if Engine.get_frames_per_second() < 20: eff = "poof"
-	var scene = load("res://ec_assets/objects/"+eff+".scn")
+	var scene = load("res://ec_assets/objects/"+eff+".tscn")
 	var instance = scene.instantiate()
 	instance.position = position
 	if instance.name == "poof": instance.color = $gas.color
@@ -955,7 +955,7 @@ func destroy(eff) -> void:
 
 func poof() -> void:
 	velocity = Vector2.ZERO
-	var scene = load("res://ec_assets/objects/poof.scn")
+	var scene = load("res://ec_assets/objects/poof.tscn")
 	var instance = scene.instantiate()
 	instance.position = position
 	instance.color = $gas.color
@@ -2101,7 +2101,7 @@ func emit(prt) -> void:
 
 # NOTE: Based on profiling, #3 in slowest time (at peak of 40-60 cattos, 60-120ms processing time
 func spawn_catto(p,n,e,mu) -> void:
-	var instance = load("res://ec_assets/objects/element_catto.scn").instantiate()
+	var instance = load("res://ec_assets/objects/element_catto.tscn").instantiate()
 	instance.player_spawned = false
 	instance.position.x = position.x
 	instance.position.y = position.y-100

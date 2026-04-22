@@ -49,7 +49,7 @@
 [ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="40_25m3f"]
 [ext_resource type="Texture2D" uid="uid://c1yupisbwy82e" path="res://ec_assets/textures/ui/frank_icon.png" id="41_ojmd4"]
 [ext_resource type="PackedScene" uid="uid://c3dm3a5wbxrb7" path="res://ec_assets/scenes/inventory.tscn" id="42_ujqsv"]
-[ext_resource type="PackedScene" uid="uid://734bf5y5gcq8" path="res://ec_assets/scenes/settings.scn" id="50_eup1h"]
+[ext_resource type="PackedScene" uid="uid://8q2rnjkb07if" path="res://ec_assets/scenes/settings.tscn" id="50_eup1h"]
 
 [sub_resource type="Curve" id="Curve_cgg83"]
 _data = [Vector2(0, 0), 0.0, 1.0, 0, 1, Vector2(1, 1), 1.0, 0.0, 1, 0]
@@ -718,7 +718,7 @@ offset_top = 65.0
 offset_right = 211.0
 offset_bottom = 91.0
 theme_override_fonts/font = ExtResource("31_aenir")
-theme_override_font_sizes/font_size = 8
+theme_override_font_sizes/font_size = 17
 text = "Right click or press the same button to disable the tool"
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true

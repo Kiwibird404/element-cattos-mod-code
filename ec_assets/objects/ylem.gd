@@ -38,7 +38,7 @@ func _physics_process(_delta):
 	move_and_slide()
 
 func plasma():
-	var scene = load("res://ec_assets/objects/quark_gluon_plasma.scn")
+	var scene = load("res://ec_assets/objects/quark_gluon_plasma.tscn")
 	var instance = scene.instantiate()
 	instance.position.x = position.x
 	instance.position.y = position.y

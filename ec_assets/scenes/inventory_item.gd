@@ -51,7 +51,7 @@ func spawn_item(type:String):
 	glob.spawning = null
 
 func spawn_object(obj):
-	var scene = load("res://ec_assets/objects/"+obj+".scn")
+	var scene = load("res://ec_assets/objects/"+obj+".tscn")
 	var instance = scene.instantiate()
 	instance.global_position = $"../../../../../../spawning".global_position
 	get_tree().current_scene.add_child.call_deferred(instance)
@@ -64,7 +64,7 @@ func spawn_particle(type):
 	get_tree().current_scene.add_child.call_deferred(instance)
 
 func spawn_catto(p,n,e):
-	var scene = load("res://ec_assets/objects/element_catto.scn")
+	var scene = load("res://ec_assets/objects/element_catto.tscn")
 	var instance = scene.instantiate()
 	instance.global_position = $"../../../../../../spawning".global_position
 	instance.protons = p

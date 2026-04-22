@@ -131,7 +131,7 @@ func _process(delta):
 		$music.volume_db = base_vol - (1-glob.music_volume)**4 * 80
 	$hover.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
 	$click.volume_db = base_vol - (1-glob.sfx_volume)**4 * 80
-	if $version/iris.scale.x < 0.02: get_tree().change_scene_to_file("res://ec_assets/scenes/main.scn")
+	if $version/iris.scale.x < 0.02: get_tree().change_scene_to_file("res://ec_assets/scenes/main.tscn")
 	
 	# Made so that credits can update when the language is changed. Kinda jank but at least readable hopefully...
 	$HUD/credits/text2.text =\

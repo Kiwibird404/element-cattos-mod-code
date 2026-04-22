@@ -272,7 +272,7 @@ func destroy(eff):
 
 func poof():
 	velocity = Vector2.ZERO
-	var scene = load("res://ec_assets/objects/poof.scn")
+	var scene = load("res://ec_assets/objects/poof.tscn")
 	var instance = scene.instantiate()
 	instance.position = position
 	instance.color = $gas.color

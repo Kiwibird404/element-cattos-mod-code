@@ -48,7 +48,7 @@ func _physics_process(_delta):
 	move_and_slide()
 
 func hydrogenize():
-	var scene = load("res://ec_assets/objects/element_catto.scn")
+	var scene = load("res://ec_assets/objects/element_catto.tscn")
 	var instance = scene.instantiate()
 	instance.position.x = position.x
 	instance.position.y = position.y

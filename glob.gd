@@ -84,7 +84,7 @@ func _ready():
 		pass
 		
 	# Threaded loading
-	ResourceLoader.load_threaded_request("res://ec_assets/scenes/main.scn")
+	ResourceLoader.load_threaded_request("res://ec_assets/scenes/main.tscn")
 	
 
 func save():

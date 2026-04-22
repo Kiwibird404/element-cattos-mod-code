@@ -184,7 +184,7 @@ func emit_new(prt,place_above = false):
 	add_sibling(instance)
 
 func proton():
-	var scene = load("res://ec_assets/objects/element_catto.scn")
+	var scene = load("res://ec_assets/objects/element_catto.tscn")
 	var instance = scene.instantiate()
 	instance.position = position
 	instance.protons = 1

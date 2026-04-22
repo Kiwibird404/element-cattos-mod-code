@@ -4,7 +4,7 @@ var bigbang = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	preload("res://ec_assets/objects/element_catto.scn")
+	preload("res://ec_assets/objects/element_catto.tscn")
 	
 	glob.save()
 	
