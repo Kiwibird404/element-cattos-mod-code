@@ -82,7 +82,11 @@ const main_isotopes: PackedInt64Array = [0,1,4,7,9,11,12,14,16,19,20,23,24,27,28
 const NUCLIDE_MAP: Texture2D = preload("uid://e54n4exqj7yr")
 static var NUCLIDE_MAP_IMAGE := NUCLIDE_MAP.get_image()
 
+
 const EXPLOSION_SCENE = preload("uid://bwr6xx8lexbbp")
+
+
+
 
 @onready var info_name: Label = %InfoName
 @onready var info_type: Label = %InfoType
@@ -317,7 +321,7 @@ func _physics_process(delta: float) -> void:
 		state = MatterState.SOLID
 	$gas.emitting = state == MatterState.GAS
 	$drip.emitting = state == MatterState.LIQUID
-	$heat.advance((glob.temperature-293.15)/1000.0-$heat.current_animation_position)
+	$tempglow.modulate = glob.calc_heat_glow()
 	if glob.temperature > 2000+boiltemp and protons-electrons < glob.temperature/boiltemp and electrons > 0:
 		electrons -= 1
 		emit("electron")
@@ -2024,6 +2028,8 @@ func update() -> void:
 			if protons in [3,27]: velocity.y -= 300 * sqrt(glob.temperature/273.15) * glob.rate
 			else: velocity.y -= 100 * sqrt(glob.temperature/273.15) * glob.rate
 		else: velocity.y -= 10 * sqrt(glob.temperature/273.15) * glob.rate
+
+
 
 func calculate_mass() -> void:
 	mass = protons+neutrons

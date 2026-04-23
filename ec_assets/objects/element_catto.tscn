@@ -1375,43 +1375,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="Animation" id="Animation_3ui1t"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("../tempglow:modulate")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(0, 0, 0, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_xcfdw"]
-resource_name = "glow"
-length = 100.0
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("../tempglow:modulate")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.5, 3, 6, 10, 20, 100),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
-"update": 0,
-"values": [Color(0, 0, 0, 0), Color(0.501961, 0, 0, 0.501961), Color(1, 0.25098, 0, 1), Color(1, 0.752941, 0, 0.752941), Color(1, 1, 1, 0.627451), Color(0, 0.627451, 1, 1), Color(1, 0.627451, 1, 1)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_ab68v"]
-_data = {
-&"RESET": SubResource("Animation_3ui1t"),
-&"glow": SubResource("Animation_xcfdw")
-}
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m0gkw"]
 size = Vector2(30, 40)
 
@@ -2041,12 +2004,6 @@ material = ExtResource("3_ijmrw")
 position = Vector2(0, -8)
 scale = Vector2(5, 5)
 texture = SubResource("GradientTexture2D_yrwi3")
-
-[node name="heat" type="AnimationPlayer" parent="." unique_id=365368090]
-root_node = NodePath("../model")
-callback_mode_process = 2
-libraries/ = SubResource("AnimationLibrary_ab68v")
-autoplay = &"glow"
 
 [node name="col_head" type="CollisionShape2D" parent="." unique_id=1223632229]
 position = Vector2(0, -12)

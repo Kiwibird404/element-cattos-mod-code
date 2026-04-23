@@ -31,7 +31,7 @@ var preset = 0
 @onready var l_particlecount = $HUD/main/gameplay/elementpicker/particlecount
 
 
-var touches = {} # : {int: Vec2}
+var touches:Dictionary[int, Vector2] = {} # : {int: Vec2}
 func _unhandled_input(event):
 	if event is InputEventMouseMotion and (((Input.is_action_pressed("mmb") or Input.is_action_pressed("rmb")) and !glob.pause) or (Input.is_action_pressed("lmb") and !glob.dragging and !glob.tool and glob.lcdrag == true and !glob.pause)):
 		position.x -= event.relative.x/zoom.x
@@ -255,9 +255,9 @@ func _on_preset_item_selected(index):
 			$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 			$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 		4:
-			glob.t_power = 5
-			glob.pressure = 5
-			glob.gravity = 0
+			glob.t_power = 4.72880975389
+			glob.pressure = 265000000000
+			glob.gravity = 2331392665.08869
 			$"../walls/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 			$"../walls/Parallax2D/opaque".self_modulate = Color(0.62,0.62,0.62,0.15)
 		6:
@@ -285,9 +285,9 @@ func _on_reset_pressed():
 			glob.pressure = 0
 			glob.gravity = 0
 		4:
-			glob.t_power = 5
-			glob.pressure = 5
-			glob.gravity = 0
+			glob.t_power = 4.72880975389
+			glob.pressure = 265000000000
+			glob.gravity = 2331392665.08869
 	
 	v_presslider.value = glob.pressure
 	v_gravslider.value = glob.gravity/9.81

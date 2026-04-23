@@ -68,6 +68,11 @@ var vibrate = false
 var d_verbose_cattos = true
 var d_verbose_particles = true
 
+const RED_CURVE: Curve = preload("uid://bokx4v3vhsebc")
+const GREEN_CURVE: Curve = preload("uid://dyyrn0ii34m8x")
+const BLUE_CURVE: Curve = preload("uid://b0drymq7shedx")
+const DRAPER_POINT: Curve = preload("uid://3m70iivux11n")
+
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	OS.request_permissions()
@@ -87,6 +92,12 @@ func _ready():
 	# Threaded loading
 	ResourceLoader.load_threaded_request("res://ec_assets/scenes/main.tscn")
 	
+func calc_heat_glow():
+	var r:float = RED_CURVE.sample_baked(temperature) / 255
+	var g:float = GREEN_CURVE.sample_baked(temperature) / 255
+	var b:float = BLUE_CURVE.sample_baked(temperature) / 255
+	var a:float = DRAPER_POINT.sample_baked(temperature)
+	return Color(r, g, b, a)
 
 func save():
 	config.load(path)
