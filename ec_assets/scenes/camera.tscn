@@ -1158,7 +1158,6 @@ texture_filter = 1
 layout_mode = 2
 tooltip_text = "TT_SLIDER_AIRPRESSURE"
 mouse_default_cursor_shape = 10
-max_value = 5.0
 step = 0.05
 value = 1.0
 

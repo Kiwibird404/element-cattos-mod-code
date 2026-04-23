@@ -68,7 +68,7 @@ func _ready():
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
 	$hint.visible = glob.tutorial
-	$air/air.self_modulate.a = clampf(glob.pressure / 5, 0, 1)
+	$air/air.self_modulate.a = clampf(glob.pressure / 5, 0, 3)
 	$air/air.texture.noise.offset.z += delta*10
 	$air.modulate = glob.calc_heat_glow() 
 	
