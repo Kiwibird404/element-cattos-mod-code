@@ -6,10 +6,10 @@ uid="uid://ddkrcn1mplhwv"
 
 [deps]
 
-files=["res://locales/translations.en.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.es.translation", "res://locales/translations.pl.translation", "res://locales/translations.toki.translation", "res://locales/translations.ms.translation"]
+files=["res://locales/translations.en.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.es.translation", "res://locales/translations.pl.translation", "res://locales/translations.toki.translation", "res://locales/translations.ms.translation", "res://locales/translations.vi.translation"]
 
 source_file="res://locales/translations.csv"
-dest_files=["res://locales/translations.en.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.es.translation", "res://locales/translations.pl.translation", "res://locales/translations.toki.translation", "res://locales/translations.ms.translation"]
+dest_files=["res://locales/translations.en.translation", "res://locales/translations.ru.translation", "res://locales/translations.zh_TW.translation", "res://locales/translations.fr.translation", "res://locales/translations.id.translation", "res://locales/translations.es.translation", "res://locales/translations.pl.translation", "res://locales/translations.toki.translation", "res://locales/translations.ms.translation", "res://locales/translations.vi.translation"]
 
 [params]
 

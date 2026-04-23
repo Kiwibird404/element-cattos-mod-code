@@ -349,7 +349,7 @@ layout_mode = 2
 tooltip_text = "TT_SV_LANGSELECT"
 autowrap_mode = 2
 selected = 0
-item_count = 9
+item_count = 10
 popup/item_0/text = "SETTINGS_V_LANG_SYSTEM"
 popup/item_0/id = 0
 popup/item_1/text = "SETTINGS_V_LANG_EN"
@@ -362,13 +362,14 @@ popup/item_4/text = "SETTINGS_V_LANG_FR"
 popup/item_4/id = 4
 popup/item_5/text = "SETTINGS_V_LANG_ID"
 popup/item_5/id = 5
-popup/item_5/disabled = true
 popup/item_6/text = "SETTINGS_V_LANG_ES"
 popup/item_6/id = 6
 popup/item_7/text = "SETTINGS_V_LANG_PL"
 popup/item_7/id = 7
 popup/item_8/text = "SETTINGS_V_LANG_TOKI"
 popup/item_8/id = 8
+popup/item_9/text = "SETTINGS_V_LANG_VI"
+popup/item_9/id = 9
 
 [node name="vibrate" type="CheckButton" parent="ScrollContainer/categories/Video" unique_id=2044761006]
 layout_mode = 2

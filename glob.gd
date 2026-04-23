@@ -156,6 +156,7 @@ func update_lang():
 		6: TranslationServer.set_locale("es")
 		7: TranslationServer.set_locale("pl")
 		8: TranslationServer.set_locale("toki")
+		9: TranslationServer.set_locale("vi")
 
 func _notification(what):
 	if what == NOTIFICATION_WM_CLOSE_REQUEST:
