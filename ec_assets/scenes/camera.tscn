@@ -1158,6 +1158,8 @@ texture_filter = 1
 layout_mode = 2
 tooltip_text = "TT_SLIDER_AIRPRESSURE"
 mouse_default_cursor_shape = 10
+min_value = -3.0
+max_value = 2.0
 step = 0.05
 value = 1.0
 
@@ -1454,8 +1456,8 @@ libraries/ = SubResource("AnimationLibrary_jlhq6")
 [connection signal="mouse_entered" from="HUD/main/tools/weakray" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/weakray" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/weakray" to="." method="_on_weakray_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_clone_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/clone" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/clone" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/clone" to="." method="_on_clone_pressed"]
 [connection signal="mouse_entered" from="HUD/main/tools/blackhole" to="." method="_on_blackhole_mouse_entered"]
@@ -1466,8 +1468,8 @@ libraries/ = SubResource("AnimationLibrary_jlhq6")
 [connection signal="mouse_entered" from="HUD/main/tools/pet" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/pet" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/pet" to="." method="_on_pet_pressed"]
-[connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_button_hover"]
 [connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_electrontoy_mouse_entered"]
+[connection signal="mouse_entered" from="HUD/main/tools/electrontoy" to="." method="_on_button_hover"]
 [connection signal="mouse_exited" from="HUD/main/tools/electrontoy" to="." method="_on_button_unhover"]
 [connection signal="pressed" from="HUD/main/tools/electrontoy" to="." method="_on_electron_toy_pressed"]
 [connection signal="item_selected" from="HUD/main/preset" to="." method="_on_preset_item_selected"]

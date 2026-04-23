@@ -172,7 +172,8 @@ func _process(delta):
 func _on_rateslider_value_changed(value):
 	glob.rate = pow(10,value)
 func _on_presslider_value_changed(value):
-	glob.pressure = value
+	if value == -3: glob.pressure = 0
+	else:glob.pressure = pow(10,value)
 func _on_gravslider_value_changed(value):
 	glob.gravity = value*9.81
 
