@@ -2197,6 +2197,8 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 			return "CiaaiK/Tundra"
 		[1, 5], [3, 6], [7, 13], [8, 15], [13, 26]:
 			return "gammaray-burst"
+		[6,11], [7,16], [9,18], [26, 57], [81, 201], [81, 203], [76,190]:
+			return "ir1sh"
 		[20, 47]:
 			return "starri-cosmikat"
 		[20, 48], [60, 163], [87, 212], [95, 243]:
@@ -2211,10 +2213,10 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 			return "SciphonPylon"
 		[26, 54], [26, 58], [26, 59]:
 			return "thatmarkerdude"
-		[26, 57], [81, 201], [81, 203], [76,190]:
-			return "ir1sh"
 		[37, 87]:
 			return "T.S.Smith"
+		[40, 93], [72,179]:
+			return "1zirc"
 		[49, 114]:
 			return "ingrid-pulchrea"
 		[56, 154]:
@@ -2223,6 +2225,10 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 			return "Mr.Media2K"
 		[63, 158]:
 			return "capitanerge"
+		[64, 152]:
+			return "alvy-ingenerum & Oxygendox"
+		[68, 165]:
+			return "Airi / AiChannel"
 		[76, 188], [118, 300]:
 			return "Senchium"
 		[76,186]:
@@ -2240,13 +2246,13 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 		[95, 228]:
 			return "The__Professional"
 		[96, 248]:
-			return "alvy-ingenerum, haniszar36"
+			return "alvy-ingenerum & haniszar36"
+		[98, 255]:
+			return "flamebit"
 		[117, 292]:
 			return "Ruins"
-		[109, 270]:
-			return "flamebit, Oxygendox"
-		[107, 266]:
-			return "flamebit"
+		[107,266], [109, 270]:
+			return "flamebit & Oxygendox"
 	
 	# Main
 	match input_protons:
@@ -2265,7 +2271,7 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 		38:
 			return "baltdev"
 		39:
-			return "Oberorka & abugidaithink"
+			return "Oberorka, abugidaithink, ir1sh & Nostuyx"
 		40, 48, 59, 69, 96, 102, 103:
 			return "Shard"
 		42:
@@ -2283,7 +2289,7 @@ func get_designer_credit(input_protons: int, input_mass: int) -> String:
 		61:
 			return "nonbinarymissingno & wk"
 		63:
-			return "ir1sh, Velcrow102, SciphonPylon & Oberorka"
+			return "ir1sh, Velcrow101, SciphonPylon & Oberorka"
 		67:
 			return "leaf404"
 		72:
@@ -2337,32 +2343,48 @@ func get_spriter_credit(input_protons: int, input_mass: int) -> String:
 	match [input_protons, input_mass]:
 		[1,2], [1,3], [1,4], [1,6], [1,7], [2,2]:
 			return "CiaaiK/Tundra"
-		[2,3], [20,47], [22,44], [26,55], [26,60], [27,60], [33,71], [33,72], [33,73], [33,74], [33,75],\
+		[2,3], [20,47], [22,44], [26,60], [27,60], [33,71], [33,72], [33,73], [33,74], [33,75],\
 		[33,76], [33,77], [38,90], [42,99], [42,100], [54,133], [77,192], [78,190], [86,203]:
 			return "SciphonPylon"
+		[6, 11], [9,18], [26,54], [26,57], [26,58], [98,249], [98,253], [115,289]:
+			return "ir1sh"
+		[26,55]:
+			return "SciphonPylon & ir1sh"
+		[40,93], [72,179]:
+			return "1zirc"
 		[59,142], [59,143], [61,142], [61,143]:
 			return "Shard"
+		[68,165]:
+			return "Airi/AiChannel"
+		[107,266]:
+			return "flamebit"
 	
 	# Main designs
 	match input_protons:
-		0, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 22, 31, 32, 34, 35, 36, 37, 38, 53, 55,\
-		56, 87, 88, 106, 107, 108, 110, 111, 112, 119:
-			return "CiaaiK/Tundra" # Radium's Green Varient
+		0, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 22, 31, 32, 34, 35, 36, 37, 38,\
+		53, 55, 87, 106, 107, 108, 110, 111, 112, 119:
+			return "CiaaiK/Tundra"
 		21, 26, 27, 29, 30, 33, 40, 41, 43, 49, 50, 51, 54, 62, 65, 67, 68, 69, 70, 72, 73, 74, 75,\
 		76, 77, 78, 79, 82, 83, 86, 90, 95, 97, 99, 100, 102, 104, 114, 115, 116, 117, 118:
 			return "SciphonPylon"
+		39, 98, 105, 109:
+			return "ir1sh"
 		42:
-			return "SciphonPylon & ir1sh"
+			return "SciphonPylon (Base) & ir1sh (Tank)"
 		44, 46, 52, 64, 71, 81:
-			return "Velcrow102" # Thallium Base
+			return "Velcrow101" # Thallium Base
+		56:
+			return "CiaaiK/Tundra & ir1sh (Sprite Remake)"
 		60, 92:
 			return "Truserwav"
 		61:
 			return "SciphonPylon & wk"
+		69:
+			return "SciphonPylon & ir1sh"
 		84:
 			return "mobropro"
-		98, 105, 109:
-			return "ir1sh"
+		88:
+			return "CiaaiK/Tundra (Green Varient) & Oberorka"
 	
 	# No matches, default to Oberorka
 	return "Oberorka"
