@@ -2167,20 +2167,22 @@ func update_info() -> void:
 		
 	# Change element bg color based on group
 	match group:
-		ElementGroup.ALKALI_METAL: %InfoBg.modulate = Color(1.0, 0.0, 0.0, 1.0)
-		ElementGroup.ALKALINE_EARTH_METAL: %InfoBg.modulate = Color(0.737, 0.389, 0.0, 1.0)
-		ElementGroup.LANTHANOID: %InfoBg.modulate = Color(0.0, 1.0, 0.0, 1.0)
-		ElementGroup.ACTINOID: %InfoBg.modulate = Color(0.0, 0.91, 0.675, 1.0)
-		ElementGroup.TRIEL: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
-		ElementGroup.TETREL: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
-		ElementGroup.PNICTOGEN: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
-		ElementGroup.CHALCOGEN: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
-		ElementGroup.HALOGEN: %InfoBg.modulate = Color(0.675, 1.0, 0.0, 1.0)
-		ElementGroup.NOBLE_GAS: %InfoBg.modulate = Color(1.0, 0.302, 0.0, 1.0)
-		ElementGroup.NONMETAL: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
+		ElementGroup.ALKALI_METAL: %InfoBg.modulate = Color.html("FF9A9A")
+		ElementGroup.ALKALINE_EARTH_METAL: %InfoBg.modulate = Color.html("FF9A9A")
+		ElementGroup.LANTHANOID: %InfoBg.modulate = Color.html("9CFF9A")
+		ElementGroup.ACTINOID: %InfoBg.modulate = Color.html("9CFF9A")
+		ElementGroup.TRIEL: %InfoBg.modulate = Color.html("FDFF8D")
+		ElementGroup.TETREL: %InfoBg.modulate = Color.html("FDFF8D")
+		ElementGroup.PNICTOGEN: %InfoBg.modulate = Color.html("FDFF8D")
+		ElementGroup.CHALCOGEN: %InfoBg.modulate = Color.html("FDFF8D")
+		ElementGroup.HALOGEN: %InfoBg.modulate = Color.YELLOW
+		ElementGroup.NOBLE_GAS: 
+			if protons == 2: %InfoBg.modulate = Color.html("FF9A9A")
+			else: %InfoBg.modulate = Color.html("FDFF8D")
+		ElementGroup.NONMETAL: %InfoBg.modulate = Color.html("FDFF8D")
 	#	ElementGroup.EXOTIC_ELEMENT: %InfoBg.modulate = Color(1.0, 0.0, 1.0, 1.0) exotic elements use a completely different bg
-		ElementGroup.TRANSITION_METAL: %InfoBg.modulate = Color(0.0, 0.475, 1.0, 1.0)
-		ElementGroup.SYNTHETIC_ELEMENT: %InfoBg.modulate = Color(0.716, 0.716, 0.716, 1.0)
+		ElementGroup.TRANSITION_METAL: %InfoBg.modulate = Color.html("9ACDFF")
+		ElementGroup.SYNTHETIC_ELEMENT: %InfoBg.modulate = Color.html("919191")
 	
 	if protons == 1:
 		%InfoBg.modulate = Color(1.0, 0.467, 1.0, 1.0)
@@ -2389,7 +2391,7 @@ func get_spriter_credit(input_protons: int, input_mass: int) -> String:
 			return "Shard"
 		[68,165]:
 			return "Airi/AiChannel"
-		[107,266]:
+		[33, 81], [96, 250], [98, 255], [107,266], [109, 270]:
 			return "flamebit"
 	
 	# Main designs

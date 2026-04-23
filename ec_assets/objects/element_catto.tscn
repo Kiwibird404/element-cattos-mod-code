@@ -2162,12 +2162,13 @@ text = "X"
 unique_name_in_owner = true
 texture_filter = 1
 offset_left = -40.0
-offset_top = -140.0
+offset_top = -138.0
 offset_right = 120.0
-offset_bottom = -121.0
+offset_bottom = -119.0
 scale = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(0.98039216, 1, 0, 1)
 theme_override_fonts/font = ExtResource("212_tifkf")
+theme_override_font_sizes/font_size = 22
 text = "1e"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -2344,6 +2345,8 @@ scale = Vector2(4, 4)
 texture = SubResource("GradientTexture2D_1n242")
 
 [node name="range" type="Area2D" parent="." unique_id=6949106]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="range" unique_id=432746452]
 shape = SubResource("CircleShape2D_xjfhd")
