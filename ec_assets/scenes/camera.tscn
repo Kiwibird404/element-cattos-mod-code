@@ -719,7 +719,7 @@ offset_right = 211.0
 offset_bottom = 91.0
 theme_override_fonts/font = ExtResource("31_aenir")
 theme_override_font_sizes/font_size = 17
-text = "Right click or press the same button to disable the tool"
+text = "TOOL_DISABLE"
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 

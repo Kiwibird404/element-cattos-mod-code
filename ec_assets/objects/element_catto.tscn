@@ -213,6 +213,7 @@
 [ext_resource type="Texture2D" uid="uid://vk2wgl7pcnhe" path="res://ec_assets/textures/cattos/elements/isotopes/os184-hair.png" id="211_ll8ry"]
 [ext_resource type="FontFile" uid="uid://0pxgcy2i6kte" path="res://ec_assets/fonts/Arial.TTF" id="212_tifkf"]
 [ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="213_hkx0i"]
+[ext_resource type="FontFile" uid="uid://ddmceft4g4nxd" path="res://ec_assets/fonts/CENTURY.TTF" id="213_ijmrw"]
 [ext_resource type="AudioStream" uid="uid://dwbkoed4ah4r4" path="res://ec_assets/sounds/drywall_footstep1.wav" id="214_lrpxa"]
 [ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="215_pdyoy"]
 [ext_resource type="AudioStream" uid="uid://coumowubm20xx" path="res://ec_assets/sounds/metal_solid_impact_soft3.wav" id="216_11530"]
@@ -1429,6 +1430,20 @@ fill = 2
 fill_from = Vector2(0.5, 0.5)
 metadata/_snap_enabled = true
 
+[sub_resource type="Gradient" id="Gradient_edewc"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.95564514, 1)
+colors = PackedColorArray(0.21568628, 0.21568628, 0.21568628, 0.7647059, 1, 1, 1, 1, 1, 1, 1, 0.5882353)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ijmrw"]
+gradient = SubResource("Gradient_edewc")
+width = 90
+height = 90
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.0042735045, 0.98717946)
+metadata/_snap_count = 15
+
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_l0cgr"]
 radius = 24.0
 height = 72.0
@@ -2052,48 +2067,55 @@ debug_color = Color(1, 1, 1, 0)
 [node name="info" type="Node2D" parent="." unique_id=1108170205]
 z_index = 5
 texture_filter = 2
+position = Vector2(0, -8)
 
 [node name="bg" type="Sprite2D" parent="info" unique_id=744838029]
+visible = false
 modulate = Color(1, 1, 1, 0.752941)
 position = Vector2(0, -96)
 scale = Vector2(1.2, 1.2)
 texture = SubResource("GradientTexture2D_xv0rh")
 
+[node name="InfoBg" type="Sprite2D" parent="info" unique_id=1159942050]
+unique_name_in_owner = true
+texture_filter = 1
+position = Vector2(0, -98)
+texture = SubResource("GradientTexture2D_ijmrw")
+
 [node name="InfoName" type="Label" parent="info" unique_id=1659512975]
 unique_name_in_owner = true
 texture_filter = 1
-offset_left = -320.0
-offset_top = -93.0
-offset_right = 960.0
-offset_bottom = -45.0
+offset_left = -38.0
+offset_top = -98.0
+offset_right = 1242.0
+offset_bottom = -50.0
 scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("212_tifkf")
 theme_override_font_sizes/font_size = 26
 text = "Boinkium"
-horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="InfoType" type="Label" parent="info" unique_id=887167468]
 unique_name_in_owner = true
 texture_filter = 1
-offset_left = -40.0
-offset_top = -78.0
-offset_right = 120.0
-offset_bottom = -30.0
+offset_left = -37.0
+offset_top = -72.0
+offset_right = 123.0
+offset_bottom = -58.0
 scale = Vector2(0.5, 0.5)
-theme_override_fonts/font = ExtResource("212_tifkf")
+theme_override_fonts/font = ExtResource("213_ijmrw")
 theme_override_font_sizes/font_size = 11
 text = "nonmetal"
-horizontal_alignment = 1
 
 [node name="InfoDensity" type="Label" parent="info" unique_id=415602345]
 unique_name_in_owner = true
 texture_filter = 1
 offset_left = -64.0
-offset_top = -66.0
+offset_top = -64.0
 offset_right = 192.0
-offset_bottom = -18.0
+offset_bottom = -16.0
 scale = Vector2(0.5, 0.5)
-theme_override_fonts/font = ExtResource("212_tifkf")
+theme_override_fonts/font = ExtResource("213_ijmrw")
 theme_override_font_sizes/font_size = 12
 text = "density: doopid <3"
 horizontal_alignment = 1
@@ -2101,55 +2123,51 @@ horizontal_alignment = 1
 [node name="InfoSymbol" type="Label" parent="info" unique_id=1547375141]
 unique_name_in_owner = true
 texture_filter = 1
-offset_left = -320.0
+offset_left = -37.0
 offset_top = -148.0
-offset_right = 960.0
+offset_right = 905.0
 offset_bottom = -4.0
 scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("213_hkx0i")
 theme_override_font_sizes/font_size = 63
 text = "Bo"
-horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="InfoNum" type="Label" parent="info" unique_id=317619252]
 unique_name_in_owner = true
 texture_filter = 1
-offset_left = -40.0
-offset_top = -112.0
-offset_right = 120.0
-offset_bottom = -64.0
+offset_left = -37.0
+offset_top = -138.0
+offset_right = 119.0
+offset_bottom = -113.0
 scale = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(1, 0.4627451, 1, 1)
 theme_override_fonts/font = ExtResource("212_tifkf")
 theme_override_font_sizes/font_size = 22
 text = "X"
-vertical_alignment = 1
 
 [node name="InfoMass" type="Label" parent="info" unique_id=12393707]
 unique_name_in_owner = true
 texture_filter = 1
-offset_left = -40.0
-offset_top = -144.0
-offset_right = 120.0
-offset_bottom = -96.0
+offset_left = -37.0
+offset_top = -81.0
+offset_right = 123.0
+offset_bottom = -56.0
 scale = Vector2(0.5, 0.5)
 theme_override_fonts/font = ExtResource("212_tifkf")
 theme_override_font_sizes/font_size = 22
 text = "X"
-vertical_alignment = 1
 
 [node name="InfoElectrons" type="Label" parent="info" unique_id=1544875943]
 unique_name_in_owner = true
 texture_filter = 1
 offset_left = -40.0
-offset_top = -144.0
+offset_top = -140.0
 offset_right = 120.0
-offset_bottom = -96.0
+offset_bottom = -121.0
 scale = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(0.98039216, 1, 0, 1)
 theme_override_fonts/font = ExtResource("212_tifkf")
-theme_override_font_sizes/font_size = 22
 text = "1e"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -2158,13 +2176,14 @@ vertical_alignment = 1
 unique_name_in_owner = true
 texture_filter = 1
 offset_left = -128.0
-offset_top = -153.0
+offset_top = -161.0
 offset_right = 384.0
-offset_bottom = -105.0
+offset_bottom = -113.0
 scale = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(0.69803923, 1, 1, 1)
-theme_override_fonts/font = ExtResource("212_tifkf")
-theme_override_font_sizes/font_size = 22
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("213_hkx0i")
+theme_override_font_sizes/font_size = 21
 text = "stable"
 horizontal_alignment = 1
 vertical_alignment = 1
