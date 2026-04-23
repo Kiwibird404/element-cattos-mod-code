@@ -60,7 +60,7 @@ const ElementGroupNames: Dictionary[ElementGroup, String] = {
 	ElementGroup.ALKALI_METAL: "EGROUP_ALKALIMETAL",
 	ElementGroup.ALKALINE_EARTH_METAL: "EGROUP_ALKALINEEARTHMETAL",
 	ElementGroup.LANTHANOID: "EGROUP_LANTHANOID",
-	ElementGroup.ACTINOID: "EGROUP_ACTNOID",
+	ElementGroup.ACTINOID: "EGROUP_ACTINOID",
 	ElementGroup.TRIEL: "EGROUP_TRIEL",
 	ElementGroup.TETREL: "EGROUP_TETREL",
 	ElementGroup.PNICTOGEN: "EGROUP_PNICTOGEN",
@@ -209,12 +209,13 @@ func _ready() -> void:
 		27: pet_thresh = 8
 		37, 55: pet_thresh = protons
 		87: pet_thresh = 5
+	
 
 func _process(delta: float) -> void:
 	# Show Verbose Information if the build is exported with DEBUG and the option to show verbose information is enabled
 	$verbose.visible = OS.is_debug_build() and glob.d_verbose_cattos
 	
-	info_electrons.text = str(int(electrons)) + "e"
+	info_electrons.text = str(int(electrons)) + "e" 
 	info_type.text = tr(ElementGroupNames.get(group)) + " (" + tr(MatterStateNames.get(state)) + ")"
 	info_density.text = tr("C_WEIGHT") + ": " + str(snapped(density,0.01)) + " kg/m^3"
 	
@@ -453,15 +454,15 @@ func _physics_process(delta: float) -> void:
 	if halflife == INF or decay == INF: info_halflife.text = tr("HL_STABLE")
 	else: 
 		var unit = ""
-		if decay > 86400*365.25: unit = str(snapped(decay/365.25/86400,0.1)) + "y"
-		elif decay > 86400: unit = str(snapped(decay/86400.0,0.1)) + "d"
-		elif decay > 3600: unit = str(snapped(decay/3600.0,0.1)) + "h"
-		elif decay > 60: unit = str(snapped(decay/60.0,0.1)) + "min"
-		elif decay > 1: unit = str(snapped(decay,0.01)) + "s"
-		elif decay > 0.001: unit = str(floor(decay*1000)).pad_decimals(0) + "ms"
-		elif decay > pow(10,-6): unit = str(floor(decay*pow(10,6))) + "μs"
-		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))).pad_decimals(0) + "ns"
-		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))).pad_decimals(0) + "ps"
+		if decay > 86400*365.25: unit = str(snapped(decay/365.25/86400,0.1)) + " " + tr("HL_TIME_YEARS")
+		elif decay > 86400: unit = str(snapped(decay/86400.0,0.1)) + " "  + tr("HL_TIME_DAYS")
+		elif decay > 3600: unit = str(snapped(decay/3600.0,0.1)) + " "  + tr("HL_TIME_HOURS")
+		elif decay > 60: unit = str(snapped(decay/60.0,0.1)) + " "  + tr("HL_TIME_MINUTES")
+		elif decay > 1: unit = str(snapped(decay,0.01)) + " "  + tr("HL_TIME_SECONDS")
+		elif decay > 0.001: unit = str(floor(decay*1000)).pad_decimals(0) + " "  + tr("HL_TIME_MILLISECONDS")
+		elif decay > pow(10,-6): unit = str(floor(decay*pow(10,6))) + " "  + tr("HL_TIME_MICROSECONDS")
+		elif decay > pow(10,-9): unit = str(floor(decay*pow(10,9))).pad_decimals(0) + " "  + tr("HL_TIME_NANOSECONDS")
+		elif decay > pow(10,-12): unit = str(floor(decay*pow(10,12))).pad_decimals(0) + " "  + tr("HL_TIME_PICOSECONDS")
 		info_halflife.text = tr("HL_DECAY") + " " + unit
 	
 	# gravity
@@ -2163,6 +2164,26 @@ func update_info() -> void:
 	match [protons,neutrons,electrons]:
 		[1,0,0]: info_name.text = tr("P_PROTON")
 		[2,2,0]: info_name.text = tr("P_ALPHA_PARTICLE")
+		
+	# Change element bg color based on group
+	match group:
+		ElementGroup.ALKALI_METAL: %InfoBg.modulate = Color(1.0, 0.0, 0.0, 1.0)
+		ElementGroup.ALKALINE_EARTH_METAL: %InfoBg.modulate = Color(0.737, 0.389, 0.0, 1.0)
+		ElementGroup.LANTHANOID: %InfoBg.modulate = Color(0.0, 1.0, 0.0, 1.0)
+		ElementGroup.ACTINOID: %InfoBg.modulate = Color(0.0, 0.91, 0.675, 1.0)
+		ElementGroup.TRIEL: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
+		ElementGroup.TETREL: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
+		ElementGroup.PNICTOGEN: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
+		ElementGroup.CHALCOGEN: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
+		ElementGroup.HALOGEN: %InfoBg.modulate = Color(0.675, 1.0, 0.0, 1.0)
+		ElementGroup.NOBLE_GAS: %InfoBg.modulate = Color(1.0, 0.302, 0.0, 1.0)
+		ElementGroup.NONMETAL: %InfoBg.modulate = Color(0.753, 0.753, 0.0, 1.0)
+	#	ElementGroup.EXOTIC_ELEMENT: %InfoBg.modulate = Color(1.0, 0.0, 1.0, 1.0) exotic elements use a completely different bg
+		ElementGroup.TRANSITION_METAL: %InfoBg.modulate = Color(0.0, 0.475, 1.0, 1.0)
+		ElementGroup.SYNTHETIC_ELEMENT: %InfoBg.modulate = Color(0.716, 0.716, 0.716, 1.0)
+	
+	if protons == 1:
+		%InfoBg.modulate = Color(1.0, 0.467, 1.0, 1.0)
 
 ## Sets max electrons based on the current amount of [member protons]
 func set_max_electrons() -> void:
