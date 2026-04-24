@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b3qu0kvickqvl"]
+
+[ext_resource type="Script" uid="uid://hfwxgfyi5n6t" path="res://ec_assets/objects/shapes/square.gd" id="1_u4o44"]
+[ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="2_t2cwg"]
+[ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="3_cnbdi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u4o44"]
+size = Vector2(80, 80)
+
+[node name="Square" type="CharacterBody2D" unique_id=282726923]
+script = ExtResource("1_u4o44")
+metadata/_custom_type_script = "uid://du6ifoieytqpq"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=941871274]
+shape = SubResource("RectangleShape2D_u4o44")
+
+[node name="spawnsnd" type="AudioStreamPlayer2D" parent="." unique_id=1077579996]
+stream = ExtResource("2_t2cwg")
+volume_db = 5.0
+pitch_scale = 2.0
+autoplay = true
+script = ExtResource("3_cnbdi")
+
+[connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
+[connection signal="tree_exiting" from="." to="." method="_on_tree_exiting"]

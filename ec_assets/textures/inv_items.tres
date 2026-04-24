@@ -1,0 +1,21 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b8vdl8dk0nb8k"]
+
+[ext_resource type="Texture2D" uid="uid://ci03vqls4d732" path="res://ec_assets/textures/particles/tinyball.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c34oinudy1iae" path="res://ec_assets/textures/particles/neutron.png" id="2"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]

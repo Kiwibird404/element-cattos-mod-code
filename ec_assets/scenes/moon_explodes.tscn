@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://dioxlcx4dila5"]
+
+[ext_resource type="Script" uid="uid://bc1rc5b28x8gk" path="res://ec_assets/scenes/earth_explodes.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dedp3r7j0t56" path="res://ec_assets/textures/items/earth2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://drr0fl1iksh5s" path="res://ec_assets/textures/items/moon.png" id="3"]
+[ext_resource type="AudioStream" uid="uid://dvyrgc8uup8" path="res://ec_assets/sounds/kablam.wav" id="4"]
+[ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="5"]
+[ext_resource type="Material" uid="uid://d0gel3gux24hq" path="res://ec_assets/additive.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://ciaiewoip5ys" path="res://ec_assets/textures/effects/zoomcloud0.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dcyggj55yunhr" path="res://ec_assets/textures/items/asteroid1.png" id="8"]
+[ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="9_xab0k"]
+
+[sub_resource type="Gradient" id="Gradient_32lgr"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_i1k2j"]
+gradient = SubResource("Gradient_32lgr")
+
+[sub_resource type="Gradient" id="Gradient_tumqg"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="Curve" id="Curve_v8tie"]
+_data = [Vector2(0, 0.1), 0.0, 0.9, 0, 1, Vector2(1, 1), 0.9, 0.0, 1, 0]
+point_count = 2
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_bxs2c"]
+offsets = PackedFloat32Array(0, 0.314286, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 0.752941, 0.25098, 1, 1, 0, 0, 0)
+
+[sub_resource type="Gradient" id="Gradient_6pjnp"]
+offsets = PackedFloat32Array(0.1, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_lvtmg"]
+gradient = SubResource("Gradient_6pjnp")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Animation" id="Animation_rr7j8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("boom:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("flash:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("explosion:emitting")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("asteroids:emitting")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("moon:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.5, 1.5)]
+}
+
+[sub_resource type="Animation" id="Animation_oh41x"]
+resource_name = "kablam"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("boom:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("flash:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.9, 1, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(50, 50), Vector2(1e-05, 1e-05)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("explosion:emitting")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("asteroids:emitting")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("moon:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.9, 1, 1.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5, 1.5), Vector2(2, 2), Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mbexg"]
+_data = {
+&"RESET": SubResource("Animation_rr7j8"),
+&"kablam": SubResource("Animation_oh41x")
+}
+
+[node name="moon_explodes" type="Node2D" unique_id=1521733515]
+script = ExtResource("1")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=731964097]
+scale = Vector2(500, 500)
+texture = SubResource("GradientTexture2D_i1k2j")
+
+[node name="stars" type="CPUParticles2D" parent="." unique_id=246283114]
+scale = Vector2(10, 10)
+amount = 500
+lifetime = 5.0
+preprocess = 10.0
+emission_shape = 1
+emission_sphere_radius = 128.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.0
+scale_amount_max = 2.0
+color_ramp = SubResource("Gradient_tumqg")
+
+[node name="earth" type="Sprite2D" parent="." unique_id=1335349995]
+texture_filter = 2
+position = Vector2(-256, 128)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2")
+
+[node name="moon" type="Sprite2D" parent="." unique_id=553175559]
+texture_filter = 2
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("3")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=731215392]
+
+[node name="boom" type="AudioStreamPlayer2D" parent="." unique_id=2019412311]
+stream = ExtResource("4")
+volume_db = 5.0
+attenuation = 0.0
+script = ExtResource("5")
+
+[node name="explosion" type="CPUParticles2D" parent="." unique_id=2107861557]
+texture_filter = 2
+material = ExtResource("6")
+scale = Vector2(10, 10)
+texture = ExtResource("7")
+lifetime = 5.0
+one_shot = true
+explosiveness = 1.0
+lifetime_randomness = 0.9
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+radial_accel_min = -100.0
+angle_max = 720.0
+scale_amount_min = 0.0
+scale_amount_curve = SubResource("Curve_v8tie")
+color_ramp = SubResource("Gradient_bxs2c")
+
+[node name="asteroids" type="CPUParticles2D" parent="." unique_id=1589013618]
+scale = Vector2(0.5, 0.5)
+emitting = false
+amount = 20
+texture = ExtResource("8")
+lifetime = 10.0
+one_shot = true
+explosiveness = 1.0
+local_coords = true
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 1000.0
+angular_velocity_min = -90.0
+angular_velocity_max = 90.0
+orbit_velocity_max = 0.01
+angle_max = 720.0
+scale_amount_min = 0.0
+color = Color(1, 0.501961, 0, 1)
+
+[node name="flash" type="Sprite2D" parent="." unique_id=1983361589]
+texture_filter = 2
+material = ExtResource("6")
+scale = Vector2(1e-05, 1e-05)
+texture = SubResource("GradientTexture2D_lvtmg")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1579264409]
+libraries/ = SubResource("AnimationLibrary_mbexg")
+autoplay = &"kablam"
+
+[node name="vibrate" type="Timer" parent="." unique_id=1467804375]
+wait_time = 0.9
+one_shot = true
+autostart = true
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1121766299]
+
+[node name="skip" type="Button" parent="HUD" unique_id=1039517023]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -138.0
+offset_top = -94.0
+offset_right = -64.0
+offset_bottom = -32.0
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset_ratio = Vector2(1, 1)
+theme = ExtResource("9_xab0k")
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 42
+text = "MENU_SKIP"
+flat = true
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="timeout" from="vibrate" to="." method="_on_vibrate_timeout"]
+[connection signal="pressed" from="HUD/skip" to="." method="_on_skip_pressed"]

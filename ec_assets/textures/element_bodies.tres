@@ -1,0 +1,949 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://csub24rrsmjk5"]
+
+[ext_resource type="Texture2D" uid="uid://ddb7b5pw85d6r" path="res://ec_assets/textures/cattos/elements/gas/muonium.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c6whypx2i6635" path="res://ec_assets/textures/cattos/elements/solid/ruthenium-hatless.png" id="1_7aome"]
+[ext_resource type="Texture2D" uid="uid://ba206tg8fhe0m" path="res://ec_assets/textures/cattos/elements/gas/hydrogen.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cl66aerq0ixaj" path="res://ec_assets/textures/cattos/elements/gas/helium.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c0rthofd4mnvi" path="res://ec_assets/textures/cattos/elements/solid/lithium.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://ce03xe5jwwda7" path="res://ec_assets/textures/cattos/elements/solid/beryllium.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://crj5yauodda1s" path="res://ec_assets/textures/cattos/elements/solid/boron.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://6i4bby53dx3w" path="res://ec_assets/textures/cattos/elements/solid/carbon.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ctynlaqpuxkva" path="res://ec_assets/textures/cattos/elements/gas/nitrogen.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b1t8qui2h8h1a" path="res://ec_assets/textures/cattos/elements/gas/oxygen.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://t6l1uq8oeqf5" path="res://ec_assets/textures/cattos/elements/gas/fluorine.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://d2vrne0e3yg5l" path="res://ec_assets/textures/cattos/elements/gas/neon.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://f8vxxetvfuw6" path="res://ec_assets/textures/cattos/elements/solid/sodium.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://1gqluoyjhf7d" path="res://ec_assets/textures/cattos/elements/solid/magnesium.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://c2yocvb3e6mfi" path="res://ec_assets/textures/cattos/elements/solid/aluminium.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cyfrln5m6a53j" path="res://ec_assets/textures/cattos/elements/solid/silicon.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://brgt68deke3xm" path="res://ec_assets/textures/cattos/elements/solid/phosphorus.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://b32m67dnagng0" path="res://ec_assets/textures/cattos/elements/solid/sulfur.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://c6uw3i0dalaaj" path="res://ec_assets/textures/cattos/elements/gas/chlorine.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://dgpa86hd5yhx2" path="res://ec_assets/textures/cattos/elements/gas/argon.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://cx4ycfjbocs1" path="res://ec_assets/textures/cattos/elements/solid/potassium.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://bgs255xx7ktjj" path="res://ec_assets/textures/cattos/elements/solid/calcium.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://c1x4gxgewap5u" path="res://ec_assets/textures/cattos/elements/solid/scandium.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://dwi6ykr40rnwp" path="res://ec_assets/textures/cattos/elements/solid/titanium.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://bjn8ms3r8vq7l" path="res://ec_assets/textures/cattos/elements/solid/vanadium.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://fkcn57f8ufk5" path="res://ec_assets/textures/cattos/elements/solid/chromium.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://b1qjv4qjlhak1" path="res://ec_assets/textures/cattos/elements/solid/manganese.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://5qabrwr04lxl" path="res://ec_assets/textures/cattos/elements/solid/iron.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://jcj7mqrwh3in" path="res://ec_assets/textures/cattos/elements/solid/cobalt.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://dad0r0yl0c0g0" path="res://ec_assets/textures/cattos/elements/solid/nickel.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://b57ug4ffdf2lk" path="res://ec_assets/textures/cattos/elements/solid/copper.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://d0cmsijsqd41e" path="res://ec_assets/textures/cattos/elements/solid/zinc.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://cgg26gmva5wl8" path="res://ec_assets/textures/cattos/elements/solid/gallium.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://djeild1v85067" path="res://ec_assets/textures/cattos/elements/solid/germanium.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://co57crownvq44" path="res://ec_assets/textures/cattos/elements/solid/arsenic.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://b18c7bk5l4xr8" path="res://ec_assets/textures/cattos/elements/solid/selenium.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://b1muavoikti3t" path="res://ec_assets/textures/cattos/elements/liquid/bromine.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://3m4mlnqdwcs4" path="res://ec_assets/textures/cattos/elements/gas/krypton.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://bg8oki7tbygyk" path="res://ec_assets/textures/cattos/elements/solid/rubidium.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://ckq5cwxsqw186" path="res://ec_assets/textures/cattos/elements/solid/strontium.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://cni3ee2ucyb43" path="res://ec_assets/textures/cattos/elements/solid/yttrium.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://bqkanbu0l8xxx" path="res://ec_assets/textures/cattos/elements/solid/zirconium.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://b0ycyfdk1yjfy" path="res://ec_assets/textures/cattos/elements/solid/niobium.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://dx3do4q2pjavg" path="res://ec_assets/textures/cattos/elements/solid/molybdenum.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://bblb5v1hwtdqj" path="res://ec_assets/textures/cattos/elements/solid/technetium.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://bsstevy3oihhb" path="res://ec_assets/textures/cattos/elements/solid/ruthenium.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://d1hqahdgfhgtf" path="res://ec_assets/textures/cattos/elements/solid/rhodium.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://kn7scnwh0aca" path="res://ec_assets/textures/cattos/elements/solid/palladium.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://5orpnfcwql24" path="res://ec_assets/textures/cattos/elements/solid/silver.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://8ikgji24f05s" path="res://ec_assets/textures/cattos/elements/solid/cadmium.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://btpkyjk80hl4" path="res://ec_assets/textures/cattos/elements/solid/indium.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://c4se4t5cf8x6r" path="res://ec_assets/textures/cattos/elements/solid/tin.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://bas3hpykcmn2o" path="res://ec_assets/textures/cattos/elements/solid/antimony.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://b111vj00prrtc" path="res://ec_assets/textures/cattos/elements/solid/tellurium.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://co2gpma2qm7le" path="res://ec_assets/textures/cattos/elements/solid/iodine.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://l54xhr6apcju" path="res://ec_assets/textures/cattos/elements/gas/xenon.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://bvrknd0adccu1" path="res://ec_assets/textures/cattos/elements/solid/caesium.png" id="56"]
+[ext_resource type="Texture2D" uid="uid://dha88op6jtyi0" path="res://ec_assets/textures/cattos/elements/solid/barium.png" id="57"]
+[ext_resource type="Texture2D" uid="uid://b2u5e368ulfvo" path="res://ec_assets/textures/cattos/elements/solid/lanthanum.png" id="58"]
+[ext_resource type="Texture2D" uid="uid://5euwk4rrccg" path="res://ec_assets/textures/cattos/elements/solid/cerium.png" id="59"]
+[ext_resource type="Texture2D" uid="uid://dmg2uhsajx41c" path="res://ec_assets/textures/cattos/elements/solid/praseodymium.png" id="60"]
+[ext_resource type="Texture2D" uid="uid://dr7hk8i55epsn" path="res://ec_assets/textures/cattos/elements/solid/neodymium.png" id="61"]
+[ext_resource type="Texture2D" uid="uid://dm3i2fwq3ko8v" path="res://ec_assets/textures/cattos/elements/solid/promethium.png" id="62"]
+[ext_resource type="Texture2D" uid="uid://k7jy8c1xrx6c" path="res://ec_assets/textures/cattos/elements/solid/samarium.png" id="63"]
+[ext_resource type="Texture2D" uid="uid://bvsg8jmttcmpb" path="res://ec_assets/textures/cattos/elements/solid/europium.png" id="64"]
+[ext_resource type="Texture2D" uid="uid://dgqb7t3cpcoft" path="res://ec_assets/textures/cattos/elements/solid/gadolinium.png" id="65"]
+[ext_resource type="Texture2D" uid="uid://bxhbjndf1u86i" path="res://ec_assets/textures/cattos/elements/solid/terbium.png" id="66"]
+[ext_resource type="Texture2D" uid="uid://c4p5hp2sps6ry" path="res://ec_assets/textures/cattos/elements/solid/dysprosium.png" id="67"]
+[ext_resource type="Texture2D" uid="uid://dt6okyf21fogy" path="res://ec_assets/textures/cattos/elements/solid/holmium.png" id="68"]
+[ext_resource type="Texture2D" uid="uid://dpvbhqboa5i15" path="res://ec_assets/textures/cattos/elements/solid/erbium.png" id="69"]
+[ext_resource type="Texture2D" uid="uid://dvd4t3k47xkjo" path="res://ec_assets/textures/cattos/elements/solid/thulium.png" id="70"]
+[ext_resource type="Texture2D" uid="uid://bdh80jxolap2j" path="res://ec_assets/textures/cattos/elements/solid/ytterbium.png" id="71"]
+[ext_resource type="Texture2D" uid="uid://cxf4bh75cbo8w" path="res://ec_assets/textures/cattos/elements/solid/lutetium.png" id="72"]
+[ext_resource type="Texture2D" uid="uid://by0tngyd5mux6" path="res://ec_assets/textures/cattos/elements/solid/hafnium.png" id="73"]
+[ext_resource type="Texture2D" uid="uid://bsjmlav3iwl78" path="res://ec_assets/textures/cattos/elements/solid/tantalum.png" id="74"]
+[ext_resource type="Texture2D" uid="uid://dmh487u3hekvw" path="res://ec_assets/textures/cattos/elements/solid/tungsten.png" id="75"]
+[ext_resource type="Texture2D" uid="uid://cmcupp3rlp7n" path="res://ec_assets/textures/cattos/elements/solid/rhenium.png" id="76"]
+[ext_resource type="Texture2D" uid="uid://dqah2x8ifuypu" path="res://ec_assets/textures/cattos/elements/solid/osmium-bald.png" id="77"]
+[ext_resource type="Texture2D" uid="uid://d4kuw31jvqt1y" path="res://ec_assets/textures/cattos/elements/solid/iridium.png" id="78"]
+[ext_resource type="Texture2D" uid="uid://bx3i8b3x8uts" path="res://ec_assets/textures/cattos/elements/solid/platinum.png" id="79"]
+[ext_resource type="Texture2D" uid="uid://df62txraspp1y" path="res://ec_assets/textures/cattos/elements/solid/gold.png" id="80"]
+[ext_resource type="Texture2D" uid="uid://dpgiee6kvmbcp" path="res://ec_assets/textures/cattos/elements/liquid/mercury.png" id="81"]
+[ext_resource type="Texture2D" uid="uid://dkeirvhmw5nos" path="res://ec_assets/textures/cattos/elements/solid/thallium.png" id="82"]
+[ext_resource type="Texture2D" uid="uid://b0lyeb02hncc1" path="res://ec_assets/textures/cattos/elements/solid/lead.png" id="83"]
+[ext_resource type="Texture2D" uid="uid://q0rnhjnt56aj" path="res://ec_assets/textures/cattos/elements/solid/bismuth.png" id="84"]
+[ext_resource type="Texture2D" uid="uid://di2d1dya1gpqo" path="res://ec_assets/textures/cattos/elements/solid/polonium.png" id="85"]
+[ext_resource type="Texture2D" uid="uid://dewh7nrn47fm5" path="res://ec_assets/textures/cattos/elements/solid/astatine.png" id="86"]
+[ext_resource type="Texture2D" uid="uid://dl25g3pmee2ab" path="res://ec_assets/textures/cattos/elements/gas/radon.png" id="87"]
+[ext_resource type="Texture2D" uid="uid://bvk0y56r5gbhb" path="res://ec_assets/textures/cattos/elements/liquid/francium.png" id="88"]
+[ext_resource type="Texture2D" uid="uid://c7u0b5885ho4g" path="res://ec_assets/textures/cattos/elements/solid/radium.png" id="89"]
+[ext_resource type="Texture2D" uid="uid://bjxyo13m7jj28" path="res://ec_assets/textures/cattos/elements/solid/actinium.png" id="90"]
+[ext_resource type="Texture2D" uid="uid://e5ryv02psydt" path="res://ec_assets/textures/cattos/elements/solid/thorium.png" id="91"]
+[ext_resource type="Texture2D" uid="uid://bi45yfnedydcn" path="res://ec_assets/textures/cattos/elements/solid/protactinium.png" id="92"]
+[ext_resource type="Texture2D" uid="uid://lqlxdhw3dqv4" path="res://ec_assets/textures/cattos/elements/solid/uranium.png" id="93"]
+[ext_resource type="Texture2D" uid="uid://di575dl87h521" path="res://ec_assets/textures/cattos/elements/solid/neptunium.png" id="94"]
+[ext_resource type="Texture2D" uid="uid://bv0gdagdgnol2" path="res://ec_assets/textures/cattos/elements/solid/plutonium.png" id="95"]
+[ext_resource type="Texture2D" uid="uid://cayj5ih1rvivm" path="res://ec_assets/textures/cattos/elements/solid/americium.png" id="96"]
+[ext_resource type="Texture2D" uid="uid://jqoh67ughuxu" path="res://ec_assets/textures/cattos/elements/solid/curium.png" id="97"]
+[ext_resource type="Texture2D" uid="uid://bbtufboufqmo8" path="res://ec_assets/textures/cattos/elements/solid/berkelium.png" id="98"]
+[ext_resource type="Texture2D" uid="uid://b1h0ii5wuebku" path="res://ec_assets/textures/cattos/elements/solid/californium.png" id="99"]
+[ext_resource type="Texture2D" uid="uid://bthcqnfaxaewf" path="res://ec_assets/textures/cattos/elements/solid/einsteinium.png" id="100"]
+[ext_resource type="Texture2D" uid="uid://c6ykaf4oljws5" path="res://ec_assets/textures/cattos/elements/solid/fermium.png" id="101"]
+[ext_resource type="Texture2D" uid="uid://dpgsjf57jnv1c" path="res://ec_assets/textures/cattos/elements/solid/mendelevium.png" id="102"]
+[ext_resource type="Texture2D" uid="uid://c7mu3vinduxur" path="res://ec_assets/textures/cattos/elements/solid/nobelium.png" id="103"]
+[ext_resource type="Texture2D" uid="uid://dwyn03gcvk7ty" path="res://ec_assets/textures/cattos/elements/solid/lawrencium.png" id="104"]
+[ext_resource type="Texture2D" uid="uid://6hnyubmncvd3" path="res://ec_assets/textures/cattos/elements/solid/rutherfordium.png" id="105"]
+[ext_resource type="Texture2D" uid="uid://bbo6a3ygoivn0" path="res://ec_assets/textures/cattos/elements/solid/dubnium.png" id="106"]
+[ext_resource type="Texture2D" uid="uid://d3noh5sit1m20" path="res://ec_assets/textures/cattos/elements/solid/seaborgium.png" id="107"]
+[ext_resource type="Texture2D" uid="uid://87oqcihq46g0" path="res://ec_assets/textures/cattos/elements/solid/bohrium.png" id="108"]
+[ext_resource type="Texture2D" uid="uid://ctiuthnf7pd2t" path="res://ec_assets/textures/cattos/elements/solid/hassium.png" id="109"]
+[ext_resource type="Texture2D" uid="uid://bq88uoqnernym" path="res://ec_assets/textures/cattos/elements/solid/meitnerium.png" id="110"]
+[ext_resource type="Texture2D" uid="uid://d2djcdieex3fy" path="res://ec_assets/textures/cattos/elements/solid/darmstadtium.png" id="111"]
+[ext_resource type="Texture2D" uid="uid://5w0gxuew0d35" path="res://ec_assets/textures/cattos/elements/solid/roentgenium.png" id="112"]
+[ext_resource type="Texture2D" uid="uid://dqewrvysbbcv5" path="res://ec_assets/textures/cattos/elements/liquid/copernicium.png" id="113"]
+[ext_resource type="Texture2D" uid="uid://2yp4qvm8217s" path="res://ec_assets/textures/cattos/elements/solid/nihonium.png" id="114"]
+[ext_resource type="Texture2D" uid="uid://cq3munahohfe1" path="res://ec_assets/textures/cattos/elements/liquid/flerovium.png" id="115"]
+[ext_resource type="Texture2D" uid="uid://s0l7da4jypfk" path="res://ec_assets/textures/cattos/elements/solid/moscovium.png" id="116"]
+[ext_resource type="Texture2D" uid="uid://8jc68mdvm10m" path="res://ec_assets/textures/cattos/elements/solid/livermorium.png" id="117"]
+[ext_resource type="Texture2D" uid="uid://dghuc5b3exjmc" path="res://ec_assets/textures/cattos/elements/solid/tennessine.png" id="118"]
+[ext_resource type="Texture2D" uid="uid://cp23fvkmeyyu7" path="res://ec_assets/textures/cattos/elements/solid/oganesson.png" id="119"]
+[ext_resource type="Texture2D" uid="uid://byet4lvjh8vwu" path="res://ec_assets/textures/cattos/elements/solid/ununennium.png" id="120"]
+[ext_resource type="Texture2D" uid="uid://uc6issvkj7s5" path="res://ec_assets/textures/cattos/elements/solid/unbinilium.png" id="121"]
+[ext_resource type="Texture2D" uid="uid://p402b7gxspft" path="res://ec_assets/textures/cattos/elements/placeholder_catto.png" id="122"]
+[ext_resource type="Texture2D" uid="uid://kod5h01m50cm" path="res://ec_assets/textures/cattos/elements/isotopes/h2.png" id="123"]
+[ext_resource type="Texture2D" uid="uid://kr2bnyg6mid6" path="res://ec_assets/textures/cattos/elements/isotopes/h3.png" id="124"]
+[ext_resource type="Texture2D" uid="uid://ctowotkicktpx" path="res://ec_assets/textures/cattos/elements/isotopes/h4.png" id="125"]
+[ext_resource type="Texture2D" uid="uid://d3xaprkjfsopo" path="res://ec_assets/textures/cattos/elements/isotopes/h5.png" id="126"]
+[ext_resource type="Texture2D" uid="uid://cp2emr4wt65vr" path="res://ec_assets/textures/cattos/elements/isotopes/h6.png" id="127"]
+[ext_resource type="Texture2D" uid="uid://c8is60iyv5u0h" path="res://ec_assets/textures/cattos/elements/isotopes/h7.png" id="128"]
+[ext_resource type="Texture2D" uid="uid://cmuw777mqhhpu" path="res://ec_assets/textures/cattos/elements/isotopes/he2.png" id="129"]
+[ext_resource type="Texture2D" uid="uid://cpshrjn3mlwrl" path="res://ec_assets/textures/cattos/elements/isotopes/he3.png" id="130"]
+[ext_resource type="Texture2D" uid="uid://c5gavag4xvdw" path="res://ec_assets/textures/cattos/elements/isotopes/c14.png" id="131"]
+[ext_resource type="Texture2D" uid="uid://bt1xj1k0lbwxw" path="res://ec_assets/textures/cattos/elements/isotopes/n13.png" id="132"]
+[ext_resource type="Texture2D" uid="uid://bj8ycjo8gkemh" path="res://ec_assets/textures/cattos/elements/isotopes/o15.png" id="133"]
+[ext_resource type="Texture2D" uid="uid://cxjt2p0rp744k" path="res://ec_assets/textures/cattos/elements/isotopes/al26.png" id="134"]
+[ext_resource type="Texture2D" uid="uid://oy1a0rhnabtr" path="res://ec_assets/textures/cattos/elements/isotopes/k40.png" id="135"]
+[ext_resource type="Texture2D" uid="uid://ctnttkfcpp8py" path="res://ec_assets/textures/cattos/elements/isotopes/ca47.png" id="136"]
+[ext_resource type="Texture2D" uid="uid://b81nsllsvfpi8" path="res://ec_assets/textures/cattos/elements/isotopes/ti44.png" id="137"]
+[ext_resource type="Texture2D" uid="uid://do7xpln78273j" path="res://ec_assets/textures/cattos/elements/isotopes/fe54.png" id="138"]
+[ext_resource type="Texture2D" uid="uid://cqmw3yi6r3qxg" path="res://ec_assets/textures/cattos/elements/isotopes/fe55.png" id="139"]
+[ext_resource type="Texture2D" uid="uid://scal2ld1rkhn" path="res://ec_assets/textures/cattos/elements/isotopes/fe57.png" id="140"]
+[ext_resource type="Texture2D" uid="uid://hi6csu408mht" path="res://ec_assets/textures/cattos/elements/isotopes/fe58.png" id="141"]
+[ext_resource type="Texture2D" uid="uid://bk0cdhaai75rv" path="res://ec_assets/textures/cattos/elements/isotopes/fe59.png" id="142"]
+[ext_resource type="Texture2D" uid="uid://ct322mpl586y7" path="res://ec_assets/textures/cattos/elements/isotopes/fe60.png" id="143"]
+[ext_resource type="Texture2D" uid="uid://dt1tx6xf005ck" path="res://ec_assets/textures/cattos/elements/isotopes/co60.png" id="144"]
+[ext_resource type="Texture2D" uid="uid://duk6xb7jybngp" path="res://ec_assets/textures/cattos/elements/isotopes/as71.png" id="145"]
+[ext_resource type="Texture2D" uid="uid://cyda0v7e5d38l" path="res://ec_assets/textures/cattos/elements/isotopes/as72.png" id="146"]
+[ext_resource type="Texture2D" uid="uid://p3pd0pjg5n4j" path="res://ec_assets/textures/cattos/elements/isotopes/as73.png" id="147"]
+[ext_resource type="Texture2D" uid="uid://cik2jch7hnvxh" path="res://ec_assets/textures/cattos/elements/isotopes/as74.png" id="148"]
+[ext_resource type="Texture2D" uid="uid://cbli8o3f1weiw" path="res://ec_assets/textures/cattos/elements/isotopes/as76.png" id="149"]
+[ext_resource type="Texture2D" uid="uid://cxr8d782oipgi" path="res://ec_assets/textures/cattos/elements/isotopes/as77.png" id="150"]
+[ext_resource type="Texture2D" uid="uid://b4t01mno8h5lb" path="res://ec_assets/textures/cattos/elements/isotopes/sr90.png" id="151"]
+[ext_resource type="Texture2D" uid="uid://ds3c8vhscyq8s" path="res://ec_assets/textures/cattos/elements/isotopes/mo92.png" id="152"]
+[ext_resource type="Texture2D" uid="uid://debal0id2i1tr" path="res://ec_assets/textures/cattos/elements/isotopes/mo93.png" id="153"]
+[ext_resource type="Texture2D" uid="uid://civkdjjbjnjdy" path="res://ec_assets/textures/cattos/elements/isotopes/mo94.png" id="154"]
+[ext_resource type="Texture2D" uid="uid://dv8usufmkpggq" path="res://ec_assets/textures/cattos/elements/isotopes/mo95.png" id="155"]
+[ext_resource type="Texture2D" uid="uid://e81l8lo0ln73" path="res://ec_assets/textures/cattos/elements/isotopes/mo96.png" id="156"]
+[ext_resource type="Texture2D" uid="uid://dl1u41ksmolgm" path="res://ec_assets/textures/cattos/elements/isotopes/mo99.png" id="157"]
+[ext_resource type="Texture2D" uid="uid://b8v3lj8hbxbbm" path="res://ec_assets/textures/cattos/elements/isotopes/mo100.png" id="158"]
+[ext_resource type="Texture2D" uid="uid://cnvmfwd0boai2" path="res://ec_assets/textures/cattos/elements/isotopes/xe133.png" id="159"]
+[ext_resource type="Texture2D" uid="uid://btxog8g7inlwc" path="res://ec_assets/textures/cattos/elements/isotopes/pr142.png" id="160"]
+[ext_resource type="Texture2D" uid="uid://ce3g2sko253s7" path="res://ec_assets/textures/cattos/elements/isotopes/pr143.png" id="161"]
+[ext_resource type="Texture2D" uid="uid://dbqcdgoi21lrg" path="res://ec_assets/textures/cattos/elements/isotopes/ir192.png" id="162"]
+[ext_resource type="Texture2D" uid="uid://bl6exwqh15bqj" path="res://ec_assets/textures/cattos/elements/isotopes/pt190.png" id="163"]
+[ext_resource type="Texture2D" uid="uid://c3atvdr6bmaq5" path="res://ec_assets/textures/cattos/elements/isotopes/au195.png" id="164"]
+[ext_resource type="Texture2D" uid="uid://ddhrd5n8ek0ph" path="res://ec_assets/textures/cattos/elements/isotopes/au196.png" id="165"]
+[ext_resource type="Texture2D" uid="uid://cv5rq3wis2fxf" path="res://ec_assets/textures/cattos/elements/isotopes/au199.png" id="166"]
+[ext_resource type="Texture2D" uid="uid://ovxu5o3hiui6" path="res://ec_assets/textures/cattos/elements/isotopes/au198.png" id="167"]
+[ext_resource type="Texture2D" uid="uid://bve820hfgnxvx" path="res://ec_assets/textures/cattos/elements/isotopes/tl201.png" id="168"]
+[ext_resource type="Texture2D" uid="uid://cc3ni28axu5ue" path="res://ec_assets/textures/cattos/elements/isotopes/tl203.png" id="169"]
+[ext_resource type="Texture2D" uid="uid://bck1lbkbcyfvm" path="res://ec_assets/textures/cattos/elements/isotopes/at210.png" id="170"]
+[ext_resource type="Texture2D" uid="uid://s05sjliy6seu" path="res://ec_assets/textures/cattos/elements/isotopes/ra223.png" id="171"]
+[ext_resource type="Texture2D" uid="uid://byy52rqxfpoie" path="res://ec_assets/textures/cattos/elements/isotopes/pa230.png" id="172"]
+[ext_resource type="Texture2D" uid="uid://c52hntpafxbsf" path="res://ec_assets/textures/cattos/elements/isotopes/pa233.png" id="173"]
+[ext_resource type="Texture2D" uid="uid://3frharo8yq71" path="res://ec_assets/textures/cattos/elements/gas/neutronium.png" id="174"]
+[ext_resource type="Texture2D" uid="uid://cjkdk73trkbg" path="res://ec_assets/textures/cattos/elements/isotopes/ca48.png" id="174_2befh"]
+[ext_resource type="Texture2D" uid="uid://dmnhybyerdatu" path="res://ec_assets/textures/cattos/elements/isotopes/ca52.png" id="175_j766o"]
+[ext_resource type="Texture2D" uid="uid://dlopgllkky3ux" path="res://ec_assets/textures/cattos/elements/isotopes/cm242.png" id="176_o8fbi"]
+[ext_resource type="Texture2D" uid="uid://ub4p8opk0llw" path="res://ec_assets/textures/cattos/elements/isotopes/cm248.png" id="177_xe3xy"]
+[ext_resource type="Texture2D" uid="uid://oe85u0cdodkr" path="res://ec_assets/textures/cattos/elements/isotopes/cn277.png" id="178_oubhq"]
+[ext_resource type="Texture2D" uid="uid://b1xwwrgmaxvs7" path="res://ec_assets/textures/cattos/elements/isotopes/cs137.png" id="179_knid3"]
+[ext_resource type="Texture2D" uid="uid://chligrowlqdnt" path="res://ec_assets/textures/cattos/elements/isotopes/es251.png" id="180_iakom"]
+[ext_resource type="Texture2D" uid="uid://csbl1b3i2w843" path="res://ec_assets/textures/cattos/elements/isotopes/i135.png" id="181_yj51h"]
+[ext_resource type="Texture2D" uid="uid://dvlrik66chmc2" path="res://ec_assets/textures/cattos/elements/isotopes/in114.png" id="182_p636q"]
+[ext_resource type="Texture2D" uid="uid://dnbc0rmhmvbnm" path="res://ec_assets/textures/cattos/elements/isotopes/li6.png" id="183_2qe81"]
+[ext_resource type="Texture2D" uid="uid://eghpu35yt1rt" path="res://ec_assets/textures/cattos/elements/isotopes/nd144.png" id="184_0ymst"]
+[ext_resource type="Texture2D" uid="uid://dwkmwjoanslum" path="res://ec_assets/textures/cattos/elements/isotopes/nd146.png" id="185_8nx4y"]
+[ext_resource type="Texture2D" uid="uid://bv6cowjaiytfk" path="res://ec_assets/textures/cattos/elements/isotopes/nd148.png" id="186_7gmmu"]
+[ext_resource type="Texture2D" uid="uid://dp6gg6v7ode5j" path="res://ec_assets/textures/cattos/elements/isotopes/nd150.png" id="187_hlfam"]
+[ext_resource type="Texture2D" uid="uid://dh6ctfkrg1fei" path="res://ec_assets/textures/cattos/elements/isotopes/og300.png" id="188_v7521"]
+[ext_resource type="Texture2D" uid="uid://by1fpcim75h6x" path="res://ec_assets/textures/cattos/elements/isotopes/os184.png" id="189_j1q8a"]
+[ext_resource type="Texture2D" uid="uid://c4pvjb86l5k81" path="res://ec_assets/textures/cattos/elements/isotopes/os185.png" id="190_ekick"]
+[ext_resource type="Texture2D" uid="uid://cxsn8433kuepi" path="res://ec_assets/textures/cattos/elements/isotopes/os186.png" id="191_fycrk"]
+[ext_resource type="Texture2D" uid="uid://cqepfyc2uyfdk" path="res://ec_assets/textures/cattos/elements/isotopes/os187.png" id="192_a5nin"]
+[ext_resource type="Texture2D" uid="uid://bayekvl8wk46d" path="res://ec_assets/textures/cattos/elements/isotopes/os188.png" id="193_ruy1i"]
+[ext_resource type="Texture2D" uid="uid://b4myfxbj1ujpx" path="res://ec_assets/textures/cattos/elements/isotopes/os189.png" id="194_m04ae"]
+[ext_resource type="Texture2D" uid="uid://35pcbxs140eo" path="res://ec_assets/textures/cattos/elements/isotopes/os190.png" id="195_83a63"]
+[ext_resource type="Texture2D" uid="uid://cje3k4gew4cmv" path="res://ec_assets/textures/cattos/elements/isotopes/os194.png" id="196_26xl2"]
+[ext_resource type="Texture2D" uid="uid://ci7jd8g2st8um" path="res://ec_assets/textures/cattos/elements/isotopes/th230.png" id="197_0q4tx"]
+[ext_resource type="Texture2D" uid="uid://clnhknsrnqqx7" path="res://ec_assets/textures/cattos/elements/isotopes/th234.png" id="198_7aome"]
+[ext_resource type="Texture2D" uid="uid://duwq7kul308wa" path="res://ec_assets/textures/cattos/elements/isotopes/ts295.png" id="199_lyavv"]
+[ext_resource type="Texture2D" uid="uid://bpeefrk8o254w" path="res://ec_assets/textures/cattos/elements/isotopes/xe135.png" id="200_aan77"]
+[ext_resource type="Texture2D" uid="uid://bloxa1kodi1dg" path="res://ec_assets/textures/cattos/elements/isotopes/xe136.png" id="201_ovegm"]
+[ext_resource type="Texture2D" uid="uid://c2s2um0o1hnm" path="res://ec_assets/textures/cattos/elements/isotopes/y90.png" id="202_6lorj"]
+[ext_resource type="Texture2D" uid="uid://diwj8cpycxgr7" path="res://ec_assets/textures/cattos/elements/isotopes/nd163.png" id="203_j766o"]
+[ext_resource type="Texture2D" uid="uid://c62nj061mq86g" path="res://ec_assets/textures/cattos/elements/isotopes/fr212.png" id="204_o8fbi"]
+[ext_resource type="Texture2D" uid="uid://dtrbywxyy4yjw" path="res://ec_assets/textures/cattos/elements/isotopes/og297.png" id="205_knid3"]
+[ext_resource type="Texture2D" uid="uid://c6dskhgssqadk" path="res://ec_assets/textures/cattos/elements/isotopes/og298.png" id="206_iakom"]
+[ext_resource type="Texture2D" uid="uid://dw10lumgwtghp" path="res://ec_assets/textures/cattos/elements/isotopes/cn288.png" id="207_yj51h"]
+[ext_resource type="Texture2D" uid="uid://diiy1tc3hch6w" path="res://ec_assets/textures/cattos/elements/isotopes/am228.png" id="208_iakom"]
+[ext_resource type="Texture2D" uid="uid://co60wa5e1kfvd" path="res://ec_assets/textures/cattos/elements/isotopes/ts292.png" id="209_yj51h"]
+[ext_resource type="Texture2D" uid="uid://dbsa8vs4tutp3" path="res://ec_assets/textures/cattos/elements/isotopes/ne22.png" id="210_0ymst"]
+[ext_resource type="Texture2D" uid="uid://b1k6byehbyf4a" path="res://ec_assets/textures/cattos/elements/isotopes/pu243.png" id="211_8nx4y"]
+[ext_resource type="Texture2D" uid="uid://7ef773kj4qtp" path="res://ec_assets/textures/cattos/elements/isotopes/fr221.png" id="212_7gmmu"]
+[ext_resource type="Texture2D" uid="uid://tm1mfrxcd71o" path="res://ec_assets/textures/cattos/elements/isotopes/ts293.png" id="213_8nx4y"]
+[ext_resource type="Texture2D" uid="uid://w5nkaap8x12l" path="res://ec_assets/textures/cattos/elements/isotopes/co56.png" id="214_0q4tx"]
+[ext_resource type="Texture2D" uid="uid://vgfdudc33xlf" path="res://ec_assets/textures/cattos/elements/isotopes/o23.png" id="215_7aome"]
+[ext_resource type="Texture2D" uid="uid://d1vbp5ntxwr6t" path="res://ec_assets/textures/cattos/elements/isotopes/au194.png" id="216_lyavv"]
+[ext_resource type="Texture2D" uid="uid://b4brvweiwtafo" path="res://ec_assets/textures/cattos/elements/isotopes/te128.png" id="217_aan77"]
+[ext_resource type="Texture2D" uid="uid://e3t8n6lyv273" path="res://ec_assets/textures/cattos/elements/isotopes/gd160.png" id="218_ovegm"]
+[ext_resource type="Texture2D" uid="uid://x3chtry3lwt7" path="res://ec_assets/textures/cattos/elements/isotopes/ba154.png" id="219_6lorj"]
+[ext_resource type="Texture2D" uid="uid://dptpo5pdyk6ul" path="res://ec_assets/textures/cattos/elements/isotopes/xe140.png" id="220_4s1qa"]
+[ext_resource type="Texture2D" uid="uid://crpkp38rh7jql" path="res://ec_assets/textures/cattos/elements/isotopes/am243.png" id="221_ay30f"]
+[ext_resource type="Texture2D" uid="uid://du23j0snhv8h6" path="res://ec_assets/textures/cattos/elements/isotopes/u236.png" id="222_khhx2"]
+[ext_resource type="Texture2D" uid="uid://kkoyfmcoo10d" path="res://ec_assets/textures/cattos/elements/isotopes/rb87.png" id="223_v46c0"]
+[ext_resource type="Texture2D" uid="uid://d6pu2sgkqevu" path="res://ec_assets/textures/cattos/elements/isotopes/kr81.png" id="224_tllnb"]
+[ext_resource type="Texture2D" uid="uid://btltelst6no54" path="res://ec_assets/textures/cattos/elements/isotopes/li3.png" id="225_kow4s"]
+[ext_resource type="Texture2D" uid="uid://cygrty2to2ghm" path="res://ec_assets/textures/cattos/elements/isotopes/eu158.png" id="226_7aome"]
+[ext_resource type="Texture2D" uid="uid://bsfwb2rtr22qr" path="res://ec_assets/textures/cattos/elements/isotopes/mt270.png" id="228_aan77"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7aome")
+}],
+"loop": true,
+"name": &"alternate",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("122")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_2befh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_j766o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_o8fbi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_xe3xy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_oubhq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_knid3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_iakom")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_yj51h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_p636q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_2qe81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_0ymst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_8nx4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_7gmmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187_hlfam")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_v7521")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_j1q8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_ekick")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_fycrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_a5nin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_ruy1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_m04ae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_83a63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_26xl2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_0q4tx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_7aome")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_lyavv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_aan77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_ovegm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("202_6lorj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("203_j766o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204_o8fbi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205_knid3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_iakom")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_yj51h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_iakom")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_yj51h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210_0ymst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211_8nx4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_7gmmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_8nx4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("214_0q4tx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215_7aome")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216_lyavv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217_aan77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("218_ovegm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("219_6lorj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("220_4s1qa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("221_ay30f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("222_khhx2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("223_v46c0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224_tllnb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225_kow4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("226_7aome")
+}, {
+"duration": 1.0,
+"texture": ExtResource("228_aan77")
+}],
+"loop": true,
+"name": &"isotopes",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("174")
+}],
+"loop": true,
+"name": &"neutronium",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("122")
+}],
+"loop": false,
+"name": &"placeholder",
+"speed": 5.0
+}]

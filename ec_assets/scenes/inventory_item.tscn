@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dmpids2hpgdr5"]
+
+[ext_resource type="Script" uid="uid://pqykri5t67ch" path="res://ec_assets/scenes/inventory_item.gd" id="1_a65l4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cuccu"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="Gradient" id="Gradient_3enya"]
+interpolation_mode = 1
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.6666667)
+metadata/_snap_enabled = true
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dkqxf"]
+gradient = SubResource("Gradient_3enya")
+width = 55
+height = 55
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+metadata/_snap_enabled = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mwklv"]
+texture = SubResource("GradientTexture2D_dkqxf")
+
+[sub_resource type="Gradient" id="Gradient_cuccu"]
+interpolation_mode = 1
+colors = PackedColorArray(0.9490196, 0.9490196, 0.9490196, 0, 0, 0, 0, 1)
+metadata/_snap_enabled = true
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3enya"]
+gradient = SubResource("Gradient_cuccu")
+width = 55
+height = 55
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+metadata/_snap_enabled = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dkqxf"]
+texture = SubResource("GradientTexture2D_3enya")
+
+[node name="inventory_item_new" type="Button" unique_id=441391752]
+custom_minimum_size = Vector2(48, 48)
+anchors_preset = -1
+anchor_right = 0.046875
+anchor_bottom = 0.0625
+mouse_default_cursor_shape = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_cuccu")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_mwklv")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dkqxf")
+action_mode = 0
+script = ExtResource("1_a65l4")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

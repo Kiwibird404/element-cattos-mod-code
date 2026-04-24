@@ -1,0 +1,1094 @@
+[gd_scene format=3 uid="uid://bhq6hjijbihyo"]
+
+[ext_resource type="Script" uid="uid://dmpoo50pnm1ij" path="res://ec_assets/objects/bungy.gd" id="1_tnnav"]
+[ext_resource type="Material" uid="uid://d0gel3gux24hq" path="res://ec_assets/additive.tres" id="2_kquqw"]
+[ext_resource type="Texture2D" uid="uid://6cqauf14u3w3" path="res://ec_assets/textures/cattos/bungy/bungy_muonium.png" id="3_xdwwc"]
+[ext_resource type="Texture2D" uid="uid://c3s2o36xg537d" path="res://ec_assets/textures/cattos/bungy/bungy_hydrogen.png" id="4_l6m88"]
+[ext_resource type="Texture2D" uid="uid://bewmeyhrnnd4w" path="res://ec_assets/textures/cattos/bungy/bungy_helium.png" id="5_uhodx"]
+[ext_resource type="Texture2D" uid="uid://btpsbgp7m8k8k" path="res://ec_assets/textures/cattos/bungy/bungy_lithium.png" id="6_mv68h"]
+[ext_resource type="Texture2D" uid="uid://b5van5p8kabje" path="res://ec_assets/textures/cattos/bungy/bungy_beryllium.png" id="7_bllqh"]
+[ext_resource type="Texture2D" uid="uid://ca02bq7kciyg4" path="res://ec_assets/textures/cattos/bungy/bungy_boron.png" id="8_aijek"]
+[ext_resource type="Texture2D" uid="uid://d22hhesen0yso" path="res://ec_assets/textures/cattos/bungy/bungy_carbon.png" id="9_8bvh8"]
+[ext_resource type="Texture2D" uid="uid://d0c8fiuo43rta" path="res://ec_assets/textures/cattos/bungy/bungy_nitrogen.png" id="10_qhp0n"]
+[ext_resource type="Texture2D" uid="uid://bdgqoxuxbsnfu" path="res://ec_assets/textures/cattos/bungy/bungy_oxygen.png" id="11_vkj8f"]
+[ext_resource type="Texture2D" uid="uid://ch2nlndnkl5d6" path="res://ec_assets/textures/cattos/bungy/bungy_fluorine.png" id="12_tdn83"]
+[ext_resource type="Texture2D" uid="uid://qe3rvmtl86a1" path="res://ec_assets/textures/cattos/bungy/bungy-neon.png" id="13_ikf6i"]
+[ext_resource type="Texture2D" uid="uid://dxxmweqh2qj3h" path="res://ec_assets/textures/cattos/bungy/bungy-sodium.png" id="14_mc5at"]
+[ext_resource type="Texture2D" uid="uid://s5atosdv6e48" path="res://ec_assets/textures/cattos/bungy/bungy-magnesium.png" id="15_38yv2"]
+[ext_resource type="Texture2D" uid="uid://bwoyb7l5h88t" path="res://ec_assets/textures/cattos/bungy/bungy-aluminium.png" id="16_6d8gb"]
+[ext_resource type="Texture2D" uid="uid://bnqxcr0xpamm7" path="res://ec_assets/textures/cattos/bungy/bungy-silicon.png" id="17_0df1q"]
+[ext_resource type="Texture2D" uid="uid://ccs8iyxy0d56o" path="res://ec_assets/textures/cattos/bungy/bungy-phosphorus.png" id="18_l7bdr"]
+[ext_resource type="Texture2D" uid="uid://cfjre8cafx70d" path="res://ec_assets/textures/cattos/bungy/bungy-sulfur.png" id="19_5bqq6"]
+[ext_resource type="Texture2D" uid="uid://hs7r3b3wlup5" path="res://ec_assets/textures/cattos/bungy/bungy-chlorine.png" id="20_s82b3"]
+[ext_resource type="Texture2D" uid="uid://bq15khcqxn0be" path="res://ec_assets/textures/cattos/bungy/bungy-argon.png" id="21_xv2rc"]
+[ext_resource type="Texture2D" uid="uid://xh3j1jiywjjo" path="res://ec_assets/textures/cattos/bungy/bungy-potassium.png" id="22_k66ms"]
+[ext_resource type="Texture2D" uid="uid://cu8xuml5hs04f" path="res://ec_assets/textures/cattos/bungy/bungy-calcium.png" id="23_cr3d0"]
+[ext_resource type="Texture2D" uid="uid://cvwu7plc4ay6x" path="res://ec_assets/textures/cattos/bungy/bungy_scandium.png" id="24_fllm8"]
+[ext_resource type="Texture2D" uid="uid://dmgxhn6cy6lk3" path="res://ec_assets/textures/cattos/bungy/bungy-titanium.png" id="25_88aic"]
+[ext_resource type="Texture2D" uid="uid://chbdg7e8uedu7" path="res://ec_assets/textures/cattos/bungy/bungy-vanadium.png" id="26_egjk4"]
+[ext_resource type="Texture2D" uid="uid://blve5ue0wpvkk" path="res://ec_assets/textures/cattos/bungy/bungy_chromium.png" id="27_vo0mr"]
+[ext_resource type="Texture2D" uid="uid://c5oe1qhbdcv1n" path="res://ec_assets/textures/cattos/bungy/bungy-manganese.png" id="28_dxcx2"]
+[ext_resource type="Texture2D" uid="uid://d4j778svy1fbu" path="res://ec_assets/textures/cattos/bungy/bungy-iron.png" id="29_yb6vd"]
+[ext_resource type="Texture2D" uid="uid://b0g2qyqr7d8kn" path="res://ec_assets/textures/cattos/bungy/bungy-cobalt.png" id="30_6hb8l"]
+[ext_resource type="Texture2D" uid="uid://bilb3vwdpjn81" path="res://ec_assets/textures/cattos/bungy/bungy-nickel.png" id="31_4fp1g"]
+[ext_resource type="Texture2D" uid="uid://d1wlv6n5d6kl4" path="res://ec_assets/textures/cattos/bungy/bungy-copper.png" id="32_od368"]
+[ext_resource type="Texture2D" uid="uid://d06gdqmvoivcn" path="res://ec_assets/textures/cattos/bungy/bungy-zinc.png" id="33_tubpe"]
+[ext_resource type="Texture2D" uid="uid://ctwxlxutdbutc" path="res://ec_assets/textures/cattos/bungy/bungy-gallium.png" id="34_snnwc"]
+[ext_resource type="Texture2D" uid="uid://cow351hdr2tyf" path="res://ec_assets/textures/cattos/bungy/bungy-germanium.png" id="35_am334"]
+[ext_resource type="Texture2D" uid="uid://ptmrpsubxoal" path="res://ec_assets/textures/cattos/bungy/bungy_arsenic.png" id="36_gf3jb"]
+[ext_resource type="Texture2D" uid="uid://bcrws1g4jc711" path="res://ec_assets/textures/cattos/bungy/bungy-selenium.png" id="37_yi8cr"]
+[ext_resource type="Texture2D" uid="uid://cab62ooqrmmmr" path="res://ec_assets/textures/cattos/bungy/bungy-bromine.png" id="38_3lig3"]
+[ext_resource type="Texture2D" uid="uid://b72jolsx32dw5" path="res://ec_assets/textures/cattos/bungy/bungy-krypton.png" id="39_a0gk1"]
+[ext_resource type="Texture2D" uid="uid://ccapm2kkoby8q" path="res://ec_assets/textures/cattos/bungy/bungy-rubidium.png" id="40_xygtj"]
+[ext_resource type="Texture2D" uid="uid://7mf3xhhjxrj0" path="res://ec_assets/textures/cattos/bungy/bungy-strontium.png" id="41_cr74b"]
+[ext_resource type="Texture2D" uid="uid://ceuiwqy1cpwei" path="res://ec_assets/textures/cattos/bungy/bungy-yttrium.png" id="42_d3k5t"]
+[ext_resource type="Texture2D" uid="uid://cgjpmg3sg7unx" path="res://ec_assets/textures/cattos/bungy/bungy-zirconium.png" id="43_ldhee"]
+[ext_resource type="Texture2D" uid="uid://tju0qg5aql6v" path="res://ec_assets/textures/cattos/bungy/bungy-niobium.png" id="44_i66a8"]
+[ext_resource type="Texture2D" uid="uid://cpog4uaj8bdqo" path="res://ec_assets/textures/cattos/bungy/bungy-molybdenum.png" id="45_m0yst"]
+[ext_resource type="Texture2D" uid="uid://cssqb5wwp8edc" path="res://ec_assets/textures/cattos/bungy/bungy-technetium.png" id="46_g2u27"]
+[ext_resource type="Texture2D" uid="uid://cm23t5ov4bg54" path="res://ec_assets/textures/cattos/bungy/bungy-ruthenium.png" id="47_ac2vn"]
+[ext_resource type="Texture2D" uid="uid://f2ugtw7kduts" path="res://ec_assets/textures/cattos/bungy/bungy-rhodium.png" id="48_7uqsj"]
+[ext_resource type="Texture2D" uid="uid://bth1fqnin5eh" path="res://ec_assets/textures/cattos/bungy/bungy-palladium.png" id="49_wlkkr"]
+[ext_resource type="Texture2D" uid="uid://5gls5v8sor0a" path="res://ec_assets/textures/cattos/bungy/bungy-silver.png" id="50_pkr05"]
+[ext_resource type="Texture2D" uid="uid://cx3gvbahuc7c2" path="res://ec_assets/textures/cattos/bungy/bungy-cadmium.png" id="51_63qh7"]
+[ext_resource type="Texture2D" uid="uid://cu78bni5lwxsh" path="res://ec_assets/textures/cattos/bungy/bungy-indium.png" id="52_vwdsg"]
+[ext_resource type="Texture2D" uid="uid://c5smex226kjsq" path="res://ec_assets/textures/cattos/bungy/bungy-tin.png" id="53_d35qg"]
+[ext_resource type="Texture2D" uid="uid://bn7ok540d3u7x" path="res://ec_assets/textures/cattos/bungy/bungy-antimony.png" id="54_mbsb0"]
+[ext_resource type="Texture2D" uid="uid://vs8383vtoie3" path="res://ec_assets/textures/cattos/bungy/bungy-tellurium.png" id="55_lnu4x"]
+[ext_resource type="Texture2D" uid="uid://bc3e73i0f74oq" path="res://ec_assets/textures/cattos/bungy/bungy-iodine.png" id="56_t2nb5"]
+[ext_resource type="Texture2D" uid="uid://b8fgh8ejoeysk" path="res://ec_assets/textures/cattos/bungy/bungy-xenon.png" id="57_e8owu"]
+[ext_resource type="Texture2D" uid="uid://dt1xgcq348yfx" path="res://ec_assets/textures/cattos/bungy/bungy-caesium.png" id="58_h6g6r"]
+[ext_resource type="Texture2D" uid="uid://dstrtcfweuln6" path="res://ec_assets/textures/cattos/bungy/bungy-barium.png" id="59_oka8b"]
+[ext_resource type="Texture2D" uid="uid://c31l4utsgtxbr" path="res://ec_assets/textures/cattos/bungy/bungy-lanthanum.png" id="60_b7uqa"]
+[ext_resource type="Texture2D" uid="uid://p3nbq8e5f2pu" path="res://ec_assets/textures/cattos/bungy/bungy-cerium.png" id="61_ced3o"]
+[ext_resource type="Texture2D" uid="uid://dbp38pr8ybps2" path="res://ec_assets/textures/cattos/bungy/bungy-praseodymium.png" id="62_205lf"]
+[ext_resource type="Texture2D" uid="uid://12nd207t2tmt" path="res://ec_assets/textures/cattos/bungy/bungy-neodymium.png" id="63_x1q6f"]
+[ext_resource type="Texture2D" uid="uid://ctk064celymtw" path="res://ec_assets/textures/cattos/bungy/bungy-promethium.png" id="64_h3lsl"]
+[ext_resource type="Texture2D" uid="uid://dxg35r67ccbw6" path="res://ec_assets/textures/cattos/bungy/bungy-samarium.png" id="65_3wvfs"]
+[ext_resource type="Texture2D" uid="uid://5s3qwgtv4sm6" path="res://ec_assets/textures/cattos/bungy/bungy-europium.png" id="66_5tcma"]
+[ext_resource type="Texture2D" uid="uid://bfhqvokq18qj2" path="res://ec_assets/textures/cattos/bungy/bungy-gadolinium.png" id="67_oxop6"]
+[ext_resource type="Texture2D" uid="uid://cj1kh8f2t323w" path="res://ec_assets/textures/cattos/bungy/bungy-terbium.png" id="68_uopjo"]
+[ext_resource type="Texture2D" uid="uid://d4euldw03hbq3" path="res://ec_assets/textures/cattos/bungy/bungy_dysprosium.png" id="69_ocx7f"]
+[ext_resource type="Texture2D" uid="uid://yjmuubkbu84k" path="res://ec_assets/textures/cattos/bungy/bungy-holmium.png" id="70_y3kic"]
+[ext_resource type="Texture2D" uid="uid://c0j5c0xriwhm7" path="res://ec_assets/textures/cattos/bungy/bungy-erbium.png" id="71_8gi4a"]
+[ext_resource type="Texture2D" uid="uid://wawttbysksn2" path="res://ec_assets/textures/cattos/bungy/bungy-thulium.png" id="72_7bk0v"]
+[ext_resource type="Texture2D" uid="uid://cn2gqk686qpyd" path="res://ec_assets/textures/cattos/bungy/bungy-ytterbium.png" id="73_mq27k"]
+[ext_resource type="Texture2D" uid="uid://dhk5usv2uufsn" path="res://ec_assets/textures/cattos/bungy/bungy-lutetium.png" id="74_4h70q"]
+[ext_resource type="Texture2D" uid="uid://c2qbirct4y01b" path="res://ec_assets/textures/cattos/bungy/bungy-hafnium.png" id="75_upoo1"]
+[ext_resource type="Texture2D" uid="uid://s7tlnkunqk03" path="res://ec_assets/textures/cattos/bungy/bungy-tantalum.png" id="76_tgpth"]
+[ext_resource type="Texture2D" uid="uid://c7xlx7imi7q5p" path="res://ec_assets/textures/cattos/bungy/bungy-tungsten.png" id="77_060wd"]
+[ext_resource type="Texture2D" uid="uid://bwuf3e7np6npt" path="res://ec_assets/textures/cattos/bungy/bungy-rhenium.png" id="78_nhbn3"]
+[ext_resource type="Texture2D" uid="uid://igmq3bwsvbou" path="res://ec_assets/textures/cattos/bungy/bungy-osmium.png" id="79_pn0fi"]
+[ext_resource type="Texture2D" uid="uid://drh0y0cs5yge5" path="res://ec_assets/textures/cattos/bungy/bungy-iridium.png" id="80_sdaxh"]
+[ext_resource type="Texture2D" uid="uid://b6q1asws62ibb" path="res://ec_assets/textures/cattos/bungy/bungy-platinum.png" id="81_aga7g"]
+[ext_resource type="Texture2D" uid="uid://ddgiksjhdi16v" path="res://ec_assets/textures/cattos/bungy/bungy-gold.png" id="82_lgqpr"]
+[ext_resource type="Texture2D" uid="uid://dp6csijar24jb" path="res://ec_assets/textures/cattos/bungy/bungy-mercury.png" id="83_7p40n"]
+[ext_resource type="Texture2D" uid="uid://c2cs7jwuvxrjy" path="res://ec_assets/textures/cattos/bungy/bungy-thallium.png" id="84_2emxt"]
+[ext_resource type="Texture2D" uid="uid://b6fl5m56vnc4w" path="res://ec_assets/textures/cattos/bungy/bungy-lead.png" id="85_0gfoo"]
+[ext_resource type="Texture2D" uid="uid://cy6f7mvo6uyqt" path="res://ec_assets/textures/cattos/bungy/bungy-bismuth.png" id="86_xd33d"]
+[ext_resource type="Texture2D" uid="uid://i6614ktp7sn2" path="res://ec_assets/textures/cattos/bungy/bungy-polonium.png" id="87_bo8yo"]
+[ext_resource type="Texture2D" uid="uid://dtaxjl31bgaaj" path="res://ec_assets/textures/cattos/bungy/bungy-astatine.png" id="88_ticy0"]
+[ext_resource type="Texture2D" uid="uid://r7xpivwtnymb" path="res://ec_assets/textures/cattos/bungy/bungy-radon.png" id="89_n7u1v"]
+[ext_resource type="Texture2D" uid="uid://ltpgvk13bg2b" path="res://ec_assets/textures/cattos/bungy/bungy-francium.png" id="90_v7b2b"]
+[ext_resource type="Texture2D" uid="uid://dlj0368kot1xe" path="res://ec_assets/textures/cattos/bungy/bungy-radium.png" id="91_komiw"]
+[ext_resource type="Texture2D" uid="uid://dhfuqyh81dhy2" path="res://ec_assets/textures/cattos/bungy/bungy-actinium.png" id="92_ub7y5"]
+[ext_resource type="Texture2D" uid="uid://pxknk7tdwwyi" path="res://ec_assets/textures/cattos/bungy/bungy-thorium.png" id="93_y8d3b"]
+[ext_resource type="Texture2D" uid="uid://d1fj60jd4mewt" path="res://ec_assets/textures/cattos/bungy/bungy-protactinium.png" id="94_iaukl"]
+[ext_resource type="Texture2D" uid="uid://bwm5amsh5bn3j" path="res://ec_assets/textures/cattos/bungy/bungy-uranium.png" id="95_yhb3i"]
+[ext_resource type="Texture2D" uid="uid://cavrkoygyu6mj" path="res://ec_assets/textures/cattos/bungy/bungy-neptunium.png" id="96_ntx8u"]
+[ext_resource type="Texture2D" uid="uid://hrxrduiowj25" path="res://ec_assets/textures/cattos/bungy/bungy-plutonium.png" id="97_vxg36"]
+[ext_resource type="Texture2D" uid="uid://dqlhpnd1gnurd" path="res://ec_assets/textures/cattos/bungy/bungy_americium.png" id="98_ahqjd"]
+[ext_resource type="Texture2D" uid="uid://ctn3is77v5r5w" path="res://ec_assets/textures/cattos/bungy/bungy-curium.png" id="99_3e6px"]
+[ext_resource type="Texture2D" uid="uid://vqqv7xvxipug" path="res://ec_assets/textures/cattos/bungy/bungy-berkelium.png" id="100_mpcmf"]
+[ext_resource type="Texture2D" uid="uid://d0phayievw4gb" path="res://ec_assets/textures/cattos/bungy/bungy-einsteinium.png" id="101_021x8"]
+[ext_resource type="Texture2D" uid="uid://ba3ick62dyhpo" path="res://ec_assets/textures/cattos/bungy/bungy-fermium.png" id="102_21g1i"]
+[ext_resource type="Texture2D" uid="uid://c7iay0wds40vb" path="res://ec_assets/textures/cattos/bungy/bungy-mendelevium.png" id="103_4wxs2"]
+[ext_resource type="Texture2D" uid="uid://cv4dubr51s63b" path="res://ec_assets/textures/cattos/bungy/bungy-nobelium.png" id="104_a0gl3"]
+[ext_resource type="Texture2D" uid="uid://dplhb162qnk7x" path="res://ec_assets/textures/cattos/bungy/bungy-lawrencium.png" id="105_33jy3"]
+[ext_resource type="Texture2D" uid="uid://ycjaiu7mtoeg" path="res://ec_assets/textures/cattos/bungy/bungy-rutherfordium.png" id="106_tq5nb"]
+[ext_resource type="Texture2D" uid="uid://qft244emi4wm" path="res://ec_assets/textures/cattos/bungy/bungy-seaborgium.png" id="107_q506e"]
+[ext_resource type="Texture2D" uid="uid://vjgvjw3ka6xu" path="res://ec_assets/textures/cattos/bungy/bungy-bohrium.png" id="108_iand3"]
+[ext_resource type="Texture2D" uid="uid://bkwpgymxnwu13" path="res://ec_assets/textures/cattos/bungy/bungy-hassium.png" id="109_hwixi"]
+[ext_resource type="Texture2D" uid="uid://c8pq6j5tgq3id" path="res://ec_assets/textures/cattos/bungy/bungy-darmstadtium.png" id="110_ol62y"]
+[ext_resource type="Texture2D" uid="uid://b8ms1iq40ikbk" path="res://ec_assets/textures/cattos/bungy/bungy-roentgenium.png" id="111_nl0pi"]
+[ext_resource type="Texture2D" uid="uid://cwt72h81yjwbm" path="res://ec_assets/textures/cattos/bungy/bungy-copernicium.png" id="112_vn10p"]
+[ext_resource type="Texture2D" uid="uid://bh0na606pdsnk" path="res://ec_assets/textures/cattos/bungy/bungy-nihonium.png" id="113_gkylm"]
+[ext_resource type="Texture2D" uid="uid://bhn8fsv6f2pr7" path="res://ec_assets/textures/cattos/bungy/bungy-flerovium.png" id="114_cefli"]
+[ext_resource type="Texture2D" uid="uid://cy7rblua1jdvv" path="res://ec_assets/textures/cattos/bungy/bungy-moscovium.png" id="115_jq724"]
+[ext_resource type="Texture2D" uid="uid://qrpftp6bvnn5" path="res://ec_assets/textures/cattos/bungy/bungy-livermorium.png" id="116_hnhul"]
+[ext_resource type="Texture2D" uid="uid://c5how5wwwfp6t" path="res://ec_assets/textures/cattos/bungy/bungy-tennessine.png" id="117_rgfmc"]
+[ext_resource type="Texture2D" uid="uid://d3silchm8xg2w" path="res://ec_assets/textures/cattos/bungy/bungy-oganesson.png" id="118_qxh1l"]
+[ext_resource type="Texture2D" uid="uid://bwr80a7o72fhv" path="res://ec_assets/textures/cattos/bungy/bungy-ununennium.png" id="119_p5k0o"]
+[ext_resource type="Texture2D" uid="uid://brw7r7wgudpam" path="res://ec_assets/textures/cattos/bungy/bungy-h2.png" id="120_7borv"]
+[ext_resource type="Texture2D" uid="uid://bylbpaoede660" path="res://ec_assets/textures/cattos/bungy/bungy-h3.png" id="121_03fc2"]
+[ext_resource type="Texture2D" uid="uid://culg70pv10vvw" path="res://ec_assets/textures/cattos/bungy/bungy-h4.png" id="122_n7cst"]
+[ext_resource type="Texture2D" uid="uid://d36plv1h2x4jg" path="res://ec_assets/textures/cattos/bungy/bungy-h5.png" id="123_rrwjq"]
+[ext_resource type="Texture2D" uid="uid://dnupcupp5etqq" path="res://ec_assets/textures/cattos/bungy/bungy-h6.png" id="124_7bi0m"]
+[ext_resource type="Texture2D" uid="uid://cxv6phdulrori" path="res://ec_assets/textures/cattos/bungy/bungy-h7.png" id="125_d4svd"]
+[ext_resource type="Texture2D" uid="uid://c0mr32cdb2nev" path="res://ec_assets/textures/cattos/bungy/bungy-he2.png" id="126_vqm7g"]
+[ext_resource type="Texture2D" uid="uid://bjtk76pab1fmq" path="res://ec_assets/textures/cattos/bungy/bungy-he3.png" id="127_niyga"]
+[ext_resource type="Texture2D" uid="uid://p3hjghleflpu" path="res://ec_assets/textures/cattos/bungy/bungy-c14.png" id="128_oga45"]
+[ext_resource type="Texture2D" uid="uid://csd2fx784b0m6" path="res://ec_assets/textures/cattos/other/purrcent-pupil.png" id="129_qu1in"]
+[ext_resource type="FontFile" uid="uid://0pxgcy2i6kte" path="res://ec_assets/fonts/Arial.TTF" id="130_cxbn0"]
+[ext_resource type="FontFile" uid="uid://disvywawmnoe2" path="res://ec_assets/fonts/chemical-formula.ttf" id="131_osp0t"]
+[ext_resource type="AudioStream" uid="uid://dwbkoed4ah4r4" path="res://ec_assets/sounds/drywall_footstep1.wav" id="132_ybrao"]
+[ext_resource type="Script" uid="uid://b0p6w8lkui4s1" path="res://ec_assets/objects/sound_effect.gd" id="133_oxcxp"]
+[ext_resource type="AudioStream" uid="uid://b1cncxen750mi" path="res://ec_assets/sounds/jump.mp3" id="134_qdthp"]
+[ext_resource type="AudioStream" uid="uid://l424fvimyg5w" path="res://ec_assets/sounds/splash_metal.wav" id="135_kh8fn"]
+[ext_resource type="AudioStream" uid="uid://dc6np3cf1y1ck" path="res://ec_assets/sounds/poof.mp3" id="136_egrkj"]
+[ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="137_dx27g"]
+[ext_resource type="AudioStream" uid="uid://cpymd0gwyq71s" path="res://ec_assets/sounds/geiger3.wav" id="138_iduw6"]
+[ext_resource type="AudioStream" uid="uid://co2o2gpdp7mvp" path="res://ec_assets/sounds/pop.mp3" id="139_yrxqb"]
+[ext_resource type="PackedScene" uid="uid://c8d77tm8wup8m" path="res://ec_assets/objects/verbose.tscn" id="140_pa6pr"]
+
+[sub_resource type="Gradient" id="Gradient_iqw82"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pi6lw"]
+gradient = SubResource("Gradient_iqw82")
+width = 10
+height = 10
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_2krw5"]
+offsets = PackedFloat32Array(0, 0.2, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_xtcev"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.85)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3214m"]
+gradient = SubResource("Gradient_xtcev")
+width = 10
+height = 10
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Curve" id="Curve_cwtup"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_21ouv"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wqv56"]
+gradient = SubResource("Gradient_21ouv")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ra37b"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_xdwwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l6m88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uhodx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mv68h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_bllqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_aijek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8bvh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_qhp0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vkj8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tdn83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ikf6i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_mc5at")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_38yv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6d8gb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0df1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_l7bdr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_5bqq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_s82b3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_xv2rc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_k66ms")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_cr3d0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_fllm8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_88aic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_egjk4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_vo0mr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_dxcx2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_yb6vd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6hb8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_4fp1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_od368")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_tubpe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_snnwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_am334")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_gf3jb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_yi8cr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_3lig3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_a0gk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_xygtj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_cr74b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_d3k5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_ldhee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_i66a8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_m0yst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_g2u27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ac2vn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_7uqsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_wlkkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_pkr05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_63qh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_vwdsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_d35qg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_mbsb0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_lnu4x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_t2nb5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_e8owu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_h6g6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_oka8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_b7uqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_ced3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_205lf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_x1q6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_h3lsl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_3wvfs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_5tcma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_oxop6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_uopjo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_ocx7f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_y3kic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_8gi4a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_7bk0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_mq27k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_4h70q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_upoo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_tgpth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_060wd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_nhbn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_pn0fi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_sdaxh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_aga7g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_lgqpr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_7p40n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_2emxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_0gfoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_xd33d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_bo8yo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_ticy0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_n7u1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_v7b2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_komiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_ub7y5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_y8d3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_iaukl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_yhb3i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_ntx8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_vxg36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_ahqjd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_3e6px")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_mpcmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l6m88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_021x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_21g1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_4wxs2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_a0gl3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_33jy3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_tq5nb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l6m88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_q506e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_iand3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_hwixi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l6m88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_ol62y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_nl0pi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_vn10p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_gkylm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_cefli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_jq724")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_hnhul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_rgfmc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_qxh1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_p5k0o")
+}],
+"loop": true,
+"name": &"elements",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("120_7borv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_03fc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_n7cst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_rrwjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_7bi0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_d4svd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_vqm7g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_niyga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_oga45")
+}],
+"loop": true,
+"name": &"isotopes",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_cok34"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("pupils/pupil1:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("pupils/pupil2:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_hr2ct"]
+resource_name = "blink"
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("pupils/pupil1:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.4),
+"transitions": PackedFloat32Array(4, 0.1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.2), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("pupils/pupil2:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.4),
+"transitions": PackedFloat32Array(4, 0.1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.2), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_c2bnw"]
+_data = {
+&"RESET": SubResource("Animation_cok34"),
+&"blink": SubResource("Animation_hr2ct")
+}
+
+[sub_resource type="Animation" id="Animation_gmetx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_v650i"]
+resource_name = "grabbed"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.0174533, 0.0174533]
+}
+
+[sub_resource type="Animation" id="Animation_qh76r"]
+resource_name = "idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.02, 0.98)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0v16a"]
+_data = {
+&"RESET": SubResource("Animation_gmetx"),
+&"grabbed": SubResource("Animation_v650i"),
+&"idle": SubResource("Animation_qh76r")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5bqtc"]
+size = Vector2(30, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6i125"]
+size = Vector2(16, 56)
+
+[sub_resource type="Gradient" id="Gradient_71gb6"]
+offsets = PackedFloat32Array(0.1, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6wfoe"]
+gradient = SubResource("Gradient_71gb6")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Animation" id="Animation_3ui1t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../tempglow:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xcfdw"]
+resource_name = "glow"
+length = 100.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../tempglow:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 3, 6, 10, 20, 100),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0.501961, 0, 0, 0.501961), Color(1, 0.25098, 0, 1), Color(1, 0.752941, 0, 0.752941), Color(1, 1, 1, 0.627451), Color(0, 0.627451, 1, 1), Color(1, 0.627451, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ab68v"]
+_data = {
+&"RESET": SubResource("Animation_3ui1t"),
+&"glow": SubResource("Animation_xcfdw")
+}
+
+[sub_resource type="Gradient" id="Gradient_vvh5u"]
+offsets = PackedFloat32Array(0.75, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_jurf8"]
+gradient = SubResource("Gradient_vvh5u")
+width = 80
+height = 80
+fill = 2
+fill_from = Vector2(0.5, 0.5)
+metadata/_snap_enabled = true
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8ema2"]
+radius = 24.0
+height = 72.0
+
+[sub_resource type="Gradient" id="Gradient_0lnls"]
+offsets = PackedFloat32Array(0.1, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_463md"]
+gradient = SubResource("Gradient_0lnls")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1lo34"]
+radius = 250.0
+
+[node name="bungy" type="CharacterBody2D" unique_id=1000342194]
+script = ExtResource("1_tnnav")
+
+[node name="gas" type="CPUParticles2D" parent="." unique_id=1853659565]
+modulate = Color(1, 1, 1, 0.25098)
+texture_filter = 2
+emitting = false
+amount = 50
+texture = SubResource("GradientTexture2D_pi6lw")
+lifetime = 2.0
+emission_shape = 1
+emission_sphere_radius = 30.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 10.0
+angle_max = 720.0
+scale_amount_max = 5.0
+color_ramp = SubResource("Gradient_2krw5")
+
+[node name="drip" type="CPUParticles2D" parent="." unique_id=1325859526]
+position = Vector2(0, -12)
+emitting = false
+amount = 10
+texture = SubResource("GradientTexture2D_3214m")
+lifetime = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(20, 10)
+spread = 180.0
+gravity = Vector2(0, 100)
+scale_amount_min = 0.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_cwtup")
+
+[node name="model" type="Node2D" parent="." unique_id=1037607677]
+
+[node name="select" type="Sprite2D" parent="model" unique_id=928790376]
+visible = false
+modulate = Color(1, 1, 1, 0.501961)
+texture_filter = 2
+material = ExtResource("2_kquqw")
+scale = Vector2(3, 3)
+texture = SubResource("GradientTexture2D_wqv56")
+
+[node name="body" type="AnimatedSprite2D" parent="model" unique_id=2143709094]
+position = Vector2(0, -32)
+sprite_frames = SubResource("SpriteFrames_ra37b")
+animation = &"elements"
+autoplay = "elements"
+speed_scale = 0.0
+
+[node name="face" type="Node2D" parent="model" unique_id=1984759087]
+position = Vector2(0, -12)
+
+[node name="pupils" type="Node2D" parent="model/face" unique_id=544763529]
+
+[node name="pupil1" type="Sprite2D" parent="model/face/pupils" unique_id=1899329112]
+position = Vector2(-10, 0)
+texture = ExtResource("129_qu1in")
+
+[node name="pupil2" type="Sprite2D" parent="model/face/pupils" unique_id=846470039]
+position = Vector2(10, 0)
+texture = ExtResource("129_qu1in")
+
+[node name="anim" type="AnimationPlayer" parent="model/face" unique_id=418692694]
+libraries/ = SubResource("AnimationLibrary_c2bnw")
+autoplay = &"blink"
+
+[node name="anim" type="AnimationPlayer" parent="model" unique_id=2100132406]
+libraries/ = SubResource("AnimationLibrary_0v16a")
+autoplay = &"idle"
+playback_default_blend_time = 0.5
+
+[node name="col_head" type="CollisionShape2D" parent="." unique_id=962320600]
+position = Vector2(0, -12)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_5bqtc")
+debug_color = Color(1, 1, 1, 0)
+
+[node name="col_body" type="CollisionShape2D" parent="." unique_id=252096095]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_6i125")
+debug_color = Color(1, 1, 1, 0)
+
+[node name="tempglow" type="Sprite2D" parent="." unique_id=1456920060]
+modulate = Color(0, 0, 0, 0)
+texture_filter = 2
+material = ExtResource("2_kquqw")
+position = Vector2(0, -8)
+scale = Vector2(5, 5)
+texture = SubResource("GradientTexture2D_6wfoe")
+
+[node name="heat" type="AnimationPlayer" parent="." unique_id=1828497397]
+root_node = NodePath("../model")
+callback_mode_process = 2
+libraries/ = SubResource("AnimationLibrary_ab68v")
+autoplay = &"glow"
+
+[node name="info" type="Node2D" parent="." unique_id=858525239]
+z_index = 5
+texture_filter = 2
+
+[node name="bg" type="Sprite2D" parent="info" unique_id=1675000859]
+modulate = Color(1, 1, 1, 0.752941)
+position = Vector2(0, -96)
+scale = Vector2(1.2, 1.2)
+texture = SubResource("GradientTexture2D_jurf8")
+
+[node name="name" type="Label" parent="info" unique_id=1233147721]
+texture_filter = 1
+offset_left = -128.0
+offset_top = -92.0
+offset_right = 384.0
+offset_bottom = -44.0
+scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("130_cxbn0")
+theme_override_font_sizes/font_size = 24
+text = "Bungy"
+horizontal_alignment = 1
+
+[node name="type" type="Label" parent="info" unique_id=245069254]
+texture_filter = 1
+offset_left = -40.0
+offset_top = -78.0
+offset_right = 120.0
+offset_bottom = -30.0
+scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("130_cxbn0")
+theme_override_font_sizes/font_size = 12
+text = "bugin (solid)"
+horizontal_alignment = 1
+
+[node name="density" type="Label" parent="info" unique_id=232308848]
+texture_filter = 1
+offset_left = -40.0
+offset_top = -66.0
+offset_right = 120.0
+offset_bottom = -18.0
+scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("130_cxbn0")
+theme_override_font_sizes/font_size = 12
+text = "density: hes sily"
+horizontal_alignment = 1
+
+[node name="symbol" type="Label" parent="info" unique_id=1318898516]
+texture_filter = 1
+offset_left = -40.0
+offset_top = -148.0
+offset_right = 120.0
+offset_bottom = -4.0
+scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("131_osp0t")
+theme_override_font_sizes/font_size = 63
+text = "Bu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="clank1" type="AudioStreamPlayer2D" parent="." unique_id=877171647]
+stream = ExtResource("132_ybrao")
+volume_db = 5.0
+pitch_scale = 2.0
+attenuation = 2.0
+bus = &"SFX"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="jump" type="AudioStreamPlayer2D" parent="." unique_id=1149492984]
+stream = ExtResource("134_qdthp")
+volume_db = 5.0
+attenuation = 2.0
+bus = &"SFX"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="splash" type="AudioStreamPlayer2D" parent="." unique_id=824098327]
+stream = ExtResource("135_kh8fn")
+pitch_scale = 2.0
+attenuation = 2.0
+bus = &"SFX"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="poof" type="AudioStreamPlayer2D" parent="." unique_id=284286952]
+stream = ExtResource("136_egrkj")
+pitch_scale = 1.5
+bus = &"SFX"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="spawn" type="AudioStreamPlayer2D" parent="." unique_id=348785191]
+stream = ExtResource("137_dx27g")
+volume_db = 5.0
+bus = &"SFX"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="geiger" type="AudioStreamPlayer2D" parent="." unique_id=1448957560]
+stream = ExtResource("138_iduw6")
+pitch_scale = 1.5
+max_distance = 1000.0
+attenuation = 2.0
+bus = &"Radioactivity"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="morph" type="AudioStreamPlayer2D" parent="." unique_id=1031659612]
+stream = ExtResource("139_yrxqb")
+volume_db = 5.0
+attenuation = 2.0
+bus = &"SFX"
+script = ExtResource("133_oxcxp")
+metadata/_custom_type_script = "uid://b0p6w8lkui4s1"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2067045313]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=834679201]
+shape = SubResource("CapsuleShape2D_8ema2")
+debug_color = Color(1, 0, 0, 0)
+
+[node name="flash" type="Sprite2D" parent="." unique_id=1728825481]
+modulate = Color(1, 1, 1, 0)
+texture_filter = 2
+material = ExtResource("2_kquqw")
+scale = Vector2(4, 4)
+texture = SubResource("GradientTexture2D_463md")
+
+[node name="range" type="Area2D" parent="." unique_id=407493690]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="range" unique_id=1210141841]
+shape = SubResource("CircleShape2D_1lo34")
+debug_color = Color(1, 1, 0, 0)
+
+[node name="verbose" parent="." unique_id=1948246441 instance=ExtResource("140_pa6pr")]
+
+[node name="halflife" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="3" unique_id=1637150720]
+visible = false
+
+[node name="interest" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="6" unique_id=1469307429]
+visible = false
+
+[node name="disinterest" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="7" unique_id=1281273192]
+visible = false
+
+[node name="attract" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="8" unique_id=1985298923]
+visible = false
+
+[node name="magnetism" parent="verbose/info" parent_id_path=PackedInt32Array(1948246441, 2109002279) index="9" unique_id=1896002263]
+visible = false
+
+[node name="body" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="0" unique_id=1239334891]
+visible = false
+
+[node name="eyes" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="1" unique_id=592939156]
+visible = false
+
+[node name="mouth" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="2" unique_id=1445236473]
+visible = false
+
+[node name="hair" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="3" unique_id=1687631837]
+visible = false
+
+[node name="glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="4" unique_id=421020902]
+visible = false
+
+[node name="mt_glasses" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="5" unique_id=766387501]
+visible = false
+
+[node name="tail" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="6" unique_id=436354445]
+visible = false
+
+[node name="spot" parent="verbose/sprite" parent_id_path=PackedInt32Array(1948246441, 376176029) index="7" unique_id=1521428161]
+visible = false
+
+[connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
+[connection signal="tree_exiting" from="." to="." method="_on_tree_exiting"]
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_entered"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_mouse_exited"]
+[connection signal="body_entered" from="range" to="." method="_on_range_body_entered"]
+
+[editable path="verbose"]

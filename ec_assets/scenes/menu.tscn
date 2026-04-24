@@ -1,0 +1,4437 @@
+[gd_scene format=3 uid="uid://dy71vqjuyxp0a"]
+
+[ext_resource type="Script" uid="uid://c4xra4qchsdn8" path="res://ec_assets/scenes/menu.gd" id="1_s7vfl"]
+[ext_resource type="Script" uid="uid://pd42mrqu4jfi" path="res://ec_assets/scenes/AudioBusReloader.gd" id="2_nwvbu"]
+[ext_resource type="Texture2D" uid="uid://djbirnbrmlsxp" path="res://ec_assets/textures/backgrounds/catseye-neb.png" id="3_pfj1e"]
+[ext_resource type="Material" uid="uid://d0gel3gux24hq" path="res://ec_assets/additive.tres" id="4_xjnr1"]
+[ext_resource type="Texture2D" uid="uid://bkn866pvw8jsb" path="res://ec_assets/textures/backgrounds/catseye-wave.png" id="5_5drwi"]
+[ext_resource type="Texture2D" uid="uid://vrllpt3m13aj" path="res://ec_assets/textures/effects/star0.png" id="6_4xa1t"]
+[ext_resource type="Texture2D" uid="uid://dedp3r7j0t56" path="res://ec_assets/textures/items/earth2.png" id="7_fv6x5"]
+[ext_resource type="Texture2D" uid="uid://bcaehmiuduggr" path="res://ec_assets/textures/backgrounds/moon_terrain.png" id="8_mjtv0"]
+[ext_resource type="Texture2D" uid="uid://cl21h1njsxm02" path="res://ec_assets/textures/backgrounds/moon_ground.png" id="9_ykvre"]
+[ext_resource type="Gradient" uid="uid://dsngr2qkprenu" path="res://ec_assets/scenes/ca.tres" id="10_srq5c"]
+[ext_resource type="Texture2D" uid="uid://cuki786q8hhnq" path="res://ec_assets/textures/backgrounds/cloud.png" id="11_akixw"]
+[ext_resource type="Texture2D" uid="uid://cnd1otk3qovhr" path="res://ec_assets/textures/backgrounds/everest.png" id="12_hiy7b"]
+[ext_resource type="Texture2D" uid="uid://emmnxd8gh0b4" path="res://ec_assets/textures/backgrounds/grass.png" id="13_d8yfr"]
+[ext_resource type="SpriteFrames" uid="uid://csub24rrsmjk5" path="res://ec_assets/textures/element_bodies.tres" id="14_cil3n"]
+[ext_resource type="Texture2D" uid="uid://cqw4ijbxnl3d3" path="res://ec_assets/textures/cattos/pupil_manganese.png" id="15_ubyy7"]
+[ext_resource type="Texture2D" uid="uid://bvpja5w4e3eae" path="res://ec_assets/textures/cattos/mouth_smile0inv.png" id="16_j6i7u"]
+[ext_resource type="Texture2D" uid="uid://b7r6mp5diiv14" path="res://ec_assets/textures/cattos/eye_tantalum2.png" id="17_00smo"]
+[ext_resource type="Texture2D" uid="uid://drw24bslpbugx" path="res://ec_assets/textures/cattos/pupil_meitnerium.png" id="18_lp7h3"]
+[ext_resource type="Texture2D" uid="uid://dsmesxpabxbuc" path="res://ec_assets/textures/cattos/elements/solid/rhenium-windshield.png" id="19_utstl"]
+[ext_resource type="Texture2D" uid="uid://cpigbtv6c808s" path="res://ec_assets/textures/cattos/elements/solid/osmium-hair.png" id="20_ys0sa"]
+[ext_resource type="Texture2D" uid="uid://cdfewah5l2ulk" path="res://ec_assets/textures/cattos/elements/solid/bismuth-hair.png" id="21_ijjvf"]
+[ext_resource type="Texture2D" uid="uid://3m76t0v5jbml" path="res://ec_assets/textures/cattos/eye_closed-inv.png" id="22_3judo"]
+[ext_resource type="Texture2D" uid="uid://cd20341s8y1by" path="res://ec_assets/textures/cattos/eye_radon.png" id="23_mm3q6"]
+[ext_resource type="Texture2D" uid="uid://bsil7ueitcli0" path="res://ec_assets/textures/cattos/mouth_frown0.png" id="24_e63va"]
+[ext_resource type="Texture2D" uid="uid://b7c4buuvv16hl" path="res://ec_assets/textures/cattos/mouth_smile0.png" id="25_8cv5g"]
+[ext_resource type="Texture2D" uid="uid://bvnay8pxu3sbw" path="res://ec_assets/textures/cattos/eye_closed.png" id="26_dvsbu"]
+[ext_resource type="Texture2D" uid="uid://bq06gp7vt4p7q" path="res://ec_assets/textures/cattos/eye_praseodymium.png" id="27_hso57"]
+[ext_resource type="Texture2D" uid="uid://d1b6m56hk2054" path="res://ec_assets/textures/cattos/mouth_smile0europium.png" id="28_qej36"]
+[ext_resource type="Texture2D" uid="uid://d1vorarbrbvb7" path="res://ec_assets/textures/cattos/eye_terbium.png" id="29_sgh7a"]
+[ext_resource type="Texture2D" uid="uid://beamx2sicksn" path="res://ec_assets/textures/cattos/eye_holmium.png" id="30_e63tw"]
+[ext_resource type="Texture2D" uid="uid://cgt3rkltkyahb" path="res://ec_assets/textures/cattos/eye_erbium.png" id="31_ddvvj"]
+[ext_resource type="Texture2D" uid="uid://dfdbe6xahpy6o" path="res://ec_assets/textures/cattos/glasses_tm.png" id="32_q8fuf"]
+[ext_resource type="Texture2D" uid="uid://dnqfs6evk7070" path="res://ec_assets/textures/cattos/glasses_lu.png" id="33_dxfh6"]
+[ext_resource type="FontFile" uid="uid://db87dk2ekcjcw" path="res://ec_assets/fonts/ofont.ru_Fixedsys.ttf" id="34_cuvtl"]
+[ext_resource type="Texture2D" uid="uid://datjnv8c5vpb3" path="res://ec_assets/textures/cattos/eye_strontium.png" id="35_nij6i"]
+[ext_resource type="Texture2D" uid="uid://ipom6fhu8gqx" path="res://ec_assets/textures/cattos/glasses_he.png" id="36_txn07"]
+[ext_resource type="Texture2D" uid="uid://kf8em22sev1b" path="res://ec_assets/textures/cattos/glasses_si.png" id="37_onlrk"]
+[ext_resource type="Texture2D" uid="uid://chh7hkeejn37j" path="res://ec_assets/textures/cattos/elements/solid/calcium-fangs.png" id="38_djehf"]
+[ext_resource type="Texture2D" uid="uid://cqw8sm0h38ynp" path="res://ec_assets/textures/cattos/eye_titanium.png" id="39_nu4gx"]
+[ext_resource type="Texture2D" uid="uid://qyujbrnsysob" path="res://ec_assets/textures/cattos/elements/ions/ion-h.png" id="40_8yfiv"]
+[ext_resource type="Texture2D" uid="uid://cvcdsormakf2a" path="res://ec_assets/textures/ui/ec_logo.png" id="41_ijogm"]
+[ext_resource type="FontFile" uid="uid://ddmceft4g4nxd" path="res://ec_assets/fonts/CENTURY.TTF" id="42_lwa4f"]
+[ext_resource type="Theme" uid="uid://dsbxagoqifbsk" path="res://ec_assets/blugter.tres" id="43_44x5i"]
+[ext_resource type="Texture2D" uid="uid://x330rdigaeid" path="res://ec_assets/textures/ui/happyholidays.png" id="44_767q7"]
+[ext_resource type="PackedScene" uid="uid://8q2rnjkb07if" path="res://ec_assets/scenes/settings.tscn" id="45_s7vfl"]
+[ext_resource type="FontFile" uid="uid://brdellfwi1f81" path="res://ec_assets/fonts/catarchean.ttf" id="46_4id1h"]
+[ext_resource type="FontFile" uid="uid://0pxgcy2i6kte" path="res://ec_assets/fonts/Arial.TTF" id="47_6xjtv"]
+[ext_resource type="Texture2D" uid="uid://c433qu46ldooj" path="res://ec_assets/textures/ui/bootsplash.png" id="48_j5gpb"]
+[ext_resource type="AudioStream" uid="uid://dd5c467nxmy5e" path="res://ec_assets/music/ElementcattosMenu.ogg" id="49_mwgha"]
+[ext_resource type="AudioStream" uid="uid://c7ljcms0yqwon" path="res://ec_assets/sounds/placeparticle.mp3" id="50_vwp7w"]
+[ext_resource type="AudioStream" uid="uid://br6jdtf30ogv2" path="res://ec_assets/sounds/atom.mp3" id="51_mo2j3"]
+[ext_resource type="Texture2D" uid="uid://cm5mktdycjakp" path="res://ec_assets/textures/ui/iris.png" id="53_7bbu0"]
+
+[sub_resource type="Gradient" id="Gradient_s7vfl"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nwvbu"]
+gradient = SubResource("Gradient_s7vfl")
+
+[sub_resource type="Curve" id="Curve_pfj1e"]
+_data = [Vector2(0, 0.5), 0.0, 0.5, 0, 1, Vector2(1, 1), 0.5, 0.0, 1, 0]
+point_count = 2
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_xjnr1"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="Gradient" id="Gradient_5drwi"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4xa1t"]
+gradient = SubResource("Gradient_5drwi")
+width = 5
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_fv6x5"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="Gradient" id="Gradient_pkbjr"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xwdnf"]
+gradient = SubResource("Gradient_pkbjr")
+
+[sub_resource type="Gradient" id="Gradient_u6mje"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6lt7n"]
+gradient = SubResource("Gradient_u6mje")
+width = 5
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_li7cv"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="Gradient" id="Gradient_mtdnv"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_s7vfl"]
+gradient = SubResource("Gradient_mtdnv")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_nwvbu"]
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pfj1e"]
+gradient = SubResource("Gradient_nwvbu")
+width = 400
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_ckr22"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pkbjr"]
+gradient = SubResource("Gradient_ckr22")
+width = 5
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_xwdnf"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u6mje"]
+gradient = ExtResource("10_srq5c")
+
+[sub_resource type="Gradient" id="Gradient_6bmi1"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tjthn"]
+gradient = SubResource("Gradient_6bmi1")
+
+[sub_resource type="Gradient" id="Gradient_q8s72"]
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_e4r45"]
+gradient = SubResource("Gradient_q8s72")
+width = 400
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_juton"]
+colors = PackedColorArray(0.87451, 0.87451, 0.87451, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7r2yo"]
+gradient = SubResource("Gradient_juton")
+fill_from = Vector2(0, 0.6)
+fill_to = Vector2(0, 0.4)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_pfj1e"]
+offsets = PackedFloat32Array(0, 0.6875)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xjnr1"]
+gradient = SubResource("Gradient_pfj1e")
+fill_from = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_b8rgs"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.85)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_i3m5k"]
+gradient = SubResource("Gradient_b8rgs")
+width = 10
+height = 10
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Curve" id="Curve_vrnew"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_6163k"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="Gradient" id="Gradient_ca2p6"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 1)
+
+[sub_resource type="Gradient" id="Gradient_ik4wh"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_gudpv"]
+gradient = SubResource("Gradient_ik4wh")
+width = 10
+
+[sub_resource type="Curve" id="Curve_0c68l"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_2rn4b"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1)
+
+[sub_resource type="Gradient" id="Gradient_nmcj2"]
+offsets = PackedFloat32Array(0.5, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_um050"]
+gradient = SubResource("Gradient_nmcj2")
+width = 5
+height = 5
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_c88ps"]
+offsets = PackedFloat32Array(0.5, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="InputEventKey" id="InputEventKey_6lt7n"]
+device = -1
+keycode = 4194305
+
+[sub_resource type="Shortcut" id="Shortcut_li7cv"]
+events = [SubResource("InputEventKey_6lt7n")]
+
+[sub_resource type="Animation" id="Animation_6lt7n"]
+resource_name = "RESET"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_li7cv"]
+resource_name = "fadeout"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_s7vfl"]
+_data = {
+&"RESET": SubResource("Animation_6lt7n"),
+&"fadeout": SubResource("Animation_li7cv")
+}
+
+[sub_resource type="Animation" id="Animation_s7vfl"]
+resource_name = "RESET"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("../Camera2D:zoom")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("cattos:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_nwvbu"]
+resource_name = "about_fadein"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = false
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = false
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_pfj1e"]
+resource_name = "about_fadeout"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = false
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = false
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xjnr1"]
+resource_name = "credits_fadein"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_5drwi"]
+resource_name = "credits_fadeout"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4xa1t"]
+resource_name = "fadein"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = false
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = false
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fv6x5"]
+resource_name = "fadeout"
+length = 0.50000334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = false
+tracks/1/path = NodePath("credits:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("about:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("main:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = false
+tracks/4/path = NodePath("credits:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = false
+tracks/5/path = NodePath("about:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_mjtv0"]
+resource_name = "zoomout"
+length = 0.66667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../Camera2D:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.03333333, 0.6666667),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.1, 0.1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("main:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.16666669),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("cattos:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.16666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nwvbu"]
+_data = {
+&"RESET": SubResource("Animation_s7vfl"),
+&"about_fadein": SubResource("Animation_nwvbu"),
+&"about_fadeout": SubResource("Animation_pfj1e"),
+&"credits_fadein": SubResource("Animation_xjnr1"),
+&"credits_fadeout": SubResource("Animation_5drwi"),
+&"fadein": SubResource("Animation_4xa1t"),
+&"fadeout": SubResource("Animation_fv6x5"),
+&"zoomout": SubResource("Animation_mjtv0")
+}
+
+[sub_resource type="Animation" id="Animation_j5lrl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HUD/main/logo:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("HUD/main/logo:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(312, 244)]
+}
+
+[sub_resource type="Animation" id="Animation_ychdb"]
+resource_name = "bob"
+length = 2.0000033
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HUD/main/logo:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0872665, -0.0872665]
+}
+
+[sub_resource type="Animation" id="Animation_82ydr"]
+resource_name = "bob2"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HUD/main/logo:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.5, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0872665, -0.0872665]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("HUD/main/logo:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.5, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-8, -48), Vector2(0, -40), Vector2(8, -48), Vector2(0, -40)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6aryv"]
+_data = {
+&"RESET": SubResource("Animation_j5lrl"),
+&"bob": SubResource("Animation_ychdb"),
+&"bob2": SubResource("Animation_82ydr")
+}
+
+[node name="menu" type="Node2D" unique_id=1543624144]
+texture_filter = 1
+script = ExtResource("1_s7vfl")
+
+[node name="audiobusreloader" type="Node" parent="." unique_id=1802073470]
+script = ExtResource("2_nwvbu")
+
+[node name="space" type="Node2D" parent="." unique_id=1142774843]
+visible = false
+texture_filter = 2
+
+[node name="space" type="Parallax2D" parent="space" unique_id=1142603177]
+scroll_scale = Vector2(0, 0)
+
+[node name="space" type="Sprite2D" parent="space/space" unique_id=1042192326]
+scale = Vector2(1000, 1000)
+texture = SubResource("GradientTexture2D_nwvbu")
+
+[node name="nebula_par" type="Parallax2D" parent="space" unique_id=698200979]
+scale = Vector2(10, 10)
+
+[node name="nebula" type="Sprite2D" parent="space/nebula_par" unique_id=1778543562]
+self_modulate = Color(1, 0.752941, 1, 0.501961)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_pfj1e")
+
+[node name="waves" type="CPUParticles2D" parent="space/nebula_par/nebula" unique_id=236918593]
+material = ExtResource("4_xjnr1")
+texture = ExtResource("5_5drwi")
+lifetime = 10.0
+local_coords = true
+gravity = Vector2(0, 0)
+angle_max = 720.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_pfj1e")
+color = Color(1, 0.752941, 1, 0.501961)
+color_ramp = SubResource("Gradient_xjnr1")
+
+[node name="star" type="Sprite2D" parent="space/nebula_par/nebula" unique_id=1279734086]
+material = ExtResource("4_xjnr1")
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("6_4xa1t")
+
+[node name="stars2" type="Parallax2D" parent="space" unique_id=1091972043]
+scroll_scale = Vector2(0.001, 0.001)
+scroll_offset = Vector2(500, 0)
+
+[node name="stars" type="CPUParticles2D" parent="space/stars2" unique_id=370962060]
+material = ExtResource("4_xjnr1")
+position = Vector2(0, -128)
+scale = Vector2(9.999999, 9.999999)
+amount = 500
+texture = SubResource("GradientTexture2D_4xa1t")
+lifetime = 5.0
+preprocess = 10.0
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 128.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.0
+scale_amount_max = 0.2
+color_ramp = SubResource("Gradient_fv6x5")
+
+[node name="moon" type="Node2D" parent="." unique_id=1206049262]
+visible = false
+position = Vector2(0, 248)
+
+[node name="space" type="Parallax2D" parent="moon" unique_id=205309423]
+scroll_scale = Vector2(-0.001, 0.001)
+
+[node name="space" type="Sprite2D" parent="moon/space" unique_id=34372137]
+scale = Vector2(1000, 1000)
+texture = SubResource("GradientTexture2D_xwdnf")
+
+[node name="stars" type="CPUParticles2D" parent="moon/space" unique_id=1023061512]
+material = ExtResource("4_xjnr1")
+position = Vector2(0, -128)
+scale = Vector2(10, 10)
+amount = 500
+texture = SubResource("GradientTexture2D_6lt7n")
+lifetime = 5.0
+preprocess = 10.0
+local_coords = true
+emission_shape = 1
+emission_sphere_radius = 128.0
+gravity = Vector2(0, 0)
+scale_amount_min = 0.0
+scale_amount_max = 0.2
+color_ramp = SubResource("Gradient_li7cv")
+
+[node name="earth" type="Parallax2D" parent="moon" unique_id=1209130999]
+scroll_scale = Vector2(0.1, 0.1)
+scroll_offset = Vector2(500, 250)
+repeat_size = Vector2(4000, 0)
+autoscroll = Vector2(-1, 0)
+
+[node name="earth" type="Sprite2D" parent="moon/earth" unique_id=1422467319]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_fv6x5")
+offset = Vector2(-500, -250)
+
+[node name="glow" type="Sprite2D" parent="moon/earth/earth" unique_id=239303868]
+modulate = Color(0, 0.501961, 1, 1)
+show_behind_parent = true
+texture_filter = 2
+material = ExtResource("4_xjnr1")
+position = Vector2(-500, -250)
+scale = Vector2(15, 15)
+texture = SubResource("GradientTexture2D_s7vfl")
+
+[node name="terrain" type="Parallax2D" parent="moon" unique_id=221010812]
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-100, 0)
+
+[node name="terrain" type="Sprite2D" parent="moon/terrain" unique_id=283301485]
+texture_repeat = 2
+texture = ExtResource("8_mjtv0")
+offset = Vector2(0, -25)
+region_enabled = true
+region_rect = Rect2(0, 2, 30000, 98)
+
+[node name="ground" type="Parallax2D" parent="moon" unique_id=164316598]
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-150, 0)
+
+[node name="ground" type="Sprite2D" parent="moon/ground" unique_id=77001017]
+texture_repeat = 2
+texture = ExtResource("9_ykvre")
+offset = Vector2(0, 100)
+region_enabled = true
+region_rect = Rect2(0, 0, 30000, 200)
+
+[node name="dark" type="Sprite2D" parent="moon" unique_id=29479222]
+texture_filter = 2
+scale = Vector2(75, 75)
+texture = SubResource("GradientTexture2D_pfj1e")
+offset = Vector2(0, 2.5)
+
+[node name="black" type="Sprite2D" parent="moon" unique_id=1963300371]
+position = Vector2(0, 200)
+scale = Vector2(3000, 3000)
+texture = SubResource("GradientTexture2D_xwdnf")
+offset = Vector2(0, 32)
+
+[node name="earth_fk" type="Node2D" parent="." unique_id=1358391935]
+texture_filter = 1
+position = Vector2(0, 109)
+
+[node name="sky" type="Parallax2D" parent="earth_fk" unique_id=1989863146]
+scroll_scale = Vector2(0.01, 0.01)
+
+[node name="stars2" type="CPUParticles2D" parent="earth_fk/sky" unique_id=1559479255]
+material = ExtResource("4_xjnr1")
+position = Vector2(0, -5314)
+scale = Vector2(30, 30)
+amount = 2000
+texture = SubResource("GradientTexture2D_pkbjr")
+lifetime = 5.0
+preprocess = 10.0
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(1000, 100)
+gravity = Vector2(0, 0)
+scale_amount_min = 0.0
+scale_amount_max = 0.2
+color_ramp = SubResource("Gradient_xwdnf")
+
+[node name="sky" type="Sprite2D" parent="earth_fk/sky" unique_id=914617366]
+z_index = -5
+texture_filter = 4
+texture_repeat = 2
+position = Vector2(1, -637.00006)
+rotation = 1.5707964
+scale = Vector2(150, 150)
+texture = SubResource("GradientTexture2D_u6mje")
+offset = Vector2(0, -6)
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 20000)
+
+[node name="black3" type="Sprite2D" parent="earth_fk/sky/sky" unique_id=63453501]
+position = Vector2(-292.68002, -5.9999876)
+rotation = -1.5707964
+scale = Vector2(20, 4.0799985)
+texture = SubResource("GradientTexture2D_tjthn")
+offset = Vector2(0, 32)
+
+[node name="black4" type="Sprite2D" parent="earth_fk/sky/sky" unique_id=1358289012]
+show_behind_parent = true
+position = Vector2(31.979998, -6.0000014)
+rotation = -1.5707964
+scale = Vector2(20, 4.0799985)
+texture = SubResource("GradientTexture2D_tjthn")
+offset = Vector2(0, 32)
+
+[node name="cloud_back" type="Parallax2D" parent="earth_fk" unique_id=1852865623]
+scroll_scale = Vector2(0.01, 0.01)
+repeat_size = Vector2(100000, 0)
+autoscroll = Vector2(-0.8, 0)
+
+[node name="cloud1" type="Sprite2D" parent="earth_fk/cloud_back" unique_id=1583096809]
+visible = false
+modulate = Color(0.7529412, 0.8745098, 1, 1)
+position = Vector2(0, -123)
+texture = ExtResource("11_akixw")
+
+[node name="mountains" type="Parallax2D" parent="earth_fk" unique_id=909361131]
+scroll_scale = Vector2(0.01, 0.01)
+scroll_offset = Vector2(0, 430)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-5, 0)
+
+[node name="mount" type="Sprite2D" parent="earth_fk/mountains" unique_id=779683127]
+visible = false
+modulate = Color(0.7529412, 0.8745098, 1, 1)
+position = Vector2(0, -72)
+scale = Vector2(2, 2)
+texture = ExtResource("12_hiy7b")
+
+[node name="mountains2" type="Parallax2D" parent="earth_fk" unique_id=368761416]
+scroll_scale = Vector2(0.03, 0.03)
+scroll_offset = Vector2(0, 465)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-10, 0)
+
+[node name="mount" type="Sprite2D" parent="earth_fk/mountains2" unique_id=1634471322]
+visible = false
+modulate = Color(0.7529412, 0.8745098, 1, 1)
+position = Vector2(0, -72)
+scale = Vector2(2, 2)
+texture = ExtResource("12_hiy7b")
+
+[node name="ground3" type="Node2D" parent="earth_fk" unique_id=1097062740]
+position = Vector2(0, 176)
+
+[node name="grass_far2" type="Parallax2D" parent="earth_fk/ground3" unique_id=1772162783]
+visible = false
+scroll_scale = Vector2(0.3, 0.3)
+scroll_offset = Vector2(-19992, 172)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-45, 0)
+
+[node name="grass" type="Sprite2D" parent="earth_fk/ground3/grass_far2" unique_id=103078105]
+self_modulate = Color(0, 1, 1, 1)
+texture_filter = 1
+texture_repeat = 2
+position = Vector2(0, 176)
+texture = ExtResource("13_d8yfr")
+region_enabled = true
+region_rect = Rect2(0, 0, 20000, 280)
+
+[node name="grass_far1" type="Parallax2D" parent="earth_fk/ground3" unique_id=1042729858]
+scale = Vector2(2, 2)
+scroll_scale = Vector2(0.3, 0.3)
+scroll_offset = Vector2(0, 442)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-60, 0)
+
+[node name="grass_far" type="Sprite2D" parent="earth_fk/ground3/grass_far1" unique_id=2136074797]
+self_modulate = Color(0.7529412, 1, 1, 1)
+z_as_relative = false
+texture_filter = 1
+texture_repeat = 2
+texture = ExtResource("13_d8yfr")
+region_enabled = true
+region_rect = Rect2(0, 0, 20000, 280)
+
+[node name="cloud_front3" type="Parallax2D" parent="earth_fk/ground3" unique_id=1264801690]
+scroll_scale = Vector2(0.05, 0.05)
+repeat_size = Vector2(100000, 0)
+autoscroll = Vector2(-18.5, 0)
+
+[node name="cloud1" type="Sprite2D" parent="earth_fk/ground3/cloud_front3" unique_id=245561619]
+visible = false
+modulate = Color(0.7529412, 0.8745098, 1, 1)
+position = Vector2(0, -123)
+texture = ExtResource("11_akixw")
+
+[node name="cloud_front2" type="Parallax2D" parent="earth_fk/ground3" unique_id=1691379311]
+scroll_scale = Vector2(0.065, 0.065)
+scroll_offset = Vector2(0, 4)
+repeat_size = Vector2(1000000, 0)
+autoscroll = Vector2(-20, 0)
+
+[node name="cloud1" type="Sprite2D" parent="earth_fk/ground3/cloud_front2" unique_id=676218058]
+visible = false
+modulate = Color(0.7529412, 0.8745098, 1, 1)
+position = Vector2(0, -123)
+texture = ExtResource("11_akixw")
+
+[node name="cloud_front1" type="Parallax2D" parent="earth_fk/ground3" unique_id=1436277400]
+scroll_scale = Vector2(0.08, 0.08)
+repeat_size = Vector2(1000000, 0)
+autoscroll = Vector2(-30, 0)
+
+[node name="cloud1" type="Sprite2D" parent="earth_fk/ground3/cloud_front1" unique_id=1038022281]
+visible = false
+modulate = Color(0.7529412, 0.8745098, 1, 1)
+position = Vector2(0, -123)
+texture = ExtResource("11_akixw")
+
+[node name="grass_bg" type="Parallax2D" parent="earth_fk/ground3" unique_id=1842301932]
+scale = Vector2(2, 2)
+scroll_scale = Vector2(0.8, 1)
+scroll_offset = Vector2(0, 200)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-100, 0)
+
+[node name="grass_bg" type="Sprite2D" parent="earth_fk/ground3/grass_bg" unique_id=1743567125]
+texture_filter = 1
+texture_repeat = 2
+texture = ExtResource("13_d8yfr")
+region_enabled = true
+region_rect = Rect2(0, 0, 20000, 280)
+
+[node name="grass_fg" type="Parallax2D" parent="earth_fk/ground3" unique_id=1619785886]
+scale = Vector2(2, 2)
+scroll_offset = Vector2(0, 229)
+repeat_size = Vector2(20000, 0)
+autoscroll = Vector2(-150, 0)
+
+[node name="grass_fg" type="Sprite2D" parent="earth_fk/ground3/grass_fg" unique_id=1828683024]
+texture_filter = 1
+texture_repeat = 2
+texture = ExtResource("13_d8yfr")
+region_enabled = true
+region_rect = Rect2(0, 0, 20000, 280)
+
+[node name="dark" type="Sprite2D" parent="earth_fk/ground3" unique_id=1201256077]
+visible = false
+texture_filter = 2
+position = Vector2(-3.2186508e-06, 20.000061)
+scale = Vector2(75, 136.99998)
+texture = SubResource("GradientTexture2D_e4r45")
+offset = Vector2(0, 2.5)
+
+[node name="black2" type="Sprite2D" parent="earth_fk/ground3" unique_id=1884265814]
+position = Vector2(0, 677)
+scale = Vector2(3000, 3000)
+texture = SubResource("GradientTexture2D_tjthn")
+offset = Vector2(0, 32)
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1264489329]
+visible = false
+modulate = Color(0.784314, 1, 1, 1)
+texture_filter = 2
+scale = Vector2(50, 50)
+texture = SubResource("GradientTexture2D_7r2yo")
+
+[node name="earth" type="Sprite2D" parent="." unique_id=213311638]
+visible = false
+self_modulate = Color(1, 1, 1, 0.12549)
+texture_filter = 2
+position = Vector2(0, -32)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("7_fv6x5")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=106557183]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=884237597]
+
+[node name="bg2" type="TextureRect" parent="HUD" unique_id=1017882137]
+modulate = Color(1, 1, 1, 0.19607843)
+z_index = -1
+texture_filter = 4
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_xjnr1")
+
+[node name="cattos" type="Control" parent="HUD" unique_id=147323998]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(20, 20)
+
+[node name="cattos4" type="Node2D" parent="HUD/cattos" unique_id=1492601966]
+position = Vector2(20, 20)
+scale = Vector2(2.35, 2.35)
+
+[node name="hf" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=621720338]
+rotation = -0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 72
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/hf" unique_id=1633770832]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/hf" unique_id=474879549]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/hf" unique_id=1121813624]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ta" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=188040364]
+sprite_frames = ExtResource("14_cil3n")
+frame = 73
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ta" unique_id=747145792]
+position = Vector2(-12, -382)
+texture = ExtResource("17_00smo")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ta" unique_id=210457978]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ta" unique_id=335716243]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="w" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1416961237]
+rotation = 0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 74
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/w" unique_id=1479136257]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/w" unique_id=32960016]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/w" unique_id=852424268]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="re" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1740493790]
+rotation = 0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 75
+offset = Vector2(0, -400)
+
+[node name="windshield" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=96914321]
+position = Vector2(0, -380)
+texture = ExtResource("19_utstl")
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=613772384]
+position = Vector2(-12, -381)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+region_enabled = true
+region_rect = Rect2(0, 0, 15, 10)
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=225275215]
+position = Vector2(12, -381)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+region_enabled = true
+region_rect = Rect2(0, 0, 15, 10)
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/re" unique_id=183643443]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="os" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=973593385]
+rotation = 0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 76
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=1992683529]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=1213565284]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=121083208]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="hair" type="Sprite2D" parent="HUD/cattos/cattos4/os" unique_id=841569947]
+position = Vector2(0, -400)
+texture = ExtResource("20_ys0sa")
+
+[node name="ir" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1409359803]
+rotation = 1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 77
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=1664030456]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=802021333]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye3" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=1487095961]
+position = Vector2(0, -388)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ir" unique_id=1485329953]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="pt" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=161161904]
+rotation = 1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 78
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pt" unique_id=828378044]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pt" unique_id=1313715342]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pt" unique_id=1767943465]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="au" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1549482907]
+rotation = 1.5708
+sprite_frames = ExtResource("14_cil3n")
+frame = 79
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/au" unique_id=1248281215]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/au" unique_id=1590176871]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/au" unique_id=530539572]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="hg" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=2031101702]
+rotation = 1.8326
+sprite_frames = ExtResource("14_cil3n")
+frame = 80
+offset = Vector2(0, -400)
+
+[node name="drip" type="CPUParticles2D" parent="HUD/cattos/cattos4/hg" unique_id=1412739727]
+position = Vector2(2.86102e-06, -380)
+texture = SubResource("GradientTexture2D_i3m5k")
+lifetime = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(20, 10)
+spread = 180.0
+gravity = Vector2(0, 100)
+scale_amount_min = 0.0
+scale_amount_max = 4.0
+scale_amount_curve = SubResource("Curve_vrnew")
+color = Color(0.5, 0.5, 0.5, 1)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/hg" unique_id=1597406633]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/hg" unique_id=271025359]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/hg" unique_id=1902473822]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="tl" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=71628066]
+rotation = 2.0944
+sprite_frames = ExtResource("14_cil3n")
+frame = 81
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/tl" unique_id=1994752301]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/tl" unique_id=993522718]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/tl" unique_id=1510503702]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="pb" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=2018179441]
+rotation = 2.35619
+sprite_frames = ExtResource("14_cil3n")
+frame = 82
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pb" unique_id=1667676236]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pb" unique_id=1248808825]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pb" unique_id=1516571946]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="bi" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=567649104]
+rotation = 2.61799
+sprite_frames = ExtResource("14_cil3n")
+frame = 83
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=702062319]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=1220085913]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=58867272]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="hair" type="Sprite2D" parent="HUD/cattos/cattos4/bi" unique_id=282823536]
+position = Vector2(0, -400)
+texture = ExtResource("21_ijjvf")
+
+[node name="po" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1097309473]
+rotation = 2.87979
+sprite_frames = ExtResource("14_cil3n")
+frame = 84
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/po" unique_id=2065421023]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/po" unique_id=549458550]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/po" unique_id=1815061524]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="at" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1887288342]
+rotation = 3.14159
+sprite_frames = ExtResource("14_cil3n")
+frame = 85
+offset = Vector2(0, -400)
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="HUD/cattos/cattos4/at" unique_id=1399493636]
+position = Vector2(0, -380.00003)
+amount = 100
+lifetime = 2.0
+speed_scale = 0.5
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+gravity = Vector2(0, 0)
+scale_amount_max = 30.0
+color_ramp = SubResource("Gradient_6163k")
+color_initial_ramp = SubResource("Gradient_ca2p6")
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=946251357]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=1446154579]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/at" unique_id=64140864]
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="rn" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=574192839]
+rotation = 3.40339
+sprite_frames = ExtResource("14_cil3n")
+frame = 86
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/rn" unique_id=161420309]
+position = Vector2(-14, -382)
+texture = ExtResource("22_3judo")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/rn" unique_id=543364580]
+position = Vector2(14, -382)
+texture = ExtResource("23_mm3q6")
+flip_h = true
+
+[node name="fr" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=521141931]
+rotation = 3.66519
+sprite_frames = ExtResource("14_cil3n")
+frame = 87
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/fr" unique_id=693749098]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos4/fr/eye1" unique_id=1361866483]
+position = Vector2(0, -5)
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/fr" unique_id=1142274544]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos4/fr/eye2" unique_id=836148446]
+position = Vector2(0, -5)
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/fr" unique_id=1150364073]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("24_e63va")
+
+[node name="ra" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=491115474]
+rotation = 3.92699
+sprite_frames = ExtResource("14_cil3n")
+frame = 88
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ra" unique_id=1489250778]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ra" unique_id=1772113956]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ra" unique_id=541748803]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="ac" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1872052262]
+rotation = 4.18879
+sprite_frames = ExtResource("14_cil3n")
+frame = 89
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/ac" unique_id=1658176385]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/ac" unique_id=168828540]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/ac" unique_id=1636282217]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="th" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=242759346]
+rotation = 4.45059
+sprite_frames = ExtResource("14_cil3n")
+frame = 90
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/th" unique_id=2057733950]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/th" unique_id=967101343]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/th" unique_id=2102062397]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="pa" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=184826957]
+rotation = 4.71239
+sprite_frames = ExtResource("14_cil3n")
+frame = 91
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pa" unique_id=2012743167]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pa" unique_id=1655694480]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pa" unique_id=1718743238]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="u" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=145470292]
+rotation = -1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 92
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/u" unique_id=29339712]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/u" unique_id=1170378203]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/u" unique_id=203064171]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="np" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=909778366]
+rotation = -1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 93
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/np" unique_id=343630526]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/np" unique_id=1018763194]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/np" unique_id=2013485498]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="pu" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=1108386536]
+rotation = -0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 94
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/pu" unique_id=637944449]
+modulate = Color(0, 0.501961, 1, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/pu" unique_id=1813439580]
+modulate = Color(0, 0.501961, 1, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/pu" unique_id=1347698785]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="am" type="AnimatedSprite2D" parent="HUD/cattos/cattos4" unique_id=144971396]
+rotation = -0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 95
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos4/am" unique_id=1509515516]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos4/am" unique_id=624215570]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos4/am" unique_id=911410412]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="cattos3" type="Node2D" parent="HUD/cattos" unique_id=721901779]
+position = Vector2(20.000061, 20)
+scale = Vector2(1.75, 1.75)
+
+[node name="cd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=334499045]
+rotation = -0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 48
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/cd" unique_id=1950216655]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/cd" unique_id=1320791123]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/cd" unique_id=1812817860]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="in" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=589418166]
+sprite_frames = ExtResource("14_cil3n")
+frame = 49
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/in" unique_id=1975619946]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/in" unique_id=1381104328]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/in" unique_id=202501747]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="sn" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1281428871]
+rotation = 0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 50
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/sn" unique_id=1936469456]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/sn" unique_id=411002958]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/sn" unique_id=166847144]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="sb" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=316769874]
+rotation = 0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 51
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/sb" unique_id=1724281451]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/sb" unique_id=1645036456]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/sb" unique_id=57289000]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="te" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=154309002]
+rotation = 0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 52
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/te" unique_id=1698652271]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/te" unique_id=2084681644]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/te" unique_id=872322186]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="i" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=155435180]
+rotation = 1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 53
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/i" unique_id=1629208607]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/i" unique_id=1989159100]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/i" unique_id=1126543495]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="xe" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=983583485]
+rotation = 1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 54
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/xe" unique_id=111069926]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/xe" unique_id=1587392455]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="cs" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=296158107]
+rotation = 1.5708
+sprite_frames = ExtResource("14_cil3n")
+frame = 55
+offset = Vector2(0, -428)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/cs" unique_id=283228867]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12.0148, -407.823)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/cs/eye1" unique_id=963570313]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/cs" unique_id=1973178880]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(11.9852, -407.823)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/cs/eye2" unique_id=178619466]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/cs" unique_id=1205528242]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(8, -388.823)
+rotation = -0.523599
+texture = ExtResource("24_e63va")
+
+[node name="ba" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1259444138]
+rotation = 1.8326
+sprite_frames = ExtResource("14_cil3n")
+frame = 56
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/ba" unique_id=492366949]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/ba/eye1" unique_id=900239182]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/ba" unique_id=194401538]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos3/ba/eye2" unique_id=78650745]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/ba" unique_id=40534882]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="la" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=2101431364]
+rotation = 2.0944
+sprite_frames = ExtResource("14_cil3n")
+frame = 57
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/la" unique_id=1592629791]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/la" unique_id=1928575847]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/la" unique_id=24759045]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ce" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=780354419]
+rotation = 2.35619
+sprite_frames = ExtResource("14_cil3n")
+frame = 58
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/ce" unique_id=829253343]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/ce" unique_id=411966127]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/ce" unique_id=341431164]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="pr" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1163758965]
+rotation = 2.61799
+sprite_frames = ExtResource("14_cil3n")
+frame = 59
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/pr" unique_id=932351909]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+texture = ExtResource("27_hso57")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/pr" unique_id=648120027]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+texture = ExtResource("27_hso57")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/pr" unique_id=518207692]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="nd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1451419137]
+rotation = 2.87979
+sprite_frames = ExtResource("14_cil3n")
+frame = 60
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/nd" unique_id=176212896]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+texture = ExtResource("27_hso57")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/nd" unique_id=1224730565]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+texture = ExtResource("27_hso57")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/nd" unique_id=1613292000]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="pm" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1616322602]
+rotation = 3.14159
+sprite_frames = ExtResource("14_cil3n")
+frame = 61
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/pm" unique_id=1923973448]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/pm" unique_id=1134354027]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/pm" unique_id=109275774]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="sm" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=81085209]
+rotation = 3.40339
+sprite_frames = ExtResource("14_cil3n")
+frame = 62
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/sm" unique_id=1082247597]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/sm" unique_id=563547624]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/sm" unique_id=1240735269]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="eu" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=2125016656]
+rotation = 3.66519
+sprite_frames = ExtResource("14_cil3n")
+frame = 63
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/eu" unique_id=2049803028]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/eu" unique_id=2114287811]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/eu" unique_id=1568523425]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("28_qej36")
+
+[node name="gd" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=491150244]
+rotation = 3.92699
+sprite_frames = ExtResource("14_cil3n")
+frame = 64
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/gd" unique_id=486006050]
+modulate = Color(0.501961, 0.501961, 0.501961, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/gd" unique_id=1224712068]
+modulate = Color(0.501961, 0.501961, 0.501961, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/gd" unique_id=915092065]
+modulate = Color(0.501961, 0.501961, 0.501961, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="tb" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1025116110]
+rotation = -2.0944
+sprite_frames = ExtResource("14_cil3n")
+frame = 65
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/tb" unique_id=537689540]
+position = Vector2(-12, -382)
+texture = ExtResource("29_sgh7a")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/tb" unique_id=1966467742]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/tb" unique_id=507899735]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="dy" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1684014460]
+rotation = -1.8326
+sprite_frames = ExtResource("14_cil3n")
+frame = 66
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/dy" unique_id=1117663247]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/dy" unique_id=88430841]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/dy" unique_id=1494736334]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ho" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1885574232]
+rotation = -1.5708
+sprite_frames = ExtResource("14_cil3n")
+frame = 67
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/ho" unique_id=787016051]
+position = Vector2(-12, -382)
+texture = ExtResource("30_e63tw")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/ho" unique_id=990893610]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/ho" unique_id=887635392]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="er" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=98235168]
+rotation = -1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 68
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/er" unique_id=162406120]
+position = Vector2(-12, -382)
+texture = ExtResource("31_ddvvj")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/er" unique_id=598539826]
+position = Vector2(12, -382)
+texture = ExtResource("31_ddvvj")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/er" unique_id=1617639336]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="tm" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1867642228]
+rotation = -1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 69
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=470334804]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=636834234]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=1814662209]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="glasses" type="Sprite2D" parent="HUD/cattos/cattos3/tm" unique_id=1798147559]
+position = Vector2(0, -376)
+texture = ExtResource("32_q8fuf")
+
+[node name="yb" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=404466818]
+rotation = -0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 70
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos3/yb" unique_id=1743096038]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos3/yb" unique_id=327539136]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/yb" unique_id=982591337]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="lu" type="AnimatedSprite2D" parent="HUD/cattos/cattos3" unique_id=1669074211]
+rotation = -0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 71
+offset = Vector2(0, -400)
+
+[node name="clock" type="Sprite2D" parent="HUD/cattos/cattos3/lu" unique_id=2109951228]
+position = Vector2(0, -375)
+texture = ExtResource("33_dxfh6")
+
+[node name="text" type="Label" parent="HUD/cattos/cattos3/lu/clock" unique_id=1605954135]
+modulate = Color(0, 1, 0, 1)
+offset_left = -20.0
+offset_top = -12.5
+offset_right = 80.0
+offset_bottom = 22.5
+scale = Vector2(0.4, 0.4)
+theme_override_fonts/font = ExtResource("34_cuvtl")
+theme_override_font_sizes/font_size = 32
+text = "14:51"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos3/lu" unique_id=1648268531]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="cattos2" type="Node2D" parent="HUD/cattos" unique_id=1500702555]
+position = Vector2(20.000061, 20)
+scale = Vector2(1.32, 1.32)
+
+[node name="cr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1659905406]
+rotation = -0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 24
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/cr" unique_id=858371699]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/cr" unique_id=601813259]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/cr" unique_id=1387031249]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="mn" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1493917427]
+sprite_frames = ExtResource("14_cil3n")
+frame = 25
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/mn" unique_id=1742319858]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/mn" unique_id=90762780]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/mn" unique_id=822757595]
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="fe" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=878493144]
+rotation = 0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 26
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/fe" unique_id=1456195231]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/fe" unique_id=1305011213]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/fe" unique_id=918058536]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="co" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=38112760]
+rotation = 0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 27
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/co" unique_id=733241953]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/co" unique_id=1757818173]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/co" unique_id=1215856162]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ni" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1870527351]
+rotation = 0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 28
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ni" unique_id=931677856]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ni" unique_id=1201756128]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ni" unique_id=385481350]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="cu" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=951009143]
+rotation = 1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 29
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/cu" unique_id=2113792529]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/cu" unique_id=1573616272]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/cu" unique_id=101888661]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="zn" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=302429125]
+rotation = 1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 30
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/zn" unique_id=120294051]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/zn" unique_id=323231582]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/zn" unique_id=1574435411]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ga" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=107301705]
+rotation = 1.5708
+sprite_frames = ExtResource("14_cil3n")
+frame = 31
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ga" unique_id=1286904178]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ga" unique_id=8651046]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ga" unique_id=1616686997]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ge" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1823620387]
+rotation = 1.8326
+sprite_frames = ExtResource("14_cil3n")
+frame = 32
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ge" unique_id=1811383001]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ge" unique_id=2048593687]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ge" unique_id=1239219510]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="as" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=81151034]
+rotation = 2.0944
+sprite_frames = ExtResource("14_cil3n")
+frame = 33
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/as" unique_id=947527274]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/as/eye1" unique_id=110996600]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/as" unique_id=1746338000]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/as/eye2" unique_id=147788795]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/as" unique_id=201500157]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("24_e63va")
+
+[node name="se" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=621440323]
+rotation = 2.35619
+sprite_frames = ExtResource("14_cil3n")
+frame = 34
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/se" unique_id=388048301]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/se" unique_id=1830606616]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/se" unique_id=151741517]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="br" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1778734316]
+rotation = 2.61799
+sprite_frames = ExtResource("14_cil3n")
+frame = 35
+offset = Vector2(0, -400)
+
+[node name="drip" type="CPUParticles2D" parent="HUD/cattos/cattos2/br" unique_id=1629441713]
+position = Vector2(0, -380)
+texture = SubResource("GradientTexture2D_i3m5k")
+lifetime = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(20, 10)
+spread = 180.0
+gravity = Vector2(0, 100)
+scale_amount_min = 0.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_vrnew")
+color = Color(0.183594, 0.113281, 0.109375, 1)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/br" unique_id=805589669]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/br" unique_id=1847930446]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/br" unique_id=1325088273]
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="kr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=947915000]
+rotation = 2.87979
+sprite_frames = ExtResource("14_cil3n")
+frame = 36
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/kr" unique_id=2094750605]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/kr" unique_id=1188251223]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="rb" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=342450709]
+rotation = 3.14159
+sprite_frames = ExtResource("14_cil3n")
+frame = 37
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/rb" unique_id=1004921990]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/rb/eye1" unique_id=975492170]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/rb" unique_id=682791019]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/rb/eye2" unique_id=45594907]
+position = Vector2(0, -6)
+rotation = -0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/rb" unique_id=1726705875]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="sr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=874059921]
+rotation = 3.40339
+sprite_frames = ExtResource("14_cil3n")
+frame = 38
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/sr" unique_id=778763575]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="brow" type="Sprite2D" parent="HUD/cattos/cattos2/sr/eye1" unique_id=1377812205]
+position = Vector2(0, -6)
+rotation = 0.523599
+texture = SubResource("GradientTexture1D_gudpv")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/sr" unique_id=1235750158]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+texture = ExtResource("35_nij6i")
+flip_h = true
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/sr" unique_id=145353503]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="y" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1757454198]
+rotation = 3.66519
+sprite_frames = ExtResource("14_cil3n")
+frame = 39
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/y" unique_id=1443714206]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/y" unique_id=35825419]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/y" unique_id=845314462]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="zr" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1446635522]
+rotation = 3.92699
+sprite_frames = ExtResource("14_cil3n")
+frame = 40
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/zr" unique_id=357500528]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/zr" unique_id=701114692]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="nb" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=621296330]
+rotation = 4.18879
+sprite_frames = ExtResource("14_cil3n")
+frame = 41
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/nb" unique_id=547688457]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/nb" unique_id=200894495]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/nb" unique_id=1457298550]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="mo" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=81609726]
+rotation = 4.45059
+sprite_frames = ExtResource("14_cil3n")
+frame = 42
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/mo" unique_id=1925954134]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/mo" unique_id=2032092564]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/mo" unique_id=1843644100]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("24_e63va")
+
+[node name="tc" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=100482941]
+rotation = 4.71239
+sprite_frames = ExtResource("14_cil3n")
+frame = 43
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/tc" unique_id=724325312]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/tc" unique_id=489176719]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/tc" unique_id=470260242]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ru" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1882175681]
+rotation = 4.97419
+sprite_frames = ExtResource("14_cil3n")
+frame = 44
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ru" unique_id=636080366]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ru" unique_id=623759134]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ru" unique_id=2081027701]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="rh" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1435321842]
+rotation = 5.23599
+sprite_frames = ExtResource("14_cil3n")
+frame = 45
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/rh" unique_id=1653254540]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/rh" unique_id=275550397]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/rh" unique_id=127801901]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="pd" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=1412913733]
+rotation = 5.49779
+sprite_frames = ExtResource("14_cil3n")
+frame = 46
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/pd" unique_id=830407498]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/pd" unique_id=569407822]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/pd" unique_id=232427078]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="ag" type="AnimatedSprite2D" parent="HUD/cattos/cattos2" unique_id=519652847]
+rotation = 5.75959
+sprite_frames = ExtResource("14_cil3n")
+frame = 47
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos2/ag" unique_id=1797623166]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos2/ag" unique_id=708637942]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos2/ag" unique_id=1071917405]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="cattos1" type="Node2D" parent="HUD/cattos" unique_id=1895272942]
+position = Vector2(20, 20)
+
+[node name="mu" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=938995804]
+sprite_frames = ExtResource("14_cil3n")
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/mu" unique_id=721417271]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -382)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/mu" unique_id=1731742617]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="h" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=798548823]
+rotation = 0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 1
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/h" unique_id=1315870101]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/h" unique_id=2063922543]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/h" unique_id=815739808]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="he" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=874080220]
+rotation = 0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 2
+offset = Vector2(0, -400)
+
+[node name="glasses" type="Sprite2D" parent="HUD/cattos/cattos1/he" unique_id=1184656273]
+position = Vector2(0, -376)
+texture = ExtResource("36_txn07")
+
+[node name="li" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1467528871]
+rotation = 0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 3
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/li" unique_id=1771658087]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/li" unique_id=715924910]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/li" unique_id=1779432150]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="be" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1023872464]
+rotation = 1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 4
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/be" unique_id=1945824096]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/be" unique_id=741934037]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/be" unique_id=551927429]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="b" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=2092850707]
+rotation = 1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 5
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/b" unique_id=1925671240]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/b" unique_id=262541738]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/b" unique_id=242949047]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="c" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=663111123]
+rotation = 1.5708
+sprite_frames = ExtResource("14_cil3n")
+frame = 6
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/c" unique_id=405045551]
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/c" unique_id=410072484]
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("18_lp7h3")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/c" unique_id=565201024]
+position = Vector2(0, -363)
+texture = ExtResource("16_j6i7u")
+
+[node name="n" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1363954337]
+rotation = 1.8326
+sprite_frames = ExtResource("14_cil3n")
+frame = 7
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/n" unique_id=607259631]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/n" unique_id=1717050342]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/n" unique_id=2091904478]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="o" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=68068494]
+rotation = 2.0944
+sprite_frames = ExtResource("14_cil3n")
+frame = 8
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/o" unique_id=913814931]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/o" unique_id=922265361]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/o" unique_id=937579434]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="f" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=2105515641]
+rotation = 2.35619
+sprite_frames = ExtResource("14_cil3n")
+frame = 9
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/f" unique_id=1019699692]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/f" unique_id=1737448850]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/f" unique_id=244281174]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="ne" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=731259795]
+rotation = 2.61799
+sprite_frames = ExtResource("14_cil3n")
+frame = 10
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ne" unique_id=1087995953]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ne" unique_id=753570860]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="na" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1221521165]
+rotation = 2.87979
+sprite_frames = ExtResource("14_cil3n")
+frame = 11
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/na" unique_id=1320511933]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/na" unique_id=1423775445]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/na" unique_id=1111987073]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="mg" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1880121954]
+rotation = 3.14159
+sprite_frames = ExtResource("14_cil3n")
+frame = 12
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/mg" unique_id=1892780238]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/mg" unique_id=926789666]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/mg" unique_id=888187431]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="al" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1795480895]
+rotation = 3.40339
+sprite_frames = ExtResource("14_cil3n")
+frame = 13
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/al" unique_id=2043581123]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/al" unique_id=83909054]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/al" unique_id=163668468]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="si" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1022894294]
+rotation = 3.66519
+sprite_frames = ExtResource("14_cil3n")
+frame = 14
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=306742211]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=976014058]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=548387226]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="glasses" type="Sprite2D" parent="HUD/cattos/cattos1/si" unique_id=486127821]
+position = Vector2(0, -376)
+texture = ExtResource("37_onlrk")
+
+[node name="p" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1748995347]
+rotation = 3.92699
+sprite_frames = ExtResource("14_cil3n")
+frame = 15
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/p" unique_id=1527306792]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/p" unique_id=423022368]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/p" unique_id=521179212]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="s" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1799007869]
+rotation = 4.18879
+sprite_frames = ExtResource("14_cil3n")
+frame = 16
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/s" unique_id=1048898614]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/s" unique_id=1130650113]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/s" unique_id=2131857332]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="cl" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1094715429]
+rotation = 4.45059
+sprite_frames = ExtResource("14_cil3n")
+frame = 17
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/cl" unique_id=50844008]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/cl" unique_id=80487526]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/cl" unique_id=534437776]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="ar" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=781050146]
+rotation = 4.71239
+sprite_frames = ExtResource("14_cil3n")
+frame = 18
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ar" unique_id=136358111]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ar" unique_id=920672735]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(14, -382)
+texture = ExtResource("26_dvsbu")
+
+[node name="k" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=980068330]
+rotation = -1.309
+sprite_frames = ExtResource("14_cil3n")
+frame = 19
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/k" unique_id=161459526]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/k" unique_id=658496373]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/k" unique_id=1326931234]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="ca" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=864602070]
+rotation = -1.0472
+sprite_frames = ExtResource("14_cil3n")
+frame = 20
+offset = Vector2(0, -400)
+
+[node name="fangs" type="Sprite2D" parent="HUD/cattos/cattos1/ca" unique_id=1858372060]
+texture = ExtResource("38_djehf")
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ca" unique_id=580917591]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ca" unique_id=77827741]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="sc" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1761509276]
+rotation = -0.785398
+sprite_frames = ExtResource("14_cil3n")
+frame = 21
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/sc" unique_id=73245899]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/sc" unique_id=1120365410]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/sc" unique_id=820159023]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="ti" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1489720337]
+rotation = -0.523599
+sprite_frames = ExtResource("14_cil3n")
+frame = 22
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/ti" unique_id=1902277695]
+position = Vector2(-14, -378)
+texture = ExtResource("39_nu4gx")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/ti" unique_id=678840]
+position = Vector2(14, -378)
+texture = ExtResource("39_nu4gx")
+
+[node name="v" type="AnimatedSprite2D" parent="HUD/cattos/cattos1" unique_id=1992757895]
+rotation = -0.261799
+sprite_frames = ExtResource("14_cil3n")
+frame = 23
+offset = Vector2(0, -400)
+
+[node name="eye1" type="Sprite2D" parent="HUD/cattos/cattos1/v" unique_id=316389366]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="eye2" type="Sprite2D" parent="HUD/cattos/cattos1/v" unique_id=1334919521]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(12, -382)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("15_ubyy7")
+
+[node name="mouth" type="Sprite2D" parent="HUD/cattos/cattos1/v" unique_id=1866733649]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(0, -363)
+texture = ExtResource("25_8cv5g")
+
+[node name="particles" type="CPUParticles2D" parent="HUD/cattos" unique_id=940049593]
+material = ExtResource("4_xjnr1")
+position = Vector2(20, 20)
+scale = Vector2(3, 3)
+amount = 50
+texture = ExtResource("40_8yfiv")
+lifetime = 10.0
+speed_scale = 2.0
+emission_shape = 2
+emission_sphere_radius = 128.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_max = 50.0
+angular_velocity_min = -90.0
+angular_velocity_max = 90.0
+radial_accel_min = -100.0
+radial_accel_max = -100.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_0c68l")
+color = Color(1, 1, 1, 0.25098)
+color_initial_ramp = SubResource("Gradient_2rn4b")
+
+[node name="snow" type="CPUParticles2D" parent="HUD/cattos" unique_id=1871340321]
+visible = false
+modulate = Color(1, 1, 1, 0.41568628)
+texture_filter = 2
+position = Vector2(20, -1260)
+amount = 200
+texture = SubResource("GradientTexture2D_um050")
+lifetime = 3.0
+speed_scale = 0.25
+emission_shape = 3
+emission_rect_extents = Vector2(1000, 1)
+spread = 180.0
+initial_velocity_max = 200.0
+radial_accel_min = -10.0
+radial_accel_max = 10.0
+tangential_accel_min = -1.0
+tangential_accel_max = 1.0
+scale_amount_max = 10.0
+color_ramp = SubResource("Gradient_c88ps")
+
+[node name="main" type="Control" parent="HUD" unique_id=1133213937]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="logo" type="TextureRect" parent="HUD/main" unique_id=1683017820]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -140.0
+offset_right = 205.0
+offset_bottom = 47.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+pivot_offset = Vector2(200, 140)
+texture = ExtResource("41_ijogm")
+
+[node name="version" type="Label" parent="HUD/main/logo" unique_id=1283657918]
+visible = false
+self_modulate = Color(1, 1, 1, 0.501961)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -384.6667
+offset_top = 80.0
+offset_right = -224.0
+offset_bottom = 101.33331
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("42_lwa4f")
+theme_override_font_sizes/font_size = 16
+text = "version"
+horizontal_alignment = 2
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="vertcontainer" type="VBoxContainer" parent="HUD/main" unique_id=60896341]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -131.0
+offset_right = 131.0
+offset_bottom = 270.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(131, 0)
+theme_override_constants/separation = -10
+alignment = 1
+
+[node name="play" type="Button" parent="HUD/main/vertcontainer" unique_id=2121722272]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
+theme_override_font_sizes/font_size = 42
+text = "MENU_PLAY"
+flat = true
+
+[node name="decompcredits" type="Button" parent="HUD/main/vertcontainer" unique_id=882773724]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0, 0.6725274, 0.4879107, 1)
+theme_override_font_sizes/font_size = 42
+text = "MENU_ABOUT"
+flat = true
+icon_alignment = 2
+expand_icon = true
+
+[node name="settings" type="Button" parent="HUD/main/vertcontainer" unique_id=1308190376]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.996094, 0.414063, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "MENU_SETTINGS"
+flat = true
+
+[node name="credits" type="Button" parent="HUD/main/vertcontainer" unique_id=1844929267]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.496094, 0.496094, 0.996094, 1)
+theme_override_font_sizes/font_size = 42
+text = "MENU_CREDITS"
+flat = true
+
+[node name="quit" type="Button" parent="HUD/main/vertcontainer" unique_id=2021964447]
+texture_filter = 1
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.988281, 0, 0.0078125, 1)
+theme_override_font_sizes/font_size = 42
+text = "MENU_QUIT"
+flat = true
+
+[node name="fact" type="RichTextLabel" parent="HUD/main" unique_id=1439186521]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -224.0
+offset_top = -317.0
+offset_right = 224.0
+offset_bottom = -123.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(224, 317)
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0.19607843)
+theme_override_constants/outline_size = 4
+bbcode_enabled = true
+text = "Fact of the day:
+The most common form of hydrogen is protium, an atom with one proton, one electron and no neutrons."
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="happy" type="Control" parent="HUD/main" unique_id=1205004340]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -227.0
+offset_top = -132.0
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset = Vector2(227, 132)
+
+[node name="holidays" type="Sprite2D" parent="HUD/main/happy" unique_id=121086354]
+texture = ExtResource("44_767q7")
+
+[node name="version" type="Label" parent="HUD/main" unique_id=1770091905]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -43.0
+offset_right = 72.0
+offset_bottom = -16.0
+grow_vertical = 0
+pivot_offset = Vector2(0, 27)
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+text = "hihi"
+
+[node name="settings" parent="HUD" unique_id=762194237 instance=ExtResource("45_s7vfl")]
+
+[node name="back" type="Button" parent="HUD/settings" unique_id=1693133061]
+texture_filter = 1
+layout_mode = 0
+offset_left = 25.0
+offset_top = 20.0
+offset_right = 213.0
+offset_bottom = 84.0
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
+theme_override_font_sizes/font_size = 42
+shortcut = SubResource("Shortcut_li7cv")
+text = "MENU_BACK"
+flat = true
+
+[node name="credits" type="Control" parent="HUD" unique_id=458579527]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background" type="ColorRect" parent="HUD/credits" unique_id=2129389074]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6862745)
+
+[node name="about" type="Label" parent="HUD/credits" unique_id=719330424]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -187.5
+offset_top = 32.0
+offset_right = 187.5
+offset_bottom = 113.0
+grow_horizontal = 2
+theme = ExtResource("43_44x5i")
+theme_override_font_sizes/font_size = 63
+text = "TITLE_CREDITS"
+horizontal_alignment = 1
+
+[node name="text" type="RichTextLabel" parent="HUD/credits" unique_id=1045177171]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 116.0
+offset_right = 1.0
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_colors/selection_color = Color(0.1, 0.1, 1, 0.8)
+theme_override_fonts/normal_font = ExtResource("46_4id1h")
+theme_override_font_sizes/normal_font_size = 28
+bbcode_enabled = true
+text = "[color=green]CREDITS_MUSIC[/color]
+Oberorka, Kevin MacLeod
+
+[color=cyan]CREDITS_PROGRAMMING[/color]
+Oberorka, Mups, TehAwesomestKitteh
+
+[color=blue]CREDITS_PROGCONTRIBS[/color]
+Unexian, Flamebit
+
+[color=Orange]CREDITS_SPRITEWORK[/color]
+Oberorka, SciphonPylon, Velcrow101, Mobropro, CiaaiK, Shard, ir1sh, truserwav, wk, nostuyx, Inky, capitanerge
+
+CREDITS_TRANSLATORS
+
+CREDITS_FONT (Chemical Formula)
+Chemical Formula - Mr. Media2K
+
+[color=yellow]The author(s) of each catto's design is/are credited when you hover over them[/color]
+
+
+Scroll down to view the README text file from the base game
+-----------------------README.txt-----------------------
+
+Catto design credits
+
+H-4, H-6, H-7 - CiaaiK
+H-5 - gammaray-burst
+N-13 - gammaray-burst
+O-15 - gammaray-burst
+Al-26 - gammaray-burst
+Argon - Oberorka, baltdev
+Ca-47 - starri-cosmikat
+Scandium - mobropro
+Ti-44 - SciphonPylon
+Chromium - Oberorka, carrera075, sonnettheseacoat
+Manganese - anonymous Tumblr user
+Fe-54, Fe-58, Fe-59 - thatmarkerdude
+Fe-57 - ir1sh
+Fe-60 - SciphonPylon
+Cobalt - mobropro
+Co-60 - SciphonPylon
+Germanium - radonine
+As-71, As-72, As-73, As-74, As-76, As-77 - SciphonPylon
+Selenium - sonnettheseacoat
+Strontium, Sr-90 - baltdev
+Yttrium - Oberorka, abugidaithink
+Zirconium - Shard
+Molybdenum - ir1sh, SciphonPylon, Oberorka
+Mo-92, Mo-93, Mo-94, Mo-95, Mo-96, Mo-97, Mo-99, Mo-100 - SciphonPylon
+Rhodium - Oberorka, SED4906
+Palladium - chessbird
+Cadmium - Shard
+Antimony - sylsoddsandends
+Xenon - Oberorka, SciphonPylon
+Lanthanum - clover-the-servine, SciphonPylon, Oberorka
+Praseodymium, Pr-142, Pr-143 - Shard
+Promethium - nonbinarymissingno, wk
+Europium - ir1sh, Velcrow101, SciphonPylon, Oberorka
+Dysprosium - clover-the-servine, SciphonPylon, Oberorka
+Holmium - leaf404
+Thulium - Shard
+Hafnium - Shard, ir1sh
+Tantalum - derpy-jacob-903
+Osmium - lotus-pkmn
+Ir-192 - SciphonPylon
+Pt-190 - SciphonPylon
+Au-195, Au-196, Au-198, Au-199 - SciphonPylon
+Thallium - Velcrow101, chessbird, Oberorka
+Tl-201, Tl-203 - ir1sh
+Bismuth - Oberorka, jojostardustcrusaders
+Astatine - Oberorka, Shard
+At-210 - Shard
+Radon - Oberorka, SciphonPylon
+Francium - Oberorka, voodoo-economics
+Actinium - clover-the-servine, ir1sh
+Protactinium, Pa-230, Pa-233 - sonnettheseacoat
+Plutonium - Oberorka, SciphonPylon
+Curium - Shard
+Californium - whail, ir1sh, thatmarkerdude, autism-detector, haniszar36, lythic-felinementals
+Fermium - sonnettheseacoat
+Mendelevium - 03113
+Nobelium - Shard
+Lawrencium - Shard
+Rutherfordium - Shard, vitasnova, Oberorka
+Dubnium - Cheez, ir1sh
+Seaborgium - cosmosnaught
+Bohrium - hyperoperationfractallisation, Oberorka
+Hassium - lotus-pkmn, cosmosnaught, Oberorka
+Meitnerium - Shard, voodoo-economics, haniszar36, ir1sh
+Darmstadtium - SciphonPylon
+Flerovium - starri-cosmikat, SciphonPylon
+Moscovium - The Wizard Slime, schoolshootingbyclover, Jupiter Stupider
+Livermorium - SciphonPylon, breadcharger61, Oberorka
+Oganesson - bigpinkanimal, Oberorka
+All others - Oberorka
+
+~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+Full spritework credits
+
+Some sprites were modified for the game by Oberorka. This list puts them under their original authors.
+
+SCIPHONPYLON:
+Arsenic
+Iron
+Tin
+Scandium
+Xenon
+Cobalt
+Copper
+Radon
+Gold
+Molybdenum (base, non-tank)
+Technetium
+Indium
+Zinc
+Antimony
+Rhenium
+Iridium
+Osmium
+Yttrium
+Lead
+Tungsten
+Tantalum
+Hafnium
+Zirconium
+Rutherfordium
+Platinum
+Niobium
+Bungy
+Platinum-190
+Xenon-133
+Radon-203
+Titanium-44
+Iridium-192
+Arsenic
+Arsenic-71
+Arsenic-72
+Arsenic-73
+Arsenic-74
+Arsenic-76
+Arsenic-77
+Cobalt-60
+Helium-3
+Strontium-90
+Potassium-40
+Calcium-47
+Iron-55
+Flerovium
+Berkelium
+Bismuth
+Einsteinium
+Americium
+Thorium
+Ytterbium
+Thulium
+Terbium
+Erbium
+Holmium
+Samarium
+Promethium (no symbol on cloth)
+Oganesson
+Tennessine
+Livermorium
+Nobelium
+Fermium
+Moscovium
+Molybdenum-99
+Molybdenum-100
+Iron-60
+
+CIAAIK:
+Muonium
+Boron
+Carbon
+Nitrogen
+Oxygen
+Fluorine
+Neon
+Sodium
+Magnesium
+Aluminium
+Silicon
+Phosphorus
+Sulfur
+Chlorine
+Argon
+Calcium
+Titanium
+Rubidium
+Strontium
+Caesium
+Barium
+Francium
+Radium (green variant)
+Ununennium
+Gallium
+Germanium
+Selenium
+Krypton
+Iodine
+Deuterium
+Tritium
+Hydrogen-4
+Hydrogen-6
+Hydrogen-7
+Helium-2
+Seaborgium
+Bohrium
+Hassium
+Roentgenium
+Darmstadtium
+Copernicium
+Bromine
+
+VELCROW101:
+Thallium (base)
+Lutetium
+Ruthenium
+Palladium
+Rhodium
+Tellurium
+Gadolinium
+
+MOBROPRO:
+Polonium
+
+IR1SH:
+Meitnerium
+Dubnium
+Californium
+Molybdenum (tank)
+
+SHARD:
+Praseodymium-142
+Praseodymium-143
+
+TRUSERWAV:
+Neodymium
+Uranium
+
+WK:
+Promethium (symbol on cloth)
+
+OBERORKA:
+all others
+
+~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ 
+
+Isotopes with unique sprites (aside from the \"main\" isotopes)
+
+Al-26
+As-71 through As-77
+At-210
+Au-195, Au-196, Au-198, Au-199
+C-14
+Ca-47
+Co-60
+Fe-54 through Fe-60
+H-2 through H-7
+He-2, He-3
+Ir-192
+K-40
+Mo-92 through Mo-96, Mo-99, Mo-100
+N-13
+O-15
+Pa-230, Pa-233
+Pr-142, Pr-143
+Pt-190
+Ra-223
+Sr-90
+Ti-44
+Tl-201, Tl-203
+Xe-133"
+horizontal_alignment = 1
+vertical_alignment = 1
+meta_underlined = false
+threaded = true
+selection_enabled = true
+
+[node name="text2" type="RichTextLabel" parent="HUD/credits" unique_id=573216246]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_colors/selection_color = Color(0.1, 0.1, 1, 0.8)
+theme_override_fonts/normal_font = ExtResource("47_6xjtv")
+theme_override_font_sizes/normal_font_size = 28
+bbcode_enabled = true
+horizontal_alignment = 1
+vertical_alignment = 1
+meta_underlined = false
+threaded = true
+selection_enabled = true
+
+[node name="back" type="Button" parent="HUD/credits" unique_id=7324477]
+texture_filter = 1
+layout_mode = 0
+offset_left = 25.0
+offset_top = 20.0
+offset_right = 213.0
+offset_bottom = 84.0
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
+theme_override_font_sizes/font_size = 42
+shortcut = SubResource("Shortcut_li7cv")
+text = "MENU_BACK"
+flat = true
+
+[node name="about" type="Control" parent="HUD" unique_id=180561951]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background" type="ColorRect" parent="HUD/about" unique_id=240408684]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.3764706)
+
+[node name="about" type="Label" parent="HUD/about" unique_id=199351933]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -159.0
+offset_top = 32.0
+offset_right = 159.0
+offset_bottom = 113.0
+grow_horizontal = 2
+theme = ExtResource("43_44x5i")
+theme_override_font_sizes/font_size = 63
+text = "TITLE_ABOUT"
+
+[node name="text" type="RichTextLabel" parent="HUD/about" unique_id=476544576]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 91.5
+offset_top = 109.0
+offset_right = -91.5
+offset_bottom = -51.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_colors/selection_color = Color(0.1, 0.1, 1, 0.8)
+theme_override_fonts/normal_font = ExtResource("47_6xjtv")
+theme_override_font_sizes/normal_font_size = 28
+bbcode_enabled = true
+text = "ABOUT_DESC"
+horizontal_alignment = 1
+vertical_alignment = 1
+meta_underlined = false
+selection_enabled = true
+
+[node name="back" type="Button" parent="HUD/about" unique_id=70607431]
+texture_filter = 1
+layout_mode = 0
+offset_left = 25.0
+offset_top = 20.0
+offset_right = 213.0
+offset_bottom = 84.0
+mouse_default_cursor_shape = 2
+theme = ExtResource("43_44x5i")
+theme_override_colors/font_hover_color = Color(0.921875, 0.523438, 0.859375, 1)
+theme_override_font_sizes/font_size = 42
+shortcut = SubResource("Shortcut_li7cv")
+text = "MENU_BACK"
+flat = true
+
+[node name="start" type="Control" parent="HUD" unique_id=831167915]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="HUD/start" unique_id=2059332497]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="center" type="Control" parent="HUD/start" unique_id=2141225295]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="he" type="Sprite2D" parent="HUD/start/center" unique_id=1001777266]
+position = Vector2(20, 20)
+texture = ExtResource("48_j5gpb")
+
+[node name="start" type="AnimationPlayer" parent="HUD/start" unique_id=287515935]
+libraries/ = SubResource("AnimationLibrary_s7vfl")
+autoplay = &"fadeout"
+
+[node name="animations" type="AnimationPlayer" parent="HUD" unique_id=1557146986]
+libraries/ = SubResource("AnimationLibrary_nwvbu")
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1127277210]
+stream = ExtResource("49_mwgha")
+pitch_scale = 0.7
+autoplay = true
+max_polyphony = 2
+bus = &"Music"
+playback_type = 1
+parameters/looping = true
+
+[node name="hover" type="AudioStreamPlayer" parent="." unique_id=290651654]
+stream = ExtResource("50_vwp7w")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=1835151379]
+stream = ExtResource("51_mo2j3")
+pitch_scale = 1.5
+bus = &"SFX"
+
+[node name="anim" type="AnimationPlayer" parent="." unique_id=1016882695]
+libraries/ = SubResource("AnimationLibrary_6aryv")
+autoplay = &"bob"
+speed_scale = 0.7
+
+[node name="version" type="CanvasLayer" parent="." unique_id=1701963459]
+
+[node name="iris" type="Control" parent="version" unique_id=81502510]
+visible = false
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(500, 500)
+
+[node name="sprite" type="Sprite2D" parent="version/iris" unique_id=512726066]
+texture = ExtResource("53_7bbu0")
+
+[node name="sprite2" type="Sprite2D" parent="version/iris" unique_id=882356286]
+scale = Vector2(5, 5)
+texture = ExtResource("53_7bbu0")
+
+[node name="sprite3" type="Sprite2D" parent="version/iris" unique_id=307123471]
+scale = Vector2(25, 25)
+texture = ExtResource("53_7bbu0")
+
+[node name="sprite4" type="Sprite2D" parent="version/iris" unique_id=287453542]
+scale = Vector2(125, 125)
+texture = ExtResource("53_7bbu0")
+
+[node name="sprite5" type="Sprite2D" parent="version/iris" unique_id=1241509836]
+scale = Vector2(500, 500)
+texture = ExtResource("53_7bbu0")
+
+[node name="sprite6" type="Sprite2D" parent="version/iris" unique_id=1683025293]
+scale = Vector2(2000, 2000)
+texture = ExtResource("53_7bbu0")
+
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/play" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/play" to="." method="_on_play_pressed"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/decompcredits" to="." method="_on_about_pressed"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/settings" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="HUD/main/vertcontainer/settings" to="." method="_button_press"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/credits" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/credits" to="." method="_on_credits_pressed"]
+[connection signal="mouse_entered" from="HUD/main/vertcontainer/quit" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/main/vertcontainer/quit" to="." method="_on_quit_pressed"]
+[connection signal="mouse_entered" from="HUD/settings/back" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/settings/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/settings/back" to="." method="_on_settingsback_pressed"]
+[connection signal="meta_clicked" from="HUD/credits/text" to="." method="_on_text_meta_clicked"]
+[connection signal="meta_clicked" from="HUD/credits/text2" to="." method="_on_text_meta_clicked"]
+[connection signal="mouse_entered" from="HUD/credits/back" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/credits/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/credits/back" to="." method="_on_creditsback_pressed"]
+[connection signal="meta_clicked" from="HUD/about/text" to="." method="_on_text_meta_clicked"]
+[connection signal="mouse_entered" from="HUD/about/back" to="." method="_button_hover"]
+[connection signal="pressed" from="HUD/about/back" to="." method="_button_press"]
+[connection signal="pressed" from="HUD/about/back" to="." method="_on_aboutback_pressed"]

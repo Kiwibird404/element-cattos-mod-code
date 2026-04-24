@@ -1,0 +1,6 @@
+[gd_resource type="GradientTexture2D" format=3 uid="uid://celaytyj4uaj6"]
+
+[ext_resource type="Gradient" uid="uid://cjgs6tmhryr3q" path="res://earthgrad.tres" id="1_d7e07"]
+
+[resource]
+gradient = ExtResource("1_d7e07")

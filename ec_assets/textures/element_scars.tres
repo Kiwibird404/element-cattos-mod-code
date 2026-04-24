@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://3pvlsy1u03di"]
+
+[ext_resource type="Texture2D" uid="uid://ca516ie1vrk0t" path="res://ec_assets/textures/cattos/scars_pu.png" id="1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
