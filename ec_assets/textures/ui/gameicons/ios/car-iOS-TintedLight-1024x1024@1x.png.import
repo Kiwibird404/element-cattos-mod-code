@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mv3sbhirt310"
-path="res://.godot/imported/AppIcon@2x.png-7bd699e820e7a8fc23085e44bc16289c.ctex"
+uid="uid://bfhh3jjm4qp0k"
+path="res://.godot/imported/car-iOS-TintedLight-1024x1024@1x.png-10c7e4b434b923547f8ab046873966c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/textures/ui/gameicons/ios/AppIcon@2x.png"
-dest_files=["res://.godot/imported/AppIcon@2x.png-7bd699e820e7a8fc23085e44bc16289c.ctex"]
+source_file="res://ec_assets/textures/ui/gameicons/ios/car-iOS-TintedLight-1024x1024@1x.png"
+dest_files=["res://.godot/imported/car-iOS-TintedLight-1024x1024@1x.png-10c7e4b434b923547f8ab046873966c5.ctex"]
 
 [params]
 

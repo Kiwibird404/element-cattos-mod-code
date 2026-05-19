@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ghybxq52i7da"
-path="res://.godot/imported/AppIcon@3x.png-c22132cad57baaa8d23e36e3672e5564.ctex"
+uid="uid://bunc4ft4eolxa"
+path="res://.godot/imported/car-iOS-ClearDark-1024x1024@1x.png-00aca3f3fd8b098c584b599a22ba1eed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/textures/ui/gameicons/ios/AppIcon@3x.png"
-dest_files=["res://.godot/imported/AppIcon@3x.png-c22132cad57baaa8d23e36e3672e5564.ctex"]
+source_file="res://ec_assets/textures/ui/gameicons/ios/car-iOS-ClearDark-1024x1024@1x.png"
+dest_files=["res://.godot/imported/car-iOS-ClearDark-1024x1024@1x.png-00aca3f3fd8b098c584b599a22ba1eed.ctex"]
 
 [params]
 

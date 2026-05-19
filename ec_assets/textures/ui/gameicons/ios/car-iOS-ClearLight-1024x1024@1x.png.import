@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b2whv4xx5nuh5"
-path="res://.godot/imported/AppIcon-29@2x~ipad.png-4451b578292999505870a26a7f00064d.ctex"
+uid="uid://c7erqfa3sk65t"
+path="res://.godot/imported/car-iOS-ClearLight-1024x1024@1x.png-bd854ca9420f9d34cc3b1902e90df6b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ec_assets/textures/ui/gameicons/ios/AppIcon-29@2x~ipad.png"
-dest_files=["res://.godot/imported/AppIcon-29@2x~ipad.png-4451b578292999505870a26a7f00064d.ctex"]
+source_file="res://ec_assets/textures/ui/gameicons/ios/car-iOS-ClearLight-1024x1024@1x.png"
+dest_files=["res://.godot/imported/car-iOS-ClearLight-1024x1024@1x.png-bd854ca9420f9d34cc3b1902e90df6b7.ctex"]
 
 [params]
 
